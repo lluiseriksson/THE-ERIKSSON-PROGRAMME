@@ -3,8 +3,8 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-02",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 181 modules, 1,304 theorems, 0 sorry, 0 Classical.choice) + 15 standalone 4D D4 YM repos (Cycles #1-#11) + 223 live AIRR.SCIENCE YM/LGT papers through YM-165.",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (181 Lean 4.36.0 modules, 1,304 theorems) + AST-pure zero-float Z/Q CERT-1..19",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 185 modules, 1,335 theorems, 0 sorry, 0 Classical.choice) + 15 standalone 4D D4 YM repos (Cycles #1-#11) + 223 live AIRR.SCIENCE YM/LGT papers through YM-165.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (185 Lean 4.36.0 modules, 1,335 theorems) + AST-pure zero-float Z/Q CERT-1..21",
     "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
     "frontier": "Intermediate-coupling bridge between 4D D4 1-step constructive Balaban RG (1/g_0^2 >= 4,524.7 + FIRST 2-step FineSite-16 composed parametrix in Cycle #10) and Color-0 W1-Dobrushin mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta=0.28972 = 98.21% of ceiling); hRpoly remains open in YangMillsCore.",
@@ -12,7 +12,7 @@
       {
         "title": "4D D4 Cycle #10: FIRST 2-Step Composed Balaban Parametrix (FineSite-16, 746k DOFs) & 34.48x Collapse to 4,524.7",
         "date": "2026-12-02",
-        "status": "15 standalone Lean 4.36.0 repos (189 theorems, 0 sorry, 0 Classical.choice) + 181/181 FrontierLean modules (1,304 thms) + AST-pure zero-float Q verifiers (Cycles #1-#11).",
+        "status": "15 standalone Lean 4.36.0 repos (189 theorems, 0 sorry, 0 Classical.choice) + 185/185 FrontierLean modules (1,335 thms) + AST-pure zero-float Q verifiers (Cycles #1-#11).",
         "note": "Cycle #10 (ym-d4-2step-parametrix-symanzik-su7-dk @ 490f503b) proves the FIRST contractive 2-step composed gauge-covariant Balaban parametrix (FineSite-16 746,496 DOFs, cut=(0.6748,0.6946)<1, 300x/30x Neumann refinement), collapses 1-step constructive Balaban threshold 34.48x to 4,524.7 (403,356x C1^cov crush), classifies all 282 W(F4) 4-link orbits with exact OS-RP vs Symanzik No-Go + 4 ghost-free rational Symanzik actions (Sym-Chair 20.6x equal-R isotropy), and proves 5 structural obstructions protecting < 1,000. Cycle #11 active.",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/FRONTIER-2026-12.md"
       },

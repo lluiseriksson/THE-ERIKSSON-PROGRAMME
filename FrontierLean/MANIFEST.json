@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 181,
-  "bridge_modules": 36,
+  "total_modules": 185,
+  "bridge_modules": 40,
   "repo_modules": 15,
   "airr_modules": 130,
-  "total_theorems": 1304,
+  "total_theorems": 1335,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1518,6 +1518,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle10SymanzikBartaNoGo.lean"
     },
     {
+      "path": "FrontierLean/D4Cycle11AllNMassGapAndSymanzikSelfHealing.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 4977,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "cycle11-alln-self-healing",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle11AllNMassGapAndSymanzikSelfHealing.lean"
+    },
+    {
       "path": "FrontierLean/D4DobrushinContractionAndKP.lean",
       "ok": true,
       "theorem_count": 8,
@@ -1549,6 +1560,17 @@
       "tag": "wf4-4link-multiscale",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean"
+    },
+    {
+      "path": "FrontierLean/D4GaugeInvariantObservableAlgebraAndGlueballChannel.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 8185,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "glueball-0pp-2pp-parseval",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4GaugeInvariantObservableAlgebraAndGlueballChannel.lean"
     },
     {
       "path": "FrontierLean/D4GlimmJaffeMassGapAndClusterDecay.lean",
@@ -1637,6 +1659,17 @@
       "tag": "ppr-multihit-star",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4MultihitStarGeometry.lean"
+    },
+    {
+      "path": "FrontierLean/D4NonAbelianCommutatorJacobiAndCasimirAlgebra.lean",
+      "ok": true,
+      "theorem_count": 10,
+      "bytes": 12932,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "su2-jacobi-killing-casimir",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4NonAbelianCommutatorJacobiAndCasimirAlgebra.lean"
     },
     {
       "path": "FrontierLean/D4OneillCayleySylvester.lean",
@@ -1791,6 +1824,17 @@
       "tag": "fcc-telescoping-ym153",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4TelescopingFccCancellation.lean"
+    },
+    {
+      "path": "FrontierLean/D4TopologicalChargeInstantonAndThetaVacuum.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 7340,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "bogomolny-bps-vafa-witten",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4TopologicalChargeInstantonAndThetaVacuum.lean"
     },
     {
       "path": "FrontierLean/D4WardTakahashiAndGaugeFixing.lean",
