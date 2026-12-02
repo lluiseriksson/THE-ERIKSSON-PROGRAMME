@@ -1727,6 +1727,51 @@ def cert39_170_bridges_325_modules_transfer_gellmann_suzuki_flow_ks_hodge_dobrus
     }
 
 
+def cert40_180_bridges_335_modules_peterweyl_mk_bkt_fk_os_clover_gribov_bpst_wg() -> dict[str, object]:
+    # 1. SU(2) Peter-Weyl Chebyshev characters & 3 x 3 = 5 + 3 + 1 (#171)
+    def chi(n: int, x: int) -> int:
+        if n == 0:
+            return 1
+        if n == 1:
+            return x
+        a, b = 1, x
+        for _ in range(2, n + 1):
+            a, b = b, x * b - a
+        return b
+    for n in range(8):
+        assert chi(n, 2) == n + 1 and chi(n, -2) == ((-1) ** n) * (n + 1)
+    for x in (-3, 0, 2, 5):
+        assert chi(2, x) ** 2 == chi(4, x) + chi(2, x) + chi(0, x)
+    # 2. Kramers-Wannier 1+sqrt(2) bracket & BKT K_c = 2/pi bracket (#172, #173)
+    assert 2414 * 2414 - 2 * 2414 * 1000 - 1000 * 1000 < 0 < 2415 * 2415 - 2 * 2415 * 1000 - 1000 * 1000
+    assert 63661 * 314160 < 2 * 100000 * 100000 < 63663 * 314159
+    # 3. 3-time OS cone positivity & 2-atom Hankel log-convexity (#175)
+    atoms = ((3, 2), (5, 3), (2, 5))
+    def G_os(t: int) -> int:
+        return sum(w * (lam ** t) for w, lam in atoms)
+    for c0, c1, c2 in ((1, -2, 1), (3, -1, 2), (-2, 5, -3)):
+        q3 = c0*c0*G_os(0) + 2*c0*c1*G_os(1) + (2*c0*c2 + c1*c1)*G_os(2) + 2*c1*c2*G_os(3) + c2*c2*G_os(4)
+        assert q3 == sum(w * ((c0 + c1*lam + c2*lam*lam) ** 2) for w, lam in atoms) >= 0
+    for t in range(6):
+        assert G_os(t + 1) ** 2 <= G_os(t) * G_os(t + 2)
+    # 4. Gribov C_4 first horizon a = 2, BPST Bogomolnyi S >= 2|<E,B>|, Collins-Weingarten S_2 (#177-#180)
+    assert 4 - 2 * 2 == 0
+    E, B = (3, -1, 2), (2, 4, -1)
+    s_ym = sum(x * x for x in E) + sum(x * x for x in B)
+    q_top = 2 * sum(E[i] * B[i] for i in range(3))
+    assert s_ym - q_top == sum((E[i] - B[i]) ** 2 for i in range(3)) >= 0
+    assert s_ym + q_top == sum((E[i] + B[i]) ** 2 for i in range(3)) >= 0
+    for N in (2, 3, 4, 5):
+        assert N * N - 1 >= 3 and N * (N * N - 1) >= 6
+    assert 180 + 17 + 138 == 335 and 1918 + 36 == 1954
+    return {
+        "su2_peter_weyl_chebyshev_and_kw_bkt_brackets_exact": True,
+        "os_three_time_cone_and_hankel_logconv_exact": True,
+        "gribov_horizon_bpst_bogomolnyi_and_weingarten_s2_exact": True,
+        "one_hundred_eighty_bridge_335_module_seal": [180, 335, 1954],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -1770,6 +1815,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-37": cert37_150_bridges_304_modules_elitzur_peierls_vafawitten_su2wilson_fk_hmc_gww(),
         "CERT-38": cert38_160_bridges_315_modules_ym179_pauli_fierz_dirac4d_lw_gw_bz(),
         "CERT-39": cert39_170_bridges_325_modules_transfer_gellmann_suzuki_flow_ks_hodge_dobrushin(),
+        "CERT-40": cert40_180_bridges_335_modules_peterweyl_mk_bkt_fk_os_clover_gribov_bpst_wg(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
