@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 170,
-  "bridge_modules": 26,
+  "total_modules": 172,
+  "bridge_modules": 28,
   "repo_modules": 14,
   "airr_modules": 130,
-  "total_theorems": 1224,
+  "total_theorems": 1239,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1529,6 +1529,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4GlimmJaffeMassGapAndClusterDecay.lean"
     },
     {
+      "path": "FrontierLean/D4GribovHorizonAndFaddeevPopovPositivity.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6518,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "gribov-fp-laplacian",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4GribovHorizonAndFaddeevPopovPositivity.lean"
+    },
+    {
       "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
       "ok": true,
       "theorem_count": 5,
@@ -1615,6 +1626,17 @@
       "tag": "os-hankel-chessboard",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OsterwalderSchraderTransferPositivity.lean"
+    },
+    {
+      "path": "FrontierLean/D4PeterWeylCharacterOrthogonality.lean",
+      "ok": true,
+      "theorem_count": 9,
+      "bytes": 7033,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "peter-weyl-clebsch-gordan",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PeterWeylCharacterOrthogonality.lean"
     },
     {
       "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
