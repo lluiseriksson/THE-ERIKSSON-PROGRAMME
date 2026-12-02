@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T18:44:12Z",
+  "updated_utc": "2026-12-02T19:37:29Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,8 +19,8 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 16,
-    "standalone_ym_frontier_lean_theorems": 193,
+    "standalone_ym_frontier_repos": 17,
+    "standalone_ym_frontier_lean_theorems": 197,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
     "airr_ym_lgt_unique_papers": 230,
@@ -28,9 +28,9 @@
     "airr_ym_numbered_count": 41,
     "airr_post_archive_papers": 142,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 273,
-    "vendored_frontier_lean_436_theorems": 1713,
-    "unified_master_bridge_theorems": 671,
+    "vendored_frontier_lean_436_modules": 294,
+    "vendored_frontier_lean_436_theorems": 1801,
+    "unified_master_bridge_theorems": 755,
     "bibliography_arr_2026_entries": 230,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (193 across 16 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (197 across 17 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -220,6 +220,16 @@
       "lean_theorems": 4,
       "homepage": "",
       "description": "Cycle #12: First full nonlinear gauge-covariant n=2 & n=3 L->inf 4D D4 Balaban closures (eps_param^(2)=0.000858, eps_param^(3)=0.000644, OS-positive 0.000191) & O(eps^3)/O(eps^4) quadratic pivot crashing unconditional L=12->inf existence 5.14x to 448,508 / 561,890 (conditioned 257,423 / 322,349), FIRST-EVER zero-seed proof strictly above exact interacting 2-link ceiling (B16 SU(2) Wilson beta=0.31472 > 0.30983, 93.97% of 1/12) + B16 HK 0.13737 + 3-line 2-link Glauber-Poincare SU(3) records, and FIRST live L=8 SU(3) confined bridge (<0.1 sigma) + FIRST live ghost-free D4_Sym_Square MC (~10x tighter live isotropy) - Lean 4.36.0 + zero-float Q verified"
+    },
+    {
+      "repo": "ym-d4-sub100k-curlmismatch-b64-su3-mcrg",
+      "url": "https://github.com/lluiseriksson/ym-d4-sub100k-curlmismatch-b64-su3-mcrg",
+      "commit": "645d8bc4",
+      "date": "2026-12-02",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 4,
+      "homepage": "",
+      "description": "Cycle #13: First volume-uniform (L=12->inf) unified covariant Balaban existence STRICTLY BELOW 100,000 (99,177 strictest / 93,753 cubic / 91,495 l_inf cap l_2, >25x collapse from C10) & multi-step curl-mismatch telescoping contraction (rho_d = [0.6736, 0.6690, 0.5359] < 1/sqrt(2), slashing n=3 C_2 8.78x), SEVEN new zero-seed mpmath.iv records (SU(2) Wilson B16 0.31485 = 94.01% of 1/12, FIRST-EVER B64 hyper-block 0.30924, SU(2) HK B16 0.13753, FIRST-EVER SU(3) B16 Wilson 0.43275 & HK 0.124756 + B2 records), FIRST live 4D D4 SU(3) ghost-free D4_Sym_Square MC (0.2% 1-loop match, 2.9x lower C_V peak, 2.4x-7.5x tighter isotropy) & FIRST live 2-step MCRG flow (D4 -> 2D4* -> 2D4, -43.9%/-54.8% UV transient cut, RT universality, b^2~2 Creutz scaling) - Lean 4.36.0 + zero-float Q verified"
     }
   ],
   "latest_airr_ym_series": [

@@ -4,8 +4,8 @@
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
-> **`~1%–2%` constructive-RG frontier**: **16 new standalone Lean 4.36.0 frontier repositories**
-> (`193` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certs)
+> **`~1%–2%` constructive-RG frontier**: **17 new standalone Lean 4.36.0 frontier repositories**
+> (`197` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certs)
 > and **230 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-178`**).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
 > [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`SATELLITES.md`](SATELLITES.md).
