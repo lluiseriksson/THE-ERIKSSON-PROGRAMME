@@ -1,0 +1,29 @@
+from __future__ import annotations
+
+import importlib.util
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SPEC = importlib.util.spec_from_file_location(
+    "verify_frontier_certificates",
+    ROOT / "scripts" / "verify_frontier_certificates.py",
+)
+assert SPEC and SPEC.loader
+verifier = importlib.util.module_from_spec(SPEC)
+sys.modules[SPEC.name] = verifier
+SPEC.loader.exec_module(verifier)
+
+
+def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
+    res = verifier.run_all_certificates()
+    assert res["certs"]["AST"] == {"float_literals": 0, "float_calls": 0, "ast_div": 0}
+    assert res["certs"]["CERT-1"]["wf4_short_mirrors_site_rp_straddlers"] == 0
+    assert res["certs"]["CERT-1"]["wf4_long_mirrors_asymmetric_straddlers"] == 0
+    assert res["certs"]["CERT-2"]["d4_to_2d4star_bijection"] == 24
+    assert res["certs"]["CERT-3"]["casimir_exceeds_N_checked_N4_to_N32"] is True
+    assert res["certs"]["CERT-4"]["su5_center_closed"] is True
+    assert res["certs"]["CERT-5"]["parametrix_crush_gt"] == 401446
+    assert res["certs"]["CERT-6"]["d4_lt_z4_checked_N2_to_N64"] is True
+    assert res["certs"]["CERT-7"]["cayley_sylvester_7pow_k_verified_steps"] == 12
+    assert len(res["master_sha256_16"]) == 16

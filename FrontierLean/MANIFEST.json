@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 150,
-  "bridge_modules": 8,
+  "total_modules": 151,
+  "bridge_modules": 9,
   "repo_modules": 13,
   "airr_modules": 129,
-  "total_theorems": 1083,
+  "total_theorems": 1087,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1505,6 +1505,17 @@
       "tag": "rp-vext-geometry",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ReflectionPositivityVext.lean"
+    },
+    {
+      "path": "FrontierLean/D4TelescopingFccCancellation.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 8488,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "fcc-telescoping-ym153",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4TelescopingFccCancellation.lean"
     },
     {
       "path": "FrontierLean/Repos/ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean",
