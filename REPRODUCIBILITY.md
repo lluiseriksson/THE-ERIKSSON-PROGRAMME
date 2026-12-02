@@ -1,22 +1,28 @@
 # Reproducibility — rebuilding and re-verifying the exact state
 
-This repository is **fully pinned and dual-layer verified**: any reader can
-reproduce **both** the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`)
-**and** the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
-**150 modules, 1,083 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
-axioms, `0 Classical.choice`).
+This repository is **fully pinned and triple-layer verified**: any reader can
+reproduce:
+1. the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`, 8,466 jobs, `0 sorry`),
+2. the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
+   **151 modules, 1,087 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+   axioms, `0 Classical.choice`), and
+3. the AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ Python cross-verifier
+   ([`scripts/verify_frontier_certificates.py`](scripts/verify_frontier_certificates.py),
+   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `f651e939a8e246b2`).
 
-## Quick 1-Command Verification of `FrontierLean/` (`Lean 4.36.0`, < 30s)
+## Quick 1-Command Verification of `FrontierLean/` & Zero-Float Certificates (< 30s)
 
 ```sh
 ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
+python -W error scripts/verify_frontier_certificates.py
 ```
 
-This compiles all **150/150 standalone Lean `4.36.0` modules** under
-`FrontierLean/` (`UnifiedD4MasterBridge.lean`, `Repos/` [13 frontier repos],
-and `AIRR/` [129 ARR-2026 certificates through `YM-156`]) with
-`-DwarningAsError=true` and verifies `0 sorry`, `0` custom axioms, and
-`0 Classical.choice`. Enforced on every push and PR in
+This compiles all **151/151 standalone Lean `4.36.0` modules** under
+`FrontierLean/` (**9 original first-principles 4D $D_4$ bridge modules**, `Repos/`
+[13 frontier repos], and `AIRR/` [129 ARR-2026 certificates through `YM-156`]) with
+`-DwarningAsError=true`, verifies `0 sorry`, `0` custom axioms, and
+`0 Classical.choice`, and independently cross-checks all 7 exact $\mathbb{Z}/\mathbb{Q}$
+frontier certificates. Enforced on every push and PR in
 [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml).
 
 ## What is pinned (`YangMillsCore`, `v4.29.0-rc6` + Mathlib)

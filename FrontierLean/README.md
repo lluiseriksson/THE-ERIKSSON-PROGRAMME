@@ -1,7 +1,7 @@
 # FrontierLean — Standalone Lean 4.36.0 Yang–Mills Frontier Suite
 
-**Verified modules:** **150/150** (8 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
-**Total machine-checked theorems/lemmas:** **1083**  
+**Verified modules:** **151/151** (9 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
+**Total machine-checked theorems/lemmas:** **1087**  
 **Toolchain:** `leanprover/lean4:v4.36.0` (`lean -DwarningAsError=true`)  
 **Axiom & honesty audit:** **`0 sorry` · `0 warnings` · `0 custom axioms` · `0 Classical.choice` · `0 Lean.ofReduceBool`**  
 **CI workflow:** [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) · **Verifier:** [`scripts/verify_frontier_lean_436.py`](../scripts/verify_frontier_lean_436.py) · **Manifest:** [`FrontierLean/MANIFEST.json`](MANIFEST.json)
@@ -14,7 +14,7 @@
 ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
 ```
 
-## 1. Unified Frontier Bridge Modules (`FrontierLean/*.lean` · 8 modules · 79 theorems, 0 Classical.choice)
+## 1. Unified Frontier Bridge Modules (`FrontierLean/*.lean` · 9 modules · 83 theorems, 0 Classical.choice)
 
 | Date | Module | Scope | Thms |
 |---|---|---|---:|
@@ -25,6 +25,7 @@ ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.
 | 2026-12-02 | [`D4OneillCayleySylvester.lean`](D4OneillCayleySylvester.lean) | Strict O'Neill–Faddeev–Popov gauge-orbit curvature boost, $K_4$ diamagnetic cancellation of negative FP curvature ($-3/4$), all-$\beta \ge 1$ BBCG $7/(3\beta)$ vs. CGWW $\pi^2/3$ dominance, ALL-SCALE inductive $7^{-k}$ Cayley–Sylvester cubic contraction tower, and 2-loop Vandermonde MK step monotonicity in $N$ | 10 |
 | 2026-12-02 | [`D4PolymerK4Tetrahedron.lean`](D4PolymerK4Tetrahedron.lean) | 4D $D_4$ $K_4$-tetrahedron vs. $\mathbb{Z}^4$ 3-cube $Q_3$ closed gauge-polymer double-counting laws ($2|\mathcal{B}| \le 3|\gamma|$ vs. $4|\gamma|$, 5-square $\mathbb{Z}^4$ obstruction), explicit zero-boundary incidence certificates, exact rational Kotecký–Preiss convergence sufficiency, and Peierls $\exp(-c/g)$ vs. $\exp(-c/g^{2/3})$ exponent dominance | 11 |
 | 2026-12-02 | [`D4ReflectionPositivityVext.lean`](D4ReflectionPositivityVext.lean) | First-principles proof directly on the explicit 24 roots & 96 equilateral triangles of 4D $D_4$: all-6-plane $SO(4)$ 4th-moment isotropy, 12 short-root $W(F_4)$ mirrors with zero straddlers (Site-RP), 12 long-root mirrors with zero asymmetric straddlers (Link-RP), exact tripartite Color-0 coloring $\chi(G_{\mathrm{tri}}(D_4)) = 3$, and all-$N$ $V_{\mathrm{ext}}$ Casimir/Farkas dichotomy | 8 |
+| 2026-12-02 | [`D4TelescopingFccCancellation.lean`](D4TelescopingFccCancellation.lean) | Direct root-system proof of `YM-153` temporal-link cancellation of 3D FCC octahedral anisotropy (`8 + 4 = 12 = 3 * 4`), exact anisotropic speed-of-light conservation ($c^2 = 1$), and inductive multi-step Balaban Schur–Woodbury determinant telescoping | 4 |
 | 2026-12-02 | [`UnifiedD4MasterBridge.lean`](UnifiedD4MasterBridge.lean) | Formal 6-pillar unification: 4D $D_4$ exact $O(a^2)$ $SO(4)$ isotropy (`0` axioms), $V_{\mathrm{ext}}$ Casimir/Farkas wall, Color-0 $W_1$ breaking $1/\pi^2$ across $\mathrm{SU}(2..6)$ (`0` axioms), Balaban collapse `156,019 -> 11,429 -> 4,691.4` (`0` axioms), 2-loop $c_2^{D_4}(N) > 0$, O'Neill–FP monotonicity, Cayley–Sylvester $1/7$ cubic contraction, and Exact Master Intermediate-Window Bridge | 21 |
 
 ## 2. Standalone YM Frontier Repositories (`FrontierLean/Repos/` · 13 modules · 181 theorems)
