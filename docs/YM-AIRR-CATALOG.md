@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-02` · **Unique live AIRR records:** **231** · **Latest numbered frontier deposit:** **`YM-179`** · **Companion standalone Lean 4.36.0 YM repos:** **17** (`197` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-02` · **Unique live AIRR records:** **232** · **Latest numbered frontier deposit:** **`YM-180`** · **Companion standalone Lean 4.36.0 YM repos:** **17** (`197` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-179` · 42 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-180` · 43 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-180 | 2026-12-02 | [`ARR-2026-4W6R86Q70Y8NZT8C`](https://airr.science/papers/ARR-2026-4W6R86Q70Y8NZT8C/) (v1) | Disjoint 16-Link Star-Block (B_16) Heat-Bath Stein Contraction, Exact Low-Rank Witten-Laplacian Gaps, and Anisotropic Infinite-Volume Mass Gap Beyond the Single-Link Ceiling on Four-Dimensional D_4 | — |
 | YM-179 | 2026-12-02 | [`ARR-2026-7AMMR2RJT19NSB7N`](https://airr.science/papers/ARR-2026-7AMMR2RJT19NSB7N/) (v1) | Uniform All-Rank (SU(N) for Every N >= 2) Infinite-Volume Mass Gap, Log-Sobolev Inequality, and Gibbs Uniqueness for Four-Dimensional Hypercubic (Z^4) and D4 Wilson Lattice Yang-Mills Theory | — |
 | YM-178 | 2026-12-02 | [`ARR-2026-6MD4VY7H669NKAS6`](https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/) (v1) | Zero-Box Constructive Infinite-Volume Mass Gap and Gibbs Uniqueness Beyond the Douglas-Kazakov Coupling gamma_DK = 1/pi^2 Simultaneously for SU(2) through SU(10) on Four-Dimensional D4 | — |
 | YM-177 | 2026-12-02 | [`ARR-2026-7345H2XSQT84YTFB`](https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/) (v1) | Uniform All-Rank (SU(N) for Every N >= 2) Infinite-Volume Mass Gap and Gibbs Uniqueness for Four-Dimensional D4 Heat-Kernel Lattice Yang-Mills Theory | — |
