@@ -4,7 +4,7 @@
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang–Mills research resumed across the three-node fleet (`pc-main`, `msi`, `lenovo-ym`),
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
-> **`~1%–2%` constructive-RG frontier**: **13 new standalone Lean 4.36.0 frontier repositories**
+> **`~1%–2%` constructive-RG frontier**: **14 new standalone Lean 4.36.0 frontier repositories**
 > (`177` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certs)
 > and **222 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-153`**).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),

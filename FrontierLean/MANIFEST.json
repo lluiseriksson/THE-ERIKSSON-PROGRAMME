@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 155,
+  "total_modules": 156,
   "bridge_modules": 13,
-  "repo_modules": 13,
+  "repo_modules": 14,
   "airr_modules": 129,
-  "total_theorems": 1114,
+  "total_theorems": 1118,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1571,6 +1571,17 @@
       "tag": "742d416b",
       "date": "2026-11-30",
       "url": "https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers"
+    },
+    {
+      "path": "FrontierLean/Repos/ym_d4_2step_parametrix_symanzik_su7_dk__YmD4TwoStepParametrixSymanzikSu7Dk.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 7247,
+      "kind": "repo",
+      "source_id": "ym-d4-2step-parametrix-symanzik-su7-dk",
+      "tag": "490f503b",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk"
     },
     {
       "path": "FrontierLean/Repos/ym_d4_color0_dk_balaban_rg__YmD4Color0DkBalabanRg.lean",
