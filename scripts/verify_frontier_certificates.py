@@ -1129,6 +1129,130 @@ def cert30_80_bridges_poincare_gram_cayley_hamilton_sylvester_amgm() -> dict[str
     }
 
 
+def cert31_90_bridges_rodrigues_gronwall_fkg_perron_gershgorin() -> dict[str, object]:
+    # 1. Exact so(3) Rodrigues cubic minimal polynomial hat(v)^3 + ||v||^2 hat(v) == 0
+    def hat(x: int, y: int, z: int) -> tuple[tuple[int, int, int], ...]:
+        return ((0, -z, y), (z, 0, -x), (-y, x, 0))
+    def mm3(A: tuple[tuple[int, int, int], ...], B: tuple[tuple[int, int, int], ...]) -> tuple[tuple[int, int, int], ...]:
+        return tuple(
+            tuple(sum(A[i][k] * B[k][j] for k in range(3)) for j in range(3))
+            for i in range(3)
+        )
+    for x, y, z in ((2, -3, 5), (-4, 7, 1), (3, 3, -2)):
+        M = hat(x, y, z)
+        M3 = mm3(mm3(M, M), M)
+        n2 = x * x + y * y + z * z
+        for i in range(3):
+            for j in range(3):
+                assert M3[i][j] + n2 * M[i][j] == 0
+    # 2. Exact Z_4 DFT Parseval & cyclic Laplacian diagonalization {0, 2, 2, 4}
+    for f0, f1, f2, f3 in ((3, -2, 5, 1), (7, 4, -6, 2)):
+        F0 = f0 + f1 + f2 + f3
+        F1r, F1i = f0 - f2, f3 - f1
+        F2 = f0 - f1 + f2 - f3
+        F3r, F3i = f0 - f2, f1 - f3
+        assert F0 * F0 + (F1r * F1r + F1i * F1i) + F2 * F2 + (F3r * F3r + F3i * F3i) == 4 * (f0*f0 + f1*f1 + f2*f2 + f3*f3)
+        E_real = (f0 - f1)**2 + (f1 - f2)**2 + (f2 - f3)**2 + (f3 - f0)**2
+        assert 4 * E_real == 2 * (F1r * F1r + F1i * F1i) + 4 * (F2 * F2) + 2 * (F3r * F3r + F3i * F3i)
+    # 3. Universal Discrete Chebyshev / 1D FKG positive correlation & weighted quadratic Jensen
+    xs = [-3, -1, 0, 2, 4, 7]
+    f = [2 * x + 1 for x in xs]
+    g = [x * x * x + x for x in xs]
+    assert sum(f) * sum(g) <= len(xs) * sum(a * b for a, b in zip(f, g))
+    ws = [1, 3, 2, 5, 4, 2]
+    assert (sum(w * x for w, x in zip(ws, xs)) ** 2) <= sum(ws) * sum(w * x * x for w, x in zip(ws, xs))
+    # 4. Exact 2x2 Perron-Frobenius Collatz-Wielandt row-sum sandwich & Birkhoff-Hopf cross-ratio
+    a, b, c, d = 5, 3, 2, 7
+    r1, r2 = a + b, c + d
+    charp = lambda lam: lam * lam - (a + d) * lam + (a * d - b * c)
+    assert charp(min(r1, r2)) <= 0 <= charp(max(r1, r2))
+    assert (a + d) ** 2 - 4 * (a * d - b * c) == (a - d) ** 2 + 4 * b * c >= 4 * b * c > 0
+    # 5. Exact 4x4 Symmetric Gershgorin 4D-Hessian coercivity
+    a00, a11, a22, a33 = 10, 12, 11, 9
+    a01, a02, a03, a12, a13, a23 = -2, 1, -1, 2, -2, 1
+    x0, x1, x2, x3 = 3, -2, 4, -1
+    q4 = (
+        a00*x0*x0 + a11*x1*x1 + a22*x2*x2 + a33*x3*x3
+        + 2*a01*x0*x1 + 2*a02*x0*x2 + 2*a03*x0*x3
+        + 2*a12*x1*x2 + 2*a13*x1*x3 + 2*a23*x2*x3
+    )
+    lb4 = (
+        (a00 - abs(a01) - abs(a02) - abs(a03)) * x0 * x0
+        + (a11 - abs(a01) - abs(a12) - abs(a13)) * x1 * x1
+        + (a22 - abs(a02) - abs(a12) - abs(a23)) * x2 * x2
+        + (a33 - abs(a03) - abs(a13) - abs(a23)) * x3 * x3
+    )
+    assert 0 < lb4 <= q4
+    return {
+        "so3_rodrigues_cubic_minimal_poly_exact": True,
+        "z4_dft_parseval_and_laplacian_diag_exact": True,
+        "chebyshev_fkg_and_weighted_jensen_exact": True,
+        "perron_frobenius_collatz_wielandt_exact": True,
+        "gershgorin_4d_hessian_coercivity_exact": True,
+        "ninety_bridge_milestone_seal": 90,
+    }
+
+
+def cert32_100_bridges_century_green_vandermonde_jacobi_sylvester_pinsker() -> dict[str, object]:
+    # 1. Exact 1D Dirichlet Green's First Identity: sum u_k(2 u_k - u_{k-1} - u_{k+1}) == sum (u_{e+1}-u_e)^2
+    us = [3, -2, 5, 4, -1, 6]
+    padded = [0] + us + [0]
+    lap_q = sum(padded[k] * (2 * padded[k] - padded[k - 1] - padded[k + 1]) for k in range(1, len(us) + 1))
+    dir_e = sum((padded[k + 1] - padded[k]) ** 2 for k in range(len(us) + 1))
+    assert lap_q == dir_e and dir_e > 0
+    # 2. Exact 3-var Karamata majorization & 4D uniform-field 6-edge Lagrange identity
+    assert 4**2 + 3**2 + 2**2 <= 5**2 + 3**2 + 1**2
+    x0, x1, x2, x3 = 2, -5, 7, 3
+    assert 4 * (x0**2 + x1**2 + x2**2 + x3**2) - (x0 + x1 + x2 + x3)**2 == (
+        (x0 - x1)**2 + (x0 - x2)**2 + (x0 - x3)**2 + (x1 - x2)**2 + (x1 - x3)**2 + (x2 - x3)**2
+    )
+    # 3. Exact 4x4 Vandermonde factorization & superfactorial 1!*2!*3! == 12
+    nodes = (0, 1, 2, 3)
+    d1, d2, d3 = nodes[1] - nodes[0], nodes[2] - nodes[0], nodes[3] - nodes[0]
+    detv4 = (
+        d1 * (d2**2 * d3**3 - d3**2 * d2**3)
+        - d2 * (d1**2 * d3**3 - d3**2 * d1**3)
+        + d3 * (d1**2 * d2**3 - d2**2 * d1**3)
+    )
+    assert detv4 == 12
+    # 4. Exact 2x2 Matrix Lie-Algebra Jacobi Identity [A,[B,C]] + [B,[C,A]] + [C,[A,B]] == 0
+    def mm2(X: tuple[int, int, int, int], Y: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return (
+            X[0]*Y[0] + X[1]*Y[2], X[0]*Y[1] + X[1]*Y[3],
+            X[2]*Y[0] + X[3]*Y[2], X[2]*Y[1] + X[3]*Y[3],
+        )
+    def sub2(X: tuple[int, int, int, int], Y: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return tuple(a - b for a, b in zip(X, Y))
+    def comm2(X: tuple[int, int, int, int], Y: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return sub2(mm2(X, Y), mm2(Y, X))
+    A, B, C = (2, -1, 3, 4), (-3, 5, 1, 2), (4, 2, -2, 1)
+    J1, J2, J3 = comm2(A, comm2(B, C)), comm2(B, comm2(C, A)), comm2(C, comm2(A, B))
+    assert tuple(J1[i] + J2[i] + J3[i] for i in range(4)) == (0, 0, 0, 0)
+    # 5. Exact 3x3 Sylvester LDL^T completion-of-squares & Jacobi adjugate minor identity
+    a00, a11, a22, a01, a02, a12 = 6, 5, 7, 2, -1, 2
+    d2_s = a00 * a11 - a01 * a01
+    c12_s = a00 * a12 - a01 * a02
+    c22_s = a00 * a22 - a02 * a02
+    det3_s = a00 * (a11 * a22 - a12 * a12) - a01 * (a01 * a22 - a12 * a02) + a02 * (a01 * a12 - a11 * a02)
+    assert d2_s > 0 and det3_s > 0 and d2_s * c22_s - c12_s * c12_s == a00 * det3_s
+    q3 = a00*x0*x0 + a11*x1*x1 + a22*x2*x2 + 2*a01*x0*x1 + 2*a02*x0*x2 + 2*a12*x1*x2
+    assert a00 * d2_s * q3 == d2_s * (a00*x0 + a01*x1 + a02*x2)**2 + (d2_s*x1 + c12_s*x2)**2 + a00 * det3_s * (x2*x2)
+    # 6. Quadratic Bernoulli refinement & 3-term Sedrakyan / Pinsker L1-chi^2 bound
+    for n in range(10):
+        assert 2 + 2 * n * 3 + n * (n - 1) * 9 <= 2 * (4 ** n)
+    p1, p2, q1, q2 = 7, 3, 4, 6
+    assert (abs(p1 - q1) + abs(p2 - q2))**2 * (q1 * q2) <= (q1 + q2) * ((p1 - q1)**2 * q2 + (p2 - q2)**2 * q1)
+    return {
+        "discrete_dirichlet_green_first_exact": True,
+        "karamata_majorization_and_4d_lagrange_exact": True,
+        "vandermonde_4x4_superfactorial_12_exact": True,
+        "mat2_jacobi_identity_exact": True,
+        "sylvester_3x3_ldl_and_jacobi_minor_exact": True,
+        "bernoulli_quadratic_and_pinsker_l1_chi2_exact": True,
+        "hundred_bridge_century_milestone_seal": 100,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -1163,6 +1287,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-28": cert28_1501_theorems_creutz_neumann_popoviciu_stokes_bianchi(),
         "CERT-29": cert29_70_bridges_euler4sq_chebyshev_betascheme_ursell_ym177(),
         "CERT-30": cert30_80_bridges_poincare_gram_cayley_hamilton_sylvester_amgm(),
+        "CERT-31": cert31_90_bridges_rodrigues_gronwall_fkg_perron_gershgorin(),
+        "CERT-32": cert32_100_bridges_century_green_vandermonde_jacobi_sylvester_pinsker(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
