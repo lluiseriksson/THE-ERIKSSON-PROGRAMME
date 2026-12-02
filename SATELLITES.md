@@ -1,6 +1,6 @@
 # SATELLITES — fleet ledger of THE-ERIKSSON-PROGRAMME
 
-> **Live Frontier Synchronization (`2026-12-02`):** Between `2026-11-28` and `2026-12-02`, the Yang–Mills frontier expanded by **15 new standalone Lean 4.36.0 repositories** (`189` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **225 live AIRR.SCIENCE YM/LGT papers** (through `YM-175`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+> **Live Frontier Synchronization (`2026-12-02`):** Between `2026-11-28` and `2026-12-02`, the Yang–Mills frontier expanded by **16 new standalone Lean 4.36.0 repositories** (`193` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **227 live AIRR.SCIENCE YM/LGT papers** (through `YM-176`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 >
 > For the canonical pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) proof-state contract, see [`project-state.json`](project-state.json).
 
@@ -10,6 +10,7 @@
 
 | Repository | Date | HEAD | Lean Thms | Primary Frontier Breakthrough |
 |---|---|---|---:|---|
+| [`ym-d4-nonlinear-n3-b16-2link-sym-mc`](https://github.com/lluiseriksson/ym-d4-nonlinear-n3-b16-2link-sym-mc) | 2026-12-02 | `0617d525` | 4 | **Cycle #12:** FIRST full nonlinear gauge-covariant $n=2, 3$ $L\to\infty$ 4D $D_4$ Balaban closures (`eps_param^(2)=0.000858`, `eps_param^(3)=0.000644`, OS-positive `0.000191`) & $O(\varepsilon^3)/O(\varepsilon^4)$ quadratic pivot crashing unconditional $L=12\to\infty$ existence `5.14x` to **`448,508`/`561,890`** (conditioned **`257,423`/`322,349`**), **FIRST-EVER zero-seed proof strictly above exact interacting 2-link ceiling** ($B_{16}$ $\mathrm{SU}(2)$ Wilson **`0.31472 > 0.30983`**, `93.97%` of `1/12`) + $B_{16}$ HK `0.13737` + 3-line 2-link Glauber–Poincaré $\mathrm{SU}(3)$ records, FIRST live $L=8$ $\mathrm{SU}(3)$ confined bridge (`<0.1 sigma`) + FIRST live ghost-free `D4_Sym_Square` MC (`~10x` tighter live isotropy `chi2/dof = 0.042`) |
 | [`ym-d4-multiscale-alln-b16-su3-rg`](https://github.com/lluiseriksson/ym-d4-multiscale-alln-b16-su3-rg) | 2026-12-02 | `fc453ffb` | 4 | **Cycle #11:** FIRST full $L\to\infty$ multi-step ($n=2,3$) 4D $D_4$ Balaban closure (`cut_inf_rig = 0.4730, 0.4654 < 1`, OS-positive `D4_QOS n=2` `0.7119 < 1`, `4.79x/3.59x/2.83x` over $b=4$ $\mathbb{Z}^4$) & FIRST sub-$10^6$ unified covariant existence (`728,584` / `920,005`), zero-seed $B_{16}$ strictly breaking the single-link Haar-$W_1$ ceiling (**`0.30533 > 0.29501`**, `+3.50%`), **ALL NINE $\mathrm{SU}(2..10)$ HK > $1/\pi^2$** + **FIRST uniform All-$N$ ($N\ge 2$) mass-gap theorem**, exact 1-loop $D_4$ Symanzik $\Lambda$-ratios (`23.38x` Chair, `18.56x`/`385x` tadpole cancel Square) + 2-step RG self-healing + FIRST live 4D $D_4$ $\mathrm{SU}(3)$ confined MC bridge |
 | [`ym-d4-2step-parametrix-symanzik-su7-dk`](https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk) | 2026-12-02 | `490f503b` | 4 | **Cycle #10:** FIRST 2-step composed Balaban parametrix (`FineSite-16`, 746k DOFs, contractive cut `< 1`), `34.48x` 1-step collapse to **`4,524.7`** (`403,356x` $C_1$ crush), **ALL FIVE $\mathrm{SU}(3..7)$ HK > DK zero-seed (FIRST $\mathrm{SU}(7) > 1/\pi^2$ at `0.104268`)**, 6-line Barta-SL $\mathrm{SU}(2)$ Wilson $\beta = 0.28972$ (`98.21%` of single-link ceiling), $W(F_4)$ `282` 4-link orbits + OS-RP vs. Symanzik No-Go + live $L=8$ bridge |
 | [`ym-d4-parametrix-2loop-sun-w1`](https://github.com/lluiseriksson/ym-d4-parametrix-2loop-sun-w1) | 2026-12-02 | `d1a419dc` | 4 | **Cycle #9:** Balaban overlapping-patch parametrix `401,446x` $C_1^{\mathrm{cov}}$ crush (`+1.92e12x` existence radius) & orbit-weighted Bessel–IMS collapsing 1-step Balaban threshold `33.26x` to **`4,691.4`**; 11-model zero-seed `mpmath.iv` $W_1$-Dobrushin sweep $\mathrm{SU}(2..7)$ ($\mathrm{SU}(2)$ 2-link HK `0.136093`, **FIRST zero-seed $\mathrm{SU}(6)$ HK `0.104339` > $1/\pi^2$**, $\mathrm{SU}(7)$ HK `0.101274`, $B_{16}$ sensitivity halving `168->84`); exact 6-digit 4D $D_4$ 2-loop plaquette $c_2^{D_4}(N)$ |
@@ -26,12 +27,12 @@
 | [`ym-multiscale-rg-gap`](https://github.com/lluiseriksson/ym-multiscale-rg-gap) | 2026-11-30 | `41f0e050` | 29 | Spectral-Casimir compression of 2D $\mathrm{SU}(N)$ LSI, weak-coupling global-LSI no-go ($4 \mid N$ + $\mathrm{PSU}(2)$ barrier), non-Abelian covariant frustration gap bypassing flat Poincaré wall, Polchinski–Riccati 4D hierarchical flow |
 | [`ym-onefactor-zerofree`](https://github.com/lluiseriksson/ym-onefactor-zerofree) | 2026-11-28 | `e9ea85c1` | 17 | One-factorization polymer bounds & sharp complex zero-free discs for $d$-D $\mathrm{SU}(N)$ Wilson LGT ([`ARR-2026-6B99M5B5GM89WV1B`](https://airr.science/papers/ARR-2026-6B99M5B5GM89WV1B/)) |
 
-**Total standalone frontier Lean 4.36.0 theorems/lemmas:** **189** (`0 sorry`, `0 warnings`, `0 Classical.choice`).
+**Total standalone frontier Lean 4.36.0 theorems/lemmas:** **193** (`0 sorry`, `0 warnings`, `0 Classical.choice`).
 
 ### Cross-Programme Knowledge & Catalog Hubs
 - [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **225 unique YM/LGT records** (through `YM-175`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **227 unique YM/LGT records** (through `YM-176`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 

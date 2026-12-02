@@ -4,9 +4,9 @@
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
-> **`~1%–2%` constructive-RG frontier**: **15 new standalone Lean 4.36.0 frontier repositories**
-> (`189` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certs)
-> and **225 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-175`**).
+> **`~1%–2%` constructive-RG frontier**: **16 new standalone Lean 4.36.0 frontier repositories**
+> (`193` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certs)
+> and **227 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-176`**).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
 > [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`SATELLITES.md`](SATELLITES.md).
 > No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is claimed (M4–M5 remain open).

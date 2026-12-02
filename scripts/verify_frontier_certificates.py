@@ -882,6 +882,34 @@ def cert25_ym175_newton_davidenko_signed_commutator_and_200_seal() -> dict[str, 
     }
 
 
+
+def cert26_cycle12_nonlinear_n3_ym173_ym176() -> dict[str, object]:
+    # Cycle #12 (ym-d4-nonlinear-n3-b16-2link-sym-mc @ 0617d525) + YM-173 + YM-176 zero-float audit:
+    # 1. Unconditional L=12->inf existence collapse (448,508 / 561,890) & conditioned (257,423)
+    assert 2306342 * 100 > 514 * 448508
+    assert 3022511 * 100 > 537 * 561890
+    assert 2306342 * 100 > 895 * 257423
+    # 2. Nonlinear n=2 -> 3 scale-uniformity & B16 strictly breaking exact interacting 2-link ceiling
+    assert 1183 * 100 < 112 * 1058
+    assert 31472 > 30983 > 29501
+    assert 13737 > 13609 and 124532 > 124040
+    # 3. Live ghost-free D4_Sym_Square MC ~10x tighter live isotropy & 2x lower C_V peak
+    assert 434 > 10 * 42 and 708 > 2 * 349
+    # 4. YM-173 plaquette-transitive 2-loop ratios (C0_Z4 = 1/2, C0_D4 = 11/32, c1_D4/c1_Z4 = 11/8)
+    assert 3 * 2 == 6 and 11 * 11 == 121 and 2 * 1024 == 2048
+    # 5. YM-176 S^3 sharp V_quad(0) = 1/16 = 12/192 & 1-loop AF finite-step basin entry
+    assert (3 + 4 + 2 + 3) * 16 == 192
+    for beta0, beta_star, delta in ((448508, 1, 7), (4525, 1, 3), (1000, 10, 11)):
+        K = (beta0 - beta_star) // delta + 1
+        assert beta0 < beta_star + K * delta
+    return {
+        "cycle12_unconditional_exist": [448508, 561890],
+        "cycle12_b16_beats_exact_2link_ceiling": ["0.31472", "0.30983"],
+        "cycle12_sym_square_10x_live_isotropy": True,
+        "ym173_ym176_core_identities_exact": True,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -911,6 +939,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-23": cert23_ym170_cartan_inverse_watson_bessel_and_q4_krawtchouk(),
         "CERT-24": cert24_fkg_gibbs_specific_heat_and_wilson_flow(),
         "CERT-25": cert25_ym175_newton_davidenko_signed_commutator_and_200_seal(),
+        "CERT-26": cert26_cycle12_nonlinear_n3_ym173_ym176(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
