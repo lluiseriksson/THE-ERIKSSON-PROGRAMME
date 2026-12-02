@@ -1,6 +1,6 @@
 # SATELLITES — fleet ledger of THE-ERIKSSON-PROGRAMME
 
-> **Live Frontier Synchronization (`2026-12-02`):** Between `2026-11-28` and `2026-12-02`, the Yang–Mills frontier expanded by **13 new standalone Lean 4.36.0 repositories** (`181` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **222 live AIRR.SCIENCE YM/LGT papers** (through `YM-153`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+> **Live Frontier Synchronization (`2026-12-02`):** Between `2026-11-28` and `2026-12-02`, the Yang–Mills frontier expanded by **14 new standalone Lean 4.36.0 repositories** (`185` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **223 live AIRR.SCIENCE YM/LGT papers** (through `YM-165`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 >
 > For the canonical pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) proof-state contract, see [`project-state.json`](project-state.json).
 
@@ -25,12 +25,12 @@
 | [`ym-multiscale-rg-gap`](https://github.com/lluiseriksson/ym-multiscale-rg-gap) | 2026-11-30 | `41f0e050` | 29 | Spectral-Casimir compression of 2D $\mathrm{SU}(N)$ LSI, weak-coupling global-LSI no-go ($4 \mid N$ + $\mathrm{PSU}(2)$ barrier), non-Abelian covariant frustration gap bypassing flat Poincaré wall, Polchinski–Riccati 4D hierarchical flow |
 | [`ym-onefactor-zerofree`](https://github.com/lluiseriksson/ym-onefactor-zerofree) | 2026-11-28 | `e9ea85c1` | 17 | One-factorization polymer bounds & sharp complex zero-free discs for $d$-D $\mathrm{SU}(N)$ Wilson LGT ([`ARR-2026-6B99M5B5GM89WV1B`](https://airr.science/papers/ARR-2026-6B99M5B5GM89WV1B/)) |
 
-**Total standalone frontier Lean 4.36.0 theorems/lemmas:** **181** (`0 sorry`, `0 warnings`, `0 Classical.choice`).
+**Total standalone frontier Lean 4.36.0 theorems/lemmas:** **185** (`0 sorry`, `0 warnings`, `0 Classical.choice`).
 
 ### Cross-Programme Knowledge & Catalog Hubs
 - [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **221 unique YM/LGT records** (through `YM-153`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **223 unique YM/LGT records** (through `YM-165`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 

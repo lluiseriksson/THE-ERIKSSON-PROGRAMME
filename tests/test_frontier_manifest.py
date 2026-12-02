@@ -75,3 +75,19 @@ def test_no_stray_non_ym_paper_directories() -> None:
     }
     present = {p.name for p in papers_dir.iterdir() if p.is_dir()}
     assert forbidden.isdisjoint(present), f"Stray non-YM directories present: {forbidden & present}"
+
+
+def test_front_door_docs_match_frontier_counters() -> None:
+    manifest = json.loads((FRONTIER_DIR / "MANIFEST.json").read_text(encoding="utf-8"))
+    state = json.loads((ROOT / "docs" / "FRONTIER-STATE-2026-12.json").read_text(encoding="utf-8"))
+    mods = manifest["total_modules"]
+    thms = f"{manifest['total_theorems']:,}"
+    papers = str(state["metrics"]["bibliography_arr_2026_entries"])
+    latest_ym = state["metrics"]["airr_latest_ym_number"]
+
+    for rel in ("README.md", "NEWS.md", "ABOUT.md", "YangMills/README.md", "docs/README.md", "docs/FRONTIER-2026-12.md"):
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        assert str(mods) in text, f"{rel} missing current module count {mods}"
+        assert thms in text, f"{rel} missing current theorem count {thms}"
+        assert papers in text, f"{rel} missing current AIRR paper count {papers}"
+        assert latest_ym in text, f"{rel} missing latest YM deposit {latest_ym}"
