@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 156,
-  "bridge_modules": 13,
+  "total_modules": 160,
+  "bridge_modules": 17,
   "repo_modules": 14,
   "airr_modules": 129,
-  "total_theorems": 1118,
+  "total_theorems": 1153,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1452,6 +1452,28 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle10ComposedParametrix.lean"
     },
     {
+      "path": "FrontierLean/D4Cycle10SymanzikBartaNoGo.lean",
+      "ok": true,
+      "theorem_count": 14,
+      "bytes": 16151,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "cycle10-symanzik-barta-nogo",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle10SymanzikBartaNoGo.lean"
+    },
+    {
+      "path": "FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean",
+      "ok": true,
+      "theorem_count": 9,
+      "bytes": 9262,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "wf4-4link-multiscale",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean"
+    },
+    {
       "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
       "ok": true,
       "theorem_count": 5,
@@ -1494,6 +1516,17 @@
       "tag": "lex-polymer-a4-vs-a6",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4LexPolymerCounting.lean"
+    },
+    {
+      "path": "FrontierLean/D4ModeSplitLqAndConditionalJensen.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 8111,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "modesplit-jensen-barta",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ModeSplitLqAndConditionalJensen.lean"
     },
     {
       "path": "FrontierLean/D4MultihitStarGeometry.lean",
@@ -1549,6 +1582,17 @@
       "tag": "symanzik-qd-obstruction",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SymanzikAnisotropyObstruction.lean"
+    },
+    {
+      "path": "FrontierLean/D4SymanzikFourActionsAndGhostFree.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 6866,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "symanzik-4actions-ghostfree",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SymanzikFourActionsAndGhostFree.lean"
     },
     {
       "path": "FrontierLean/D4TelescopingFccCancellation.lean",

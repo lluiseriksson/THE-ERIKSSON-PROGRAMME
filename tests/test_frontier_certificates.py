@@ -33,4 +33,8 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-10"]["finesite16_2step_contractive"] is True
     assert res["certs"]["CERT-10"]["su7_hk_first_zero_seed_gt_dk"] == "0.104268"
     assert res["certs"]["CERT-10"]["wf4_4link_loops_per_cell"] == 282
+    assert res["certs"]["CERT-11"]["planar_squares_per_cell"] == 18
+    assert res["certs"]["CERT-11"]["planar_rhombi_per_cell"] == 48
+    assert res["certs"]["CERT-11"]["su6_center_obstruction_dim"] == 35
+    assert res["certs"]["CERT-11"]["finesite16_12step_lt_1_over_75"] is True
     assert len(res["master_sha256_16"]) == 16

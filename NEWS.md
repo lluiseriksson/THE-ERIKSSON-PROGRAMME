@@ -6,7 +6,7 @@ Selected developments with evidence and explicit scope. This is a reader's
 guide, not the complete verification ledger. Entries distinguish work in
 `main` from results recorded on active frontier satellites and research branches.
 
-## 2026-12-02 — Active Frontier Campaign: 156/156 Lean 4.36.0 Modules (`1,118` Thms), 4D $D_4$ 24-Cell OS-RP Yang–Mills, Color-0 $W_1$-Dobrushin Breaking $1/\pi^2$ (`SU(2..7)`), Constructive Balaban Collapse to `4,524.7` & `YM-156`
+## 2026-12-02 — Active Frontier Campaign: 160/160 Lean 4.36.0 Modules (`1,153` Thms), 4D $D_4$ 24-Cell OS-RP Yang–Mills, Color-0 $W_1$-Dobrushin Breaking $1/\pi^2$ (`SU(2..7)`), Constructive Balaban Collapse to `4,524.7` & `YM-156`
 
 Active Yang–Mills research resumed across the three-node autonomous fleet
 (`pc-main`, `msi`, `lenovo-ym`) following the 2026-11-22/25 archival closure
@@ -14,7 +14,7 @@ Active Yang–Mills research resumed across the three-node autonomous fleet
 frontier** while preserving the pinned `YangMillsCore` contract
 ([`project-state.json`](project-state.json)):
 
-- **CI-verified `FrontierLean/` (`156/156` Lean 4.36.0 modules, `1,118` theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`):** unites **13 original flagship bridge modules** (`UnifiedD4MasterBridge.lean` through `D4Cycle10ComposedParametrix.lean`, `114` theorems), all **14 standalone 4D $D_4$ frontier repositories** (`185` theorems through **Cycle #10** [`ym-d4-2step-parametrix-symanzik-su7-dk`](https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk) @ `490f503b`), and **129 post-archive ARR-2026 AIRR.SCIENCE certificates** through `YM-156` — verified on every push/PR by [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml) alongside AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ `CERT-1..10` (`SHA-256 ae910e648bb698b6`). See [`FrontierLean/README.md`](FrontierLean/README.md) and [`SATELLITES.md`](SATELLITES.md).
+- **CI-verified `FrontierLean/` (`160/160` Lean 4.36.0 modules, `1,153` theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`):** unites **17 original flagship bridge modules** (`UnifiedD4MasterBridge.lean` through `D4Cycle10ComposedParametrix.lean`, `114` theorems), all **14 standalone 4D $D_4$ frontier repositories** (`185` theorems through **Cycle #10** [`ym-d4-2step-parametrix-symanzik-su7-dk`](https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk) @ `490f503b`), and **129 post-archive ARR-2026 AIRR.SCIENCE certificates** through `YM-156` — verified on every push/PR by [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml) alongside AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ `CERT-1..11` (`SHA-256 afdfa168bd18f1e7`). See [`FrontierLean/README.md`](FrontierLean/README.md) and [`SATELLITES.md`](SATELLITES.md).
 - **222 unique live Yang–Mills / Lattice Gauge Theory records on [airr.science](https://airr.science/):** including `134` post-archive deposits through **`YM-156`** ([`ARR-2026-0WQZ77CV718SSBZX`](https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/)), fully citable via [`BIBLIOGRAPHY.bib`](BIBLIOGRAPHY.bib), [`CITATION.cff`](CITATION.cff), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 - **Repository hygiene:** removed all 8 unrelated mid-November non-YM empirical folders from `papers/` and closed 78 stray non-YM open PRs (`#314`–`#391`), permanently guarded by `tests/test_frontier_manifest.py`.
 - **Headline verified advances (through Cycle #10):**
