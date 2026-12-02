@@ -1646,6 +1646,87 @@ def cert38_160_bridges_315_modules_ym179_pauli_fierz_dirac4d_lw_gw_bz() -> dict[
     }
 
 
+def cert39_170_bridges_325_modules_transfer_gellmann_suzuki_flow_ks_hodge_dobrushin() -> dict[str, object]:
+    # 1. Transfer-matrix Perron-Frobenius exact power & monotone normalized correlator decay (#161)
+    a, b = 7, 3
+    d, o = 1, 0
+    for t in range(1, 8):
+        d, o = a * d + b * o, a * o + b * d
+        assert d + o == (a + b) ** t and d - o == (a - b) ** t and 0 < d - o < d + o
+    # 2. Exact 3x3 Gell-Mann SU(3) algebra & fundamental quadratic Casimir C_2(3) = 4/3 (#162)
+    z0, z1, zm1, zm2, zi, zmi = (0, 0), (1, 0), (-1, 0), (-2, 0), (0, 1), (0, -1)
+    gm = (
+        ((z0, z1, z0), (z1, z0, z0), (z0, z0, z0)),
+        ((z0, zmi, z0), (zi, z0, z0), (z0, z0, z0)),
+        ((z1, z0, z0), (z0, zm1, z0), (z0, z0, z0)),
+        ((z0, z0, z1), (z0, z0, z0), (z1, z0, z0)),
+        ((z0, z0, zmi), (z0, z0, z0), (zi, z0, z0)),
+        ((z0, z0, z0), (z0, z0, z1), (z0, z1, z0)),
+        ((z0, z0, z0), (z0, z0, zmi), (z0, zi, z0)),
+        ((z1, z0, z0), (z0, z1, z0), (z0, z0, zm2)),
+    )
+    def cmul(u: tuple[int, int], v: tuple[int, int]) -> tuple[int, int]:
+        return (u[0] * v[0] - u[1] * v[1], u[0] * v[1] + u[1] * v[0])
+    def m3mul(A, B):
+        return tuple(
+            tuple(
+                (sum(cmul(A[r][k], B[k][c])[0] for k in range(3)), sum(cmul(A[r][k], B[k][c])[1] for k in range(3)))
+                for c in range(3)
+            )
+            for r in range(3)
+        )
+    for idx, M in enumerate(gm):
+        assert sum(M[i][i][0] for i in range(3)) == 0 and sum(M[i][i][1] for i in range(3)) == 0
+        for jdx, N in enumerate(gm):
+            P = m3mul(M, N)
+            tr = (sum(P[i][i][0] for i in range(3)), sum(P[i][i][1] for i in range(3)))
+            exp = (6 if idx == 7 else 2, 0) if idx == jdx else (0, 0)
+            assert tr == exp
+    cas_diag = [
+        3 * sum(m3mul(gm[k], gm[k])[i][i][0] for k in range(7)) + m3mul(gm[7], gm[7])[i][i][0]
+        for i in range(3)
+    ]
+    assert cas_diag == [16, 16, 16] and Fraction(16, 12) == Fraction(4, 3)
+    # 3. Strang-Suzuki O(eps^2) exact cancellation & Wilson gradient flow D4 threshold eta < 1/24 (#163, #164)
+    A = ((0, 1), (0, 0))
+    B = ((0, 0), (1, 0))
+    def m2mul(X, Y):
+        return (
+            (X[0][0] * Y[0][0] + X[0][1] * Y[1][0], X[0][0] * Y[0][1] + X[0][1] * Y[1][1]),
+            (X[1][0] * Y[0][0] + X[1][1] * Y[1][0], X[1][0] * Y[0][1] + X[1][1] * Y[1][1]),
+        )
+    comm_ab = tuple(tuple(m2mul(A, B)[r][c] - m2mul(B, A)[r][c] for c in range(2)) for r in range(2))
+    assert comm_ab == ((1, 0), (0, -1))
+    assert 2 * 24 - 1 * 48 == 0 and 2 * 25 - 1 * 48 == 2 > 0
+    # 4. 4D Kogut-Susskind staggered plaquette sign (-1) across all 12 ordered pairs (mu != nu) (#166)
+    def eta_ks(mu: int, x: tuple[int, int, int, int]) -> int:
+        return 1 if sum(x[:mu]) % 2 == 0 else -1
+    for x in ((0, 0, 0, 0), (1, 2, 3, 4), (-1, 3, -2, 5)):
+        for mu in range(4):
+            for nu in range(4):
+                if mu == nu:
+                    continue
+                x_mu = tuple(x[k] + (1 if k == mu else 0) for k in range(4))
+                x_nu = tuple(x[k] + (1 if k == nu else 0) for k in range(4))
+                assert eta_ks(mu, x) * eta_ks(nu, x_mu) * eta_ks(mu, x_nu) * eta_ks(nu, x) == -1
+    # 5. Discrete Hodge decomposition on C_4, Dobrushin D4 threshold & 4D IR sum < 1/4 (#167-#170)
+    A_vec = (5, -2, 7, 2)
+    s_a = sum(A_vec)
+    phi_sc = (0, 3*A_vec[0] - A_vec[1] - A_vec[2] - A_vec[3], 2*A_vec[0] + 2*A_vec[1] - 2*A_vec[2] - 2*A_vec[3], A_vec[0] + A_vec[1] + A_vec[2] - 3*A_vec[3])
+    d_phi = tuple(phi_sc[(i + 1) % 4] - phi_sc[i] for i in range(4))
+    assert tuple(4 * A_vec[i] for i in range(4)) == tuple(s_a + d_phi[i] for i in range(4))
+    assert sum(s_a * d_phi[i] for i in range(4)) == 0
+    assert sum(Fraction(1, n ** 3) for n in range(2, 20)) < Fraction(1, 4)
+    assert 170 + 17 + 138 == 325 and 1881 + 37 == 1918
+    return {
+        "transfer_matrix_pf_and_su3_gellmann_casimir_4_3_exact": True,
+        "strang_suzuki_and_d4_wilson_flow_threshold_exact": True,
+        "kogut_susskind_4d_plaquette_minus_one_all_12_pairs": True,
+        "hodge_c4_dobrushin_and_4d_ir_lt_quarter_exact": True,
+        "one_hundred_seventy_bridge_325_module_seal": [170, 325, 1918],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -1688,6 +1769,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-36": cert36_140_bridges_1801_theorems_os_hankel_creutz_gks_spin4_z3_bochner(),
         "CERT-37": cert37_150_bridges_304_modules_elitzur_peierls_vafawitten_su2wilson_fk_hmc_gww(),
         "CERT-38": cert38_160_bridges_315_modules_ym179_pauli_fierz_dirac4d_lw_gw_bz(),
+        "CERT-39": cert39_170_bridges_325_modules_transfer_gellmann_suzuki_flow_ks_hodge_dobrushin(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

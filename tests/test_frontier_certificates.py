@@ -134,4 +134,9 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-38"]["dirac_gamma_4d_euclidean_clifford_and_g5_trace4"] is True
     assert res["certs"]["CERT-38"]["caswell_banks_zaks_su3_window_9_to_16"] == list(range(9, 17))
     assert res["certs"]["CERT-38"]["ym179_and_160_bridge_315_module_seal"] == [160, 315, 1881, 231]
+    assert res["certs"]["CERT-39"]["transfer_matrix_pf_and_su3_gellmann_casimir_4_3_exact"] is True
+    assert res["certs"]["CERT-39"]["strang_suzuki_and_d4_wilson_flow_threshold_exact"] is True
+    assert res["certs"]["CERT-39"]["kogut_susskind_4d_plaquette_minus_one_all_12_pairs"] is True
+    assert res["certs"]["CERT-39"]["hodge_c4_dobrushin_and_4d_ir_lt_quarter_exact"] is True
+    assert res["certs"]["CERT-39"]["one_hundred_seventy_bridge_325_module_seal"] == [170, 325, 1918]
     assert len(res["master_sha256_16"]) == 16
