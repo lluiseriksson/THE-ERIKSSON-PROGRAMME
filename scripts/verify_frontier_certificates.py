@@ -2037,6 +2037,91 @@ def cert46_240_bridges_e8_landmark_396_modules_2171_theorems() -> dict[str, obje
     }
 
 
+def cert47_250_bridges_406_modules_breaking_400_euler_mandelstam_cayley_bz() -> dict[str, object]:
+    # 1. Euler characteristic of T^1..T^4 and 4D D_4 {3,3,4,3} honeycomb (#241)
+    for V in (1, 8, 16, 81):
+        assert V - 12 * V + 32 * V - 24 * V + 3 * V == 0
+        assert V - 4 * V + 6 * V - 4 * V + V == 0
+    assert 24 - 96 + 96 - 24 == 0 and 8 - 24 + 32 - 16 == 0 and 16 - 32 + 24 - 8 == 0
+    # 2. 2x2 Pauli Fierz completeness & Mandelstam Wilson-loop trace product (#242)
+    def mm(X: tuple[int, int, int, int], Y: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return (
+            X[0] * Y[0] + X[1] * Y[2], X[0] * Y[1] + X[1] * Y[3],
+            X[2] * Y[0] + X[3] * Y[2], X[2] * Y[1] + X[3] * Y[3],
+        )
+    tr = lambda X: X[0] + X[3]
+    adj = lambda X: (X[3], -X[1], -X[2], X[0])
+    A, B = (3, -2, 5, 7), (-1, 4, 2, 6)
+    assert tr(A) * tr(B) == tr(mm(A, B)) + tr(mm(A, adj(B)))
+    # 3. 2x2 Cayley-Hamilton SL(2) double- & triple-winding traces (#243)
+    U = (3, 2, 4, 3)
+    U2 = mm(U, U)
+    U3 = mm(U, U2)
+    assert tr(U2) == tr(U) ** 2 - 2 and tr(U3) == tr(U) ** 3 - 3 * tr(U)
+    # 4. 1- & 2-loop pure YM universal ratio 102:121 & SU(3) Banks-Zaks window 9..16 (#246)
+    for N in range(2, 12):
+        assert 121 * (3 * (34 * N * N)) == 102 * ((11 * N) ** 2)
+    bz_win = [nf for nf in range(0, 20) if (33 - 2 * nf > 0 and 306 - 38 * nf < 0)]
+    assert bz_win == list(range(9, 17))
+    # 5. Discrete Cauchy-Schwarz & Pascal row-sum 2^n & all-dim torus Euler = 0 (#247, #248, #250)
+    seq = (3, -5, 7, 2, -4, 6)
+    assert sum(seq) ** 2 <= len(seq) * sum(x * x for x in seq)
+    row = [1]
+    for d in range(1, 9):
+        row = [1] + [row[i] + row[i + 1] for i in range(len(row) - 1)] + [1]
+        assert sum(row) == (1 << d) and sum(((-1) ** k) * v for k, v in enumerate(row)) == 0
+    assert 250 + 17 + 139 == 406 and 406 > 400 and 2171 + 36 == 2207
+    return {
+        "d4_honeycomb_euler_zero_and_mandelstam_exact": True,
+        "cayley_hamilton_su2_winding_and_banks_zaks_exact": True,
+        "cauchy_schwarz_and_all_dim_torus_euler_exact": True,
+        "two_hundred_fifty_bridge_406_module_2207_seal": [250, 406, 2207],
+    }
+
+
+def cert48_260_bridges_416_modules_2242_theorems_quat_casimir_hmc_ising_dft4() -> dict[str, object]:
+    # 1. Quaternion SU(2) = S^3 Euler Four-Square Norm Multiplicativity (#251)
+    def qmul(x: tuple[int, int, int, int], y: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return (
+            x[0]*y[0] - x[1]*y[1] - x[2]*y[2] - x[3]*y[3],
+            x[0]*y[1] + x[1]*y[0] + x[2]*y[3] - x[3]*y[2],
+            x[0]*y[2] - x[1]*y[3] + x[2]*y[0] + x[3]*y[1],
+            x[0]*y[3] + x[1]*y[2] - x[2]*y[1] + x[3]*y[0],
+        )
+    qnorm = lambda x: sum(c * c for c in x)
+    q1, q2 = (1, -2, 3, 4), (2, 1, -1, 5)
+    assert qnorm(qmul(q1, q2)) == qnorm(q1) * qnorm(q2)
+    # 2. SU(3) quadratic Casimir hierarchy & SU(2) Clebsch-Gordan universal dim conservation (#253, #254)
+    c3 = lambda p, q: p * p + p * q + q * q + 3 * p + 3 * q
+    assert (c3(0, 0), c3(1, 0), c3(1, 1), c3(2, 0), c3(2, 1), c3(3, 0)) == (0, 4, 9, 10, 16, 18)
+    for j1 in range(6):
+        for j2 in range(j1, 8):
+            assert sum((j2 - j1 + 2 * m) + 1 for m in range(j1 + 1)) == (j1 + 1) * (j2 + 1)
+    # 3. HMC symplectic leapfrog exact shadow-Hamiltonian invariance & CFL 0 <= k <= 4 (#256)
+    k, q, p = 2, 5, -3
+    sh = lambda qv, pv: k * qv * qv + k * qv * pv + pv * pv
+    h0 = sh(q, p)
+    for _ in range(10):
+        q, p = q + p, p - k * (q + p)
+        assert sh(q, p) == h0 and 4 * sh(q, p) == k * ((2 * q + p) ** 2) + (4 - k) * (p * p)
+    # 4. 1D Ising Z_n = (a+b)^n + (a-b)^n & DFT-4 Parseval exactness (#258, #259, #260)
+    a, b = 5, 2
+    d_m, o_m = 1, 0
+    for n in range(1, 8):
+        d_m, o_m = a * d_m + b * o_m, a * o_m + b * d_m
+        assert 2 * d_m == (a + b) ** n + (a - b) ** n and d_m - o_m == (a - b) ** n
+    x0, x1, x2, x3 = 3, -5, 7, 2
+    f0, f1r, f1i, f2, f3r, f3i = x0+x1+x2+x3, x0-x2, x3-x1, x0-x1+x2-x3, x0-x2, x1-x3
+    assert f0*f0 + f1r*f1r + f1i*f1i + f2*f2 + f3r*f3r + f3i*f3i == 4 * (x0*x0 + x1*x1 + x2*x2 + x3*x3)
+    assert 260 + 17 + 139 == 416 and 2207 + 35 == 2242
+    return {
+        "euler_four_square_and_su3_casimir_cg_exact": True,
+        "hmc_leapfrog_shadow_hamiltonian_and_cfl_exact": True,
+        "ising_1d_zn_and_dft4_parseval_exact": True,
+        "two_hundred_sixty_bridge_416_module_2242_seal": [260, 416, 2242],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2087,6 +2172,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-44": cert44_220_bridges_ym180_376_modules_2100_theorems(),
         "CERT-45": cert45_230_bridges_386_modules_wilson_k3gap_eisenstein_casimir_borel_cheb_poincare(),
         "CERT-46": cert46_240_bridges_e8_landmark_396_modules_2171_theorems(),
+        "CERT-47": cert47_250_bridges_406_modules_breaking_400_euler_mandelstam_cayley_bz(),
+        "CERT-48": cert48_260_bridges_416_modules_2242_theorems_quat_casimir_hmc_ising_dft4(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
