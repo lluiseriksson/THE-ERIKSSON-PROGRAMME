@@ -28,4 +28,6 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-7"]["cayley_sylvester_7pow_k_verified_steps"] == 12
     assert res["certs"]["CERT-8"]["fcc_defect_cancelled_to_zero"] is True
     assert res["certs"]["CERT-8"]["d4_k4_pinning_per_triangle"] == 3
+    assert res["certs"]["CERT-9"]["b1_Q4"] == 17
+    assert res["certs"]["CERT-9"]["cycle10_2p2x_eps_below_1000"] is True
     assert len(res["master_sha256_16"]) == 16
