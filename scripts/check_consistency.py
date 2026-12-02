@@ -26,10 +26,10 @@ from pathlib import Path
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-# Directories subject to the sorry-free invariant (main proof pipeline).
-LEAN_DIRS = ["YangMills", "Lean"]
+# Directories subject to the sorry-free invariant (main proof pipeline + FrontierLean 4.36.0).
+LEAN_DIRS = ["YangMills", "Lean", "FrontierLean"]
 
-# The verified core's source tree (import closure of YangMillsCore.lean).
+# The verified core's source tree (import closure of YangMillsCore.lean + FrontierLean 4.36.0).
 # Every .lean file here must contain ZERO axiom declarations.
 CORE_DIRS = [
     "YangMills/L0_Lattice",
@@ -38,6 +38,7 @@ CORE_DIRS = [
     "YangMills/ClayCore",
     "YangMills/Paper",
     "YangMills/RG",
+    "FrontierLean",
 ]
 CORE_FILES = [
     "YangMills/P8_PhysicalGap/SUN_Compact.lean",

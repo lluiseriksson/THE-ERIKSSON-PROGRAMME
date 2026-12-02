@@ -1,47 +1,110 @@
 cff-version: 1.2.0
-title: "The Eriksson Programme: Machine-Checked Lattice Yang-Mills Foundations and Open Frontier in Lean 4"
-message: "If you use this software, Lean 4 formalization, verification ledgers, or accompanying manuscripts, please cite this archival release."
+title: "The Eriksson Programme: Machine-Checked SU(N) Lattice Yang-Mills Core (Lean 4) and 4D D4 Constructive-RG Frontier"
+message: "If you use this software, Lean 4 formalizations (YangMillsCore or FrontierLean), verification ledgers, or accompanying AIRR.SCIENCE manuscripts, please cite this repository and the relevant entries in BIBLIOGRAPHY.bib."
 type: software
 authors:
   - family-names: "Eriksson"
     given-names: "Lluis"
+    affiliation: "Independent Researcher, Östersund, Sweden"
+    email: "editor@airr.science"
     country: "SE"
 repository-code: "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME"
-url: "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/tree/main/YangMills"
+url: "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME"
 abstract: >-
-  Archival release of the Yang-Mills mathematical source tree in The Eriksson
-  Programme: a pinned Lean 4 (v4.29.0-rc6) and Mathlib formalization of SU(N)
-  lattice gauge theory foundations with a verified, zero-sorry, zero-axiom
-  core (YangMillsCore, depending only on [propext, Classical.choice,
-  Quot.sound]). Verified core results include the Kotecky-Preiss / Mayer
-  polymer cluster-expansion engine, volume-uniform strong-coupling Wilson-loop
-  area laws, unconditional IR exponential clustering for SU(N) without
-  Peter-Weyl, fixed-spacing thermodynamic limits, SU(N)/U(1) Haar and center
-  symmetry rules, Amos/Bessel ratio bounds, Z_2 reflection-positivity and
-  transfer-operator chains, certified obstructions (volume-uniform Poincare
-  walls, flat Hodge rank bounds), and source-grounded conditional
-  renormalization-group interfaces. The physical hRpoly activity estimate
-  (PR #29), 4D SU(N) reflection positivity/transfer, continuum limit (a -> 0),
-  and Osterwalder-Schrader/Wightman reconstruction remain explicitly open.
+  The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
+  verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
+  standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
+  suite (FrontierLean: 141 standalone verified modules, 1001
+  theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
+  221 open-access Yang-Mills and lattice gauge theory manuscripts
+  on AIRR.SCIENCE (through YM-153, ARR-2026-0HAB0CNTTX9TY816). Verified
+  results span the Kotecky-Preiss / Mayer cluster-expansion engine,
+  volume-uniform strong-coupling Wilson-loop area laws, 4D D4 (24-cell)
+  exact O(a^2) SO(4) isotropy and 24-mirror W(F4) OS reflection positivity,
+  exterior-power V_ext / heat-kernel center eradication and universal Farkas
+  obstructions, zero-seed Color-0 W1-Dobrushin bounds breaking Douglas-Kazakov
+  1/pi^2 across SU(2..7), 1-step constructive Balaban RG threshold collapse
+  to 4,691.4 via overlapping-patch parametrix and 4D Bessel-IMS localization,
+  O'Neill-Faddeev-Popov gauge-orbit curvature, and Cayley-Sylvester
+  isospectral RG. The intermediate-coupling window, multi-scale non-Abelian
+  stability, hRpoly in YangMillsCore, 4D continuum limit (a -> 0), and
+  Osterwalder-Schrader/Wightman reconstruction remain explicitly open.
 keywords:
   - "Yang-Mills"
   - "lattice gauge theory"
   - "Lean 4"
   - "Mathlib"
   - "formal verification"
-  - "cluster expansion"
-  - "Kotecky-Preiss"
-  - "Wilson loop area law"
+  - "D4 root lattice"
+  - "Balaban renormalization group"
+  - "Kotecky-Preiss cluster expansion"
   - "reflection positivity"
-  - "renormalization group"
+  - "Dobrushin uniqueness"
+  - "AIRR.SCIENCE"
 license: "AGPL-3.0-or-later"
-version: "yang-mills-archive-v1.0"
-date-released: "2026-11-22"
+version: "2.0.0-frontier"
+date-released: "2026-12-02"
 references:
+  - type: article
+    title: "The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0)"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-7DYZAEKGJP8FPTJ1/"
   - type: article
     title: "A Machine-Checked Volume-Uniform Wilson-Loop Area Law via a Formalized Cluster Expansion"
     authors:
       - family-names: "Eriksson"
         given-names: "Lluis"
     year: 2026
-    url: "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/tree/main/paper/area-law"
+    url: "https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/"
+  - type: article
+    title: "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/"
+  - type: article
+    title: "Four-Dimensional Euclidean-Ball Bessel-IMS Localization, Operator-Square Convexity Floors, Finite-Torus Polyakov-Twist Bianchi Stiffness, and p-Iterated Brillouin-Torus Combes-Thomas Tail Bounds"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/"
+  - type: article
+    title: "Exact SU(2) Polar-Blocking Octahedron Bounds, Skew-Symmetric Path-Commutator Spectrum cot(pi/(2m)), Gauge-Free Cosine-Window IMS Kernels, and Exact Two-Hop Star Control on 4D D_4 vs. Z^4"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/"
+  - type: article
+    title: "Exact SO(3)-Equivariant Two-Link Dirichlet Form on SU(2)^2, Universal Multi-Link Dobrushin-Shlosman Conservation Defect on 4D D_4, and Sharp All-SU(N) Weyl-Casimir Hypercontractive Heat-Kernel Tails"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-4B5F6CXKBE9649S2/"
+  - type: article
+    title: "Exact Twisted-Circulant Zeeman Spectra of Covariant SU(2) Plaquette Hessians, the Four-Dimensional D_4 Bochner-Weitzenbock Non-Cancellation Law, and Universal Plaquette-Transitive U(1) and 1/N^2 Two-Loop Plaquette Identities"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-1Z85PPR07E81A8AZ/"
+  - type: article
+    title: "Universal Center-Vortex Invariance of O'Neill-Faddeev-Popov Bakry-Emery Curvature, Closed-Form Spectral Laws on Complete-Graph and 4D D_4 Quotient Tori, and Exact Non-Flat SU(2) Curvature Spectra on Elementary Simplices"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/"
+  - type: article
+    title: "One-Factorization Polymer Bounds and Sharp Complex Zero-Free Discs for d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory"
+    authors:
+      - family-names: "Eriksson"
+        given-names: "Lluis"
+    year: 2026
+    url: "https://airr.science/papers/ARR-2026-6B99M5B5GM89WV1B/"

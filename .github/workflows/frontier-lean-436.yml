@@ -1,0 +1,40 @@
+name: Lean 4.36.0 – Frontier Modules Verification
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "FrontierLean/**"
+      - "scripts/verify_frontier_lean_436.py"
+      - ".github/workflows/frontier-lean-436.yml"
+  pull_request:
+    branches: [ main ]
+    paths:
+      - "FrontierLean/**"
+      - "scripts/verify_frontier_lean_436.py"
+      - ".github/workflows/frontier-lean-436.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-frontier-lean:
+    name: Verify FrontierLean (Lean 4.36.0, 0 sorry, 0 Classical.choice)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan and Lean 4.36.0
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          lean --version
+
+      - name: Compile and audit all FrontierLean modules
+        env:
+          ELAN_TOOLCHAIN: leanprover/lean4:v4.36.0
+        run: python3 scripts/verify_frontier_lean_436.py

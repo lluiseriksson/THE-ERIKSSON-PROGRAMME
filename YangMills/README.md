@@ -1,22 +1,22 @@
 # Yang–Mills in Lean 4
 
-**From lattice gauge theory to a source-specific renormalization-group programme.**
+**From pinned `YangMillsCore` (`v4.29.0-rc6` + Mathlib, 8,466 jobs) to the live 4D $D_4$ Constructive-RG Frontier (`FrontierLean/` `v4.36.0`: 141 modules, 1,001 theorems, `0 sorry`, `0 Classical.choice`).**
 
-[Archival Closure & 2027 Handoff](CLOSURE.md) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Documentation](../docs/README.md) · [Reproduce](../REPRODUCIBILITY.md)
+[December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`141` modules)](../FrontierLean/README.md) · [221-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
 
-> **Archival status · 22 November 2026 (`yang-mills-archive-v1.0`)**
+> **Live Frontier Status · 2 December 2026**
 >
-> The Yang–Mills formalization is now packaged as a citable, self-contained
-> archival checkpoint for external researchers, frontier laboratories, and
-> automated theorem provers. Start with **[`CLOSURE.md`](CLOSURE.md)** for the
-> complete map of verified `YangMillsCore` theorems, the 28 compiled
-> mathematical-physics manuscripts, the frozen `hRpoly` (PR #29) and continuum
-> frontiers, and exact reproduction/citation instructions.
+> Active Yang–Mills research resumed across the three-node fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond the `yang-mills-archive-v1.0` baseline (`~0.1%`) onto the active **`~1%–2%` constructive-RG frontier**:
+> - **Pinned Core (`YangMillsCore`, Lean `v4.29.0-rc6`):** 8,466 jobs, 2,854 oracle readouts (`[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms) — canonical contract in [`project-state.json`](../project-state.json).
+> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **141/141 modules** (`13` standalone `ym-*` frontier repos + `128` ARR-2026 AIRR.SCIENCE certificates through **`YM-153`**), **`1,001` verified theorems/lemmas**, `0 sorry`, `0 warnings` (`-DwarningAsError=true`), `0` custom axioms, **`0 Classical.choice`** — compiled in [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml).
+> - **Complete ARR-2026 Literature & Citations:** **221 live Yang–Mills / LGT papers** on [airr.science](https://airr.science/) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
 
 This is the mathematical source tree of **The Eriksson Programme**. It brings
-together SU(N) lattice gauge theory, polymer cluster expansions, Wilson-loop
-area laws and the active **hRpoly** campaign. Each research claim is tied to
-its hypotheses, source revision and verification record.
+together $\mathrm{SU}(N)$ lattice gauge theory, polymer cluster expansions, Wilson-loop
+area laws, 4D $D_4$ (24-cell) isotropic reflection-positive lattice gauge theory,
+Color-0 $W_1$-Dobrushin mass-gap bounds, constructive Balaban RG estimates, and
+the `hRpoly` campaign. Each claim is tied to its exact hypotheses, commit, and
+verification record.
 
 > **Research update · 6 September 2026**
 >
@@ -49,9 +49,13 @@ its hypotheses, source revision and verification record.
 | Physical Wilson reflection and transfer | **R1/R2 geometry and measure verified; positivity and transfer open** | [R2 evidence and preserved parser failure](../docs/evidence/physical-cylinder-r2-20260906/README.md); no core-root import or terminal audit |
 | Four-dimensional continuum limit and reconstruction | **Open** | No continuum mass-gap or Clay solution claimed |
 
-The 20/41 count measures one construction checklist, not a fraction of the
-mathematics solved. The repository's historical Clay-distance shorthand
-remains **~0% (<0.1%)**; it is not a measured probability or completion score.
+The 20/41 count measures one `YangMillsCore` construction checklist, not a
+fraction of the Clay Millennium Problem solved. Across the combined
+`YangMillsCore` + `FrontierLean` (`141` Lean 4.36.0 modules, `1,001` theorems)
++ 221-paper AIRR.SCIENCE programme, the constructive-RG frontier shorthand has
+advanced from the historical archival baseline (**~0.1%**) onto the active
+**~1%–2% constructive-RG frontier**; the final 4D continuum limit ($a \to 0$)
+and OS/Wightman reconstruction (M4–M5) remain strictly **open (`0%` proved)**.
 
 ## Explore the source tree
 

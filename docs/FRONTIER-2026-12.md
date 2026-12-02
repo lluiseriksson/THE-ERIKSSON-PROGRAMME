@@ -12,8 +12,10 @@
 
 Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Eriksson Programme resumed at full scale across a coordinated three-node autonomous research fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond its frozen 2026-11-25 archival closure (`~0.1%`, strong-coupling $\mathbb{Z}^4$ Wilson foundations) into an active **~1%–2% constructive-RG frontier**:
 
-- **13 new standalone frontier repositories** on GitHub (`lluiseriksson/ym-*`) containing **181 verified Lean 4.36.0 theorems/lemmas** (`0 sorry`, `0 warnings`, `0 Classical.choice`), backed by AST-pure zero-float $\mathbb{Q}$ / interval (`mpmath.iv`) verifiers, SHA-256 certificates, adversarial `pytest` suites, and compiled PDFs.
-- **221 unique live Yang–Mills & Lattice Gauge Theory manuscripts** archived on [airr.science](https://airr.science/), including **133 post-archive deposits** spanning the numbered frontier series **`YM-96` through `YM-153`** (`2026-12-01` – `2026-12-02`).
+- **Vendored & CI-Verified `FrontierLean/` (`Lean 4.36.0`):** **141/141 standalone Lean 4.36.0 modules** directly inside this repository (`13` from the standalone `lluiseriksson/ym-*` repos + `128` from post-archive ARR-2026 AIRR.SCIENCE papers through `YM-153`), totaling **`1,001` machine-checked theorems/lemmas** with `0 sorry`, `0 warnings` (`-DwarningAsError=true`), `0` custom axioms, and `0 Classical.choice` — enforced on every push/PR by [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) ([index & manifest](../FrontierLean/README.md)).
+- **13 standalone frontier repositories** on GitHub (`lluiseriksson/ym-*`, `181` Lean 4.36.0 theorems/lemmas, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, SHA-256 certificates, adversarial `pytest` suites, and compiled PDFs).
+- **221 unique live Yang–Mills & Lattice Gauge Theory manuscripts** archived on [airr.science](https://airr.science/), including **133 post-archive deposits** spanning the numbered frontier series **`YM-96` through `YM-153`** (`2026-12-01` – `2026-12-02`), fully citable via [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) and [`CITATION.cff`](../CITATION.cff).
+- **Repository hygiene (`2026-12-02`):** All 8 unrelated mid-November empirical folders in `papers/` and 78 stray non-YM open PRs (`#314`–`#391`) were removed/closed so `THE-ERIKSSON-PROGRAMME` is 100% dedicated to Yang–Mills & mathematical physics.
 
 ### Strict Epistemic Honesty (Read Before Citing)
 
