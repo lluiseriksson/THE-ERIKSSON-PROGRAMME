@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 189,
-  "bridge_modules": 43,
+  "total_modules": 200,
+  "bridge_modules": 53,
   "repo_modules": 15,
-  "airr_modules": 131,
-  "total_theorems": 1363,
+  "airr_modules": 132,
+  "total_theorems": 1420,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -394,6 +394,17 @@
       "tag": "YM-170",
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM175_ARR-2026-7174GCEW2D8S4TWA__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 4881,
+      "kind": "airr",
+      "source_id": "ARR-2026-7174GCEW2D8S4TWA",
+      "tag": "YM-175",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-00TP8EW7F88HR9R2__NondegFlavorQcdCerts.lean",
@@ -1474,6 +1485,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4BianchiIdentityAndHolonomyLoop.lean"
     },
     {
+      "path": "FrontierLean/D4Bicentennial200ModuleFrontierSeal.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 4305,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "bicentennial-200-module-seal",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Bicentennial200ModuleFrontierSeal.lean"
+    },
+    {
       "path": "FrontierLean/D4ChessboardReflectionAndInfraredBound.lean",
       "ok": true,
       "theorem_count": 14,
@@ -1562,6 +1584,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FeynmanKacTransferAndLogSobolev.lean"
     },
     {
+      "path": "FrontierLean/D4FiftyBridgeGrandSynthesisAndMasterAudit.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 5832,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "fifty-bridge-grand-synthesis",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FiftyBridgeGrandSynthesisAndMasterAudit.lean"
+    },
+    {
       "path": "FrontierLean/D4FiniteVolumeScalingAndPeriodicTorusSpectrum.lean",
       "ok": true,
       "theorem_count": 7,
@@ -1617,6 +1650,28 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4GribovHorizonAndFaddeevPopovPositivity.lean"
     },
     {
+      "path": "FrontierLean/D4GriffithsInequalitiesAndFerromagneticCorrelation.lean",
+      "ok": true,
+      "theorem_count": 9,
+      "bytes": 6893,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "fkg-chebyshev-griffiths",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4GriffithsInequalitiesAndFerromagneticCorrelation.lean"
+    },
+    {
+      "path": "FrontierLean/D4HeatKernelSemigroupAndGaussianConvolution.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6134,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "heat-kernel-menotti-onofri",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4HeatKernelSemigroupAndGaussianConvolution.lean"
+    },
+    {
       "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
       "ok": true,
       "theorem_count": 5,
@@ -1659,6 +1714,17 @@
       "tag": "lex-polymer-a4-vs-a6",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4LexPolymerCounting.lean"
+    },
+    {
+      "path": "FrontierLean/D4MerminWagnerAbsenceAnd4DMassGapDimensionSplit.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 4356,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "dimension-4d-24cell-triality",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4MerminWagnerAbsenceAnd4DMassGapDimensionSplit.lean"
     },
     {
       "path": "FrontierLean/D4ModeSplitLqAndConditionalJensen.lean",
@@ -1738,6 +1804,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteActionConvexityAndBCHExpansion.lean"
     },
     {
+      "path": "FrontierLean/D4PlaquetteSusceptibilityAndSpecificHeatPositivity.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6406,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "gibbs-specific-heat-positivity",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteSusceptibilityAndSpecificHeatPositivity.lean"
+    },
+    {
       "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
       "ok": true,
       "theorem_count": 11,
@@ -1793,6 +1870,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SchurWoodburyTelescopingAndFlow.lean"
     },
     {
+      "path": "FrontierLean/D4SchwingerDysonAndIntegrationByParts.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 4632,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "schwinger-dyson-ibp",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SchwingerDysonAndIntegrationByParts.lean"
+    },
+    {
       "path": "FrontierLean/D4SpectralGapAndPolyakovCenterSymmetry.lean",
       "ok": true,
       "theorem_count": 8,
@@ -1813,6 +1901,17 @@
       "tag": "elitzur-wilson-loop-tree",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4StaggeredGaugeInvarianceAndElitzur.lean"
+    },
+    {
+      "path": "FrontierLean/D4StrongCouplingCharacterExpansionAndStringBreaking.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 5408,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "character-string-breaking-nality",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4StrongCouplingCharacterExpansionAndStringBreaking.lean"
     },
     {
       "path": "FrontierLean/D4StrongCouplingPolymerEntropy.lean",
@@ -1881,6 +1980,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4WardTakahashiAndGaugeFixing.lean"
     },
     {
+      "path": "FrontierLean/D4WilsonFlowGradientMonotonicityAndSmoothing.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6741,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "luscher-wilson-gradient-flow",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4WilsonFlowGradientMonotonicityAndSmoothing.lean"
+    },
+    {
       "path": "FrontierLean/D4WilsonLoopAreaLawAndStringTension.lean",
       "ok": true,
       "theorem_count": 7,
@@ -1912,6 +2022,17 @@
       "tag": "ym170-cartan-watson-krawtchouk",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM170CartanInverseWatsonBesselKrawtchouk.lean"
+    },
+    {
+      "path": "FrontierLean/D4YM175NewtonPivotSignedCommutatorAndAreaTensor.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 3696,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ym175-newton-davidenko-area",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM175NewtonPivotSignedCommutatorAndAreaTensor.lean"
     },
     {
       "path": "FrontierLean/Repos/ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean",

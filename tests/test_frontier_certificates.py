@@ -72,4 +72,8 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-23"]["watson_bessel_all_n0_to_100_exact"] is True
     assert res["certs"]["CERT-23"]["q4_krawtchouk_spectra_exact"] is True
     assert res["certs"]["CERT-23"]["q4_krawtchouk_s_diff_frob_sq"] == 1040
+    assert res["certs"]["CERT-24"]["cell24_wf4_triality_order"] == 1152
+    assert res["certs"]["CERT-24"]["wilson_flow_uv_faster_than_ir_t1_to_9"] is True
+    assert res["certs"]["CERT-25"]["ym175_octahedral_beats_equatorial"] is True
+    assert res["certs"]["CERT-25"]["bicentennial_200_module_seal"] == 200
     assert len(res["master_sha256_16"]) == 16
