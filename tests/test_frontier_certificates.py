@@ -87,4 +87,9 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-28"]["weighted_popoviciu_variance_ceiling_exact"] is True
     assert res["certs"]["CERT-28"]["q3_and_k4_discrete_bianchi_zero"] is True
     assert res["certs"]["CERT-28"]["fifteen_hundred_theorem_milestone"] == 1501
+    assert res["certs"]["CERT-29"]["euler_four_square_and_cayley_exact"] is True
+    assert res["certs"]["CERT-29"]["su2_chebyshev_turan_det1_exact"] is True
+    assert res["certs"]["CERT-29"]["twoloop_beta_scheme_invariance_and_3loop_comp_exact"] is True
+    assert res["certs"]["CERT-29"]["ym177_all_rank_suN_contraction_exact"] is True
+    assert res["certs"]["CERT-29"]["seventy_bridge_milestone_seal"] == 70
     assert len(res["master_sha256_16"]) == 16
