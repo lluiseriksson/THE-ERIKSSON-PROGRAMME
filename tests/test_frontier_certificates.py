@@ -143,4 +143,13 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-40"]["os_three_time_cone_and_hankel_logconv_exact"] is True
     assert res["certs"]["CERT-40"]["gribov_horizon_bpst_bogomolnyi_and_weingarten_s2_exact"] is True
     assert res["certs"]["CERT-40"]["one_hundred_eighty_bridge_335_module_seal"] == [180, 335, 1954]
+    assert res["certs"]["CERT-41"]["ym179_all_rank_envelope_and_ward_takahashi_exact"] is True
+    assert res["certs"]["CERT-41"]["thooft_planar_and_schwinger_inv_pi_bracket_exact"] is True
+    assert res["certs"]["CERT-41"]["kstring_casimir_scaling_and_binding_subadditivity_exact"] is True
+    assert res["certs"]["CERT-41"]["luscher_bachas_concavity_and_creutz_isolation_exact"] is True
+    assert res["certs"]["CERT-41"]["one_hundred_ninety_bridge_345_module_seal"] == [190, 345, 1989]
+    assert res["certs"]["CERT-42"]["su2_jacobi_bianchi_and_lagrange_norm_exact"] is True
+    assert res["certs"]["CERT-42"]["wilson_kadanoff_split_and_polyakov_nambu_goto_exact"] is True
+    assert res["certs"]["CERT-42"]["d4_24cell_root_spectrum_isotropy_and_euler_zero_exact"] is True
+    assert res["certs"]["CERT-42"]["bicentennial_200_bridge_355_module_2026_theorem_seal"] == [200, 355, 2026]
     assert len(res["master_sha256_16"]) == 16
