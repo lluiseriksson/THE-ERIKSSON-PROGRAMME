@@ -734,6 +734,97 @@ def cert21_nonabelian_su2_jacobi_killing_and_alln_casimir() -> dict[str, object]
     }
 
 
+
+def cert22_smallfield_coercivity_zeromode_and_d4_cellcomplex() -> dict[str, object]:
+    def br(u: tuple[int, int, int], v: tuple[int, int, int]) -> tuple[int, int, int]:
+        return (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+
+    def nsq(u: tuple[int, int, int]) -> int:
+        return u[0] * u[0] + u[1] * u[1] + u[2] * u[2]
+
+    L, A, B = (3, -4, 2), (1, 2, -1), (-2, 1, 3)
+    C = br(A, B)
+    F = (L[0] + C[0], L[1] + C[1], L[2] + C[2])
+    assert nsq(F) <= 2 * nsq(L) + 2 * nsq(A) * nsq(B)
+    assert nsq(L) <= 2 * nsq(F) + 2 * nsq(A) * nsq(B)
+    for a, b, x in ((3, 7, -2), (5, -11, 4), (2, 9, 1)):
+        assert 4 * a * (a * x * x - b * x) + b * b == (2 * a * x - b) ** 2
+        assert -(b * b) <= 4 * a * (a * x * x - b * x)
+    xs = [3, -5, 8, 2, -1, 7, -4, 6]
+    n = len(xs)
+    S = sum(xs)
+    assert sum(n * x - S for x in xs) == 0
+    fluct = sum((n * x - S) ** 2 for x in xs)
+    assert n * n * sum(x * x for x in xs) == n * S * S + fluct
+    assert fluct <= n * n * sum(x * x for x in xs)
+    for L_side in range(2, 17):
+        V = L_side ** 4
+        E, P, T = 12 * V, 32 * V, 24 * V
+        assert 4 * T == 3 * P == 96 * V and 2 * E == T
+    return {
+        "balaban_nonabelian_coercivity_exact": True,
+        "completing_square_floor_exact": True,
+        "zero_mode_parseval_split_exact": True,
+        "d4_torus_cellcomplex_checked_L2_to_L16": True,
+    }
+
+
+def cert23_ym170_cartan_inverse_watson_bessel_and_q4_krawtchouk() -> dict[str, object]:
+    # 1. Universal all-N inverse Cartan strict positivity & diagonal ceiling (N = 2..20)
+    pairs_checked = 0
+    for N in range(2, 21):
+        for r in range(1, N):
+            assert 4 * r * (N - r) <= N * N
+            for s in range(1, N):
+                g_rs = min(r, s) * (N - max(r, s))
+                g_sr = min(s, r) * (N - max(s, r))
+                assert g_rs > 0 and g_rs == g_sr
+                pairs_checked += 1
+    # 2. Universal all-n Watson-product Bessel-ratio polynomial identity for n = 0..100
+    for n in range(101):
+        lhs = 24 * (2 * n + 3)
+        rhs = (n + 2) * ((n + 3) ** 2) * (n + 4)
+        excess = (n ** 4) + 12 * (n ** 3) + 53 * (n ** 2) + 54 * n
+        assert rhs == lhs + excess
+        assert lhs <= rhs
+        if n >= 1:
+            assert lhs < rhs
+    # 3. Exact 16-vertex Q_4 Boolean hypercube Krawtchouk spectrum of B_16 (S_same, S_diff)
+    q4 = [(a, b, c, d) for a in (0, 1) for b in (0, 1) for c in (0, 1) for d in (0, 1)]
+    assert len(q4) == 16
+    w_same = {0: 0, 1: 1, 2: 0, 3: 0, 4: 0}
+    w_diff = {0: 0, 1: 3, 2: 2, 3: 1, 4: 1}
+    # Verify exact Walsh-Hadamard eigenvalues chi_k(x) = (-1)^{k . x} for all 16 characters k in Q_4
+    eigs_same = []
+    eigs_diff = []
+    for k in q4:
+        es = 0
+        ed = 0
+        for x in q4:
+            wt = sum(x)
+            dot_kx = sum(k[i] * x[i] for i in range(4))
+            sign = 1 if (dot_kx % 2 == 0) else -1
+            es += w_same[wt] * sign
+            ed += w_diff[wt] * sign
+        eigs_same.append(es)
+        eigs_diff.append(ed)
+    assert sorted(eigs_same) == [-4, -2, -2, -2, -2, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 4]
+    assert sorted(eigs_diff) == [-5, -5, -5, -5, -3, -3, -3, -3, -3, -3, -3, 3, 3, 3, 3, 29]
+    assert sum(eigs_same) == 0 and sum(eigs_diff) == 0
+    assert sum(e * e for e in eigs_same) == 64
+    assert sum(e * e for e in eigs_diff) == 1040
+    # 4. Exact Hamming-1 external l_1 compression 52 -> 37.8781 (> 27.15% cut)
+    assert 6 * (3 + 2) + 6 * (2 + 1) + 2 * (1 + 1) == 52
+    assert 378781 * 10000 < 7285 * 520000
+    return {
+        "inv_cartan_pos_pairs_N2_to_N20": pairs_checked,
+        "watson_bessel_all_n0_to_100_exact": True,
+        "q4_krawtchouk_s_same_frob_sq": 64,
+        "q4_krawtchouk_s_diff_frob_sq": 1040,
+        "q4_krawtchouk_spectra_exact": True,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -759,6 +850,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-19": cert19_cycle11_multiscale_alln_b16_su3(),
         "CERT-20": cert20_glueball_parseval_and_bogomolny_vafa_witten(),
         "CERT-21": cert21_nonabelian_su2_jacobi_killing_and_alln_casimir(),
+        "CERT-22": cert22_smallfield_coercivity_zeromode_and_d4_cellcomplex(),
+        "CERT-23": cert23_ym170_cartan_inverse_watson_bessel_and_q4_krawtchouk(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

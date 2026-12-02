@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-02` · **Unique live AIRR records:** **223** · **Latest numbered frontier deposit:** **`YM-165`** · **Companion standalone Lean 4.36.0 YM repos:** **15** (`189` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-02` · **Unique live AIRR records:** **224** · **Latest numbered frontier deposit:** **`YM-170`** · **Companion standalone Lean 4.36.0 YM repos:** **15** (`189` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-165` · 34 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-170` · 35 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-170 | 2026-12-02 | [`ARR-2026-2TQV0KGDGQ876BFZ`](https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/) (v1) | Factorized Cartan-Inverse Infinite-Irrep Tails for SU(N) Heat Kernels, Exact S^3 Bessel-Ratio Glauber-Stein Conditioning with Watson-Product Monotonicity, and the Q_4 Krawtchouk Isomorphism of the Four-Dimensional D_4 Star Block | — |
 | YM-165 | 2026-12-02 | [`ARR-2026-72QT3JERPK84DVKA`](https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/) (v1) | Exact Schur-Complement Zero-IMS Overlapping-Patch Spectral Bounds and Zero-Slack Converse, the All-SU(N) Polar-Averaging Parallelogram Law, and the Exact 4D D4 Radial-Tree Triangle-Depth Law | — |
 | YM-156 | 2026-12-02 | [`ARR-2026-0WQZ77CV718SSBZX`](https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/) (v1) | Exact Z_2-Symmetrized Parity-Tilt Compression and Wigner-Semicircle Neyman-Pearson Envelopes, All-Dimension S^d Kantorovich-Rubinstein-to-Poincare Dipole Ratios, and Sharp All-SU(N) K-Staple Quadratic Decimation Hessians | — |
 | YM-153 | 2026-12-02 | [`ARR-2026-0HAB0CNTTX9TY816`](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/) (v1) | Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy | — |
