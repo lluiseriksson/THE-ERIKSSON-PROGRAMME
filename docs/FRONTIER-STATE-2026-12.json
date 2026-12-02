@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T07:15:23Z",
+  "updated_utc": "2026-12-02T07:38:51Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -13,7 +13,7 @@
     "constructive_rg_programme_frontier": {
       "historical_archive_shorthand_2026_11_25": "~0.1%",
       "active_frontier_shorthand_2026_12_02": "~1%-2% constructive-RG frontier",
-      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across SU(2..4), 1-step constructive Balaban threshold collapse to 11,429 (64.39x faster than Z^4) via 4D Bessel-IMS local-patch convexity, O'Neill-Faddeev-Popov gauge-orbit curvature, and UV-cutoff-free Cayley-Sylvester isospectral RG."
+      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, 11-model zero-seed Color-0 W1-Dobrushin sweep breaking Douglas-Kazakov 1/pi^2 across SU(2..6) (with SU(5) zero-seed center closure & SU(7) at 0.101274), 1-step constructive Balaban threshold collapse 33.26x down to 4,691.4 via overlapping-patch parametrix (401,446x C1^cov crush) and orbit-weighted Bessel-IMS convexity, first exact 6-digit 4D D4 2-loop plaquette c_2^{D4}(N) dominating Z^4 for all N>=2, O'Neill-Faddeev-Popov gauge-orbit curvature, and UV-cutoff-free Cayley-Sylvester isospectral RG."
     }
   },
   "metrics": {
@@ -28,9 +28,9 @@
     "airr_ym_numbered_count": 33,
     "airr_post_archive_papers": 134,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 143,
-    "vendored_frontier_lean_436_theorems": 1025,
-    "unified_master_bridge_theorems": 21,
+    "vendored_frontier_lean_436_modules": 150,
+    "vendored_frontier_lean_436_theorems": 1083,
+    "unified_master_bridge_theorems": 79,
     "bibliography_arr_2026_entries": 222,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
@@ -42,11 +42,12 @@
     "d4_vs_z4_balaban_nk_radius": "4.49x-6.04x larger certified L^inf radius on D4",
     "d4_1step_constructive_balaban_threshold": "4,691.4 (Cycle #9 via Balaban overlapping-patch parametrix 401,446x C1^cov crush & orbit-weighted Bessel-IMS eps_cov=0.03819; 33.26x down from 156,019 in Cycle #7; 7.37x faster than Z^4 Q_str and 26.54x faster than Z^4 Q_staple)",
     "color0_zero_seed_w1_dobrushin_su2_hk": "gamma_c = 0.136093 (2-link Cycle #9; 1.343x Douglas-Kazakov 1/pi^2 = 0.101321; >13x Z^4)",
-    "color0_zero_seed_w1_dobrushin_su3_hk": "gamma_c = 0.121905 (1.203x Douglas-Kazakov 1/pi^2)",
-    "color0_zero_seed_w1_dobrushin_su4_hk": "gamma_c = 0.109982 (1.086x Douglas-Kazakov 1/pi^2)",
-    "color0_zero_seed_w1_dobrushin_su6_hk": "gamma_c = 0.104339 (FIRST zero-seed SU(6) HK > Douglas-Kazakov 1/pi^2; SU(7) HK = 0.101274)",
+    "color0_zero_seed_w1_dobrushin_su3_hk": "gamma_c = 0.124040 (Cycle #9; 1.224x Douglas-Kazakov 1/pi^2)",
+    "color0_zero_seed_w1_dobrushin_su4_hk": "gamma_c = 0.113328 (Cycle #9; 1.119x Douglas-Kazakov 1/pi^2)",
+    "color0_zero_seed_w1_dobrushin_su5_hk": "gamma_c = 0.107152 (Cycle #9; 1.057x DK; zero-seed closes SU(5) center minimum 0.094795)",
+    "color0_zero_seed_w1_dobrushin_su6_hk": "gamma_c = 0.104339 (Cycle #9; FIRST zero-seed SU(6) HK > Douglas-Kazakov 1/pi^2; SU(7) HK = 0.101274)",
     "color0_zero_seed_w1_dobrushin_su2_wilson": "gamma_c = 0.068403 (2-link Cycle #9; +9.44% over exact Color-0 BE)",
-    "d4_2loop_plaquette_c2": "c_2^{D4}(N) = (N^2 - 1)(0.009376560(6) - 121/(8192 N^2)) (first exact 6-digit 4D D4 2-loop plaquette; exact U(1) 121/2048; smaller c_2/c_1^2 than Z^4 for all N>=2)",
+    "d4_2loop_plaquette_c2": "c_2^{D4}(N) = (N^2 - 1)(0.009376560(6) - 121/(8192 N^2)) (first exact 6-digit 4D D4 2-loop plaquette; exact U(1) 121/2048; strictly smaller c_2/c_1^2 than Z^4 for all N>=2)",
     "k4_large_field_suppression_upgrade": "exp(-c/g) on K4 T_path (vs exp(-c/g^(2/3)) on Z^4 B2)",
     "vext_su5_gap_restoration": "5.74e6x over Wilson at beta=1600; Farkas no-go for linear character-positive actions at N>=5 escaped by heat kernel K_t(U) closing SU(5) and SU(6) center-minimum windows",
     "oneill_faddeev_popov_identity": "Ric_BE^phys = Ric_P + 2||A||^2 + ||T||^2 >= Ric_P with exact center-vortex invariance"

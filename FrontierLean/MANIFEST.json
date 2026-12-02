@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 143,
-  "bridge_modules": 1,
+  "total_modules": 150,
+  "bridge_modules": 8,
   "repo_modules": 13,
   "airr_modules": 129,
-  "total_theorems": 1025,
+  "total_theorems": 1083,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1428,6 +1428,83 @@
       "tag": "YM",
       "date": "2026-11-30",
       "url": "https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/"
+    },
+    {
+      "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 5724,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "toron-glueball-bridge",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4HellerKarschToronAndGlueball.lean"
+    },
+    {
+      "path": "FrontierLean/D4Index4SelfSimilarity.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 8646,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "index4-decimation",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Index4SelfSimilarity.lean"
+    },
+    {
+      "path": "FrontierLean/D4IntermediateGapAlgebra.lean",
+      "ok": true,
+      "theorem_count": 16,
+      "bytes": 22234,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "intermediate-bridge",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4IntermediateGapAlgebra.lean"
+    },
+    {
+      "path": "FrontierLean/D4MultihitStarGeometry.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 6437,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ppr-multihit-star",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4MultihitStarGeometry.lean"
+    },
+    {
+      "path": "FrontierLean/D4OneillCayleySylvester.lean",
+      "ok": true,
+      "theorem_count": 10,
+      "bytes": 10648,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "oneill-cs-tower",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OneillCayleySylvester.lean"
+    },
+    {
+      "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
+      "ok": true,
+      "theorem_count": 11,
+      "bytes": 12083,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "polymer-k4-bridge",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PolymerK4Tetrahedron.lean"
+    },
+    {
+      "path": "FrontierLean/D4ReflectionPositivityVext.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 13709,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "rp-vext-geometry",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ReflectionPositivityVext.lean"
     },
     {
       "path": "FrontierLean/Repos/ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean",

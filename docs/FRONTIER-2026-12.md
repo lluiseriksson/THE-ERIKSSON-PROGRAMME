@@ -3,7 +3,7 @@
 **Updated:** `2026-12-02`  
 **Canonical Lean core contract (unchanged):** [`project-state.json`](../project-state.json) (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs, `0 sorry`, `[propext, Classical.choice, Quot.sound]`)  
 **Machine-readable frontier manifest:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json)  
-**Complete AIRR.SCIENCE YM/LGT catalog (221 records through `YM-153`):** [`docs/YM-AIRR-CATALOG.md`](YM-AIRR-CATALOG.md)  
+**Complete AIRR.SCIENCE YM/LGT catalog (222 records through `YM-156`):** [`docs/YM-AIRR-CATALOG.md`](YM-AIRR-CATALOG.md)  
 **Satellite & frontier repository fleet:** [`SATELLITES.md`](../SATELLITES.md)
 
 ---
@@ -12,9 +12,9 @@
 
 Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Eriksson Programme resumed at full scale across a coordinated three-node autonomous research fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond its frozen 2026-11-25 archival closure (`~0.1%`, strong-coupling $\mathbb{Z}^4$ Wilson foundations) into an active **~1%–2% constructive-RG frontier**:
 
-- **Vendored & CI-Verified `FrontierLean/` (`Lean 4.36.0`):** **143/143 standalone Lean 4.36.0 modules** directly inside this repository (`13` from the standalone `lluiseriksson/ym-*` repos + `128` from post-archive ARR-2026 AIRR.SCIENCE papers through `YM-153`), totaling **`1,001` machine-checked theorems/lemmas** with `0 sorry`, `0 warnings` (`-DwarningAsError=true`), `0` custom axioms, and `0 Classical.choice` — enforced on every push/PR by [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) ([index & manifest](../FrontierLean/README.md)).
+- **Vendored & CI-Verified `FrontierLean/` (`Lean 4.36.0`):** **150/150 standalone Lean 4.36.0 modules** directly inside this repository (`8` original frontier bridge modules [79 thms] + `13` from standalone `lluiseriksson/ym-*` repos + `129` from post-archive ARR-2026 AIRR.SCIENCE papers through `YM-156`), totaling **`1,083` machine-checked theorems/lemmas** with `0 sorry`, `0 warnings` (`-DwarningAsError=true`), `0` custom axioms, and `0 Classical.choice` — enforced on every push/PR by [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) ([index & manifest](../FrontierLean/README.md)).
 - **13 standalone frontier repositories** on GitHub (`lluiseriksson/ym-*`, `181` Lean 4.36.0 theorems/lemmas, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, SHA-256 certificates, adversarial `pytest` suites, and compiled PDFs).
-- **222 unique live Yang–Mills & Lattice Gauge Theory manuscripts** archived on [airr.science](https://airr.science/), including **134 post-archive deposits** spanning the numbered frontier series **`YM-96` through `YM-153`** (`2026-12-01` – `2026-12-02`), fully citable via [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) and [`CITATION.cff`](../CITATION.cff).
+- **222 unique live Yang–Mills & Lattice Gauge Theory manuscripts** archived on [airr.science](https://airr.science/), including **134 post-archive deposits** spanning the numbered frontier series **`YM-96` through `YM-156`** (`2026-12-01` – `2026-12-02`), fully citable via [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) and [`CITATION.cff`](../CITATION.cff).
 - **Repository hygiene (`2026-12-02`):** All 8 unrelated mid-November empirical folders in `papers/` and 78 stray non-YM open PRs (`#314`–`#391`) were removed/closed so `THE-ERIKSSON-PROGRAMME` is 100% dedicated to Yang–Mills & mathematical physics.
 
 ### Strict Epistemic Honesty (Read Before Citing)
@@ -57,8 +57,9 @@ Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Er
 1. **Exact Tripartite Link Coloring $\chi(G_{\mathrm{tri}}(D_4)) = 3$:** Decimating Color-0 links yields an exact 2-step Menz–Otto / Courant–Fischer–Schrödinger $W_1$-Wasserstein Dobrushin criterion certified with **100% zero-seed `mpmath.iv` interval arithmetic**.
 2. **Breaking the Douglas–Kazakov Barrier $1/\pi^2 \approx 0.101321$ Across $\mathrm{SU}(2..7)$ (11-Model Zero-Seed Sweep, Cycle #9 [`ym-d4-parametrix-2loop-sun-w1`](https://github.com/lluiseriksson/ym-d4-parametrix-2loop-sun-w1)):**
    - $\mathrm{SU}(2)$ Heat Kernel on $D_4$: **$\gamma_c = 0.136093$** (2-link Cycle #9, `1.343x` DK $1/\pi^2$; `>13x` $\mathbb{Z}^4$; single-link Cycle #8 `0.135624`, exact $S^3$ $W_1$ `0.14380`).
-   - $\mathrm{SU}(3)$ Heat Kernel on $D_4$: **$\gamma_c = 0.121905$** (`1.203x` DK).
-   - $\mathrm{SU}(4)$ Heat Kernel on $D_4$: **$\gamma_c = 0.109982$** (`1.086x` DK).
+   - $\mathrm{SU}(3)$ Heat Kernel on $D_4$: **$\gamma_c = 0.124040$** (Cycle #9 record; `1.224x` DK; Wilson `0.047179`).
+   - $\mathrm{SU}(4)$ Heat Kernel on $D_4$: **$\gamma_c = 0.113328$** (Cycle #9 record; `1.119x` DK; Wilson `0.038116`).
+   - $\mathrm{SU}(5)$ Heat Kernel on $D_4$: **$\gamma_c = 0.107152$** (Cycle #9 record; `1.057x` DK; **zero-seed closes $\mathrm{SU}(5)$ center minimum `0.094795` with $\alpha = 0.024 < 1$**).
    - $\mathrm{SU}(6)$ Heat Kernel on $D_4$: **$\gamma_c = 0.104339$** (**FIRST zero-seed $\mathrm{SU}(6)$ HK > Douglas–Kazakov $1/\pi^2$**; $\mathrm{SU}(7)$ HK reaches `0.101274`; $\mathrm{SU}(5)$ zero-seed center closure proved).
    - $\mathrm{SU}(2)$ Wilson on $D_4$: **$\gamma_c = 0.068403$** (2-link Cycle #9; `+9.44%` over exact Color-0 Bakry–Emery).
 3. **Sharp Single-Link Ceiling & Multi-Link $B_{16}$ Frontier:** Proved an exact 24-mirror RP dichotomy capping single-link $W_1$-Dobrushin at $\langle \cos\psi \rangle < 1/12$ (Parseval $L^2$ ceiling $\approx 0.0745$), constructed the exact $SO(3)$-equivariant two-link Dirichlet form on $\mathrm{SU}(2)^2$ (`YM-148`) and exact all-distance Parisi–Petronzio–Rapuano multihit identities (`YM-147`), and proved the exact $64 \times 16$ $B_{16}$ star partition halving sensitivity `168 -> 84` (`ym-d4-parametrix-2loop-sun-w1`).
@@ -99,11 +100,11 @@ Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Er
 | Dimension | Archival Closure (`2026-11-25`) | Live Frontier (`2026-12-02`) |
 |---|---|---|
 | **Core Lean 4 (`YangMillsCore`)** | 8466 jobs, `v4.29.0-rc6`, `0 sorry` | **Unchanged & preserved** (`project-state.json`) |
-| **Standalone Frontier Lean Repos** | 8 historical satellites (`v4.29`) | **+12 new `ym-*` repos (`177` Lean 4.36.0 thms, `0 sorry`, `0 Classical.choice`)** |
-| **AIRR.SCIENCE YM/LGT Corpus** | ~30 archival manuscripts | **221 unique live AIRR records (`YM-96`..`YM-153` + 134 post-archive)** |
+| **Standalone Frontier Lean Repos + `FrontierLean/`** | 8 historical satellites (`v4.29`) | **`150/150` Lean 4.36.0 modules (`1,083` thms, `0 sorry`, `0 Classical.choice`) incl. `13` `ym-*` repos + `8` bridge modules |
+| **AIRR.SCIENCE YM/LGT Corpus** | ~30 archival manuscripts | **222 unique live AIRR records (`YM-96`..`YM-156`, full `BIBLIOGRAPHY.bib`)** |
 | **Lattice Geometry** | Hypercubic $\mathbb{Z}^4$ (`1/24` $O(a^2)$ anisotropy) | **4D $D_4$ 24-cell (`0/4096` $O(a^2)$ residual + exact 24-mirror $W(F_4)$ RP)** |
-| **Strong/Intermediate Gap Record** | Strong-coupling $\mathbb{Z}^4$ cluster window | **Zero-seed Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ across $\mathrm{SU}(2..7)$ (`0.1356` $\mathrm{SU}(2)$ HK = `13.0x` $\mathbb{Z}^4$)** |
-| **Constructive Balaban RG** | Abstract `hRpoly` interface only (`PR #29`) | **Explicit 1-step 4D $D_4$ threshold `4,691.4` (`64.39x` faster than $\mathbb{Z}^4$) + $\exp(-c/g)$ $K_4$ large-field bound** |
+| **Strong/Intermediate Gap Record** | Strong-coupling $\mathbb{Z}^4$ cluster window | **Zero-seed Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ across $\mathrm{SU}(2..7)$ (`0.136093` $\mathrm{SU}(2)$ 2-link HK = `1.343x` DK; `0.124040` $\mathrm{SU}(3)$; `0.104339` $\mathrm{SU}(6) > 1/\pi^2$)** |
+| **Constructive Balaban RG** | Abstract `hRpoly` interface only (`PR #29`) | **Explicit 1-step 4D $D_4$ threshold `4,691.4` (`33.26x` down from `156,019`; `7.37x` faster than $\mathbb{Z}^4$ $Q_{\mathrm{str}}$, `26.54x` faster than $Q_{\mathrm{staple}}$) + $\exp(-c/g)$ $K_4$ large-field bound** |
 | **Center Metastability ($N \ge 5$)** | Unresolved Wilson center minima | **Exact Farkas no-go + $V_{\mathrm{ext}}$ / Heat-Kernel $K_t$ eradication closing $\mathrm{SU}(5), \mathrm{SU}(6)$** |
 | **Honest Clay-Distance Accounting** | `~0% (<0.1%)` | **`~1%–2%` constructive-RG frontier (M4–M5 continuum Clay theorem: `OPEN` / `0%`)** |
 
@@ -113,9 +114,9 @@ Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Er
 
 To avoid any ambiguity about what separates the current `~1%–2%` constructive frontier from the Clay Millennium Prize Problem:
 
-1. **Closing the Intermediate-Coupling Window (Primary Target):** Bridge the remaining gap between the constructive weak-coupling Balaban threshold ($1/g_0^2 \ge 4{,}691.4$ in Cycle #8) and the certified Color-0 $W_1$-Dobrushin strong-coupling mass-gap basin ($\gamma_c \le 0.1356$ on $\mathrm{SU}(2)$ HK). Active **Cycle #9** attacks this from both sides:
-   - *UV side:* Non-IMS global Bochner/Weitzenböck convexity + Balaban overlapping-patch parametrix $G_{\mathrm{Bal}}(U)$ to crush $C_1^{\mathrm{cov}}$ by orders of magnitude.
-   - *IR side:* 2-Weingarten $m_6$-cancelled $\mathrm{SU}(3)/\mathrm{SU}(4)/\mathrm{SU}(6)$ zero-seed $W_1$ + 2-link block $W_1$-Dobrushin breaking the single-link ceiling $\langle \cos\psi \rangle = 1/12$.
+1. **Closing the Intermediate-Coupling Window (Primary Target):** Bridge the remaining gap between the constructive weak-coupling Balaban threshold ($1/g_0^2 \ge 4{,}691.4$ in Cycle #9) and the certified Color-0 $W_1$-Dobrushin strong-coupling mass-gap basin ($\gamma_c \le 0.136093$ on $\mathrm{SU}(2)$ 2-link HK; $\mathrm{SU}(6)$ HK `0.104339` $> 1/\pi^2$). Active **Cycle #10** attacks this from both sides:
+   - *UV side:* Collapse $1/g_{0,\mathrm{Bal}}^2(D_4) < 1{,}000$ via improved orbit-weighted/SOS convexity + 2-step composed overlapping-patch parametrix + 1-loop $O(a^2)$ Symanzik $D_4$.
+   - *IR side:* Non-expanded positive-kernel $\mathrm{SU}(6)$ zero-seed center closure + interacting $B_{16}$ star block crossing $\langle \cos\psi \rangle > 1/12$.
 2. **Multi-Scale Iterated Non-Abelian Stability:** Extend the explicit 1-step 4D $D_4$ Balaban small/large-field stability and $Q^{\mathrm{OS}}$ telescoping to arbitrarily many RG scales $k = 1, 2, \dots, K_{\mathrm{UV}}$ uniformly in $K_{\mathrm{UV}}$.
-3. **Core Lean Bridge (`hRpoly` & Lean 4.36 Port):** Bridge the verified standalone Lean 4.36.0 frontier theorems (`177` theorems across 12 `ym-*` repos) into a unified Mathlib-backed Lean formalization discharging `hRpoly` (currently open in draft `PR #29`).
+3. **Core Lean Bridge (`hRpoly` & Lean 4.36 Port):** Bridge the verified standalone Lean 4.36.0 frontier theorems (`150` verified Lean 4.36.0 modules / `1,083` theorems in `FrontierLean/`) into a unified Mathlib-backed Lean formalization discharging `hRpoly` (currently open in draft `PR #29`).
 4. **Continuum Limit ($a \to 0$) & OS/Wightman Reconstruction (M4–M5):** Construct the continuum 4D Euclidean Schwinger functions on $\mathbb{R}^4$ and prove Osterwalder–Schrader axioms + positive physical Hamiltonian mass gap $\Delta > 0$. This remains **open mathematics**.
