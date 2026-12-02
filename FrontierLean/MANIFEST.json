@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 294,
-  "bridge_modules": 140,
+  "total_modules": 304,
+  "bridge_modules": 150,
   "repo_modules": 17,
   "airr_modules": 137,
-  "total_theorems": 1801,
+  "total_theorems": 1841,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1738,6 +1738,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteBesselGeneratingRecurrenceAndTuranPositivityBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteBianchiNonAbelian2PlaquetteIdentityBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 7943,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "su2-wilson-plaquette-gauge-inv",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteBianchiNonAbelian2PlaquetteIdentityBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteBirkhoffDoublyStochasticAndSinkhornBridge.lean",
       "ok": true,
       "theorem_count": 4,
@@ -1804,6 +1815,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteClusterExpansionPolymerActivityAndKoteckyPreissBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteCycle13SignedTriangleConeAndCurlMismatchBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 4127,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "cycle13-allscale-curlmismatch",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteCycle13SignedTriangleConeAndCurlMismatchBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDeterminantThreeByThreeSarrusAndTraceBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -1857,6 +1879,28 @@
       "tag": "newton-maclaurin-4var-sos",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscreteLogConvexityAndNewtonMaclaurinBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscreteSymplecticLeapfrogAndHMCReversibilityBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 8940,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "hmc-symplectic-leapfrog-liouville",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscreteSymplecticLeapfrogAndHMCReversibilityBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteElitzurTheoremGaugeAverageVanishingBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 3880,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "elitzur-local-gauge-vanishing",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteElitzurTheoremGaugeAverageVanishingBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteFarkasTwoDimAndConvexConeSeparationBridge.lean",
@@ -1934,6 +1978,17 @@
       "tag": "discrete-gronwall-rg-trap",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteGronwallAndExponentialStabilityBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteGrossWittenWadiaThirdOrderTransitionBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 6204,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "gww-third-order-phase-transition",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteGrossWittenWadiaThirdOrderTransitionBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteIsoperimetricAndEdgeBoundaryBridge.lean",
@@ -2090,6 +2145,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteOsterwalderSchraderReflectionPositivity2SiteBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscretePeierlsContourSuppressionAndLowTempOrderBridge.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6019,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "peierls-contour-suppression",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscretePeierlsContourSuppressionAndLowTempOrderBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscretePerronFrobeniusPositiveMatrixBridge.lean",
       "ok": true,
       "theorem_count": 4,
@@ -2189,6 +2255,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteSobolevPoincareAndDirichletEnergyBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteSpectralGapTensorizationProductMarkovBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 6941,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "spectral-gap-tensorization-efron-stein",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteSpectralGapTensorizationProductMarkovBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteStokesLatticeFluxAndGaugeInvarianceBridge.lean",
       "ok": true,
       "theorem_count": 12,
@@ -2222,6 +2299,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteSummationByPartsAndGreenIdentityBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteSwendsenWangFortuinKasteleynClusterIdentityBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 5615,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "fortuin-kasteleyn-potts-k3",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteSwendsenWangFortuinKasteleynClusterIdentityBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteTransferMatrixLogConvexityAndMassGapMonotonicityBridge.lean",
       "ok": true,
       "theorem_count": 5,
@@ -2231,6 +2319,17 @@
       "tag": "transfer-matrix-hankel-logconv",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteTransferMatrixLogConvexityAndMassGapMonotonicityBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteVafaWittenDiamagneticPositivityAndMassInequalityBridge.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 6035,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "vafa-witten-kato-diamagnetic",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteVafaWittenDiamagneticPositivityAndMassInequalityBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteVandermondeDeterminantAndInterpolationBridge.lean",
@@ -2561,6 +2660,17 @@
       "tag": "su2-jacobi-killing-casimir",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4NonAbelianCommutatorJacobiAndCasimirAlgebra.lean"
+    },
+    {
+      "path": "FrontierLean/D4OneHundredFiftyBridgeAndThreeHundredModuleLandmarkSeal.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 3188,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "one-hundred-fifty-bridge-304-module-seal",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OneHundredFiftyBridgeAndThreeHundredModuleLandmarkSeal.lean"
     },
     {
       "path": "FrontierLean/D4OneHundredFlagshipBridgesCenturySeal.lean",
