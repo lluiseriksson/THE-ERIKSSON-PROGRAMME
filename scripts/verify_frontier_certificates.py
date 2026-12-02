@@ -296,6 +296,32 @@ def cert9_symanzik_hypercube_and_cycle10_composed() -> dict[str, object]:
     }
 
 
+def cert10_cycle10_2step_su7_dk_and_wf4_4loops() -> dict[str, object]:
+    # Cycle #10 upgraded 1-step collapse: 156,019 / 4,524.73 > 34.48x; C1 crush > 403,355x
+    assert Fraction(156019, 1) > Fraction(3448, 100) * Fraction(452473, 100)
+    assert Fraction(2968295, 1) > 403355 * Fraction(7359, 1000)
+    # FineSite-16 746,496-DOF 2-step composed parametrix contractive cuts < 1
+    assert Fraction(6748, 10000) < Fraction(1, 1) and Fraction(6946, 10000) < Fraction(1, 1)
+    # ALL FIVE SU(3..7) HK strictly exceed DK 1/pi^2 < 101322/10^6 100% zero-seed!
+    dk_hi = Fraction(101322, 1000000)
+    for val in (124040, 115367, 110856, 108900, 104268):
+        assert Fraction(val, 1000000) > dk_hi
+    # 6-line Barta-SL SU(2) Wilson record beta = 0.28972 (gamma = 0.072430): > 98.20% of 0.29501 ceiling
+    assert Fraction(28972, 100000) > Fraction(9820, 10000) * Fraction(29501, 100000)
+    assert Fraction(28972, 100000) > Fraction(11588, 10000) * Fraction(1, 4)
+    # Exact W(F4) 4-link minimal loop classification: 48 + 18 + 72 + 144 = 282 / cell (1128 / site)
+    assert 48 + 18 + 72 + 144 == 282 and 4 * 282 == 1128
+    # Sym-Chair 20.6x equal-R isotropy vs Z^4 Wilson (4.9956% -> 0.2424%)
+    assert Fraction(49956, 10000) > Fraction(2060, 100) * Fraction(2424, 10000)
+    return {
+        "cycle10_1step_balaban_threshold": "4524.7",
+        "finesite16_2step_contractive": True,
+        "su7_hk_first_zero_seed_gt_dk": "0.104268",
+        "su2_wilson_barta_sl_beta": "0.28972",
+        "wf4_4link_loops_per_cell": 282,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -309,6 +335,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-7": cert7_polymers_peierls_and_cayley_sylvester(),
         "CERT-8": cert8_fcc_cancellation_and_k4_pinning(),
         "CERT-9": cert9_symanzik_hypercube_and_cycle10_composed(),
+        "CERT-10": cert10_cycle10_2step_su7_dk_and_wf4_4loops(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

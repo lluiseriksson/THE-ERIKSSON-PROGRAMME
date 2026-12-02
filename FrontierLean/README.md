@@ -1,7 +1,7 @@
 # FrontierLean — Standalone Lean 4.36.0 Yang–Mills Frontier Suite
 
-**Verified modules:** **155/155** (13 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
-**Total machine-checked theorems/lemmas:** **1114**  
+**Verified modules:** **156/156** (13 unified master bridge + 14 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
+**Total machine-checked theorems/lemmas:** **1118**  
 **Toolchain:** `leanprover/lean4:v4.36.0` (`lean -DwarningAsError=true`)  
 **Axiom & honesty audit:** **`0 sorry` · `0 warnings` · `0 custom axioms` · `0 Classical.choice` · `0 Lean.ofReduceBool`**  
 **CI workflow:** [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) · **Verifier:** [`scripts/verify_frontier_lean_436.py`](../scripts/verify_frontier_lean_436.py) · **Manifest:** [`FrontierLean/MANIFEST.json`](MANIFEST.json)
@@ -32,11 +32,12 @@ ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.
 | 2026-12-02 | [`D4TelescopingFccCancellation.lean`](D4TelescopingFccCancellation.lean) | Direct root-system proof of `YM-153` temporal-link cancellation of 3D FCC octahedral anisotropy (`8 + 4 = 12 = 3 * 4`), exact anisotropic speed-of-light conservation ($c^2 = 1$), and inductive multi-step Balaban Schur–Woodbury determinant telescoping | 4 |
 | 2026-12-02 | [`UnifiedD4MasterBridge.lean`](UnifiedD4MasterBridge.lean) | Formal 6-pillar unification: 4D $D_4$ exact $O(a^2)$ $SO(4)$ isotropy (`0` axioms), $V_{\mathrm{ext}}$ Casimir/Farkas wall, Color-0 $W_1$ breaking $1/\pi^2$ across $\mathrm{SU}(2..6)$ (`0` axioms), Balaban collapse `156,019 -> 11,429 -> 4,691.4` (`0` axioms), 2-loop $c_2^{D_4}(N) > 0$, O'Neill–FP monotonicity, Cayley–Sylvester $1/7$ cubic contraction, and Exact Master Intermediate-Window Bridge | 21 |
 
-## 2. Standalone YM Frontier Repositories (`FrontierLean/Repos/` · 13 modules · 181 theorems)
+## 2. Standalone YM Frontier Repositories (`FrontierLean/Repos/` · 14 modules · 185 theorems)
 
 | Date | Source Repo | Commit | Lean Module | Thms |
 |---|---|---|---|---:|
 | 2026-12-02 | [ym-d4-parametrix-2loop-sun-w1](https://github.com/lluiseriksson/ym-d4-parametrix-2loop-sun-w1) | `d1a419dc` | [`ym_d4_parametrix_2loop_sun_w1__YmD4Parametrix2LoopSunW1.lean`](Repos/ym_d4_parametrix_2loop_sun_w1__YmD4Parametrix2LoopSunW1.lean) | 4 |
+| 2026-12-02 | [ym-d4-2step-parametrix-symanzik-su7-dk](https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk) | `490f503b` | [`ym_d4_2step_parametrix_symanzik_su7_dk__YmD4TwoStepParametrixSymanzikSu7Dk.lean`](Repos/ym_d4_2step_parametrix_symanzik_su7_dk__YmD4TwoStepParametrixSymanzikSu7Dk.lean) | 4 |
 | 2026-12-01 | [ym-d4-zero-seed-color0-balaban-nk](https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk) | `3c720dab` | [`ym_d4_zero_seed_color0_balaban_nk__YmD4ZeroSeedColor0BalabanNk.lean`](Repos/ym_d4_zero_seed_color0_balaban_nk__YmD4ZeroSeedColor0BalabanNk.lean) | 6 |
 | 2026-12-01 | [ym-d4-w1-dobrushin-bianchi-ct-rg](https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg) | `a288b8bd` | [`ym_d4_w1_dobrushin_bianchi_ct_rg__YmD4W1DobrushinBianchiCtRg.lean`](Repos/ym_d4_w1_dobrushin_bianchi_ct_rg__YmD4W1DobrushinBianchiCtRg.lean) | 7 |
 | 2026-12-01 | [ym-d4-os-oneill-vext-multiscale](https://github.com/lluiseriksson/ym-d4-os-oneill-vext-multiscale) | `26d8af21` | [`ym_d4_os_oneill_vext_multiscale__YmD4OsOneillVextMultiscale.lean`](Repos/ym_d4_os_oneill_vext_multiscale__YmD4OsOneillVextMultiscale.lean) | 15 |

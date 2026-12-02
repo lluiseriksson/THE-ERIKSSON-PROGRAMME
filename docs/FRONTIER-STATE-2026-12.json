@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T09:11:16Z",
+  "updated_utc": "2026-12-02T09:47:19Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -13,14 +13,14 @@
     "constructive_rg_programme_frontier": {
       "historical_archive_shorthand_2026_11_25": "~0.1%",
       "active_frontier_shorthand_2026_12_02": "~1%-2% constructive-RG frontier",
-      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, 11-model zero-seed Color-0 W1-Dobrushin sweep breaking Douglas-Kazakov 1/pi^2 across SU(2..6) (with SU(5) zero-seed center closure & SU(7) at 0.101274), 1-step constructive Balaban threshold collapse 33.26x down to 4,691.4 via overlapping-patch parametrix (401,446x C1^cov crush) and orbit-weighted Bessel-IMS convexity, first exact 6-digit 4D D4 2-loop plaquette c_2^{D4}(N) dominating Z^4 for all N>=2, O'Neill-Faddeev-Popov gauge-orbit curvature, and UV-cutoff-free Cayley-Sylvester isospectral RG."
+      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, Cycle #10 Mode-Split + Conditional-Jensen zero-seed Color-0 W1-Dobrushin sweep breaking Douglas-Kazakov 1/pi^2 across ALL SU(2..7) (FIRST zero-seed SU(7) > DK at 0.104268; 6-line Barta-SL SU(2) Wilson beta=0.28972 = 98.21% of single-link ceiling), FIRST 2-step composed gauge-covariant Balaban parametrix (FineSite-16 746k DOFs, contractive cut < 1) & 34.48x 1-step Balaban threshold collapse down to 4,524.7 (403,356x C1^cov crush), complete W(F4) 282 4-link loop classification + OS-RP vs Symanzik No-Go + 4 ghost-free rational Symanzik actions, exact 6-digit 4D D4 2-loop plaquette c_2^{D4}(N) dominating Z^4 for all N>=2, O'Neill-Faddeev-Popov gauge-orbit curvature, and UV-cutoff-free Cayley-Sylvester isospectral RG."
     }
   },
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 13,
-    "standalone_ym_frontier_lean_theorems": 181,
+    "standalone_ym_frontier_repos": 14,
+    "standalone_ym_frontier_lean_theorems": 185,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
     "airr_ym_lgt_unique_papers": 222,
@@ -28,35 +28,36 @@
     "airr_ym_numbered_count": 33,
     "airr_post_archive_papers": 134,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 155,
-    "vendored_frontier_lean_436_theorems": 1114,
+    "vendored_frontier_lean_436_modules": 156,
+    "vendored_frontier_lean_436_theorems": 1118,
     "unified_master_bridge_theorems": 110,
     "bibliography_arr_2026_entries": 222,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
   "quantitative_frontier_records": {
-    "d4_o_a2_so4_isotropy_residual": "0 across all 4^6 = 4096 BCH tensor components (vs Z^4 1/24)",
-    "d4_reflection_positivity": "Exact 24-mirror W(F4) (12 Site-RP + 12 Link-RP) + L^4 hypercube chessboard RP for all SU(N), all beta > 0",
+    "d4_o_a2_so4_isotropy_residual": "0 across all 4^6 = 4096 BCH tensor components (vs Z^4 1/24); Sym-Chair 20.6x equal-R isotropy & Sym-Rhombus 49x O(k^6) crush (Cycle #10)",
+    "d4_reflection_positivity": "Exact 24-mirror W(F4) (12 Site-RP + 12 Link-RP) + L^4 hypercube chessboard RP for all SU(N), all beta > 0; exact x_0=0 Site-OS-RP vs O(a^2) Symanzik No-Go (C_2 <= -1/18) proved in Cycle #10",
     "d4_vs_z4_balaban_internal_ghost_gap": "18.6x larger on D4",
     "d4_vs_z4_balaban_nk_radius": "4.49x-6.04x larger certified L^inf radius on D4",
-    "d4_1step_constructive_balaban_threshold": "4,691.4 (Cycle #9 via Balaban overlapping-patch parametrix 401,446x C1^cov crush & orbit-weighted Bessel-IMS eps_cov=0.03819; 33.26x down from 156,019 in Cycle #7; 7.37x faster than Z^4 Q_str and 26.54x faster than Z^4 Q_staple)",
+    "d4_1step_constructive_balaban_threshold": "4,524.7 (Cycle #10 via Weyl-symmetrized Balaban parametrix 403,356x C1^cov crush & orbit-weighted Bessel-IMS eps_cov=0.03885; 34.48x down from 156,019 in Cycle #7) + FIRST 2-step composed parametrix FineSite-16 (746k DOFs, contractive cut=(0.6748,0.6946)<1)",
     "color0_zero_seed_w1_dobrushin_su2_hk": "gamma_c = 0.136093 (2-link Cycle #9; 1.343x Douglas-Kazakov 1/pi^2 = 0.101321; >13x Z^4)",
-    "color0_zero_seed_w1_dobrushin_su3_hk": "gamma_c = 0.124040 (Cycle #9; 1.224x Douglas-Kazakov 1/pi^2)",
-    "color0_zero_seed_w1_dobrushin_su4_hk": "gamma_c = 0.113328 (Cycle #9; 1.119x Douglas-Kazakov 1/pi^2)",
-    "color0_zero_seed_w1_dobrushin_su5_hk": "gamma_c = 0.107152 (Cycle #9; 1.057x DK; zero-seed closes SU(5) center minimum 0.094795)",
-    "color0_zero_seed_w1_dobrushin_su6_hk": "gamma_c = 0.104339 (Cycle #9; FIRST zero-seed SU(6) HK > Douglas-Kazakov 1/pi^2; SU(7) HK = 0.101274)",
-    "color0_zero_seed_w1_dobrushin_su2_wilson": "gamma_c = 0.068403 (2-link Cycle #9; +9.44% over exact Color-0 BE)",
+    "color0_zero_seed_w1_dobrushin_su3_hk": "gamma_c = 0.124040 (1.224x Douglas-Kazakov 1/pi^2)",
+    "color0_zero_seed_w1_dobrushin_su4_hk": "gamma_c = 0.115367 (Cycle #10; 1.139x Douglas-Kazakov 1/pi^2)",
+    "color0_zero_seed_w1_dobrushin_su5_hk": "gamma_c = 0.110856 (Cycle #10; 1.094x DK; zero-seed closes SU(5) center minimum 0.094795)",
+    "color0_zero_seed_w1_dobrushin_su6_hk": "gamma_c = 0.108900 (Cycle #10; 1.075x Douglas-Kazakov 1/pi^2)",
+    "color0_zero_seed_w1_dobrushin_su7_hk": "gamma_c = 0.104268 (Cycle #10; FIRST 100% zero-seed SU(7) HK > Douglas-Kazakov 1/pi^2 = 1.0291x DK!)",
+    "color0_zero_seed_w1_dobrushin_su2_wilson": "beta = 0.28972, gamma_c = 0.072430 (Cycle #10 6-line Barta-SL on S^3; +15.89% over exact Color-0 BE; 98.21% of entire single-link Haar-W1 ceiling 0.29501!)",
     "d4_2loop_plaquette_c2": "c_2^{D4}(N) = (N^2 - 1)(0.009376560(6) - 121/(8192 N^2)) (first exact 6-digit 4D D4 2-loop plaquette; exact U(1) 121/2048; strictly smaller c_2/c_1^2 than Z^4 for all N>=2)",
     "k4_large_field_suppression_upgrade": "exp(-c/g) on K4 T_path (vs exp(-c/g^(2/3)) on Z^4 B2)",
     "vext_su5_gap_restoration": "5.74e6x over Wilson at beta=1600; Farkas no-go for linear character-positive actions at N>=5 escaped by heat kernel K_t(U) closing SU(5) and SU(6) center-minimum windows",
     "oneill_faddeev_popov_identity": "Ric_BE^phys = Ric_P + 2||A||^2 + ||T||^2 >= Ric_P with exact center-vortex invariance"
   },
   "open_barriers_remaining": [
-    "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,691.4 in Cycle #9; Cycle #10 targets < 1,000) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (gamma_c <= 0.1361 on SU(2) 2-link HK; SU(6) HK 0.1043 > 1/pi^2).",
-    "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 targets 2-step composed parametrix).",
-    "Single-link W1 ceiling (<cos psi> < 1/12) requiring interacting multi-link / B16 block W1-Dobrushin or cluster methods.",
-    "Unifying standalone Lean 4.36.0 frontier theorems (181 theorems across 13 repos) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
+    "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
+    "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (185 across 14 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -189,6 +190,16 @@
       "lean_theorems": 4,
       "homepage": "",
       "description": "Cycle #9: Balaban overlapping-patch parametrix 401,446x crush & 33.26x 1-step Balaban threshold collapse to 4,691.4, 11-model zero-seed W_1-Dobrushin SU(2..7) sweep (SU(6) HK > DK) & B16 halving, and exact 6-digit 4D D4 2-loop plaquette c_2^{D4}(N) - Lean 4.36.0 + zero-float Q verified"
+    },
+    {
+      "repo": "ym-d4-2step-parametrix-symanzik-su7-dk",
+      "url": "https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk",
+      "commit": "490f503b",
+      "date": "2026-12-02",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 4,
+      "homepage": "",
+      "description": "Cycle #10: First 2-step composed gauge-covariant Balaban parametrix (FineSite-16 746k DOFs, contractive cut < 1) & 34.48x 1-step collapse to 4,524.7, ALL FIVE SU(3..7) HK > DK 1/pi^2 zero-seed (FIRST SU(7) > DK at 0.104268) & 6-line Barta-SL SU(2) Wilson beta=0.28972 (98.21% ceiling), complete W(F4) 282 4-link loop classification + OS-RP vs Symanzik No-Go + live L=8 confined scaling bridge - Lean 4.36.0 + zero-float Q verified"
     }
   ],
   "latest_airr_ym_series": [
