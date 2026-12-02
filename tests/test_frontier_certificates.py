@@ -62,4 +62,8 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-19"]["sub_million_unified_exist_thresholds"] == [728584, 920005]
     assert res["certs"]["CERT-19"]["su2_to_su10_hk_gt_dk_count"] == 9
     assert res["certs"]["CERT-19"]["symanzik_d4_beats_z4_lw_tree_level"] is True
+    assert res["certs"]["CERT-20"]["six_plane_glueball_parseval_exact"] is True
+    assert res["certs"]["CERT-20"]["bps_self_dual_saturation_exact"] is True
+    assert res["certs"]["CERT-21"]["su2_jacobi_and_killing_exact"] is True
+    assert res["certs"]["CERT-21"]["suN_casimir_hierarchy_checked_N2_to_N64"] is True
     assert len(res["master_sha256_16"]) == 16
