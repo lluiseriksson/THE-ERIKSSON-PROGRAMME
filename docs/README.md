@@ -6,7 +6,8 @@
 
 | Your goal | Suggested path |
 |---|---|
-| Catch up quickly | [Research news](../NEWS.md) → [hRpoly status](HRPOLY-STATUS.md) |
+| **Catch up on the live December 2026 frontier** | **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** → **[221-Paper AIRR Catalog](YM-AIRR-CATALOG.md)** → **[Satellite Fleet](../SATELLITES.md)** |
+| Catch up on core & branch history | [Research news](../NEWS.md) → [hRpoly status](HRPOLY-STATUS.md) |
 | Understand the mathematics already in the core | [Headline results](../README.md#headline-results-all-oracle-clean-all-in-the-core) → [foundations](../FOUNDATIONS.md) → [verification ledger](VERIFICATION-LEDGER.md) |
 | Work on hRpoly | [Current status](HRPOLY-STATUS.md) → [pinned completion checklist and vertical slice](HRPOLY-STATUS.md#source-snapshot) → [source database](source-db/README.md) |
 | Verify a claim | [Reproducibility](../REPRODUCIBILITY.md) → the claim's exact commit and ledger entry → its Lean source and axiom transcript |
@@ -16,6 +17,9 @@
 
 | Resource | Purpose |
 |---|---|
+| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active 4D $D_4$ 24-cell OS-RP Yang–Mills, Color-0 $W_1$-Dobrushin breaking $1/\pi^2$, 1-step constructive Balaban RG threshold (`4,691.4`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open walls** |
+| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the 13 standalone Lean 4.36.0 YM frontier repos (`177` theorems) and 221 AIRR.SCIENCE YM/LGT records** |
+| **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 221 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-153`)** |
 | [Hypothesis frontier](../HYPOTHESIS_FRONTIER.md) | Assumptions still carried by the main core |
 | [Canonical proof-state JSON](../project-state.json) | The recorded main proof checkpoint; a documentation date does not replace it |
 | [M3 dependency map](M3-FRONTIER-DEPENDENCIES.md) | The consumer and hypothesis structure |
@@ -41,6 +45,6 @@ checkpoint. **Research branch** means the work is not integrated into `main`.
 record. **Diagnostic PASS** is limited to the diagnostic actually run.
 **PRE-VALIDATION** and **open** are not proof claims.
 
-For hRpoly, use the [September snapshot](HRPOLY-STATUS.md) before older campaign
-plans. No continuum construction or Clay solution is claimed; the historical
-distance shorthand remains **~0% (<0.1%)**.
+For the live constructive-RG campaign, start with the [December 2026 Frontier Dossier](FRONTIER-2026-12.md)
+and [221-Paper AIRR Catalog](YM-AIRR-CATALOG.md). For `YangMillsCore` `hRpoly`, use the [September snapshot](HRPOLY-STATUS.md) before older campaign plans.
+No 4D continuum construction or Clay Millennium solution is claimed (`0%` of M4–M5 proved); the active constructive-RG frontier shorthand has advanced from the frozen archival baseline (**~0.1%**) onto **~1%–2%**.

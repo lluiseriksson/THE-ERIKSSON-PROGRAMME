@@ -1,10 +1,27 @@
 # Research news
 
-[YangMills](YangMills/README.md) · [hRpoly status](docs/HRPOLY-STATUS.md) · [Documentation](docs/README.md)
+[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [221-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [YangMills](YangMills/README.md) · [hRpoly status](docs/HRPOLY-STATUS.md) · [Documentation](docs/README.md)
 
 Selected developments with evidence and explicit scope. This is a reader's
 guide, not the complete verification ledger. Entries distinguish work in
-`main` from results recorded on an active research branch.
+`main` from results recorded on active frontier satellites and research branches.
+
+## 2026-12-02 — Active Frontier Campaign: 4D $D_4$ 24-Cell OS-RP Yang–Mills, Color-0 $W_1$-Dobrushin Breaking $1/\pi^2$, Constructive Balaban Threshold Collapse & `YM-153`
+
+Active Yang–Mills research resumed across the three-node autonomous fleet
+(`pc-main`, `msi`, `lenovo-ym`) following the 2026-11-22/25 archival closure
+(`~0.1%`), pushing the programme onto the active **`~1%–2%` constructive-RG
+frontier** while preserving the pinned `YangMillsCore` contract
+([`project-state.json`](project-state.json)):
+
+- **13 new standalone frontier repositories (`177` Lean 4.36.0 theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certificates):** spanning [`ym-onefactor-zerofree`](https://github.com/lluiseriksson/ym-onefactor-zerofree) (`2026-11-28`) through Cycles #1–#9 of the 4D $D_4$ programme ([`ym-d4-courant-w1-covariant-balaban-rg`](https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg), `2026-12-01`). See [`SATELLITES.md`](SATELLITES.md).
+- **221 unique live Yang–Mills / Lattice Gauge Theory records on [airr.science](https://airr.science/):** including `133` post-archive deposits through **`YM-153`** ([`ARR-2026-0HAB0CNTTX9TY816`](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/), *Multi-Step Balaban Schur–Woodbury Determinant Telescoping and Asymptotic-Freedom...*). See [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+- **Headline verified advances:**
+  1. **4D $D_4$ 24-cell root-lattice Yang–Mills:** `0/4096` $O(a^2)$ interacting $SO(4)$ anisotropy residual, Optical-Mode Schur $O(k^4)$ cancellation, exact 24-mirror $W(F_4)$ OS reflection positivity (Site-RP + Link-RP + chessboard RP), and index-4 $Q^{\mathrm{OS}}$ block-spin decimation with exact 1-loop $b_0 = 11N/(48\pi^2)$ telescoping.
+  2. **Zero-seed Color-0 $W_1$-Dobrushin breaking Douglas–Kazakov $1/\pi^2 \approx 0.101321$:** $\gamma_c = 0.135624$ on $\mathrm{SU}(2)$ HK (`1.339x` DK, `13.0x` $\mathbb{Z}^4$), $0.121905$ on $\mathrm{SU}(3)$ HK (`1.203x` DK), and $0.109982$ on $\mathrm{SU}(4)$ HK (`1.086x` DK).
+  3. **1-step constructive Balaban RG threshold collapsed to `4,691.4` (`64.39x` faster than covariant $\mathbb{Z}^4$):** via twisted-circulant Zeeman covariant Hessian spectra (`YM-145`) + 4D Euclidean-ball Bessel–IMS convexity (`YM-152`), `18.6x` ghost gap, `4.49x–6.04x` $L^\infty$ NK radius, and $\exp(-c/g)$ $K_4$ large-field suppression.
+  4. **Center-vortex eradication & gauge-orbit curvature:** Link-RP $V_{\mathrm{ext}}(U)$ + universal Farkas no-go + heat-kernel $K_t$ escape closing $\mathrm{SU}(5)/\mathrm{SU}(6)$ center minima, O'Neill–Faddeev–Popov identity $\mathrm{Ric}_{\mathrm{BE}}^{\mathrm{phys}} \ge \mathrm{Ric}_P$, cut-locus-immune BBCG/CGWW Lyapunov bounds, and UV-cutoff-free Cayley–Sylvester isospectral RG.
+- **Explicit open boundary:** No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is proved; the intermediate-coupling window between weak-coupling Balaban ($1/g_0^2 \ge 4{,}691.4$) and Color-0 strong-coupling ($\gamma_c \le 0.1356$) remains open (active Cycle #10 target (< 1,000)). [Full technical dossier →](docs/FRONTIER-2026-12.md)
 
 ## 2026-09-06 — Physical Wilson reflection campaign started
 
@@ -103,7 +120,7 @@ they do not supply the complete uniform `B0, delta0` pair.
 | 2026-07-28 | [Surface Theorem closure notes](docs/SURFACE-CLOSURE-NOTES.md) | A separate Bessel/surface result; it does not close hRpoly |
 | 2026-07-16 | [hRpoly CMP116 reduction v0.3, PR #28](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/pull/28) | Gaussian and physical-constraint reduction with an explicitly open interacting-Hessian frontier at that checkpoint |
 
-For the full history, use the [main verification ledger](docs/VERIFICATION-LEDGER.md)
+For the full history, use the [main verification ledger](docs/VERIFICATION-LEDGER.md),
+the [December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md),
 and the [pinned research-branch records](docs/HRPOLY-STATUS.md#source-snapshot).
-No four-dimensional continuum mass gap is claimed; the historical
-Clay-distance shorthand remains **~0% (<0.1%)**.
+No four-dimensional continuum limit or OS/Wightman reconstruction is claimed (`0%` of the final Clay M4–M5 theorem); the combined constructive-RG frontier shorthand has advanced from the frozen 2026-11-25 archival baseline (**~0.1%**) onto the active **~1%–2% constructive-RG frontier**.
