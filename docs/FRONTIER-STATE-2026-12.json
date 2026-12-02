@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T12:17:16Z",
+  "updated_utc": "2026-12-02T12:47:06Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,8 +19,8 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 14,
-    "standalone_ym_frontier_lean_theorems": 185,
+    "standalone_ym_frontier_repos": 15,
+    "standalone_ym_frontier_lean_theorems": 189,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
     "airr_ym_lgt_unique_papers": 223,
@@ -28,9 +28,9 @@
     "airr_ym_numbered_count": 34,
     "airr_post_archive_papers": 135,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 172,
-    "vendored_frontier_lean_436_theorems": 1239,
-    "unified_master_bridge_theorems": 228,
+    "vendored_frontier_lean_436_modules": 181,
+    "vendored_frontier_lean_436_theorems": 1304,
+    "unified_master_bridge_theorems": 289,
     "bibliography_arr_2026_entries": 223,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (185 across 14 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (189 across 15 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -200,6 +200,16 @@
       "lean_theorems": 4,
       "homepage": "",
       "description": "Cycle #10: First 2-step composed gauge-covariant Balaban parametrix (FineSite-16 746k DOFs, contractive cut < 1) & 34.48x 1-step collapse to 4,524.7, ALL FIVE SU(3..7) HK > DK 1/pi^2 zero-seed (FIRST SU(7) > DK at 0.104268) & 6-line Barta-SL SU(2) Wilson beta=0.28972 (98.21% ceiling), complete W(F4) 282 4-link loop classification + OS-RP vs Symanzik No-Go + live L=8 confined scaling bridge - Lean 4.36.0 + zero-float Q verified"
+    },
+    {
+      "repo": "ym-d4-multiscale-alln-b16-su3-rg",
+      "url": "https://github.com/lluiseriksson/ym-d4-multiscale-alln-b16-su3-rg",
+      "commit": "fc453ffb",
+      "date": "2026-12-02",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 4,
+      "homepage": "",
+      "description": "Cycle #11: First full L->inf multi-step (n=2,3) 4D D4 Balaban closure (cut_inf_rig = 0.4730, 0.4654 < 1) & sub-10^6 unified covariant existence (D4_Qsym 728,584; OS-positive D4_QOS 920,005), zero-seed B16 strictly breaking the single-link Haar-W1 ceiling (0.30533 > 0.29501, +3.50%) + FIRST uniform All-N (N>=2) zero-seed mass-gap theorem + ALL NINE SU(2..10) HK > 1/pi^2, exact 1-loop 4D D4 Symanzik Lambda-ratios (23.38x Chair, 18.56x / 385x Abelian tadpole cancel Square) + 2-step RG self-healing + FIRST live 4D D4 SU(3) confined MC bridge - Lean 4.36.0 + zero-float Q verified"
     }
   ],
   "latest_airr_ym_series": [

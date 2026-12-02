@@ -7,7 +7,7 @@
 
   Bridges the pinned `YangMillsCore` Kotecky-Preiss / `hRpoly` polymer cluster-expansion
   framework with the December 2026 4D D4 frontier (`YM-115`, `YM-118`, `YM-120`, `YM-139`,
-  Cycles #1-#9) and active `lenovo-ym` polymer-activity estimates:
+  Cycles #1-#10) and active continuum-limit polymer-activity estimates:
 
     Section 1 : Exact Double-Counting Bond-Degree Inequalities for Closed Gauge Polymers
                 on 4D Z^4 (square plaquettes: 2*|B| <= 4*|gamma|, minimal 3-cube |gamma|=6, |B|=12)
