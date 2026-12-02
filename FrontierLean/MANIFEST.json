@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 205,
-  "bridge_modules": 55,
+  "total_modules": 211,
+  "bridge_modules": 60,
   "repo_modules": 16,
-  "airr_modules": 134,
-  "total_theorems": 1437,
+  "airr_modules": 135,
+  "total_theorems": 1470,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -383,6 +383,17 @@
       "tag": "YM-165",
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM169_ARR-2026-258FXV9ZTJ8RWTMD__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 2726,
+      "kind": "airr",
+      "source_id": "ARR-2026-258FXV9ZTJ8RWTMD",
+      "tag": "YM-169",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/"
     },
     {
       "path": "FrontierLean/AIRR/YM170_ARR-2026-2TQV0KGDGQ876BFZ__Core.lean",
@@ -1485,6 +1496,17 @@
       "url": "https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/"
     },
     {
+      "path": "FrontierLean/D4AllDimBartaSpectralGapAndS3QuadraticEnvelopeBridge.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 9767,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ym176-barta-alldim-s3-envelope",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4AllDimBartaSpectralGapAndS3QuadraticEnvelopeBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4BalabanSmallFieldStabilityBridge.lean",
       "ok": true,
       "theorem_count": 5,
@@ -1527,6 +1549,17 @@
       "tag": "fss-chessboard-infrared",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ChessboardReflectionAndInfraredBound.lean"
+    },
+    {
+      "path": "FrontierLean/D4CloverFieldStrengthAndTransferMatrixSpectralRadiusBridge.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 15309,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "clover-bps-and-rp-log-convexity",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4CloverFieldStrengthAndTransferMatrixSpectralRadiusBridge.lean"
     },
     {
       "path": "FrontierLean/D4CombesThomasBianchiSaturation.lean",
@@ -1593,6 +1626,17 @@
       "tag": "cycle12-nonlinear-n3-2link-glauber",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle12NonlinearN3And2LinkGlauberBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteLaplacianGreenAndFaddeevPopovEigenvalueBridge.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 10168,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "d4-24root-4th-order-isotropy",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteLaplacianGreenAndFaddeevPopovEigenvalueBridge.lean"
     },
     {
       "path": "FrontierLean/D4DobrushinContractionAndKP.lean",
@@ -1859,6 +1903,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteSusceptibilityAndSpecificHeatPositivity.lean"
     },
     {
+      "path": "FrontierLean/D4PlaquetteTransitiveTwoLoopAndConditionedJensenBridge.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 10615,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ym173-2loop-projector-jensen",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteTransitiveTwoLoopAndConditionedJensenBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
       "ok": true,
       "theorem_count": 11,
@@ -1923,6 +1978,17 @@
       "tag": "schwinger-dyson-ibp",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SchwingerDysonAndIntegrationByParts.lean"
+    },
+    {
+      "path": "FrontierLean/D4SixtyBridgeGrandUnificationAndConstructiveRGCatalog.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 6907,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "sixty-bridge-grand-unification",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SixtyBridgeGrandUnificationAndConstructiveRGCatalog.lean"
     },
     {
       "path": "FrontierLean/D4SpectralGapAndPolyakovCenterSymmetry.lean",

@@ -79,4 +79,8 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-26"]["cycle12_unconditional_exist"] == [448508, 561890]
     assert res["certs"]["CERT-26"]["cycle12_sym_square_10x_live_isotropy"] is True
     assert res["certs"]["CERT-26"]["ym173_ym176_core_identities_exact"] is True
+    assert res["certs"]["CERT-27"]["d4_256tuple_4th_order_isotropy_exact"] is True
+    assert res["certs"]["CERT-27"]["rp_log_convexity_checked_t1_to_12"] is True
+    assert res["certs"]["CERT-27"]["ym169_k4_duality_and_16cell_exact"] is True
+    assert res["certs"]["CERT-27"]["sixty_bridge_milestone_seal"] == 60
     assert len(res["master_sha256_16"]) == 16
