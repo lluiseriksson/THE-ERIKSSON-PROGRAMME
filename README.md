@@ -1,7 +1,7 @@
 # The Eriksson Programme
 
 <!-- RESEARCH-UPDATE-2026-12-02 -->
-> **Live Frontier Update · 2 December 2026:** Active Yang–Mills research resumed across the three-node autonomous fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond the frozen 2026-11-25 archival closure (`~0.1%`) onto the active **`~1%–2%` constructive-RG frontier**: **13 new standalone Lean 4.36.0 frontier repositories** (`177` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers) and **222 unique live Yang–Mills / Lattice Gauge Theory manuscripts on [airr.science](https://airr.science/)** (through **`YM-153`**, `ARR-2026-0HAB0CNTTX9TY816`).
+> **Live Frontier Update · 2 December 2026:** Active Yang–Mills research resumed across the three-node autonomous fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond the frozen 2026-11-25 archival closure (`~0.1%`) onto the active **`~1%–2%` constructive-RG frontier**: **13 new standalone Lean 4.36.0 frontier repositories** (`177` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers) and **222 unique live Yang–Mills / Lattice Gauge Theory manuscripts on [airr.science](https://airr.science/)** (through **`YM-156`**).
 > [December 2026 Frontier Dossier →](docs/FRONTIER-2026-12.md) · [Complete 222-Paper AIRR Catalog →](docs/YM-AIRR-CATALOG.md) · [Machine-Readable Frontier State →](docs/FRONTIER-STATE-2026-12.json) · [Satellite & Frontier Fleet →](SATELLITES.md)
 > *(Earlier 9 September 2026 dossier: [verified source cards](research/updates/2026-09-09.md) · [JSON](research/updates/2026-09-09.json).)*
 
@@ -15,7 +15,7 @@
 [![Frontier Theorems](https://img.shields.io/badge/FrontierLean_4.36-143_modules_%7C_1025_theorems-1967d2)](FrontierLean/README.md)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
-[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [FrontierLean (`141` modules / `1,001` thms)](FrontierLean/README.md) · [222-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](CITATION.cff) · [Satellite Fleet](SATELLITES.md) · [Explore YangMills](YangMills/README.md) · [What's new](NEWS.md) · [Reproduce](REPRODUCIBILITY.md)
+[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [FrontierLean (`141` modules / `1,083` thms)](FrontierLean/README.md) · [222-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](CITATION.cff) · [Satellite Fleet](SATELLITES.md) · [Explore YangMills](YangMills/README.md) · [What's new](NEWS.md) · [Reproduce](REPRODUCIBILITY.md)
 
 The Eriksson Programme develops Lean 4 proofs and certified exact-arithmetic
 verifications for $\mathrm{SU}(N)$ lattice Yang–Mills theory: polymer cluster
@@ -331,7 +331,7 @@ documentation update.
 
 | Step | Command | Expected |
 |---|---|---|
-| **Verify FrontierLean (`v4.36.0`)** | `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` | **143/143 modules compiled (`-DwarningAsError=true`), 1,025 theorems/lemmas, `0 sorry`, `0` custom axioms, `0 Classical.choice`** |
+| **Verify FrontierLean (`v4.36.0`)** | `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` | **150/150 modules compiled (`-DwarningAsError=true`), 1,083 theorems/lemmas, `0 sorry`, `0` custom axioms, `0 Classical.choice`** |
 | Core toolchain | `elan` picks up [`lean-toolchain`](lean-toolchain) | `leanprover/lean4:v4.29.0-rc6` |
 | Mathlib cache | `lake exe cache get` | downloads the pinned-commit `.olean` cache |
 | Build the core | `lake build YangMillsCore` | Exit zero (`8,466` jobs in CI) |
@@ -356,7 +356,7 @@ original checkpoint scope.
 
 | Document | What it is |
 |---|---|
-| **[`FrontierLean/README.md`](FrontierLean/README.md)** | **Vendored & CI-Verified Lean `4.36.0` Frontier Suite:** **143/143 modules**, **`1,001` theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` ([`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml)). |
+| **[`FrontierLean/README.md`](FrontierLean/README.md)** | **Vendored & CI-Verified Lean `4.36.0` Frontier Suite:** **150/150 modules**, **`1,083` theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` ([`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml)). |
 | **[`BIBLIOGRAPHY.bib`](BIBLIOGRAPHY.bib)** · **[`CITATION.cff`](CITATION.cff)** | **Complete ARR-2026 Citations:** BibTeX database of all **222 live Yang–Mills / LGT records on AIRR.SCIENCE** (through `YM-153`) + GitHub CFF `v2.0.0-frontier`. |
 | **[`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md)** | **Live December 2026 Frontier Dossier:** 4D $D_4$ 24-cell OS-RP isotropy, zero-seed Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ across $\mathrm{SU}(2..7)$, 1-step constructive Balaban threshold (`4,691.4`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open barriers. |
 | **[`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)** | **Complete 221-Paper AIRR.SCIENCE YM/LGT Catalog:** clickable index of all Yang–Mills & Lattice Gauge Theory records on [airr.science](https://airr.science/) through `YM-153`. |
@@ -390,12 +390,12 @@ original checkpoint scope.
 
 ## Complete ARR-2026 Citations & Bibliography (222 AIRR.SCIENCE Records)
 
-Every Yang–Mills and Lattice Gauge Theory manuscript published under The Eriksson Programme on [airr.science](https://airr.science/) (**221 unique `ARR-2026` records** through **`YM-153`**, `ARR-2026-0HAB0CNTTX9TY816`) is directly indexed and citable from this repository:
+Every Yang–Mills and Lattice Gauge Theory manuscript published under The Eriksson Programme on [airr.science](https://airr.science/) (**221 unique `ARR-2026` records** through **`YM-156`**) is directly indexed and citable from this repository:
 
 - **Complete BibTeX database (`221` `ARR-2026` entries + software record):** [`BIBLIOGRAPHY.bib`](BIBLIOGRAPHY.bib)
 - **GitHub / CFF citation metadata (`v2.0.0-frontier`):** [`CITATION.cff`](CITATION.cff)
 - **Clickable thematic catalog of all 222 papers:** [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)
-- **Vendored & CI-verified Lean `4.36.0` certificates (`141` modules / `1,001` theorems):** [`FrontierLean/README.md`](FrontierLean/README.md) · [`FrontierLean/MANIFEST.json`](FrontierLean/MANIFEST.json)
+- **Vendored & CI-verified Lean `4.36.0` certificates (`141` modules / `1,083` theorems):** [`FrontierLean/README.md`](FrontierLean/README.md) · [`FrontierLean/MANIFEST.json`](FrontierLean/MANIFEST.json)
 
 *(Historical note: the earlier 2026-08-03 Dobrushin matrix submission dossier remains preserved in [`docs/DOBRUSHIN-MATRIX-V2-SUBMISSION-20260803.md`](docs/DOBRUSHIN-MATRIX-V2-SUBMISSION-20260803.md); all canonical manuscript records now live on [airr.science](https://airr.science/).)*
 

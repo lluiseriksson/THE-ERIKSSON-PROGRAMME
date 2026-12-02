@@ -3,7 +3,7 @@
 This repository is **fully pinned and dual-layer verified**: any reader can
 reproduce **both** the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`)
 **and** the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
-**143 modules, 1,025 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+**150 modules, 1,083 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
 axioms, `0 Classical.choice`).
 
 ## Quick 1-Command Verification of `FrontierLean/` (`Lean 4.36.0`, < 30s)
@@ -12,7 +12,7 @@ axioms, `0 Classical.choice`).
 ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
 ```
 
-This compiles all **143/143 standalone Lean `4.36.0` modules** under
+This compiles all **150/150 standalone Lean `4.36.0` modules** under
 `FrontierLean/` (`UnifiedD4MasterBridge.lean`, `Repos/` [13 frontier repos],
 and `AIRR/` [129 ARR-2026 certificates through `YM-156`]) with
 `-DwarningAsError=true` and verifies `0 sorry`, `0` custom axioms, and
