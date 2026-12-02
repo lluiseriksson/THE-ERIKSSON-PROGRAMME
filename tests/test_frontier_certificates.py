@@ -97,4 +97,20 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-30"]["binomial_log_concavity_checked_n0_to_14"] is True
     assert res["certs"]["CERT-30"]["discrete_poincare_and_gram_cs_exact"] is True
     assert res["certs"]["CERT-30"]["eighty_bridge_milestone_seal"] == 80
+    assert res["certs"]["CERT-31"]["so3_rodrigues_cubic_minimal_poly_exact"] is True
+    assert res["certs"]["CERT-31"]["perron_frobenius_collatz_wielandt_exact"] is True
+    assert res["certs"]["CERT-31"]["gershgorin_4d_hessian_coercivity_exact"] is True
+    assert res["certs"]["CERT-31"]["ninety_bridge_milestone_seal"] == 90
+    assert res["certs"]["CERT-32"]["vandermonde_4x4_superfactorial_12_exact"] is True
+    assert res["certs"]["CERT-32"]["mat2_jacobi_identity_exact"] is True
+    assert res["certs"]["CERT-32"]["sylvester_3x3_ldl_and_jacobi_minor_exact"] is True
+    assert res["certs"]["CERT-32"]["hundred_bridge_century_milestone_seal"] == 100
+    assert res["certs"]["CERT-33"]["cauchy_binet_4d_and_gr24_plucker_exact"] is True
+    assert res["certs"]["CERT-33"]["newton_maclaurin_4var_global_sos_exact"] is True
+    assert res["certs"]["CERT-33"]["ym178_allrank_lichnerowicz_weingarten_casimir_exact"] is True
+    assert res["certs"]["CERT-33"]["one_hundred_ten_bridge_seal"] == 110
+    assert res["certs"]["CERT-34"]["z4_fourier_convolution_theorem_exact"] is True
+    assert res["certs"]["CERT-34"]["quaternion_assoc_and_su2_adjoint_hom_exact"] is True
+    assert res["certs"]["CERT-34"]["su3_a2_cartan_and_z4_heatflow_contraction_exact"] is True
+    assert res["certs"]["CERT-34"]["one_hundred_twenty_bridge_milestone_seal"] == 120
     assert len(res["master_sha256_16"]) == 16
