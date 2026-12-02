@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 151,
-  "bridge_modules": 9,
+  "total_modules": 154,
+  "bridge_modules": 12,
   "repo_modules": 13,
   "airr_modules": 129,
-  "total_theorems": 1087,
+  "total_theorems": 1105,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1430,6 +1430,17 @@
       "url": "https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/"
     },
     {
+      "path": "FrontierLean/D4CombesThomasBianchiSaturation.lean",
+      "ok": true,
+      "theorem_count": 9,
+      "bytes": 9951,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "all-momentum-so4-ct",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4CombesThomasBianchiSaturation.lean"
+    },
+    {
       "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
       "ok": true,
       "theorem_count": 5,
@@ -1461,6 +1472,17 @@
       "tag": "intermediate-bridge",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4IntermediateGapAlgebra.lean"
+    },
+    {
+      "path": "FrontierLean/D4LexPolymerCounting.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 7525,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "lex-polymer-a4-vs-a6",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4LexPolymerCounting.lean"
     },
     {
       "path": "FrontierLean/D4MultihitStarGeometry.lean",
@@ -1505,6 +1527,17 @@
       "tag": "rp-vext-geometry",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ReflectionPositivityVext.lean"
+    },
+    {
+      "path": "FrontierLean/D4SymanzikAnisotropyObstruction.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6806,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "symanzik-qd-obstruction",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SymanzikAnisotropyObstruction.lean"
     },
     {
       "path": "FrontierLean/D4TelescopingFccCancellation.lean",

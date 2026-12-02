@@ -1,7 +1,7 @@
 # FrontierLean — Standalone Lean 4.36.0 Yang–Mills Frontier Suite
 
-**Verified modules:** **151/151** (9 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
-**Total machine-checked theorems/lemmas:** **1087**  
+**Verified modules:** **154/154** (12 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
+**Total machine-checked theorems/lemmas:** **1105**  
 **Toolchain:** `leanprover/lean4:v4.36.0` (`lean -DwarningAsError=true`)  
 **Axiom & honesty audit:** **`0 sorry` · `0 warnings` · `0 custom axioms` · `0 Classical.choice` · `0 Lean.ofReduceBool`**  
 **CI workflow:** [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) · **Verifier:** [`scripts/verify_frontier_lean_436.py`](../scripts/verify_frontier_lean_436.py) · **Manifest:** [`FrontierLean/MANIFEST.json`](MANIFEST.json)
@@ -14,17 +14,20 @@
 ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
 ```
 
-## 1. Unified Frontier Bridge Modules (`FrontierLean/*.lean` · 9 modules · 83 theorems, 0 Classical.choice)
+## 1. Unified Frontier Bridge Modules (`FrontierLean/*.lean` · 12 modules · 101 theorems, 0 Classical.choice)
 
 | Date | Module | Scope | Thms |
 |---|---|---|---:|
+| 2026-12-02 | [`D4CombesThomasBianchiSaturation.lean`](D4CombesThomasBianchiSaturation.lean) | Universal for-all-$k \in \mathbb{Z}^4$ exact $SO(4)$ 2nd- & 4th-moment isotropy identities on 4D $D_4$ ($\sum (k\cdot r)^2 = 12|k|^2$, $\sum (k\cdot r)^4 = 12|k|^4$ vs. $\mathbb{Z}^4$ diagonal defect) + Combes–Thomas $m_{\mathrm{CT}} = \operatorname{arccosh}(2) = \ln(2+\sqrt{3})$ $p$-iterated decay (`YM-145`, `YM-152`) | 9 |
 | 2026-12-02 | [`D4HellerKarschToronAndGlueball.lean`](D4HellerKarschToronAndGlueball.lean) | Universal all-$N \ge 2$ Heller–Karsch finite-volume toron monotonicity ($3/22 < f_{\mathrm{toron}}(N) \le 2/11$), $\mathrm{SU}(5)$ zero-seed center closure & $\mathrm{SU}(6)$ MC margin, and $8.14\times$–$14.78\times$ rotational isotropy / $0^{++}$ glueball bridge | 5 |
 | 2026-12-02 | [`D4Index4SelfSimilarity.lean`](D4Index4SelfSimilarity.lean) | Direct $4 \times 4$ integer similarity matrix $M$ ($M^T M = M^2 = 2 I_4$, $\det M = 4$) proving self-similar index-4 decimation $D_4 \to 2 D_4^* \to 2 D_4$, exact $W(F_4)$ root-dual bijection $M(D_4) = 2 D_4^*$, and $12 \times 12$ Bloch optical-mode Schur $O(k^4)$ cancellation | 5 |
 | 2026-12-02 | [`D4IntermediateGapAlgebra.lean`](D4IntermediateGapAlgebra.lean) | Universal all-$N \ge 2$ 2-loop plaquette dominance ($D_4 < \mathbb{Z}^4$, universal $-1/2$ non-planar cancellation, strict monotonicity in $N$, finite-$N$ relative advantage amplification), exact finite Neumann-series parametrix contraction, 1-loop $b=2$ AF RG step-count ceilings from `4,691.4` / `1,000` into Color-0 $W_1$, $B_{16}$ sensitivity-halving doubling law crossing $1/12$, and complete Cycle #9 11-model $\mathrm{SU}(2..7)$ suite | 16 |
+| 2026-12-02 | [`D4LexPolymerCounting.lean`](D4LexPolymerCounting.lean) | Lexicographic maximal-vertex proof of $|\gamma| \ge 2k \ge 6$ & $A_6^{\mathrm{closed}}(d) = 2(d-2)$ on $\mathbb{Z}^d$ (coordinated with `lenovo-ym`), paired with direct 4D $D_4$ root-system proof that EVERY triangular plaquette lies in EXACTLY $3$ regular $K_4$ tetrahedra ($A_4^{\mathrm{closed}}(D_4) = 3 < 4 = A_6^{\mathrm{closed}}(\mathbb{Z}^4)$, 24 $K_4$/site) | 3 |
 | 2026-12-02 | [`D4MultihitStarGeometry.lean`](D4MultihitStarGeometry.lean) | Direct root-system proof of uniform 8-triangle staple multiplicity & 16-link Color-0 star boundary on 4D $D_4$, universal all-distance Parisi–Petronzio–Rapuano multihit exactness for orthogonal parallel links (`YM-147`), and $B_{16}$ $64 \times 16 = 1024$ tiling hierarchy | 3 |
 | 2026-12-02 | [`D4OneillCayleySylvester.lean`](D4OneillCayleySylvester.lean) | Strict O'Neill–Faddeev–Popov gauge-orbit curvature boost, $K_4$ diamagnetic cancellation of negative FP curvature ($-3/4$), all-$\beta \ge 1$ BBCG $7/(3\beta)$ vs. CGWW $\pi^2/3$ dominance, ALL-SCALE inductive $7^{-k}$ Cayley–Sylvester cubic contraction tower, and 2-loop Vandermonde MK step monotonicity in $N$ | 10 |
 | 2026-12-02 | [`D4PolymerK4Tetrahedron.lean`](D4PolymerK4Tetrahedron.lean) | 4D $D_4$ $K_4$-tetrahedron vs. $\mathbb{Z}^4$ 3-cube $Q_3$ closed gauge-polymer double-counting laws ($2|\mathcal{B}| \le 3|\gamma|$ vs. $4|\gamma|$, 5-square $\mathbb{Z}^4$ obstruction), explicit zero-boundary incidence certificates, exact rational Kotecký–Preiss convergence sufficiency, and Peierls $\exp(-c/g)$ vs. $\exp(-c/g^{2/3})$ exponent dominance | 11 |
 | 2026-12-02 | [`D4ReflectionPositivityVext.lean`](D4ReflectionPositivityVext.lean) | First-principles proof directly on the explicit 24 roots & 96 equilateral triangles of 4D $D_4$: all-6-plane $SO(4)$ 4th-moment isotropy, 12 short-root $W(F_4)$ mirrors with zero straddlers (Site-RP), 12 long-root mirrors with zero asymmetric straddlers (Link-RP), exact tripartite Color-0 coloring $\chi(G_{\mathrm{tri}}(D_4)) = 3$, and all-$N$ $V_{\mathrm{ext}}$ Casimir/Farkas dichotomy | 8 |
+| 2026-12-02 | [`D4SymanzikAnisotropyObstruction.lean`](D4SymanzikAnisotropyObstruction.lean) | Exact Symanzik $c_1 = -1/12$ reflection-positivity obstruction on 4D $\mathbb{Z}^4$ (`YM-134`), universal all-$d \ge 2$ hypercube cycle-rank law $b_1(Q_d) = (d-2)2^{d-1}+1$ ($b_1(Q_4) = 17$ vs. $b_1(K_4) = 3$, `YM-120`), and charge-conjugation-even zero-cubic cancellation (`YM-143`) | 6 |
 | 2026-12-02 | [`D4TelescopingFccCancellation.lean`](D4TelescopingFccCancellation.lean) | Direct root-system proof of `YM-153` temporal-link cancellation of 3D FCC octahedral anisotropy (`8 + 4 = 12 = 3 * 4`), exact anisotropic speed-of-light conservation ($c^2 = 1$), and inductive multi-step Balaban Schur–Woodbury determinant telescoping | 4 |
 | 2026-12-02 | [`UnifiedD4MasterBridge.lean`](UnifiedD4MasterBridge.lean) | Formal 6-pillar unification: 4D $D_4$ exact $O(a^2)$ $SO(4)$ isotropy (`0` axioms), $V_{\mathrm{ext}}$ Casimir/Farkas wall, Color-0 $W_1$ breaking $1/\pi^2$ across $\mathrm{SU}(2..6)$ (`0` axioms), Balaban collapse `156,019 -> 11,429 -> 4,691.4` (`0` axioms), 2-loop $c_2^{D_4}(N) > 0$, O'Neill–FP monotonicity, Cayley–Sylvester $1/7$ cubic contraction, and Exact Master Intermediate-Window Bridge | 21 |
 

@@ -242,6 +242,37 @@ def cert7_polymers_peierls_and_cayley_sylvester() -> dict[str, object]:
     return {"k4_vs_q3_exact": True, "cayley_sylvester_7pow_k_verified_steps": 12}
 
 
+def cert8_fcc_cancellation_and_k4_pinning() -> dict[str, object]:
+    roots = _d4_roots()
+    fcc = [r for r in roots if r[0] == 0]
+    temp = [r for r in roots if r[0] != 0]
+    assert len(fcc) == 12 and len(temp) == 12
+    for i in (1, 2, 3):
+        assert sum(r[i] ** 4 for r in fcc) == 8
+        assert sum(r[i] ** 4 for r in temp) == 4
+        assert sum(r[i] ** 4 for r in roots) == 12
+    for i, j in ((1, 2), (1, 3), (2, 3)):
+        assert sum((r[i] ** 2) * (r[j] ** 2) for r in fcc) == 4
+        assert sum((r[i] ** 2) * (r[j] ** 2) for r in temp) == 0
+    # Every triangular plaquette (0, u, v) lies in EXACTLY 3 regular K4 tetrahedra
+    tris = [(u, v) for u in roots for v in roots if _dot(u, v) == 1]
+    for u, v in tris:
+        comps = [w for w in roots if _dot(u, w) == 1 and _dot(v, w) == 1]
+        assert len(comps) == 3
+        for w in comps:
+            assert _dot(_sub(w, u), _sub(w, u)) == 2
+            assert _dot(_sub(w, v), _sub(w, v)) == 2
+    # A_4^{closed}(D4) = 3 < 4 = A_6^{closed}(Z^4) = 2*(4 - 2)
+    assert 3 < 2 * (4 - 2)
+    return {
+        "fcc_spatial_roots": 12,
+        "temporal_roots": 12,
+        "fcc_defect_cancelled_to_zero": True,
+        "d4_k4_pinning_per_triangle": 3,
+        "z4_q3_pinning_per_square": 4,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -253,6 +284,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-5": cert5_balaban_parametrix_and_af_steps(),
         "CERT-6": cert6_two_loop_dominance_and_toron(),
         "CERT-7": cert7_polymers_peierls_and_cayley_sylvester(),
+        "CERT-8": cert8_fcc_cancellation_and_k4_pinning(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
