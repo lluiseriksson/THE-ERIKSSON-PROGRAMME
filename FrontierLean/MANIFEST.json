@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 216,
-  "bridge_modules": 65,
+  "total_modules": 222,
+  "bridge_modules": 70,
   "repo_modules": 16,
-  "airr_modules": 135,
-  "total_theorems": 1501,
+  "airr_modules": 136,
+  "total_theorems": 1524,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -438,6 +438,17 @@
       "tag": "YM-176",
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM177_ARR-2026-7345H2XSQT84YTFB__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 4247,
+      "kind": "airr",
+      "source_id": "ARR-2026-7345H2XSQT84YTFB",
+      "tag": "YM-177",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-00TP8EW7F88HR9R2__NondegFlavorQcdCerts.lean",
@@ -1540,6 +1551,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Bicentennial200ModuleFrontierSeal.lean"
     },
     {
+      "path": "FrontierLean/D4CayleyTransformAndOrthogonalNormPreservationBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 11660,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "euler-four-square-su2-cayley",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4CayleyTransformAndOrthogonalNormPreservationBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4ChessboardReflectionAndInfraredBound.lean",
       "ok": true,
       "theorem_count": 14,
@@ -1560,6 +1582,17 @@
       "tag": "clover-bps-and-rp-log-convexity",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4CloverFieldStrengthAndTransferMatrixSpectralRadiusBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4ClusterExpansionMayerTreeAndUrsellAlternationBridge.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 6793,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "mayer-ursell-inclusion-exclusion",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ClusterExpansionMayerTreeAndUrsellAlternationBridge.lean"
     },
     {
       "path": "FrontierLean/D4CombesThomasBianchiSaturation.lean",
@@ -1925,6 +1958,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteActionConvexityAndBCHExpansion.lean"
     },
     {
+      "path": "FrontierLean/D4PlaquetteCharacterPositivityAndFourierDualityBridge.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 6470,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "su2-chebyshev-turan-characters",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteCharacterPositivityAndFourierDualityBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4PlaquetteSusceptibilityAndSpecificHeatPositivity.lean",
       "ok": true,
       "theorem_count": 6,
@@ -2013,6 +2057,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SchwingerDysonAndIntegrationByParts.lean"
     },
     {
+      "path": "FrontierLean/D4SeventyBridgeGrandUnificationAndAllRankFrontierSeal.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 4857,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "seventy-bridge-grand-unification",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SeventyBridgeGrandUnificationAndAllRankFrontierSeal.lean"
+    },
+    {
       "path": "FrontierLean/D4SixtyBridgeGrandUnificationAndConstructiveRGCatalog.lean",
       "ok": true,
       "theorem_count": 4,
@@ -2088,6 +2143,17 @@
       "tag": "symanzik-4actions-ghostfree",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SymanzikFourActionsAndGhostFree.lean"
+    },
+    {
+      "path": "FrontierLean/D4SymanzikPerturbativeBetaFunctionAndTwoLoopUniversalityBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 7457,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "twoloop-beta-scheme-invariance",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SymanzikPerturbativeBetaFunctionAndTwoLoopUniversalityBridge.lean"
     },
     {
       "path": "FrontierLean/D4TelescopingFccCancellation.lean",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T16:12:38Z",
+  "updated_utc": "2026-12-02T16:46:45Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 193,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 228,
-    "airr_latest_ym_number": "YM-176",
-    "airr_ym_numbered_count": 39,
-    "airr_post_archive_papers": 140,
+    "airr_ym_lgt_unique_papers": 229,
+    "airr_latest_ym_number": "YM-177",
+    "airr_ym_numbered_count": 40,
+    "airr_post_archive_papers": 141,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 216,
-    "vendored_frontier_lean_436_theorems": 1501,
-    "unified_master_bridge_theorems": 467,
-    "bibliography_arr_2026_entries": 228,
+    "vendored_frontier_lean_436_modules": 222,
+    "vendored_frontier_lean_436_theorems": 1524,
+    "unified_master_bridge_theorems": 487,
+    "bibliography_arr_2026_entries": 229,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -224,6 +224,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-177",
+      "id": "ARR-2026-7345H2XSQT84YTFB",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/",
+      "title": "Uniform All-Rank (SU(N) for Every N >= 2) Infinite-Volume Mass Gap and Gibbs Uniqueness for Four-Dimensional D4 Heat-Kernel Lattice Yang-Mills Theory"
+    },
+    {
       "ym_num": "YM-176",
       "id": "ARR-2026-5P1FFB1NXD9KZSD7",
       "date": "2026-12-02",
@@ -355,13 +362,6 @@
       "date": "2026-12-01",
       "url": "https://airr.science/papers/ARR-2026-1J2G4209S39AXSZA/",
       "title": "Optical-Mode Schur Cancellation of O(k^4) Gluon Anisotropy on Four-Dimensional D_4, Vertex-Disjoint K_4 and 16-Cell Tilings vs. Edge-Based 9-Link Decimation, and Strong-Coupling Bakry-Emery / W_1-Dobrushin Walls"
-    },
-    {
-      "ym_num": "YM-139",
-      "id": "ARR-2026-6AA2NN2VZT9YQT4N",
-      "date": "2026-12-01",
-      "url": "https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/",
-      "title": "Exact Four-Dimensional D_4 Color-0 Interaction-Graph Chromaticity (chi(G_1)=16), Universal Plaquette-Transitive Linearized Bianchi Defect-Energy Law with Non-Abelian K_4 Star Bounds, and Plaquette-Polymer Entropy vs. Hodge-1 Spectral Stiffness"
     }
   ]
 }
