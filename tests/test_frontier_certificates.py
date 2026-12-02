@@ -66,4 +66,10 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-20"]["bps_self_dual_saturation_exact"] is True
     assert res["certs"]["CERT-21"]["su2_jacobi_and_killing_exact"] is True
     assert res["certs"]["CERT-21"]["suN_casimir_hierarchy_checked_N2_to_N64"] is True
+    assert res["certs"]["CERT-22"]["balaban_nonabelian_coercivity_exact"] is True
+    assert res["certs"]["CERT-22"]["zero_mode_parseval_split_exact"] is True
+    assert res["certs"]["CERT-22"]["d4_torus_cellcomplex_checked_L2_to_L16"] is True
+    assert res["certs"]["CERT-23"]["watson_bessel_all_n0_to_100_exact"] is True
+    assert res["certs"]["CERT-23"]["q4_krawtchouk_spectra_exact"] is True
+    assert res["certs"]["CERT-23"]["q4_krawtchouk_s_diff_frob_sq"] == 1040
     assert len(res["master_sha256_16"]) == 16

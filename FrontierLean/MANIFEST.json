@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 185,
-  "bridge_modules": 40,
+  "total_modules": 189,
+  "bridge_modules": 43,
   "repo_modules": 15,
-  "airr_modules": 130,
-  "total_theorems": 1335,
+  "airr_modules": 131,
+  "total_theorems": 1363,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -383,6 +383,17 @@
       "tag": "YM-165",
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM170_ARR-2026-2TQV0KGDGQ876BFZ__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 2931,
+      "kind": "airr",
+      "source_id": "ARR-2026-2TQV0KGDGQ876BFZ",
+      "tag": "YM-170",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-00TP8EW7F88HR9R2__NondegFlavorQcdCerts.lean",
@@ -1551,6 +1562,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FeynmanKacTransferAndLogSobolev.lean"
     },
     {
+      "path": "FrontierLean/D4FiniteVolumeScalingAndPeriodicTorusSpectrum.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 7221,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "torus-zeromode-fekete-cellcomplex",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FiniteVolumeScalingAndPeriodicTorusSpectrum.lean"
+    },
+    {
       "path": "FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean",
       "ok": true,
       "theorem_count": 9,
@@ -1703,6 +1725,17 @@
       "tag": "peter-weyl-clebsch-gordan",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PeterWeylCharacterOrthogonality.lean"
+    },
+    {
+      "path": "FrontierLean/D4PlaquetteActionConvexityAndBCHExpansion.lean",
+      "ok": true,
+      "theorem_count": 11,
+      "bytes": 10363,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "nonabelian-smallfield-coercivity",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PlaquetteActionConvexityAndBCHExpansion.lean"
     },
     {
       "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
@@ -1868,6 +1901,17 @@
       "tag": "ym165-radial-tree-polar",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM165RadialTreeAndPolarLaw.lean"
+    },
+    {
+      "path": "FrontierLean/D4YM170CartanInverseWatsonBesselKrawtchouk.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 8265,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ym170-cartan-watson-krawtchouk",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM170CartanInverseWatsonBesselKrawtchouk.lean"
     },
     {
       "path": "FrontierLean/Repos/ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean",
