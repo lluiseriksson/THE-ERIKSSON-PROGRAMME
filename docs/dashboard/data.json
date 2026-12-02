@@ -3,31 +3,31 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-02",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 304 modules, 1,841 theorems, 150 flagship bridges / 795 bridge thms, 0 sorry, 0 Classical.choice) + 17 standalone 4D D4 YM repos (Cycles #1-#13) + 230 live AIRR.SCIENCE YM/LGT papers through YM-178.",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (304 Lean 4.36.0 modules, 1,841 theorems, 150 flagship bridges) + AST-pure zero-float Z/Q CERT-1..37",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 315 modules, 1,881 theorems, 160 flagship bridges / 830 bridge thms, 0 sorry, 0 Classical.choice) + 17 standalone 4D D4 YM repos (Cycles #1-#13) + 231 live AIRR.SCIENCE YM/LGT papers through YM-179.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (315 Lean 4.36.0 modules, 1,881 theorems, 160 flagship bridges) + AST-pure zero-float Z/Q CERT-1..38",
     "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
-    "frontier": "Intermediate-coupling bridge between 4D D4 sub-100,000 infinite-volume Balaban RG (Cycle #13 L=12->inf 99,177 / 91,495, multi-step curl-mismatch rho_d < 1/sqrt(2), 1-step 4,524.7) and Color-0 W1-Dobrushin mass-gap basin (YM-178 Zero-Box Super-DK 4D D4 mass gap for SU(2)..SU(10); YM-177 uniform ALL-RANK SU(N >= 2) infinite-volume 4D D4 HK mass gap & Gibbs uniqueness; Cycle #13 B16 SU(2) Wilson 0.31485, first B64 hyper-block 0.30924 & first SU(3) B16 0.43275); hRpoly remains open in YangMillsCore.",
+    "frontier": "Intermediate-coupling bridge between 4D D4 sub-100,000 infinite-volume Balaban RG (Cycle #13 L=12->inf 99,177 / 91,495, multi-step curl-mismatch rho_d < 1/sqrt(2), 1-step 4,524.7) and Color-0 W1-Dobrushin mass-gap basin (YM-179 uniform ALL-RANK SU(N >= 2) 4D Z^4 & D4 Wilson mass gap, Log-Sobolev Inequality & Gibbs uniqueness; YM-178 Zero-Box Super-DK 4D D4 mass gap for SU(2)..SU(10); YM-177 uniform ALL-RANK SU(N >= 2) 4D D4 HK mass gap; Cycle #13 B16 SU(2) Wilson 0.31485, first B64 hyper-block 0.30924 & first SU(3) B16 0.43275); hRpoly remains open in YangMillsCore.",
     "research_updates": [
       {
         "title": "4D D4 Cycle #13: First < 100,000 Infinite-Volume Balaban Existence, Curl-Mismatch Contraction, First B64 / SU(3) B16 & Live 2-Step MCRG",
         "date": "2026-12-02",
-        "status": "17 standalone Lean 4.36.0 repos (197 theorems, 0 sorry, 0 Classical.choice) + 304/304 FrontierLean modules (1,841 thms, 150 flagship bridges) + AST-pure zero-float Q verifiers CERT-1..37 (Cycles #1-#13).",
+        "status": "17 standalone Lean 4.36.0 repos (197 theorems, 0 sorry, 0 Classical.choice) + 315/315 FrontierLean modules (1,881 thms, 160 flagship bridges) + AST-pure zero-float Q verifiers CERT-1..38 (Cycles #1-#13).",
         "note": "Cycle #13 (ym-d4-sub100k-curlmismatch-b64-su3-mcrg @ 645d8bc4) breaks 100,000 for the FIRST time in infinite-volume L=12->inf unified covariant Balaban existence (99,177 strictest / 93,753 cubic / 91,495 l_inf cap l_2, >25x collapse from C10), proves rigorous multi-step curl-mismatch geometric contraction (rho_d < 1/sqrt(2), slashing n=3 C_2 8.78x), sets 7 zero-seed records (SU(2) Wilson B16 0.31485 = 94.01% of 1/12, FIRST-EVER B64 hyper-block 0.30924, FIRST-EVER SU(3) B16 Wilson 0.43275 & HK 0.124756), and runs the FIRST live SU(3) D4_Sym_Square MC & live 2-step MCRG flow (-43.9%/-54.8% UV transient cut, RT universality, b^2 ~ 2 Creutz scaling).",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/FRONTIER-2026-12.md"
       },
       {
-        "title": "YM-178 Zero-Box Super-DK 4D D4 Mass Gap for SU(2)..SU(10) + YM-177 Uniform All-Rank SU(N >= 2) Mass Gap",
+        "title": "YM-179 Uniform All-Rank SU(N >= 2) 4D Wilson Mass Gap & Log-Sobolev Inequality + YM-178 Zero-Box Super-DK Mass Gap",
         "date": "2026-12-02",
-        "status": "100% zero-seed mpmath.iv + literally zero-axiom Lean 4.36.0 certified on 4D D4 (YM-178 ARR-2026-6MD4VY7H669NKAS6 + YM-177 ARR-2026-7345H2XSQT84YTFB + Cycle #13 645d8bc4).",
-        "note": "YM-178 proves zero-box constructive infinite-volume mass gap and Gibbs uniqueness beyond the Douglas-Kazakov threshold across all SU(2)..SU(10) (5/5 literally zero-axiom Lean 4.36.0 theorems), complementing YM-177's uniform all-rank (SU(N) for EVERY N >= 2) mass gap and Cycle #13's 7 zero-seed B16/B64/SU(3) records.",
-        "url": "https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/"
+        "status": "100% zero-seed mpmath.iv + literally zero-axiom Lean 4.36.0 certified on 4D Z^4 & D4 (YM-179 ARR-2026-7AMMR2RJT19NSB7N + YM-178 ARR-2026-6MD4VY7H669NKAS6 + YM-177 ARR-2026-7345H2XSQT84YTFB + Cycle #13 645d8bc4).",
+        "note": "YM-179 establishes a uniform all-rank (SU(N) for EVERY N >= 2) infinite-volume mass gap, Log-Sobolev Inequality (Otto-Reznikoff), and Gibbs uniqueness for 4D hypercubic Z^4 and D4 Wilson lattice Yang-Mills theory (5/5 literally zero-axiom Lean 4.36.0 theorems), complementing YM-178's zero-box Super-DK SU(2)..SU(10) theorem and YM-177's all-rank 4D D4 heat-kernel mass gap.",
+        "url": "https://airr.science/papers/ARR-2026-7AMMR2RJT19NSB7N/"
       },
       {
-        "title": "HISTORIC 150 Flagship Bridges (795 Bridge Thms) & 304/304 Lean 4.36.0 Modules (1,841 Thms) + 230 Live AIRR.SCIENCE YM/LGT Papers",
+        "title": "160 Flagship Bridges (830 Bridge Thms) & 315/315 Lean 4.36.0 Modules (1,881 Thms) + 231 Live AIRR.SCIENCE YM/LGT Papers",
         "date": "2026-12-02",
-        "status": "230 unique live ARR records (138 post-archive deposits through YM-178) + 304/304 Lean 4.36.0 modules (1,841 thms, 150 bridges, CERT-1..37).",
-        "note": "Breaks the 300-module landmark with 150 flagship Lean 4.36.0 bridges (newly adding Cycle #13 all-scale curl-mismatch geometric contraction, Constructive Elitzur's Theorem <U_e> = 0, Peierls contour suppression, Vafa-Witten / Kato diamagnetic inequality, Exact Non-Abelian SU(2) 4-link Wilson plaquette trace gauge invariance, Law of Total Variance / Efron-Stein spectral-gap tensorization, Fortuin-Kasteleyn random-cluster representation on edge/chain/K_3 triangle, HMC symplectic Velocity-Verlet leapfrog reversibility / Liouville det=1 / shadow-Hamiltonian conservation, and Gross-Witten-Wadia large-N 3rd-order phase transition at beta_c = 1/2) unified with all 17 standalone repos (Cycles #1-#13) and 137 post-archive AIRR Lean certificates.",
+        "status": "231 unique live ARR records (139 post-archive deposits through YM-179) + 315/315 Lean 4.36.0 modules (1,881 thms, 160 bridges, CERT-1..38).",
+        "note": "Advances to 160 flagship Lean 4.36.0 bridges and 315/315 modules (1,881 theorems, newly adding Discrete Lattice Gauss's Law, Exact Pauli Clifford & SU(2) Fierz Completeness, Luscher-Weisz O(a^2) uniqueness, 4D Wilson 15-doubler lift & Nielsen-Ninomiya chirality zero, Ginsparg-Wilson / Overlap equivalence, 2D quantized First Chern number, Exact 4D Euclidean Dirac Gamma Clifford algebra & gamma_5 trace 4, modified-Bessel decay & Turan positivity, and 2-loop asymptotic freedom / Caswell-Banks-Zaks SU(3) conformal window N_f in [9,16]) unified with all 17 standalone repos (Cycles #1-#13) and 138 post-archive AIRR Lean certificates through YM-179.",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
       },
       {

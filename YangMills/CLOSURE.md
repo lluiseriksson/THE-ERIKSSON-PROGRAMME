@@ -1,9 +1,9 @@
 # Yang–Mills Programme — Archival Closure (`v1.0`) & Active December 2026 Continuation
 
-> **ACTIVE FRONTIER CONTINUATION (`2026-12-02`):** The `yang-mills-archive-v1.0` (`2026-11-23`) checkpoint documented below remains frozen and citable as the historical `~0.1%` baseline (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs). On `2026-11-28`, active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme onto the active **`~1%–2%` constructive-RG frontier**: **17 new standalone Lean 4.36.0 frontier repositories** (`197` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`) and **230 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-178`**).
+> **ACTIVE FRONTIER CONTINUATION (`2026-12-02`):** The `yang-mills-archive-v1.0` (`2026-11-23`) checkpoint documented below remains frozen and citable as the historical `~0.1%` baseline (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs). On `2026-11-28`, active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme onto the active **`~1%–2%` constructive-RG frontier**: **17 new standalone Lean 4.36.0 frontier repositories** (`197` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`) and **231 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-179`**).
 >
 > - **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](../docs/FRONTIER-2026-12.md)
-> - **Complete 230-Paper AIRR Catalog:** [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md)
+> - **Complete 231-Paper AIRR Catalog:** [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md)
 > - **Machine-Readable Frontier Manifest:** [`docs/FRONTIER-STATE-2026-12.json`](../docs/FRONTIER-STATE-2026-12.json)
 > - **Updated Satellite & Frontier Fleet:** [`SATELLITES.md`](../SATELLITES.md)
 >
@@ -66,7 +66,7 @@ Anyone continuing this programme should start from [`HORIZON.md`](../HORIZON.md)
 
 ## 4. Curated catalog of Yang–Mills & mathematical-physics manuscripts
 
-> **Repository hygiene update (`2026-12-02`):** The 8 unrelated mid-November empirical/audit folders (`caidp-rank-sensitivity`, `neso-price-order`, `nyc-zoning-event-dates`, `mangrove-monitoring`, `phoenix-peak-coincidence`, `acquisition-cost-certificates`, `capital-source-omissions`, `prompt-order-certificates`) and stray non-YM PRs (`#314`–`#391`) were removed on `2026-12-02`. The repository is now 100% focused on the Yang–Mills & mathematical-physics programme. For the complete 230-paper ARR-2026 AIRR.SCIENCE index and BibTeX citations, see [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib); for the 304 compiled Lean `4.36.0` frontier modules (`1,841` theorems), see [`FrontierLean/README.md`](../FrontierLean/README.md).
+> **Repository hygiene update (`2026-12-02`):** The 8 unrelated mid-November empirical/audit folders (`caidp-rank-sensitivity`, `neso-price-order`, `nyc-zoning-event-dates`, `mangrove-monitoring`, `phoenix-peak-coincidence`, `acquisition-cost-certificates`, `capital-source-omissions`, `prompt-order-certificates`) and stray non-YM PRs (`#314`–`#391`) were removed on `2026-12-02`. The repository is now 100% focused on the Yang–Mills & mathematical-physics programme. For the complete 231-paper ARR-2026 AIRR.SCIENCE index and BibTeX citations, see [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib); for the 315 compiled Lean `4.36.0` frontier modules (`1,881` theorems), see [`FrontierLean/README.md`](../FrontierLean/README.md).
 
 ### A. Core Lattice Gauge Theory, Cluster Expansions & RG Obstructions (6 compiled PDFs)
 * [`papers/yang-mills-archival-overview/`](../papers/yang-mills-archival-overview/) — *The Eriksson Programme (Yang–Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier* ([`ARR-2026-7DYZAEKGJP8FPTJ1` v3](https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/versions/v3/))

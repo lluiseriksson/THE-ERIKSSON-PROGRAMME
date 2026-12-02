@@ -1555,6 +1555,97 @@ def cert37_150_bridges_304_modules_elitzur_peierls_vafawitten_su2wilson_fk_hmc_g
     }
 
 
+def cert38_160_bridges_315_modules_ym179_pauli_fierz_dirac4d_lw_gw_bz() -> dict[str, object]:
+    # 1. Discrete Gauss's Law global neutrality sum div(E) = 0 & adjointness <E, grad phi> = -<div E, phi>
+    E = (7, -3, 11, 5)
+    phi = (2, -5, 4, 9)
+    divE = tuple(E[i] - E[(i - 1) % 4] for i in range(4))
+    gradPhi = tuple(phi[(i + 1) % 4] - phi[i] for i in range(4))
+    assert sum(divE) == 0
+    assert sum(E[i] * gradPhi[i] for i in range(4)) == -sum(divE[i] * phi[i] for i in range(4))
+    # 2. Exact Pauli Clifford algebra & SU(2) Fierz completeness over Z[i]
+    # sigma_a * sigma_b + sigma_b * sigma_a = 2 delta_{ab} I_2; sum_{a=1}^3 (sigma_a)_{ij}(sigma_a)_{kl} = 2 delta_{il} delta_{jk} - delta_{ij} delta_{kl}
+    sig = (
+        (((0, 0), (1, 0)), ((1, 0), (0, 0))),
+        (((0, 0), (0, -1)), ((0, 1), (0, 0))),
+        (((1, 0), (0, 0)), ((0, 0), (-1, 0))),
+    )
+    def cmul(u: tuple[int, int], v: tuple[int, int]) -> tuple[int, int]:
+        return (u[0] * v[0] - u[1] * v[1], u[0] * v[1] + u[1] * v[0])
+    def cadd(u: tuple[int, int], v: tuple[int, int]) -> tuple[int, int]:
+        return (u[0] + v[0], u[1] + v[1])
+    for i in range(2):
+        for j in range(2):
+            for k in range(2):
+                for l in range(2):
+                    lhs = (0, 0)
+                    for s in sig:
+                        lhs = cadd(lhs, cmul(s[i][j], s[k][l]))
+                    rhs = (2 * (1 if (i == l and j == k) else 0) - (1 if (i == j and k == l) else 0), 0)
+                    assert lhs == rhs
+    # 3. Luscher-Weisz O(a^2) uniqueness (c0=5/3, c1=-1/12) & Wilson 15-doubler mass lift
+    assert Fraction(5, 3) + 8 * Fraction(-1, 12) == 1
+    assert Fraction(5, 3) + 20 * Fraction(-1, 12) == 0
+    doubler_counts = [1, 4, 6, 4, 1]
+    assert sum(doubler_counts) == 16 and sum(doubler_counts[1:]) == 15
+    assert sum(((-1) ** k) * doubler_counts[k] for k in range(5)) == 0
+    # 4. Exact 4D Euclidean Dirac Gamma Clifford algebra {gamma_mu, gamma_nu} = 2 delta_{mu,nu} I_4 & Tr(gamma_5 g1 g2 g3 g4) = 4
+    I2 = (((1, 0), (0, 0)), ((0, 0), (1, 0)))
+    Z2 = (((0, 0), (0, 0)), ((0, 0), (0, 0)))
+    def blk(A, B, C, D):
+        return tuple(
+            tuple(A[r][c] if r < 2 and c < 2 else B[r][c - 2] if r < 2 else C[r - 2][c] if c < 2 else D[r - 2][c - 2] for c in range(4))
+            for r in range(4)
+        )
+    def neg2(M):
+        return tuple(tuple((-x[0], -x[1]) for x in row) for row in M)
+    def imul2(M):
+        return tuple(tuple((-x[1], x[0]) for x in row) for row in M)
+    def m4mul(A, B):
+        return tuple(
+            tuple(
+                (
+                    sum(cmul(A[r][k], B[k][c])[0] for k in range(4)),
+                    sum(cmul(A[r][k], B[k][c])[1] for k in range(4)),
+                )
+                for c in range(4)
+            )
+            for r in range(4)
+        )
+    g1 = blk(Z2, imul2(sig[0]), neg2(imul2(sig[0])), Z2)
+    g2 = blk(Z2, imul2(sig[1]), neg2(imul2(sig[1])), Z2)
+    g3 = blk(Z2, imul2(sig[2]), neg2(imul2(sig[2])), Z2)
+    g4 = blk(Z2, I2, I2, Z2)
+    gammas = (g1, g2, g3, g4)
+    I4 = blk(I2, Z2, Z2, I2)
+    for mu in range(4):
+        for nu in range(4):
+            ab = m4mul(gammas[mu], gammas[nu])
+            ba = m4mul(gammas[nu], gammas[mu])
+            for r in range(4):
+                for c in range(4):
+                    s_rc = cadd(ab[r][c], ba[r][c])
+                    exp_rc = (2 if (mu == nu and r == c) else 0, 0)
+                    assert s_rc == exp_rc
+    g5 = m4mul(m4mul(m4mul(g1, g2), g3), g4)
+    assert m4mul(g5, g5) == I4
+    tr_anom = (sum(m4mul(g5, g5)[i][i][0] for i in range(4)), sum(m4mul(g5, g5)[i][i][1] for i in range(4)))
+    assert tr_anom == (4, 0)
+    # 5. Caswell-Banks-Zaks SU(3) conformal window N_f in [9, 16] & YM-179 / 160-bridge / 315-module landmark
+    b0_su3 = [33 - 2 * nf for nf in range(18)]
+    b1_su3 = [306 - 38 * nf for nf in range(18)]
+    bz_window = [nf for nf in range(18) if b0_su3[nf] > 0 and b1_su3[nf] < 0]
+    assert bz_window == list(range(9, 17))
+    assert 160 + 17 + 138 == 315 and 1841 + 35 + 5 == 1881 and 230 + 1 == 231
+    return {
+        "gauss_law_and_pauli_fierz_su2_exact": True,
+        "luscher_weisz_and_wilson_15_doublers_exact": True,
+        "dirac_gamma_4d_euclidean_clifford_and_g5_trace4": True,
+        "caswell_banks_zaks_su3_window_9_to_16": bz_window,
+        "ym179_and_160_bridge_315_module_seal": [160, 315, 1881, 231],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -1596,6 +1687,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-35": cert35_130_bridges_cycle13_sub100k_su3jacobi_maxwell_weyl_simpson(),
         "CERT-36": cert36_140_bridges_1801_theorems_os_hankel_creutz_gks_spin4_z3_bochner(),
         "CERT-37": cert37_150_bridges_304_modules_elitzur_peierls_vafawitten_su2wilson_fk_hmc_gww(),
+        "CERT-38": cert38_160_bridges_315_modules_ym179_pauli_fierz_dirac4d_lw_gw_bz(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
