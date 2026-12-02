@@ -3,8 +3,8 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-02",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 294 modules, 1,801 theorems, 140 flagship bridges / 755 bridge thms, 0 sorry, 0 Classical.choice) + 17 standalone 4D D4 YM repos (Cycles #1-#13) + 230 live AIRR.SCIENCE YM/LGT papers through YM-178.",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (294 Lean 4.36.0 modules, 1,801 theorems, 140 flagship bridges) + AST-pure zero-float Z/Q CERT-1..36",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 304 modules, 1,841 theorems, 150 flagship bridges / 795 bridge thms, 0 sorry, 0 Classical.choice) + 17 standalone 4D D4 YM repos (Cycles #1-#13) + 230 live AIRR.SCIENCE YM/LGT papers through YM-178.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (304 Lean 4.36.0 modules, 1,841 theorems, 150 flagship bridges) + AST-pure zero-float Z/Q CERT-1..37",
     "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
     "frontier": "Intermediate-coupling bridge between 4D D4 sub-100,000 infinite-volume Balaban RG (Cycle #13 L=12->inf 99,177 / 91,495, multi-step curl-mismatch rho_d < 1/sqrt(2), 1-step 4,524.7) and Color-0 W1-Dobrushin mass-gap basin (YM-178 Zero-Box Super-DK 4D D4 mass gap for SU(2)..SU(10); YM-177 uniform ALL-RANK SU(N >= 2) infinite-volume 4D D4 HK mass gap & Gibbs uniqueness; Cycle #13 B16 SU(2) Wilson 0.31485, first B64 hyper-block 0.30924 & first SU(3) B16 0.43275); hRpoly remains open in YangMillsCore.",
@@ -12,7 +12,7 @@
       {
         "title": "4D D4 Cycle #13: First < 100,000 Infinite-Volume Balaban Existence, Curl-Mismatch Contraction, First B64 / SU(3) B16 & Live 2-Step MCRG",
         "date": "2026-12-02",
-        "status": "17 standalone Lean 4.36.0 repos (197 theorems, 0 sorry, 0 Classical.choice) + 294/294 FrontierLean modules (1,801 thms, 140 flagship bridges) + AST-pure zero-float Q verifiers CERT-1..36 (Cycles #1-#13).",
+        "status": "17 standalone Lean 4.36.0 repos (197 theorems, 0 sorry, 0 Classical.choice) + 304/304 FrontierLean modules (1,841 thms, 150 flagship bridges) + AST-pure zero-float Q verifiers CERT-1..37 (Cycles #1-#13).",
         "note": "Cycle #13 (ym-d4-sub100k-curlmismatch-b64-su3-mcrg @ 645d8bc4) breaks 100,000 for the FIRST time in infinite-volume L=12->inf unified covariant Balaban existence (99,177 strictest / 93,753 cubic / 91,495 l_inf cap l_2, >25x collapse from C10), proves rigorous multi-step curl-mismatch geometric contraction (rho_d < 1/sqrt(2), slashing n=3 C_2 8.78x), sets 7 zero-seed records (SU(2) Wilson B16 0.31485 = 94.01% of 1/12, FIRST-EVER B64 hyper-block 0.30924, FIRST-EVER SU(3) B16 Wilson 0.43275 & HK 0.124756), and runs the FIRST live SU(3) D4_Sym_Square MC & live 2-step MCRG flow (-43.9%/-54.8% UV transient cut, RT universality, b^2 ~ 2 Creutz scaling).",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/FRONTIER-2026-12.md"
       },
@@ -24,10 +24,10 @@
         "url": "https://airr.science/papers/ARR-2026-6MD4VY7H669NKAS6/"
       },
       {
-        "title": "140 Flagship Bridges (755 Bridge Thms) & 1,801 Total Theorems Landmark + 230 Live AIRR.SCIENCE YM/LGT Papers (through YM-178)",
+        "title": "HISTORIC 150 Flagship Bridges (795 Bridge Thms) & 304/304 Lean 4.36.0 Modules (1,841 Thms) + 230 Live AIRR.SCIENCE YM/LGT Papers",
         "date": "2026-12-02",
-        "status": "230 unique live ARR records (138 post-archive deposits through YM-178) + 294/294 Lean 4.36.0 modules (1,801 thms, 140 bridges, CERT-1..36).",
-        "note": "Unifies 140 flagship Lean 4.36.0 bridges (newly adding Osterwalder-Schrader Reflection Positivity & OS Cauchy-Schwarz, Universal Arbitrary-Rank Transfer-Matrix Hankel Log-Convexity, Wilson-Loop Creutz Ratio & Area-Law Confinement, Griffiths GKS-I & GKS-II ferromagnetic correlation inequalities, 4D Euclidean Spin(4) = SU(2)_L x SU(2)_R -> SO(4) double-cover isomorphism, SU(2) Representation Ring & Clebsch-Gordan character fusion, SU(3) Z_3 Polyakov-Loop center symmetry over Z[omega], Kotecky-Preiss cluster-expansion criterion, discrete Bakry-Emery Gamma/Gamma_2 Bochner CD(2, inf), 3x3 su(3) Matrix Jacobi Identity, 3D/4D lattice Maxwell/Bianchi d^2=0, 2D torus Green/Poincare, 2x2 Weyl Rayleigh perturbation persistence, Simpson cubic exactness & Hermite-Hadamard sandwich, C_4/K_4 Cheeger conductance, Birkhoff-Dobrushin contraction, 4D Z^4/D_4 harmonic mean-value & Poisson uniqueness, and YM-179 all-rank Wilson LSI lift) with all 17 standalone repos (Cycles #1-#13) and 137 post-archive AIRR Lean certificates.",
+        "status": "230 unique live ARR records (138 post-archive deposits through YM-178) + 304/304 Lean 4.36.0 modules (1,841 thms, 150 bridges, CERT-1..37).",
+        "note": "Breaks the 300-module landmark with 150 flagship Lean 4.36.0 bridges (newly adding Cycle #13 all-scale curl-mismatch geometric contraction, Constructive Elitzur's Theorem <U_e> = 0, Peierls contour suppression, Vafa-Witten / Kato diamagnetic inequality, Exact Non-Abelian SU(2) 4-link Wilson plaquette trace gauge invariance, Law of Total Variance / Efron-Stein spectral-gap tensorization, Fortuin-Kasteleyn random-cluster representation on edge/chain/K_3 triangle, HMC symplectic Velocity-Verlet leapfrog reversibility / Liouville det=1 / shadow-Hamiltonian conservation, and Gross-Witten-Wadia large-N 3rd-order phase transition at beta_c = 1/2) unified with all 17 standalone repos (Cycles #1-#13) and 137 post-archive AIRR Lean certificates.",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
       },
       {
