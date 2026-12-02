@@ -1072,6 +1072,63 @@ def cert29_70_bridges_euler4sq_chebyshev_betascheme_ursell_ym177() -> dict[str, 
     }
 
 
+def cert30_80_bridges_poincare_gram_cayley_hamilton_sylvester_amgm() -> dict[str, object]:
+    # 1. Exact 2x2 Cayley-Hamilton, determinant multiplicativity & Frobenius submultiplicativity
+    A = (3, -5, 2, 7)
+    B = (-4, 1, 6, -3)
+    def mm(X: tuple[int, int, int, int], Y: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return (
+            X[0] * Y[0] + X[1] * Y[2], X[0] * Y[1] + X[1] * Y[3],
+            X[2] * Y[0] + X[3] * Y[2], X[2] * Y[1] + X[3] * Y[3],
+        )
+    det = lambda M: M[0] * M[3] - M[1] * M[2]
+    tr = lambda M: M[0] + M[3]
+    frob = lambda M: sum(c * c for c in M)
+    AB = mm(A, B)
+    BA = mm(B, A)
+    assert tr(AB) == tr(BA) and det(AB) == det(A) * det(B) and frob(AB) <= frob(A) * frob(B)
+    A2 = mm(A, A)
+    tA, dA = tr(A), det(A)
+    assert (A2[0] - tA * A[0] + dA, A2[1] - tA * A[1], A2[2] - tA * A[2], A2[3] - tA * A[3] + dA) == (0, 0, 0, 0)
+    # 2. Exact Sylvester 2x2 PSD, Schur complement & Rayleigh trace ceiling
+    a, b, c = 5, -3, 4
+    assert b * b <= a * c
+    for x, y in ((2, -7), (-5, 3), (9, 4)):
+        q = a * x * x + 2 * b * x * y + c * y * y
+        assert a * q == (a * x + b * y) ** 2 + (a * c - b * b) * (y * y)
+        assert 0 <= q <= (a + c) * (x * x + y * y)
+    # 3. Gauss cubic AM-GM & 4-variable quartic AM-GM
+    for x, y, z, w in ((2, 5, 3, -4), (7, 1, 4, 6)):
+        assert 2 * (x**3 + y**3 + z**3 - 3 * x * y * z) == (x + y + z) * ((x - y)**2 + (y - z)**2 + (z - x)**2)
+        assert 4 * x * y * z * w <= x**4 + y**4 + z**4 + w**4
+    # 4. Universal binomial log-concavity C(n,k)*C(n,k+2) <= C(n,k+1)^2 for n = 0..14
+    row = [1]
+    for _ in range(15):
+        for k in range(len(row) - 2):
+            assert row[k] * row[k + 2] <= row[k + 1] * row[k + 1]
+        row = [1] + [row[i] + row[i + 1] for i in range(len(row) - 1)] + [1]
+    # 5. Discrete 1D Dirichlet Poincare & arbitrary-dim Gram Cauchy-Schwarz / Parallelogram
+    xs = [2, 5, 1, -3, 4, 6, 2]
+    n = len(xs)
+    grad_e = xs[0] * xs[0] + sum((xs[i] - xs[i - 1]) ** 2 for i in range(1, n))
+    assert xs[-1] * xs[-1] <= n * grad_e
+    assert sum(v * v for v in xs) <= (n * n) * grad_e
+    u = [3, -1, 4, -2, 5, 7]
+    v = [-2, 6, 1, -3, 2, -4]
+    duv = sum(p * q for p, q in zip(u, v))
+    nu, nv = sum(p * p for p in u), sum(q * q for q in v)
+    assert duv * duv <= nu * nv
+    assert sum((p + q) ** 2 + (p - q) ** 2 for p, q in zip(u, v)) == 2 * (nu + nv)
+    return {
+        "mat2_cayley_hamilton_and_frobenius_exact": True,
+        "sylvester_psd_and_rayleigh_ceiling_exact": True,
+        "gauss_cubic_and_quartic_amgm_exact": True,
+        "binomial_log_concavity_checked_n0_to_14": True,
+        "discrete_poincare_and_gram_cs_exact": True,
+        "eighty_bridge_milestone_seal": 80,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -1105,6 +1162,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-27": cert27_sixty_bridges_d4_isotropy_rp_logconv_and_ym169(),
         "CERT-28": cert28_1501_theorems_creutz_neumann_popoviciu_stokes_bianchi(),
         "CERT-29": cert29_70_bridges_euler4sq_chebyshev_betascheme_ursell_ym177(),
+        "CERT-30": cert30_80_bridges_poincare_gram_cayley_hamilton_sylvester_amgm(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
