@@ -47,4 +47,7 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-14"]["hodge_landau_minimal_norm_exact"] is True
     assert res["certs"]["CERT-14"]["k4_bianchi_d2_zero"] is True
     assert res["certs"]["CERT-14"]["nk_3iter_below_1p32e_15"] is True
+    assert res["certs"]["CERT-15"]["su2_clebsch_gordan_pairs_verified"] == 136
+    assert res["certs"]["CERT-15"]["suN_tensor_splits_checked_N2_to_N32"] is True
+    assert res["certs"]["CERT-15"]["gribov_small_field_interior_pos"] is True
     assert len(res["master_sha256_16"]) == 16

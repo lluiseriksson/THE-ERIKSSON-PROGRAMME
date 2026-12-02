@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T11:53:00Z",
+  "updated_utc": "2026-12-02T12:17:16Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -28,9 +28,9 @@
     "airr_ym_numbered_count": 34,
     "airr_post_archive_papers": 135,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 170,
-    "vendored_frontier_lean_436_theorems": 1224,
-    "unified_master_bridge_theorems": 213,
+    "vendored_frontier_lean_436_modules": 172,
+    "vendored_frontier_lean_436_theorems": 1239,
+    "unified_master_bridge_theorems": 228,
     "bibliography_arr_2026_entries": 223,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
