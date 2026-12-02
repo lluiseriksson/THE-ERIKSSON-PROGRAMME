@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 164,
-  "bridge_modules": 20,
+  "total_modules": 168,
+  "bridge_modules": 24,
   "repo_modules": 14,
   "airr_modules": 130,
-  "total_theorems": 1177,
+  "total_theorems": 1211,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1441,6 +1441,17 @@
       "url": "https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/"
     },
     {
+      "path": "FrontierLean/D4BianchiIdentityAndHolonomyLoop.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6476,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "k4-bianchi-holonomy",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4BianchiIdentityAndHolonomyLoop.lean"
+    },
+    {
       "path": "FrontierLean/D4CombesThomasBianchiSaturation.lean",
       "ok": true,
       "theorem_count": 9,
@@ -1494,6 +1505,17 @@
       "tag": "wf4-4link-multiscale",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean"
+    },
+    {
+      "path": "FrontierLean/D4GlimmJaffeMassGapAndClusterDecay.lean",
+      "ok": true,
+      "theorem_count": 13,
+      "bytes": 12415,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "glimm-jaffe-susceptibility",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4GlimmJaffeMassGapAndClusterDecay.lean"
     },
     {
       "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
@@ -1573,6 +1595,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OneillCayleySylvester.lean"
     },
     {
+      "path": "FrontierLean/D4OsterwalderSchraderTransferPositivity.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 13045,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "os-hankel-chessboard",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OsterwalderSchraderTransferPositivity.lean"
+    },
+    {
       "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
       "ok": true,
       "theorem_count": 11,
@@ -1637,6 +1670,17 @@
       "tag": "fcc-telescoping-ym153",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4TelescopingFccCancellation.lean"
+    },
+    {
+      "path": "FrontierLean/D4WilsonLoopAreaLawAndStringTension.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 8393,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "wilson-creutz-kstring",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4WilsonLoopAreaLawAndStringTension.lean"
     },
     {
       "path": "FrontierLean/D4YM165RadialTreeAndPolarLaw.lean",
