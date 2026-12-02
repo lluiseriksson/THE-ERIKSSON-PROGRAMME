@@ -1,6 +1,41 @@
 # SATELLITES — fleet ledger of THE-ERIKSSON-PROGRAMME
 
-One row per satellite.  Each satellite may modify **only its own section**,
+> **Live Frontier Synchronization (`2026-12-02`):** Between `2026-11-28` and `2026-12-02`, the Yang–Mills frontier expanded by **13 new standalone Lean 4.36.0 repositories** (`181` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **221 live AIRR.SCIENCE YM/LGT papers** (through `YM-153`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+>
+> For the canonical pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) proof-state contract, see [`project-state.json`](project-state.json).
+
+---
+
+## Active December 2026 Yang–Mills Frontier Fleet (Lean `4.36.0`, `0 sorry`, `0 Classical.choice`)
+
+| Repository | Date | HEAD | Lean Thms | Primary Frontier Breakthrough |
+|---|---|---|---:|---|
+| [`ym-d4-parametrix-2loop-sun-w1`](https://github.com/lluiseriksson/ym-d4-parametrix-2loop-sun-w1) | 2026-12-02 | `d1a419dc` | 4 | **Cycle #9:** Balaban overlapping-patch parametrix `401,446x` $C_1^{\mathrm{cov}}$ crush (`+1.92e12x` existence radius) & orbit-weighted Bessel–IMS collapsing 1-step Balaban threshold `33.26x` to **`4,691.4`**; 11-model zero-seed `mpmath.iv` $W_1$-Dobrushin sweep $\mathrm{SU}(2..7)$ ($\mathrm{SU}(2)$ 2-link HK `0.136093`, **FIRST zero-seed $\mathrm{SU}(6)$ HK `0.104339` > $1/\pi^2$**, $\mathrm{SU}(7)$ HK `0.101274`, $B_{16}$ sensitivity halving `168->84`); exact 6-digit 4D $D_4$ 2-loop plaquette $c_2^{D_4}(N)$ |
+| [`ym-d4-courant-w1-covariant-balaban-rg`](https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg) | 2026-12-01 | `d60c0df3` | 5 | Cycle #8: Courant–Fischer zero-seed $W_1$-Dobrushin 6/6 sweep breaking $1/\pi^2$ ($\mathrm{SU}(2..4)$), Bessel–IMS convexity collapsing 1-step Balaban threshold to `11,429` (`64.39x` vs $\mathbb{Z}^4$), 3-step telescoping RG + live $D_4$ MCRG |
+| [`ym-d4-w1-dobrushin-bianchi-ct-rg`](https://github.com/lluiseriksson/ym-d4-w1-dobrushin-bianchi-ct-rg) | 2026-12-01 | `a288b8bd` | 7 | Cycle #7: Non-BE $W_1$-Wasserstein Dobrushin record on 4D $D_4$ Color-0, exact $1/12$ RP dichotomy, Bianchi stiffness $32/11$, first explicit 1-step Balaban threshold (`1.56e5`), Combes–Thomas $\operatorname{arccosh}(2)$ saturation |
+| [`ym-d4-zero-seed-color0-balaban-nk`](https://github.com/lluiseriksson/ym-d4-zero-seed-color0-balaban-nk) | 2026-12-01 | `3c720dab` | 6 | Cycle #6: Zero-seed certified Color-0 beating $1/\pi^2$ across $\mathrm{SU}(2..5)$, $\mathrm{SU}(6)$ center closure, IR-attractive $\xi$-tuned $Q^{\mathrm{OS}}$, `18.6x` ghost gap & `4.49x–6.04x` Balaban NK radius over $\mathbb{Z}^4$ |
+| [`ym-d4-color0-dk-balaban-rg`](https://github.com/lluiseriksson/ym-d4-color0-dk-balaban-rg) | 2026-12-01 | `2c0ccbd5` | 7 | Cycle #5: Exact $\chi(G_{\mathrm{tri}}(D_4))=3$ Color-0 decimation breaking Douglas–Kazakov $1/\pi^2$, elliptic large-$N$ limit, Universal Action-Barrier Theorem, 1-step 4D $D_4$ non-Abelian $Q^{\mathrm{OS}}$ Balaban RG |
+| [`ym-d4-lyapunov-beta0-heatkernel`](https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel) | 2026-12-01 | `97fddf6b` | 7 | Cycle #4: Cut-locus-immune BBCG/CGWW Lyapunov bounds, 4D $D_4$ 1-loop universal $b_0 = 11N/(48\pi^2)$ & $\Lambda_{D_4}/\Lambda_{\mathbb{Z}^4}$, 4D $D_4$ heat-kernel $K_t$ (`9.3x` BE expansion closing $\mathrm{SU}(5)$) |
+| [`ym-d4-farkas-k4-polchinski-barriers`](https://github.com/lluiseriksson/ym-d4-farkas-k4-polchinski-barriers) | 2026-12-01 | `f276a07e` | 9 | Cycle #3: Universal Farkas no-go for character-positive $\mathrm{SU}(N \ge 5)$ actions + heat-kernel escape, $K_4$ 2-loop sunset absorption & $\exp(-c/g)$ large-field upgrade, O'Neill center-vortex invariance, Lie-group Polchinski–BBD cut-locus shock |
+| [`ym-d4-os-oneill-vext-multiscale`](https://github.com/lluiseriksson/ym-d4-os-oneill-vext-multiscale) | 2026-12-01 | `26d8af21` | 15 | Cycle #2: Time-zero OS-RP index-4 $D_4$ block-spin $Q^{\mathrm{OS}}$, zero-cubic $K_4$ BCH & all-orders Bernoulli vanishing in $V_{\mathrm{ext}}$, universal O'Neill–Faddeev–Popov curvature $\mathrm{Ric}_{\mathrm{BE}}^{\mathrm{phys}} \ge \mathrm{Ric}_P$, multiscale CS-RG convergence |
+| [`ym-d4-index4-rg-holonomy`](https://github.com/lluiseriksson/ym-d4-index4-rg-holonomy) | 2026-12-01 | `ea9c48e5` | 27 | Cycle #1: Index-4 rotated $D_4 \to 2D_4^*$ RG ($K_4$ cell $\lambda_{\min}=1$), all-$k$ diamagnetic positivity, global all-$\mathrm{SU}(N)$ Morse proof of $V_{\mathrm{ext}}$, multi-block Combes–Thomas Cayley–Sylvester contraction |
+| [`ym-d4-isospectral-vext-rg`](https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg) | 2026-12-01 | `b5699a2d` | 24 | Grand Unification: 4D $D_4$ 24-cell `0/4096` $O(a^2)$ $SO(4)$ isotropy + 24-mirror $W(F_4)$ RP, character-positive Link-RP $V_{\mathrm{ext}}$, UV-cutoff-free Cayley–Sylvester isospectral RG, 2-loop all-$\mathrm{SU}(N)$ Vandermonde MK planar universality |
+| [`ym-4d-hypercubic-rg-barriers`](https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers) | 2026-11-30 | `742d416b` | 24 | 4-pillar 4D hypercubic RG barriers: $B_2$ spanning-tree floor, Operator-Schur frustration gap, Bianchi $9/5$-star, all-$N$ Wilson trichotomy, $O_h \to SO(4)$ nearest-slice conservation law & Lüscher–Weisz RP obstruction |
+| [`ym-multiscale-rg-gap`](https://github.com/lluiseriksson/ym-multiscale-rg-gap) | 2026-11-30 | `41f0e050` | 29 | Spectral-Casimir compression of 2D $\mathrm{SU}(N)$ LSI, weak-coupling global-LSI no-go ($4 \mid N$ + $\mathrm{PSU}(2)$ barrier), non-Abelian covariant frustration gap bypassing flat Poincaré wall, Polchinski–Riccati 4D hierarchical flow |
+| [`ym-onefactor-zerofree`](https://github.com/lluiseriksson/ym-onefactor-zerofree) | 2026-11-28 | `e9ea85c1` | 17 | One-factorization polymer bounds & sharp complex zero-free discs for $d$-D $\mathrm{SU}(N)$ Wilson LGT ([`ARR-2026-6B99M5B5GM89WV1B`](https://airr.science/papers/ARR-2026-6B99M5B5GM89WV1B/)) |
+
+**Total standalone frontier Lean 4.36.0 theorems/lemmas:** **181** (`0 sorry`, `0 warnings`, `0 Classical.choice`).
+
+### Cross-Programme Knowledge & Catalog Hubs
+- [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
+- [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **221 unique YM/LGT records** (through `YM-153`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+
+---
+
+## Historical Core Satellites (`v4.29.0-rc6` / `STATUS.json` Fleet)
+
+One row per historical satellite.  Each satellite may modify **only its own section**,
 via the milestone ritual (tag `vM<k>` + single-file PR).  The coordinator
 merges; the orchestrator bot reads nothing here (it reads `STATUS.json` on
 each satellite's `status` branch and regenerates `DASHBOARD.md`).

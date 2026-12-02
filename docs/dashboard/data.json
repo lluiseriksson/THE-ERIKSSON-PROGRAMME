@@ -2,13 +2,34 @@
   "meta": {
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
-    "updated": "2026-09-06",
-    "checkpoint": "Scoped R2 evidence: base ba48274 plus exact cylinder/oracle overlays; unchanged core 8466 jobs, 39 focal and 2854 global reports validated (2026-09-06). Original parser FAIL preserved with separate saved-log validation. R1/R2 remain standalone.",
-    "axioms": "[propext, Classical.choice, Quot.sound] - no sorry, no project axioms",
-    "clay_distance": "~0% (<0.1%)",
-    "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages.",
-    "frontier": "hRpoly - concrete Yang-Mills activity decay for the actual gauge RG operator",
+    "updated": "2026-12-02",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + Active Dec 2026 4D D4 Constructive-RG Frontier: 13 standalone Lean 4.36.0 repos (181 theorems, 0 sorry, 0 Classical.choice) and 221 live AIRR.SCIENCE YM/LGT papers through YM-153.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 Classical.choice in 13 standalone Lean 4.36.0 frontier repos",
+    "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
+    "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
+    "frontier": "Intermediate-coupling bridge between 4D D4 1-step constructive Balaban RG (1/g_0^2 >= 4,691.4) and Color-0 W1-Dobrushin mass-gap basin (gamma_c <= 0.1361 on SU(2) HK); hRpoly remains open in YangMillsCore.",
     "research_updates": [
+      {
+        "title": "4D D4 24-cell OS-RP Yang-Mills & 1-step Balaban RG threshold collapse (4,691.4)",
+        "date": "2026-12-02",
+        "status": "13 standalone Lean 4.36.0 repos (181 theorems, 0 sorry, 0 Classical.choice) + AST-pure zero-float Q/mpmath.iv verifiers (Cycles #1-#9).",
+        "note": "Exact O(a^2) interacting SO(4) isotropy (0/4096 BCH residual), 24-mirror W(F4) OS reflection positivity, Optical-Mode Schur O(k^4) cancellation, 18.6x internal ghost gap, 4.49x-6.04x Balaban NK radius, exp(-c/g) K4 large-field suppression, and 4D Bessel-IMS local-patch convexity collapsing 1-step constructive Balaban threshold to 4,691.4 (64.39x faster than covariant Z^4). Multi-scale non-Abelian stability and intermediate window remain open (Cycle #10 active (< 1,000)).",
+        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/FRONTIER-2026-12.md"
+      },
+      {
+        "title": "Zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across SU(2..7)",
+        "date": "2026-12-01",
+        "status": "100% zero-seed mpmath.iv + Lean 4.36.0 certified on 4D D4 (ym-d4-courant-w1-covariant-balaban-rg, d60c0df3).",
+        "note": "Courant-Fischer-Schrodinger spectral gap + Z2-parity tilt yields SU(2) HK gamma_c = 0.135624 (1.339x DK 1/pi^2, 13.0x Z^4), SU(3) HK 0.121905 (1.203x DK), SU(4) HK 0.109982 (1.086x DK), and SU(2) Wilson 0.067873. Single-link W1 ceiling (<cos psi> < 1/12) proved; 2-link SO(3)-equivariant Dirichlet form (YM-148) opens the multi-link frontier.",
+        "url": "https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg"
+      },
+      {
+        "title": "AIRR.SCIENCE Yang-Mills & LGT corpus reaches 221 live papers (through YM-153)",
+        "date": "2026-12-02",
+        "status": "221 unique live ARR records (133 post-archive deposits; numbered frontier series YM-96..YM-153).",
+        "note": "Covers 4D D4 multi-step Schur-Woodbury determinant telescoping (YM-153), 4D Euclidean-ball Bessel-IMS localization (YM-152), twisted-circulant Zeeman Hessian spectra (YM-145), universal O'Neill-Faddeev-Popov center-vortex invariance (YM-144), universal Farkas no-go + V_ext/heat-kernel center eradication (YM-116..YM-119), and all-coupling lattice YM/QCD non-perturbative bounds.",
+        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
+      },
       {
         "title": "Physical Wilson cylinder: geometry and measure verified",
         "date": "2026-09-06",

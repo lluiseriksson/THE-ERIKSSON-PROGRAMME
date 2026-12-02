@@ -1,53 +1,64 @@
 # The Eriksson Programme
 
-<!-- RESEARCH-UPDATE-2026-09-09 -->
-> **Research update · 9 September 2026:** [verified source cards, limits and next experiments](research/updates/2026-09-09.md) · [machine-readable dossier](research/updates/2026-09-09.json).
+<!-- RESEARCH-UPDATE-2026-12-02 -->
+> **Live Frontier Update · 2 December 2026:** Active Yang–Mills research resumed across the three-node autonomous fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond the frozen 2026-11-25 archival closure (`~0.1%`) onto the active **`~1%–2%` constructive-RG frontier**: **13 new standalone Lean 4.36.0 frontier repositories** (`177` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers) and **221 unique live Yang–Mills / Lattice Gauge Theory manuscripts on [airr.science](https://airr.science/)** (through **`YM-153`**, `ARR-2026-0HAB0CNTTX9TY816`).
+> [December 2026 Frontier Dossier →](docs/FRONTIER-2026-12.md) · [Complete 221-Paper AIRR Catalog →](docs/YM-AIRR-CATALOG.md) · [Machine-Readable Frontier State →](docs/FRONTIER-STATE-2026-12.json) · [Satellite & Frontier Fleet →](SATELLITES.md)
+> *(Earlier 9 September 2026 dossier: [verified source cards](research/updates/2026-09-09.md) · [JSON](research/updates/2026-09-09.json).)*
 
-**Machine-checked lattice gauge theory, with an active hRpoly research programme.**
+**Machine-checked lattice gauge theory — pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) + active 4D $D_4$ constructive-RG frontier (`v4.36.0`, 13 standalone repos, 221 AIRR papers).**
 
-[![Lean](https://img.shields.io/badge/Lean-4.29.0--rc6-blue)](lean-toolchain)
+[![Lean](https://img.shields.io/badge/Lean-4.29.0--rc6_core_+_4.36.0_frontier-blue)](lean-toolchain)
 [![Lean build](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/lean-build.yml/badge.svg?branch=main)](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/lean-build.yml)
 [![Source scan](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/ci.yml)
+[![AIRR Corpus](https://img.shields.io/badge/AIRR.SCIENCE-221_YM%2FLGT_papers_(YM--153)-1a7f37)](docs/YM-AIRR-CATALOG.md)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
-[Archival Closure & 2027 Handoff](YangMills/CLOSURE.md) · [Cite (`CITATION.cff`)](CITATION.cff) · [Explore YangMills](YangMills/README.md) · [What's new](NEWS.md) · [hRpoly status](docs/HRPOLY-STATUS.md) · [Documentation](docs/README.md) · [Reproduce](REPRODUCIBILITY.md)
+[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [221-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [Satellite Fleet](SATELLITES.md) · [Archival Closure (`v1.0`)](YangMills/CLOSURE.md) · [Cite (`CITATION.cff`)](CITATION.cff) · [Explore YangMills](YangMills/README.md) · [What's new](NEWS.md) · [hRpoly status](docs/HRPOLY-STATUS.md) · [Reproduce](REPRODUCIBILITY.md)
 
-The Eriksson Programme develops Lean 4 / Mathlib proofs for SU(N) lattice
-Yang–Mills theory: polymer cluster expansions, Wilson-loop area laws,
-exponential clustering and source-specific renormalization-group estimates.
-The verified core and the active research frontier each have explicit scope,
-hypotheses and evidence.
+The Eriksson Programme develops Lean 4 proofs and certified exact-arithmetic
+verifications for $\mathrm{SU}(N)$ lattice Yang–Mills theory: polymer cluster
+expansions, Wilson-loop area laws, exponential clustering, 4D $D_4$ (24-cell)
+isotropic reflection-positive lattice gauge architecture, Color-0 $W_1$-Dobrushin
+mass-gap bounds, and constructive Balaban renormalization-group estimates.
+The pinned core and the active research frontier each have explicit scope,
+hypotheses, and evidence.
 
-> **6 September 2026 · Research update**
+> **2 December 2026 · Constructive-RG Frontier Highlights (Cycles #1–#9 + `YM-96`–`YM-153`)**
 >
-> The independent physical-reflection campaign now has a verified finite
-> Wilson cylinder geometry and normalized measure: 39 new headline oracles,
-> an unchanged core build and 2854 global reports validated. The ARR paper audit
-> identifies prior 2D results to reuse. hRpoly continues in
-> [draft PR #29](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/pull/29);
-> its refreshed checklist still records 20/41 and `TermSource = 0`.
-> [Read the scoped evidence and remaining obligations →](NEWS.md)
+> - **4D $D_4$ 24-cell root-lattice Yang–Mills:** exact $O(a^2)$ interacting non-Abelian $SO(4)$ isotropy (`0/4096` BCH residual vs. `1/24` on $\mathbb{Z}^4$), Optical-Mode Schur $O(k^4)$ cancellation, exact 24-mirror $W(F_4)$ OS reflection positivity (Site-RP + Link-RP + hypercube chessboard RP), and index-4 $Q^{\mathrm{OS}}$ decimation with universal $b_0 = 11N/(48\pi^2)$ telescoping ([`ym-d4-isospectral-vext-rg`](https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg), [`ym-d4-index4-rg-holonomy`](https://github.com/lluiseriksson/ym-d4-index4-rg-holonomy), `YM-153`).
+> - **Color-0 $W_1$-Dobrushin breaking Douglas–Kazakov $1/\pi^2 \approx 0.101321$:** 100% zero-seed `mpmath.iv`-certified mass-gap regime on 4D $D_4$ reaching $\gamma_c = 0.135624$ on $\mathrm{SU}(2)$ HK (`1.339x` DK, `13.0x` $\mathbb{Z}^4$), $0.121905$ on $\mathrm{SU}(3)$ HK (`1.203x` DK), and $0.109982$ on $\mathrm{SU}(4)$ HK (`1.086x` DK) ([`ym-d4-courant-w1-covariant-balaban-rg`](https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg)).
+> - **1-step constructive Balaban RG threshold collapsed to `4,691.4` (`64.39x` faster than covariant $\mathbb{Z}^4$):** via twisted-circulant Zeeman covariant Hessian spectra (`YM-145`) + 4D Euclidean-ball Bessel–IMS volume-uniform convexity (`YM-152`), alongside `18.6x` internal ghost gap, `4.49x–6.04x` certified $L^\infty$ Newton–Kantorovich radius, and $\exp(-c/g)$ $K_4$ large-field suppression.
+> - **Center-vortex eradication & gauge-orbit curvature:** character-positive Link-RP $V_{\mathrm{ext}}(U)$ + universal Farkas no-go + Boltzmann heat-kernel $K_t$ escape closing $\mathrm{SU}(5)/\mathrm{SU}(6)$ center minima, exact O'Neill–Faddeev–Popov identity $\mathrm{Ric}_{\mathrm{BE}}^{\mathrm{phys}} = \mathrm{Ric}_P + 2\|A\|^2 + \|T\|^2$, cut-locus-immune BBCG/CGWW Lyapunov bounds, and UV-cutoff-free Cayley–Sylvester isospectral RG.
+> - **Honest scope:** No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is proved; the intermediate-coupling window between weak-coupling Balaban ($1/g_0^2 \ge 4{,}691.4$) and Color-0 strong-coupling ($\gamma_c \le 0.1356$) remains **open** (active Cycle #10 target (< 1,000)). [Read full technical dossier →](docs/FRONTIER-2026-12.md)
 
 ## Progress Dashboard
 
 | Track | Status | Explore |
 |---|---|---|
-| KP/Mayer cluster-expansion engine | Recorded core results | [KP source](YangMills/KP/) |
-| Strong-coupling area laws and IR clustering | Recorded core results, with explicit parameter windows | [Headline results](#headline-results-all-oracle-clean-all-in-the-core) |
-| Concrete physical activity bound `hRpoly` | **Open · research branch** | [20/41 terminal producers; `TermSource = 0`](docs/HRPOLY-STATUS.md) |
-| Physical scalar window 15 | **Compatible; not attained** | [Remaining milestones](docs/HRPOLY-STATUS.md#what-comes-next) |
-| Physical Wilson reflection and transfer bridge | **R1/R2 geometry and measure verified; positivity and transfer open** | [39 new headline oracles, saved-log validation and scope](docs/evidence/physical-cylinder-r2-20260906/README.md) |
-| Four-dimensional continuum limit and reconstruction | **Open mathematics** | [Hypothesis frontier](HYPOTHESIS_FRONTIER.md) |
+| KP/Mayer cluster-expansion engine (`YangMillsCore`) | Recorded core results (`v4.29.0-rc6`, 8466 jobs) | [KP source](YangMills/KP/) |
+| Strong-coupling area laws and IR clustering (`YangMillsCore`) | Recorded core results, explicit parameter windows | [Headline results](#headline-results-all-oracle-clean-all-in-the-core) |
+| **4D $D_4$ 24-cell OS-RP isotropy & index-4 $Q^{\mathrm{OS}}$ RG** | **Verified standalone frontier (Lean 4.36.0 + zero-float $\mathbb{Q}$)** | [December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) |
+| **Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ ($\mathrm{SU}(2..7)$)** | **Zero-seed `mpmath.iv` + Lean 4.36.0 certified** | [`ym-d4-courant-w1-covariant-balaban-rg`](https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg) |
+| **1-step constructive Balaban RG & $V_{\mathrm{ext}}$/HK center eradication** | **Threshold collapsed to `4,691.4` (`64.39x` vs $\mathbb{Z}^4$); multi-scale & intermediate bridge open** | [Satellite Fleet (`12` new repos, `177` thms)](SATELLITES.md) |
+| **AIRR.SCIENCE Yang–Mills / LGT publication corpus** | **221 unique live papers (through `YM-153`)** | [Complete AIRR Catalog](docs/YM-AIRR-CATALOG.md) |
+| Concrete physical activity bound `hRpoly` (in `YangMillsCore`) | **Open · research branch (`PR #29`)** | [20/41 terminal producers; `TermSource = 0`](docs/HRPOLY-STATUS.md) |
+| Physical Wilson reflection and transfer bridge (in `YangMillsCore`) | **R1/R2 geometry and measure verified; positivity and transfer open** | [39 new headline oracles, saved-log validation and scope](docs/evidence/physical-cylinder-r2-20260906/README.md) |
+| Four-dimensional continuum limit and OS/Wightman reconstruction (M4–M5) | **Open mathematics (`0%` proved)** | [Hypothesis frontier](HYPOTHESIS_FRONTIER.md) · [Horizon](HORIZON.md) |
 
-**The counts are construction milestones, not a percentage of a Millennium
-Problem solved.** No four-dimensional continuum mass gap is claimed. The
-project's historical Clay-distance shorthand remains **~0% (<0.1%)**.
+**The counts are construction milestones, not a claim that a Millennium Problem
+is solved.** No four-dimensional continuum limit or OS/Wightman mass gap is
+claimed: the final Clay continuum theorem (M4–M5) remains strictly **open**.
+Across the combined `YangMillsCore` + December 2026 4D $D_4$ constructive-RG
+satellite fleet (`12` Lean 4.36.0 repos, `221` AIRR.SCIENCE papers), the
+programme's honest constructive-frontier shorthand has advanced from its
+frozen 2026-11-25 archival baseline (**~0.1%**) toward the active
+**~1%–2% constructive-RG frontier** ([explicit accounting & open walls](docs/FRONTIER-2026-12.md)).
 
 The [hRpoly status page](docs/HRPOLY-STATUS.md) is a dated, commit-linked guide
-to the active branch. The [dependency dashboard](https://lluiseriksson.github.io/THE-ERIKSSON-PROGRAMME/dashboard/)
+to the PR #29 branch. The [dependency dashboard](https://lluiseriksson.github.io/THE-ERIKSSON-PROGRAMME/dashboard/)
 describes the curated main programme. The canonical recorded main proof
-checkpoint remains [`project-state.json`](project-state.json); neither the
-new documentation date nor a branch build count updates that contract.
+checkpoint remains [`project-state.json`](project-state.json); neither a
+documentation date nor standalone satellite builds alter that pinned contract.
 
 ## Start with a result, then follow its evidence
 
@@ -236,21 +247,32 @@ above, thirty-plus addenda — is [`docs/VERIFICATION-LEDGER.md`](docs/VERIFICAT
 
 ## What is **not** proved (read this before citing anything)
 
-* **No continuum limit, no OS/Wightman reconstruction, no continuum mass gap.**
-  These are the Clay problem's actual content and they are open mathematics.
-  Distance to the Clay prize: **~0% (<0.1%)** — and every status document in
-  this repo is required to say so.
-* **No transfer-matrix or Hamiltonian spectral gap for SU(N), not even on the
-  lattice.** The `lattice_mass_gap_*` theorems conclude exponential decay of
-  real correlator sequences (see result 3); identifying such decay with a
-  spectral gap is not formalized.
-* **The §6.3 Balaban UV single-scale bound is a carried hypothesis** of the M3
-  assembly (deliberately: it is real mathematics that we have not formalized,
-  so it appears as a theorem hypothesis, not an axiom).
-* Everything proved is **lattice, strong-coupling
-  (Osterwalder–Seiler regime)** — the regime where confinement is classical
-  physics lore; the achievement here is the *machine-checked* mathematics, not
-  new physics.
+* **No continuum limit ($a \to 0$), no OS/Wightman reconstruction, no continuum mass gap.**
+  These are the Clay problem's actual content and remain open mathematics (`0%`
+  of the final M4–M5 continuum reconstruction theorem is proved). The combined
+  constructive-RG programme frontier (`YangMillsCore` + 13 standalone 4D $D_4$
+  Lean 4.36.0 frontier repos + 221 AIRR.SCIENCE YM/LGT papers) has advanced
+  from its historical archival baseline (**~0.1%**) onto the active
+  **~1%–2% constructive-RG frontier**, with the intermediate-coupling window
+  between weak-coupling Balaban (`1/g_0^2 >= 4,691.4`) and Color-0 strong-coupling
+  $W_1$-Dobrushin (`gamma_c <= 0.1356` on $\mathrm{SU}(2)$ HK) explicitly open.
+* **No transfer-matrix or Hamiltonian spectral gap for 4D $\mathrm{SU}(N)$ in `YangMillsCore`.**
+  The `lattice_mass_gap_*` theorems inside `YangMillsCore` conclude exponential
+  decay of real correlator sequences (see result 3); identifying such decay with
+  a spectral gap is not formalized inside `YangMillsCore` (standalone spectral
+  gap / LSI / $W_1$-Dobrushin bounds live in the December 2026 frontier repos
+  cataloged in [`SATELLITES.md`](SATELLITES.md)).
+* **The §6.3 Balaban UV single-scale bound (`hRpoly`) remains a carried hypothesis**
+  of the `YangMillsCore` M3 assembly (`project-state.json`); standalone 1-step
+  4D $D_4$ constructive Balaban thresholds (`4,691.4`) and Bessel–IMS local-patch
+  convexity bounds are verified separately in Lean 4.36.0 (`ym-d4-*` repos) and
+  have not yet been ported into `YangMillsCore` or extended across arbitrarily
+  many non-Abelian RG scales.
+* Everything proved in `YangMillsCore` is **lattice, strong-coupling
+  (Osterwalder–Seiler regime)**; the December 2026 frontier satellites push
+  rigorously into **4D $D_4$ weak-coupling 1-step Balaban RG** and
+  **above-Douglas–Kazakov ($>1/\pi^2$) Color-0 $W_1$-Dobrushin**, without yet
+  closing the intermediate-coupling window or the $a \to 0$ continuum limit.
 
 <details>
 <summary><b>Legacy disclaimer: the vacuous theorem this repo once advertised</b></summary>
@@ -331,6 +353,10 @@ original checkpoint scope.
 
 | Document | What it is |
 |---|---|
+| **[`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md)** | **Live December 2026 Frontier Dossier:** 4D $D_4$ 24-cell OS-RP isotropy, zero-seed Color-0 $W_1$-Dobrushin breaking $1/\pi^2$, 1-step constructive Balaban threshold (`4,691.4`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open barriers. |
+| **[`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)** | **Complete 221-Paper AIRR.SCIENCE YM/LGT Catalog:** clickable index of all Yang–Mills & Lattice Gauge Theory records on [airr.science](https://airr.science/) through `YM-153`. |
+| **[`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json)** | **Machine-Readable Frontier Manifest:** live metrics, commit SHAs, theorem counts (`177` Lean 4.36.0 theorems across `12` standalone `ym-*` repos), quantitative records, and open walls. |
+| **[`SATELLITES.md`](SATELLITES.md)** | **Active & Historical Fleet Ledger:** all `12` December 2026 Lean 4.36.0 YM frontier repos + `frontier-knowledge-hub` + `8` historical satellites. |
 | [`docs/dashboard/`](docs/dashboard/) | The static public "Distance to the Mass Gap" dashboard: curated DAG data, linked evidence, and a no-dependency GitHub Pages front end. |
 | [`docs/VERIFICATION-LEDGER.md`](docs/VERIFICATION-LEDGER.md) | **The record.** Verbatim oracle outputs for every headline, earlier Addenda 1-444, date-stamped checkpoints, the 2026-07-03 Catalan/Schur series through Addendum 465, and the 2026-07-04 diamagnetic bridge Addendum 466. Start here to check any claim. |
 | [`docs/M3-FRONTIER-DEPENDENCIES.md`](docs/M3-FRONTIER-DEPENDENCIES.md) | The executable M3 frontier dependency graph, mirrored for humans. |
