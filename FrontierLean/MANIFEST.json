@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 200,
-  "bridge_modules": 53,
-  "repo_modules": 15,
-  "airr_modules": 132,
-  "total_theorems": 1420,
+  "total_modules": 205,
+  "bridge_modules": 55,
+  "repo_modules": 16,
+  "airr_modules": 134,
+  "total_theorems": 1437,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -396,6 +396,17 @@
       "url": "https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/"
     },
     {
+      "path": "FrontierLean/AIRR/YM173_ARR-2026-4BCX1JTCJG8BYSQH__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 4419,
+      "kind": "airr",
+      "source_id": "ARR-2026-4BCX1JTCJG8BYSQH",
+      "tag": "YM-173",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM175_ARR-2026-7174GCEW2D8S4TWA__Core.lean",
       "ok": true,
       "theorem_count": 3,
@@ -405,6 +416,17 @@
       "tag": "YM-175",
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM176_ARR-2026-5P1FFB1NXD9KZSD7__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 4029,
+      "kind": "airr",
+      "source_id": "ARR-2026-5P1FFB1NXD9KZSD7",
+      "tag": "YM-176",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-00TP8EW7F88HR9R2__NondegFlavorQcdCerts.lean",
@@ -1562,6 +1584,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle11AllNMassGapAndSymanzikSelfHealing.lean"
     },
     {
+      "path": "FrontierLean/D4Cycle12NonlinearN3And2LinkGlauberBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 5186,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "cycle12-nonlinear-n3-2link-glauber",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle12NonlinearN3And2LinkGlauberBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DobrushinContractionAndKP.lean",
       "ok": true,
       "theorem_count": 8,
@@ -1747,6 +1780,17 @@
       "tag": "ppr-multihit-star",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4MultihitStarGeometry.lean"
+    },
+    {
+      "path": "FrontierLean/D4MultiScaleRenormalizationTrajectoryAndRunningCoupling.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 4067,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "af-rg-finite-step-hitting-time",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4MultiScaleRenormalizationTrajectoryAndRunningCoupling.lean"
     },
     {
       "path": "FrontierLean/D4NonAbelianCommutatorJacobiAndCasimirAlgebra.lean",
@@ -2132,6 +2176,17 @@
       "tag": "fc453ffb",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/ym-d4-multiscale-alln-b16-su3-rg"
+    },
+    {
+      "path": "FrontierLean/Repos/ym_d4_nonlinear_n3_b16_2link_sym_mc__YmD4NonlinearN3B162LinkSymMc.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 5647,
+      "kind": "repo",
+      "source_id": "ym-d4-nonlinear-n3-b16-2link-sym-mc",
+      "tag": "0617d525",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/ym-d4-nonlinear-n3-b16-2link-sym-mc"
     },
     {
       "path": "FrontierLean/Repos/ym_d4_os_oneill_vext_multiscale__YmD4OsOneillVextMultiscale.lean",
