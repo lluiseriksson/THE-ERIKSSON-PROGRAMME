@@ -41,4 +41,7 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-12"]["shell2_parents_per_site"] == 6
     assert res["certs"]["CERT-12"]["b_2_depth_mean_all"] == "16/11"
     assert res["certs"]["CERT-12"]["zero_slack_schur_gaps_verified"] is True
+    assert res["certs"]["CERT-13"]["creutz_cancellation_exact"] is True
+    assert res["certs"]["CERT-13"]["kstring_stability_pairs_N3_to_N32"] == 465
+    assert res["certs"]["CERT-13"]["susceptibility_telescoping_checked_L"] == 16
     assert len(res["master_sha256_16"]) == 16
