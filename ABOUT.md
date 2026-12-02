@@ -1,42 +1,22 @@
-# Repository description (GitHub "About") — recommended text
+# Repository description (GitHub "About") — current text (`2026-12-02`)
 
-The GitHub **About** field and any external description should not imply
-an unconditional or continuum Clay proof.  The current/old text
+The GitHub **About** field and every external description must reflect the live
+December 2026 constructive-RG frontier while never claiming an unconditional
+4D continuum limit, OS/Wightman reconstruction, or Clay Millennium Prize proof.
 
-> "A rigorous Lean 4 formalization aiming to computationally verify the
-> unconditional proof of the Yang–Mills mass gap (a Clay Millennium Prize
-> Problem) using the Balaban Renormalization Group."
+## Live About text (≤ 350 chars)
 
-**overstates** the project: there is no unconditional proof, no continuum
-limit, no OS/Wightman reconstruction, and the distance to the Clay
-problem is ~0% (<0.1%).
-
-## Recommended About text (≤ 350 chars, copy into GitHub settings)
-
-> Lean 4 formalization of lattice SU(N) Yang–Mills: machine-verified
-> strong-coupling results (Wilson-loop area law, exponential clustering)
-> and a conditional Bałaban renormalization-group infrastructure toward
-> the mass-gap program. Zero `sorry`, zero project axioms. No continuum
-> limit and no Clay-problem proof are claimed (distance ~0%).
-
-### Shorter variant (one line)
-
-> Lean 4 formalization of lattice Yang–Mills strong-coupling results and
-> conditional Bałaban-RG infrastructure toward the mass-gap program; no
-> continuum Clay proof claimed.
+> Machine-checked SU(N) lattice Yang-Mills (Lean 4 YangMillsCore + FrontierLean 4.36.0: 141 modules, 1,001 theorems, 0 sorry, 0 Classical.choice + 13 4D D4 Balaban-RG/Color-0 frontier repos + 221 AIRR.SCIENCE papers through YM-153). No continuum Clay proof claimed.
 
 ## Recommended GitHub topics
 
 `lean4`, `mathlib`, `formal-verification`, `mathematical-physics`,
 `lattice-gauge-theory`, `yang-mills`, `renormalization-group`,
-`constructive-qft`.
+`constructive-qft`, `d4-lattice`, `airr-science`.
 
-## What the description must keep accurate
+## Epistemic invariants every description must preserve
 
-* **verified core only** — `YangMillsCore`, no `sorry`, no project axioms;
-* **lattice / strong-coupling** results are theorems; the **Bałaban-RG /
-  UV** material is **conditional** (carried hypotheses, never axioms);
-* **no** continuum limit, OS/Wightman reconstruction, or continuum mass
-  gap; **Clay distance ~0% (<0.1%)**;
-* legacy/vacuous material is **excluded** from the core (see `README.md`,
-  `HYPOTHESIS_FRONTIER.md`, `FOUNDATIONS.md`).
+* **Verified core (`YangMillsCore`, Lean `v4.29.0-rc6` + Mathlib):** 8,466 jobs, 2,854 oracle readouts restricted to `[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms (`project-state.json`).
+* **Verified frontier (`FrontierLean/`, Lean `v4.36.0`):** 141 standalone modules (`1,001` theorems/lemmas), compiled with `-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` (`.github/workflows/frontier-lean-436.yml`).
+* **Corpus:** 221 unique live ARR-2026 Yang–Mills / Lattice Gauge Theory manuscripts on `airr.science` (through `YM-153`), indexed in `docs/YM-AIRR-CATALOG.md` and `BIBLIOGRAPHY.bib`.
+* **Honest boundary:** No 4D continuum limit ($a \to 0$), OS/Wightman reconstruction, or Clay Millennium Prize proof is claimed (M4–M5 remain `OPEN` / `0%`; constructive-RG frontier shorthand `~1%–2%`).

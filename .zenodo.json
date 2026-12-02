@@ -1,36 +1,38 @@
 {
-  "title": "The Eriksson Programme: Machine-Checked Lattice Yang-Mills Foundations and Open Frontier in Lean 4 (Archival Release)",
+  "title": "The Eriksson Programme: Machine-Checked SU(N) Lattice Yang-Mills Core (Lean 4) and 4D D4 Constructive-RG Frontier",
   "upload_type": "software",
-  "description": "Pinned Lean 4 (v4.29.0-rc6) / Mathlib archival release of the Yang-Mills formalization programme (YangMillsCore verified green in CI with zero sorry and zero project axioms beyond [propext, Classical.choice, Quot.sound]), together with 28 compiled mathematical-physics manuscripts, verification ledgers, and an explicit handoff map of open frontiers (hRpoly, physical SU(N) reflection positivity/transfer, and 4D continuum/OS-Wightman reconstruction). No 4D continuum mass gap or Clay Millennium Prize solution is claimed.",
+  "description": "The Eriksson Programme combines the pinned Lean 4 (v4.29.0-rc6) / Mathlib verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms) with FrontierLean (141 standalone Lean 4.36.0 modules, 1001 theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice), 13 standalone YM frontier companion repositories, and 221 open-access Yang-Mills and lattice gauge theory manuscripts archived on AIRR.SCIENCE (through YM-153). Covers 4D D4 24-cell exact O(a^2) SO(4) isotropy and 24-mirror W(F4) reflection positivity, zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across SU(2..7), 1-step constructive Balaban RG threshold collapse to 4,691.4, V_ext/heat-kernel center eradication, O'Neill-Faddeev-Popov gauge-orbit curvature, and Cayley-Sylvester isospectral RG. No 4D continuum limit (a -> 0), OS/Wightman reconstruction, or Clay Millennium Prize solution is claimed.",
   "creators": [
     {
       "name": "Eriksson, Lluis",
-      "affiliation": "Independent Researcher, Sweden"
+      "affiliation": "Independent Researcher, Östersund, Sweden"
     }
   ],
-  "license": "AGPL-3.0-or-later",
-  "access_right": "open",
   "keywords": [
     "Yang-Mills",
-    "Lattice Gauge Theory",
+    "lattice gauge theory",
     "Lean 4",
     "Mathlib",
-    "Cluster Expansion",
-    "Kotecky-Preiss",
-    "Wilson Loop Area Law",
-    "Reflection Positivity",
-    "Constructive Quantum Field Theory",
-    "Formal Verification"
+    "formal verification",
+    "D4 root lattice",
+    "Balaban renormalization group",
+    "cluster expansion",
+    "reflection positivity",
+    "Dobrushin uniqueness",
+    "AIRR.SCIENCE"
   ],
+  "license": "AGPL-3.0-or-later",
+  "version": "2.0.0-frontier",
+  "access_right": "open",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/tree/main/YangMills",
+      "identifier": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
     {
       "identifier": "https://airr.science/",
-      "relation": "isReferencedBy",
+      "relation": "isDocumentedBy",
       "scheme": "url"
     }
   ]
