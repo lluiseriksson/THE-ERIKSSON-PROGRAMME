@@ -12,9 +12,9 @@
 
 Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Eriksson Programme resumed at full scale across a coordinated three-node autonomous research fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme beyond its frozen 2026-11-25 archival closure (`~0.1%`, strong-coupling $\mathbb{Z}^4$ Wilson foundations) into an active **~1%–2% constructive-RG frontier**:
 
-- **Vendored & CI-Verified `FrontierLean/` (`Lean 4.36.0`):** **141/141 standalone Lean 4.36.0 modules** directly inside this repository (`13` from the standalone `lluiseriksson/ym-*` repos + `128` from post-archive ARR-2026 AIRR.SCIENCE papers through `YM-153`), totaling **`1,001` machine-checked theorems/lemmas** with `0 sorry`, `0 warnings` (`-DwarningAsError=true`), `0` custom axioms, and `0 Classical.choice` — enforced on every push/PR by [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) ([index & manifest](../FrontierLean/README.md)).
+- **Vendored & CI-Verified `FrontierLean/` (`Lean 4.36.0`):** **143/143 standalone Lean 4.36.0 modules** directly inside this repository (`13` from the standalone `lluiseriksson/ym-*` repos + `128` from post-archive ARR-2026 AIRR.SCIENCE papers through `YM-153`), totaling **`1,001` machine-checked theorems/lemmas** with `0 sorry`, `0 warnings` (`-DwarningAsError=true`), `0` custom axioms, and `0 Classical.choice` — enforced on every push/PR by [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) ([index & manifest](../FrontierLean/README.md)).
 - **13 standalone frontier repositories** on GitHub (`lluiseriksson/ym-*`, `181` Lean 4.36.0 theorems/lemmas, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, SHA-256 certificates, adversarial `pytest` suites, and compiled PDFs).
-- **221 unique live Yang–Mills & Lattice Gauge Theory manuscripts** archived on [airr.science](https://airr.science/), including **133 post-archive deposits** spanning the numbered frontier series **`YM-96` through `YM-153`** (`2026-12-01` – `2026-12-02`), fully citable via [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) and [`CITATION.cff`](../CITATION.cff).
+- **222 unique live Yang–Mills & Lattice Gauge Theory manuscripts** archived on [airr.science](https://airr.science/), including **134 post-archive deposits** spanning the numbered frontier series **`YM-96` through `YM-153`** (`2026-12-01` – `2026-12-02`), fully citable via [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) and [`CITATION.cff`](../CITATION.cff).
 - **Repository hygiene (`2026-12-02`):** All 8 unrelated mid-November empirical folders in `papers/` and 78 stray non-YM open PRs (`#314`–`#391`) were removed/closed so `THE-ERIKSSON-PROGRAMME` is 100% dedicated to Yang–Mills & mathematical physics.
 
 ### Strict Epistemic Honesty (Read Before Citing)
@@ -100,7 +100,7 @@ Between **2026-11-28 and 2026-12-02**, active Yang–Mills research under The Er
 |---|---|---|
 | **Core Lean 4 (`YangMillsCore`)** | 8466 jobs, `v4.29.0-rc6`, `0 sorry` | **Unchanged & preserved** (`project-state.json`) |
 | **Standalone Frontier Lean Repos** | 8 historical satellites (`v4.29`) | **+12 new `ym-*` repos (`177` Lean 4.36.0 thms, `0 sorry`, `0 Classical.choice`)** |
-| **AIRR.SCIENCE YM/LGT Corpus** | ~30 archival manuscripts | **221 unique live AIRR records (`YM-96`..`YM-153` + 133 post-archive)** |
+| **AIRR.SCIENCE YM/LGT Corpus** | ~30 archival manuscripts | **221 unique live AIRR records (`YM-96`..`YM-153` + 134 post-archive)** |
 | **Lattice Geometry** | Hypercubic $\mathbb{Z}^4$ (`1/24` $O(a^2)$ anisotropy) | **4D $D_4$ 24-cell (`0/4096` $O(a^2)$ residual + exact 24-mirror $W(F_4)$ RP)** |
 | **Strong/Intermediate Gap Record** | Strong-coupling $\mathbb{Z}^4$ cluster window | **Zero-seed Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ across $\mathrm{SU}(2..7)$ (`0.1356` $\mathrm{SU}(2)$ HK = `13.0x` $\mathbb{Z}^4$)** |
 | **Constructive Balaban RG** | Abstract `hRpoly` interface only (`PR #29`) | **Explicit 1-step 4D $D_4$ threshold `4,691.4` (`64.39x` faster than $\mathbb{Z}^4$) + $\exp(-c/g)$ $K_4$ large-field bound** |

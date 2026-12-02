@@ -1,9 +1,25 @@
 # Reproducibility — rebuilding and re-verifying the exact state
 
-This repository is **fully pinned**: a future reader can rebuild the
-exact verified state and re-run every oracle check.
+This repository is **fully pinned and dual-layer verified**: any reader can
+reproduce **both** the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`)
+**and** the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
+**143 modules, 1,025 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+axioms, `0 Classical.choice`).
 
-## What is pinned
+## Quick 1-Command Verification of `FrontierLean/` (`Lean 4.36.0`, < 30s)
+
+```sh
+ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
+```
+
+This compiles all **143/143 standalone Lean `4.36.0` modules** under
+`FrontierLean/` (`UnifiedD4MasterBridge.lean`, `Repos/` [13 frontier repos],
+and `AIRR/` [129 ARR-2026 certificates through `YM-156`]) with
+`-DwarningAsError=true` and verifies `0 sorry`, `0` custom axioms, and
+`0 Classical.choice`. Enforced on every push and PR in
+[`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml).
+
+## What is pinned (`YangMillsCore`, `v4.29.0-rc6` + Mathlib)
 
 * **Lean toolchain** — `lean-toolchain`: `leanprover/lean4:v4.29.0-rc6`.
 * **Mathlib** — pinned to an **exact commit** in two places that agree:

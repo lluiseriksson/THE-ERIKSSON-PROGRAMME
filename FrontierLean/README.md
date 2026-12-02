@@ -1,12 +1,12 @@
 # FrontierLean — Standalone Lean 4.36.0 Yang–Mills Frontier Suite
 
-**Verified modules:** **141/141** (13 frontier repos + 128 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
-**Total machine-checked theorems/lemmas:** **1001**  
+**Verified modules:** **143/143** (1 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
+**Total machine-checked theorems/lemmas:** **1025**  
 **Toolchain:** `leanprover/lean4:v4.36.0` (`lean -DwarningAsError=true`)  
 **Axiom & honesty audit:** **`0 sorry` · `0 warnings` · `0 custom axioms` · `0 Classical.choice` · `0 Lean.ofReduceBool`**  
 **CI workflow:** [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) · **Verifier:** [`scripts/verify_frontier_lean_436.py`](../scripts/verify_frontier_lean_436.py) · **Manifest:** [`FrontierLean/MANIFEST.json`](MANIFEST.json)
 
-> **Dual-Layer Lean Architecture:** `YangMillsCore` (`YangMillsCore.lean`, pinned at `leanprover/lean4:v4.29.0-rc6` + Mathlib in [`project-state.json`](../project-state.json), 8,466 jobs, 2,854 oracle readouts) remains completely intact and verified in `.github/workflows/lean-build.yml`. `FrontierLean/` houses the zero-dependency Lean `4.36.0` frontier proof modules from the December 2026 4D $D_4$ / Balaban-RG / Color-0 $W_1$-Dobrushin / $V_{\mathrm{ext}}$ / O'Neill–FP campaign and the ARR-2026 AIRR.SCIENCE YM/LGT corpus, compiled with `-DwarningAsError=true` on every push and PR.
+> **Dual-Layer Lean Architecture:** `YangMillsCore` (`YangMillsCore.lean`, pinned at `leanprover/lean4:v4.29.0-rc6` + Mathlib in [`project-state.json`](../project-state.json), 8,466 jobs, 2,854 oracle readouts) remains completely intact and verified in `.github/workflows/lean-build.yml`. `FrontierLean/` houses the zero-dependency Lean `4.36.0` unified master bridge + all vendored frontier repo and ARR-2026 AIRR.SCIENCE proof certificates, compiled with `-DwarningAsError=true` on every push and PR.
 
 ## Reproduce Locally (1 Command)
 
@@ -14,7 +14,13 @@
 ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
 ```
 
-## 1. Standalone YM Frontier Repositories (`FrontierLean/Repos/` · 13 modules · 181 theorems)
+## 1. Unified 6-Pillar Master Bridge (`FrontierLean/UnifiedD4MasterBridge.lean` · 21 theorems, 0 Classical.choice)
+
+| Date | Module | Scope | Thms |
+|---|---|---|---:|
+| 2026-12-02 | [`UnifiedD4MasterBridge.lean`](UnifiedD4MasterBridge.lean) | Formal 6-pillar unification: 4D $D_4$ exact $O(a^2)$ $SO(4)$ isotropy (`0` axioms), $V_{\mathrm{ext}}$ Casimir/Farkas wall, Color-0 $W_1$ breaking $1/\pi^2$ across $\mathrm{SU}(2..6)$ (`0` axioms), Balaban collapse `156,019 -> 11,429 -> 4,691.4` (`0` axioms), 2-loop $c_2^{D_4}(N) > 0$ (`0` axioms), O'Neill–FP monotonicity, Cayley–Sylvester $1/7$ cubic contraction, and Exact Master Intermediate-Window Bridge | 21 |
+
+## 2. Standalone YM Frontier Repositories (`FrontierLean/Repos/` · 13 modules · 181 theorems)
 
 | Date | Source Repo | Commit | Lean Module | Thms |
 |---|---|---|---|---:|
@@ -32,10 +38,11 @@ ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.
 | 2026-11-30 | [ym-4d-hypercubic-rg-barriers](https://github.com/lluiseriksson/ym-4d-hypercubic-rg-barriers) | `742d416b` | [`ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean`](Repos/ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean) | 24 |
 | 2026-11-28 | [ym-onefactor-zerofree](https://github.com/lluiseriksson/ym-onefactor-zerofree) | `e9ea85c1` | [`ym_onefactor_zerofree__ZeroFreeCerts.lean`](Repos/ym_onefactor_zerofree__ZeroFreeCerts.lean) | 17 |
 
-## 2. ARR-2026 AIRR.SCIENCE YM/LGT Corpus Certificates (`FrontierLean/AIRR/` · 128 modules · 820 theorems)
+## 3. ARR-2026 AIRR.SCIENCE YM/LGT Corpus Certificates (`FrontierLean/AIRR/` · 129 modules · 823 theorems)
 
 | Series | Date | AIRR Record | Lean Module | Thms |
 |---|---|---|---|---:|
+| YM-156 | 2026-12-02 | [`ARR-2026-0WQZ77CV718SSBZX`](https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/) | [`YM156_ARR-2026-0WQZ77CV718SSBZX__D4ParityNpSdW1QuadCerts.lean`](AIRR/YM156_ARR-2026-0WQZ77CV718SSBZX__D4ParityNpSdW1QuadCerts.lean) | 3 |
 | YM-153 | 2026-12-02 | [`ARR-2026-0HAB0CNTTX9TY816`](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/) | [`YM153_ARR-2026-0HAB0CNTTX9TY816__D4TelescopingAnisoX0Certs.lean`](AIRR/YM153_ARR-2026-0HAB0CNTTX9TY816__D4TelescopingAnisoX0Certs.lean) | 4 |
 | YM-152 | 2026-12-02 | [`ARR-2026-4CJ85QR0TE9T9R3H`](https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/) | [`YM152_ARR-2026-4CJ85QR0TE9T9R3H__BesselImsPolyakovIbpCerts.lean`](AIRR/YM152_ARR-2026-4CJ85QR0TE9T9R3H__BesselImsPolyakovIbpCerts.lean) | 4 |
 | YM-149 | 2026-12-02 | [`ARR-2026-3XTR1Z7XKA9TBVZG`](https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/) | [`YM149_ARR-2026-3XTR1Z7XKA9TBVZG__PolarImsStarControlCerts.lean`](AIRR/YM149_ARR-2026-3XTR1Z7XKA9TBVZG__PolarImsStarControlCerts.lean) | 4 |

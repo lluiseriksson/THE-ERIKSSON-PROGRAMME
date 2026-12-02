@@ -3,8 +3,8 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-02",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 141 modules, 1,001 theorems, 0 sorry, 0 Classical.choice) + 13 standalone 4D D4 YM repos + 221 live AIRR.SCIENCE YM/LGT papers through YM-153.",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (141 Lean 4.36.0 modules, 1,001 theorems)",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 143 modules, 1,025 theorems, 0 sorry, 0 Classical.choice) + 13 standalone 4D D4 YM repos + 222 live AIRR.SCIENCE YM/LGT papers through YM-156.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (143 Lean 4.36.0 modules, 1,025 theorems)",
     "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
     "frontier": "Intermediate-coupling bridge between 4D D4 1-step constructive Balaban RG (1/g_0^2 >= 4,691.4) and Color-0 W1-Dobrushin mass-gap basin (gamma_c <= 0.1361 on SU(2) HK); hRpoly remains open in YangMillsCore.",
@@ -24,9 +24,9 @@
         "url": "https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg"
       },
       {
-        "title": "AIRR.SCIENCE Yang-Mills & LGT corpus reaches 221 live papers (through YM-153)",
+        "title": "AIRR.SCIENCE Yang-Mills & LGT corpus reaches 221 live papers (through YM-156)",
         "date": "2026-12-02",
-        "status": "221 unique live ARR records (133 post-archive deposits; numbered frontier series YM-96..YM-153).",
+        "status": "222 unique live ARR records (134 post-archive deposits; numbered frontier series YM-96..YM-156).",
         "note": "Covers 4D D4 multi-step Schur-Woodbury determinant telescoping (YM-153), 4D Euclidean-ball Bessel-IMS localization (YM-152), twisted-circulant Zeeman Hessian spectra (YM-145), universal O'Neill-Faddeev-Popov center-vortex invariance (YM-144), universal Farkas no-go + V_ext/heat-kernel center eradication (YM-116..YM-119), and all-coupling lattice YM/QCD non-perturbative bounds.",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
       },
@@ -69,14 +69,14 @@
     "surface_theorem": "PROVED AND TERMINALLY SEALED (2026-07-28). The global Bessel-series ratio theorem has an exact terminal domain union: finite beta [20,1000/9] and high-beta lambda lanes [0,3/2], [3/2,2], [2,3], [3,infinity), with production/replay checks and explicit seams. Manuscript: papers/surface-complete/surface_theorem_complete.tex and PDF. This is a two-dimensional Wilson-action surface theorem and has no claimed consequence for the open four-dimensional continuum Yang-Mills mass-gap problem.",
     "latest_submission": {
       "date": "2026-12-02",
-      "status": "Published live on AIRR.SCIENCE (YM-153, ARR-2026-0HAB0CNTTX9TY816 v1); Lean 4.36.0 certificate vendored in FrontierLean/AIRR/",
-      "title": "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Coupling Shifts on 4D D4 Lattice Yang-Mills Theory",
-      "record": "https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/",
-      "pdf": "https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/ARR-2026-0HAB0CNTTX9TY816-v1.pdf",
-      "pdf_sha256": "3fe30a997f5b3843970fbdf8c39715278debd500d0e629baaf301a86378a3f89",
-      "source_anchor": "1ba095cf4fab1763fbc1cd530f68a9d68d412a64",
-      "paper_commit": "1ba095cf4fab1763fbc1cd530f68a9d68d412a64",
-      "integration": "Vendored & CI-verified in FrontierLean/AIRR/YM153_ARR-2026-0HAB0CNTTX9TY816__D4TelescopingAnisoX0Certs.lean + BIBLIOGRAPHY.bib"
+      "status": "Published live on AIRR.SCIENCE (YM-156, ARR-2026-0WQZ77CV718SSBZX v1); Lean 4.36.0 certificate vendored & CI-verified in FrontierLean/AIRR/",
+      "title": "Exact Z_2-Symmetrized Parity-Tilt Compression and Wigner-Semicircle Neyman-Pearson Sharpness on 4D D4 Lattice Yang-Mills Theory",
+      "record": "https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/",
+      "pdf": "https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/ARR-2026-0WQZ77CV718SSBZX-v1.pdf",
+      "pdf_sha256": "447689b461adc066373c10d0e79f223efd0c4c226b6f985b76c633a342ec43cb",
+      "source_anchor": "ef049efc8d79ed29bb9c74d244a2503ae559c121",
+      "paper_commit": "ef049efc8d79ed29bb9c74d244a2503ae559c121",
+      "integration": "Vendored & CI-verified in FrontierLean/AIRR/YM156_ARR-2026-0WQZ77CV718SSBZX__D4ParityNpSdW1QuadCerts.lean + UnifiedD4MasterBridge.lean + BIBLIOGRAPHY.bib"
     }
   },
   "status_legend": {
