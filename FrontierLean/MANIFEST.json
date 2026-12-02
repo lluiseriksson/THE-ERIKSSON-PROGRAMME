@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 211,
-  "bridge_modules": 60,
+  "total_modules": 216,
+  "bridge_modules": 65,
   "repo_modules": 16,
   "airr_modules": 135,
-  "total_theorems": 1470,
+  "total_theorems": 1501,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1639,6 +1639,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteLaplacianGreenAndFaddeevPopovEigenvalueBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteStokesLatticeFluxAndGaugeInvarianceBridge.lean",
+      "ok": true,
+      "theorem_count": 12,
+      "bytes": 10353,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "stokes-gluing-q3-k4-bianchi-1501",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteStokesLatticeFluxAndGaugeInvarianceBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DobrushinContractionAndKP.lean",
       "ok": true,
       "theorem_count": 8,
@@ -1659,6 +1670,17 @@
       "tag": "poincare-holley-stroock",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FeynmanKacTransferAndLogSobolev.lean"
+    },
+    {
+      "path": "FrontierLean/D4FifteenHundredTheoremFrontierSealAndContinuousAudit.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 9470,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "l1-l2-linf-neumann-1500-seal",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FifteenHundredTheoremFrontierSealAndContinuousAudit.lean"
     },
     {
       "path": "FrontierLean/D4FiftyBridgeGrandSynthesisAndMasterAudit.lean",
@@ -1857,6 +1879,17 @@
       "tag": "oneill-cs-tower",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OneillCayleySylvester.lean"
+    },
+    {
+      "path": "FrontierLean/D4OsterwalderSchraderSpectralGapAndMassSplittingBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 11980,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "spectral-splitting-popoviciu",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4OsterwalderSchraderSpectralGapAndMassSplittingBridge.lean"
     },
     {
       "path": "FrontierLean/D4OsterwalderSchraderTransferPositivity.lean",
@@ -2112,6 +2145,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4WilsonLoopAreaLawAndStringTension.lean"
     },
     {
+      "path": "FrontierLean/D4WilsonLoopPerimeterAreaAndClusterPolymerExpansionBridge.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 7797,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "wilson-creutz-area-law",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4WilsonLoopPerimeterAreaAndClusterPolymerExpansionBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4YM165RadialTreeAndPolarLaw.lean",
       "ok": true,
       "theorem_count": 6,
@@ -2121,6 +2165,17 @@
       "tag": "ym165-radial-tree-polar",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM165RadialTreeAndPolarLaw.lean"
+    },
+    {
+      "path": "FrontierLean/D4YM169K4TwoLoopTreeDualityAnd16CellFrickeVogtBridge.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 7204,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ym169-k4-2loop-fricke-vogt",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM169K4TwoLoopTreeDualityAnd16CellFrickeVogtBridge.lean"
     },
     {
       "path": "FrontierLean/D4YM170CartanInverseWatsonBesselKrawtchouk.lean",

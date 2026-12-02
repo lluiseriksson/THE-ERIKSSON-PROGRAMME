@@ -3,8 +3,8 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-02",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 211 modules, 1,470 theorems, 60 bridges, 0 sorry, 0 Classical.choice) + 16 standalone 4D D4 YM repos (Cycles #1-#12) + 228 live AIRR.SCIENCE YM/LGT papers through YM-176.",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (211 Lean 4.36.0 modules, 1,470 theorems, 60 bridges) + AST-pure zero-float Z/Q CERT-1..27",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 216 modules, 1,501 theorems, 65 bridges, 0 sorry, 0 Classical.choice) + 16 standalone 4D D4 YM repos (Cycles #1-#12) + 228 live AIRR.SCIENCE YM/LGT papers through YM-176.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (216 Lean 4.36.0 modules, 1,501 theorems, 65 bridges) + AST-pure zero-float Z/Q CERT-1..28",
     "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
     "frontier": "Intermediate-coupling bridge between 4D D4 nonlinear n=2,3 L->inf constructive Balaban RG (Cycle #12 unconditional L=12->inf 448,508 / 561,890, 1-step 4,524.7) and Color-0 W1-Dobrushin mass-gap basin (ALL SU(2..10) HK > 1/pi^2 zero-seed; Cycle #12 B16 SU(2) Wilson 0.31472 > exact 2-link ceiling 0.30983); hRpoly remains open in YangMillsCore.",
@@ -12,7 +12,7 @@
       {
         "title": "4D D4 Cycle #12: Nonlinear n=2,3 L->inf Balaban Closure, 5.14x Quadratic-Pivot Collapse & Ghost-Free D4_Sym_Square MC",
         "date": "2026-12-02",
-        "status": "16 standalone Lean 4.36.0 repos (193 theorems, 0 sorry, 0 Classical.choice) + 211/211 FrontierLean modules (1,470 thms, 60 bridges) + AST-pure zero-float Q verifiers CERT-1..27 (Cycles #1-#12).",
+        "status": "16 standalone Lean 4.36.0 repos (193 theorems, 0 sorry, 0 Classical.choice) + 216/216 FrontierLean modules (1,501 thms, 65 bridges) + AST-pure zero-float Q verifiers CERT-1..28 (Cycles #1-#12).",
         "note": "Cycle #12 (ym-d4-nonlinear-n3-b16-2link-sym-mc @ 0617d525) proves the FIRST full nonlinear gauge-covariant n=2,3 L->inf Balaban closures (eps_param^(2)=0.000858, eps_param^(3)=0.000644, OS-positive 0.000191), collapses unconditional L=12->inf existence 5.14x via O(eps^3)/O(eps^4) quadratic pivot to 448,508/561,890 (conditioned 257,423), delivers the first live L=8 SU(3) confined bridge (<0.1 sigma), and runs the FIRST live ghost-free D4_Sym_Square MC (~10x tighter live isotropy chi2/dof = 0.042).",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/FRONTIER-2026-12.md"
       },
@@ -24,10 +24,10 @@
         "url": "https://github.com/lluiseriksson/ym-d4-nonlinear-n3-b16-2link-sym-mc"
       },
       {
-        "title": "60 Flagship Bridges Milestone & 228 Live AIRR.SCIENCE Yang-Mills / LGT Papers (through YM-176)",
+        "title": "HISTORIC 1,501 Theorems & 65 Flagship Bridges Milestone + 228 Live AIRR.SCIENCE YM/LGT Papers (through YM-176)",
         "date": "2026-12-02",
-        "status": "228 unique live ARR records (136 post-archive deposits through YM-176) + 211/211 Lean 4.36.0 modules (1,470 thms, 60 bridges, CERT-1..27).",
-        "note": "Unifies 60 flagship Lean 4.36.0 bridges (including explicit 24-root 4D D4 exact 4th-order O(4) rotational isotropy over all 256 tuples vs. Z^4 defect and Universal Finite-Spectrum Reflection-Positivity Log-Convexity G(t)^2 <= G(t-1)G(t+1)) with all 16 standalone repos and 135 post-archive AIRR Lean certificates through YM-169, YM-170, YM-173, YM-175, and YM-176.",
+        "status": "228 unique live ARR records (136 post-archive deposits through YM-176) + 216/216 Lean 4.36.0 modules (1,501 thms, 65 bridges, CERT-1..28).",
+        "note": "Unifies 65 flagship Lean 4.36.0 bridges (exact 3D Q3 & 4D D4 K4 discrete Bianchi, 2x2 Stokes gluing, Landau-gauge Hodge optimality, Weighted Popoviciu variance ceiling, exact 2D Creutz string-tension isolation, bivariate rational Neumann-series contraction, explicit 24-root D4 256-tuple 4th-order O(4) isotropy, and Universal Finite-Spectrum RP Log-Convexity) with all 16 standalone repos and 135 post-archive AIRR Lean certificates.",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
       },
       {
