@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 172,
-  "bridge_modules": 28,
-  "repo_modules": 14,
+  "total_modules": 181,
+  "bridge_modules": 36,
+  "repo_modules": 15,
   "airr_modules": 130,
-  "total_theorems": 1239,
+  "total_theorems": 1304,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1463,6 +1463,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4BianchiIdentityAndHolonomyLoop.lean"
     },
     {
+      "path": "FrontierLean/D4ChessboardReflectionAndInfraredBound.lean",
+      "ok": true,
+      "theorem_count": 14,
+      "bytes": 12676,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "fss-chessboard-infrared",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ChessboardReflectionAndInfraredBound.lean"
+    },
+    {
       "path": "FrontierLean/D4CombesThomasBianchiSaturation.lean",
       "ok": true,
       "theorem_count": 9,
@@ -1472,6 +1483,17 @@
       "tag": "all-momentum-so4-ct",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4CombesThomasBianchiSaturation.lean"
+    },
+    {
+      "path": "FrontierLean/D4ContinuumLimitScalingWindowAndOsterwalderSchrader.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 7315,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "scaling-window-kallen-lehmann",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ContinuumLimitScalingWindowAndOsterwalderSchrader.lean"
     },
     {
       "path": "FrontierLean/D4Cycle10ComposedParametrix.lean",
@@ -1505,6 +1527,17 @@
       "tag": "dobrushin-kp-b16",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DobrushinContractionAndKP.lean"
+    },
+    {
+      "path": "FrontierLean/D4FeynmanKacTransferAndLogSobolev.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 6961,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "poincare-holley-stroock",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4FeynmanKacTransferAndLogSobolev.lean"
     },
     {
       "path": "FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean",
@@ -1576,7 +1609,7 @@
       "path": "FrontierLean/D4LexPolymerCounting.lean",
       "ok": true,
       "theorem_count": 3,
-      "bytes": 7525,
+      "bytes": 7504,
       "kind": "bridge",
       "source_id": "THE-ERIKSSON-PROGRAMME",
       "tag": "lex-polymer-a4-vs-a6",
@@ -1642,12 +1675,23 @@
       "path": "FrontierLean/D4PolymerK4Tetrahedron.lean",
       "ok": true,
       "theorem_count": 11,
-      "bytes": 12083,
+      "bytes": 12088,
       "kind": "bridge",
       "source_id": "THE-ERIKSSON-PROGRAMME",
       "tag": "polymer-k4-bridge",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4PolymerK4Tetrahedron.lean"
+    },
+    {
+      "path": "FrontierLean/D4RandomWalkSymanzikPolymerRepresentation.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 7386,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "symanzik-bfs-random-walk",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4RandomWalkSymanzikPolymerRepresentation.lean"
     },
     {
       "path": "FrontierLean/D4ReflectionPositivityVext.lean",
@@ -1661,6 +1705,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ReflectionPositivityVext.lean"
     },
     {
+      "path": "FrontierLean/D4RGContinuumScalingAndBetaFunction.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 6138,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "rg-beta-asymptotic-freedom",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4RGContinuumScalingAndBetaFunction.lean"
+    },
+    {
       "path": "FrontierLean/D4SchurWoodburyTelescopingAndFlow.lean",
       "ok": true,
       "theorem_count": 7,
@@ -1670,6 +1725,39 @@
       "tag": "schur-telescoping-af-flow",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SchurWoodburyTelescopingAndFlow.lean"
+    },
+    {
+      "path": "FrontierLean/D4SpectralGapAndPolyakovCenterSymmetry.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 5212,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "polyakov-center-symmetry",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SpectralGapAndPolyakovCenterSymmetry.lean"
+    },
+    {
+      "path": "FrontierLean/D4StaggeredGaugeInvarianceAndElitzur.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 5755,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "elitzur-wilson-loop-tree",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4StaggeredGaugeInvarianceAndElitzur.lean"
+    },
+    {
+      "path": "FrontierLean/D4StrongCouplingPolymerEntropy.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 7773,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "polymer-entropy-kp",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4StrongCouplingPolymerEntropy.lean"
     },
     {
       "path": "FrontierLean/D4SymanzikAnisotropyObstruction.lean",
@@ -1824,6 +1912,17 @@
       "tag": "97fddf6b",
       "date": "2026-12-01",
       "url": "https://github.com/lluiseriksson/ym-d4-lyapunov-beta0-heatkernel"
+    },
+    {
+      "path": "FrontierLean/Repos/ym_d4_multiscale_alln_b16_su3_rg__YmD4MultiscaleAllNB16Su3Rg.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 5802,
+      "kind": "repo",
+      "source_id": "ym-d4-multiscale-alln-b16-su3-rg",
+      "tag": "fc453ffb",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/ym-d4-multiscale-alln-b16-su3-rg"
     },
     {
       "path": "FrontierLean/Repos/ym_d4_os_oneill_vext_multiscale__YmD4OsOneillVextMultiscale.lean",

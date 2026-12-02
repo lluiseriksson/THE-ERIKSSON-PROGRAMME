@@ -50,4 +50,16 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-15"]["su2_clebsch_gordan_pairs_verified"] == 136
     assert res["certs"]["CERT-15"]["suN_tensor_splits_checked_N2_to_N32"] is True
     assert res["certs"]["CERT-15"]["gribov_small_field_interior_pos"] is True
+    assert res["certs"]["CERT-16"]["center_orbits_Z2_Z3_Z4_vanish_exact"] is True
+    assert res["certs"]["CERT-16"]["twoloop_beta_ratio_102_121_checked_N2_to_N64"] is True
+    assert res["certs"]["CERT-16"]["gwp_af_flavor_ceilings"] == {"SU(2)": 10, "SU(3)": 16, "SU(4)": 21, "SU(5)": 27}
+    assert res["certs"]["CERT-17"]["d4_vs_z4_conflict_footprint"] == [40, 54]
+    assert res["certs"]["CERT-17"]["closed_loop_gauge_invariant"] is True
+    assert res["certs"]["CERT-17"]["ym165_physical_links_b1"] == [96, 216]
+    assert res["certs"]["CERT-18"]["d4_bfs_2step_and_3step_returns"] == [24, 192]
+    assert res["certs"]["CERT-18"]["kallen_lehmann_ceiling_checked_t0_to_10"] is True
+    assert res["certs"]["CERT-18"]["rg_physical_corr_length_conserved_8steps"] is True
+    assert res["certs"]["CERT-19"]["sub_million_unified_exist_thresholds"] == [728584, 920005]
+    assert res["certs"]["CERT-19"]["su2_to_su10_hk_gt_dk_count"] == 9
+    assert res["certs"]["CERT-19"]["symanzik_d4_beats_z4_lw_tree_level"] is True
     assert len(res["master_sha256_16"]) == 16

@@ -8,7 +8,7 @@
   zero custom axioms, zero Classical.choice, zero Lean.ofReduceBool).
 
   Formally proves the lexicographic maximal-vertex polymer counting theorem from the
-  coordinated `lenovo-ym` continuum-limit polymer activity subthread alongside its
+  continuum-limit polymer-activity subprogramme alongside its
   exact first-principles 4D D4 root-system counterpart:
 
     Section 1 : Exact Lexicographic Maximal-Vertex Proof of `|gamma| >= 2k >= 6` on Z^d:

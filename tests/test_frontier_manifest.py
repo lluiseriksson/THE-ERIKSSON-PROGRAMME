@@ -91,3 +91,35 @@ def test_front_door_docs_match_frontier_counters() -> None:
         assert thms in text, f"{rel} missing current theorem count {thms}"
         assert papers in text, f"{rel} missing current AIRR paper count {papers}"
         assert latest_ym in text, f"{rel} missing latest YM deposit {latest_ym}"
+
+
+def test_no_internal_hostnames_in_public_docs() -> None:
+    """Public docs and FrontierLean sources must never expose internal workstation/LAN hostnames."""
+    import re
+    forbidden = re.compile(
+        r"(\blenovo\b|lenovo-ym|\bmsi\b|pc-main|ym-rg-frontier-agent|192\.168\.)",
+        re.IGNORECASE,
+    )
+    scan_paths = [
+        ROOT / "README.md",
+        ROOT / "CURRENT-STATE.md",
+        ROOT / "DASHBOARD.md",
+        ROOT / "HORIZON.md",
+        ROOT / "NEWS.md",
+        ROOT / "README-FOR-NEXT-MODEL.md",
+        ROOT / "ROADMAP.md",
+        ROOT / "SATELLITES.md",
+        ROOT / "YangMills" / "README.md",
+        ROOT / "YangMills" / "CLOSURE.md",
+        ROOT / "docs" / "FRONTIER-2026-12.md",
+        ROOT / "docs" / "YM-AIRR-CATALOG.md",
+        ROOT / "FrontierLean" / "README.md",
+    ] + sorted((ROOT / "FrontierLean").glob("*.lean"))
+    leaks: list[str] = []
+    for p in scan_paths:
+        if not p.exists():
+            continue
+        m = forbidden.search(p.read_text(encoding="utf-8"))
+        if m:
+            leaks.append(f"{p.relative_to(ROOT).as_posix()}: {m.group(0)!r}")
+    assert not leaks, f"Internal workstation/LAN hostnames leaked into public files: {leaks}"
