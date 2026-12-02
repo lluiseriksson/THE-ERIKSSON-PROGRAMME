@@ -1,7 +1,7 @@
 # DASHBOARD — Live Frontier & Historical Satellite Heartbeat
 
 > **Live December 2026 Frontier (`2026-12-02`):**
-> - **Vendored & CI-Verified Lean `4.36.0` Suite ([`FrontierLean/README.md`](FrontierLean/README.md)):** **154/154 modules GREEN** (`1,105` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`, compiled via [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml)).
+> - **Vendored & CI-Verified Lean `4.36.0` Suite ([`FrontierLean/README.md`](FrontierLean/README.md)):** **155/155 modules GREEN** (`1,114` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`, compiled via [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml)).
 > - **Active Standalone Frontier Fleet ([`SATELLITES.md`](SATELLITES.md)):** **13 standalone Lean `4.36.0` YM repos** (through Cycle #9 `ym-d4-parametrix-2loop-sun-w1 @ d1a419dc`) + **222 live AIRR.SCIENCE ARR-2026 YM/LGT papers** (through `YM-153`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md) & [`BIBLIOGRAPHY.bib`](BIBLIOGRAPHY.bib)).
 > - **Pinned Core (`YangMillsCore`, [`project-state.json`](project-state.json)):** `v4.29.0-rc6`, `8,466` jobs, `2,854` oracle readouts GREEN.
 >

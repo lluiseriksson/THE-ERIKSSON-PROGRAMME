@@ -1,7 +1,7 @@
 # FrontierLean — Standalone Lean 4.36.0 Yang–Mills Frontier Suite
 
-**Verified modules:** **154/154** (12 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
-**Total machine-checked theorems/lemmas:** **1105**  
+**Verified modules:** **155/155** (13 unified master bridge + 13 frontier repos + 129 AIRR.SCIENCE ARR-2026 YM/LGT papers)  
+**Total machine-checked theorems/lemmas:** **1114**  
 **Toolchain:** `leanprover/lean4:v4.36.0` (`lean -DwarningAsError=true`)  
 **Axiom & honesty audit:** **`0 sorry` · `0 warnings` · `0 custom axioms` · `0 Classical.choice` · `0 Lean.ofReduceBool`**  
 **CI workflow:** [`.github/workflows/frontier-lean-436.yml`](../.github/workflows/frontier-lean-436.yml) · **Verifier:** [`scripts/verify_frontier_lean_436.py`](../scripts/verify_frontier_lean_436.py) · **Manifest:** [`FrontierLean/MANIFEST.json`](MANIFEST.json)
@@ -14,11 +14,12 @@
 ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py
 ```
 
-## 1. Unified Frontier Bridge Modules (`FrontierLean/*.lean` · 12 modules · 101 theorems, 0 Classical.choice)
+## 1. Unified Frontier Bridge Modules (`FrontierLean/*.lean` · 13 modules · 110 theorems, 0 Classical.choice)
 
 | Date | Module | Scope | Thms |
 |---|---|---|---:|
 | 2026-12-02 | [`D4CombesThomasBianchiSaturation.lean`](D4CombesThomasBianchiSaturation.lean) | Universal for-all-$k \in \mathbb{Z}^4$ exact $SO(4)$ 2nd- & 4th-moment isotropy identities on 4D $D_4$ ($\sum (k\cdot r)^2 = 12|k|^2$, $\sum (k\cdot r)^4 = 12|k|^4$ vs. $\mathbb{Z}^4$ diagonal defect) + Combes–Thomas $m_{\mathrm{CT}} = \operatorname{arccosh}(2) = \ln(2+\sqrt{3})$ $p$-iterated decay (`YM-145`, `YM-152`) | 9 |
+| 2026-12-02 | [`D4Cycle10ComposedParametrix.lean`](D4Cycle10ComposedParametrix.lean) | Cycle #10 constructive-RG backbone: universal Courant–Fischer superadditivity & finite-sum orbit-weighted Bessel–IMS convexity floor theorem, quadratic `< 1,000` threshold scaling, 2-step composed Balaban parametrix norm bound ($b = 2$), and `YM-156` all-$\mathrm{SU}(N)$ $K$-staple Hessian positivity | 9 |
 | 2026-12-02 | [`D4HellerKarschToronAndGlueball.lean`](D4HellerKarschToronAndGlueball.lean) | Universal all-$N \ge 2$ Heller–Karsch finite-volume toron monotonicity ($3/22 < f_{\mathrm{toron}}(N) \le 2/11$), $\mathrm{SU}(5)$ zero-seed center closure & $\mathrm{SU}(6)$ MC margin, and $8.14\times$–$14.78\times$ rotational isotropy / $0^{++}$ glueball bridge | 5 |
 | 2026-12-02 | [`D4Index4SelfSimilarity.lean`](D4Index4SelfSimilarity.lean) | Direct $4 \times 4$ integer similarity matrix $M$ ($M^T M = M^2 = 2 I_4$, $\det M = 4$) proving self-similar index-4 decimation $D_4 \to 2 D_4^* \to 2 D_4$, exact $W(F_4)$ root-dual bijection $M(D_4) = 2 D_4^*$, and $12 \times 12$ Bloch optical-mode Schur $O(k^4)$ cancellation | 5 |
 | 2026-12-02 | [`D4IntermediateGapAlgebra.lean`](D4IntermediateGapAlgebra.lean) | Universal all-$N \ge 2$ 2-loop plaquette dominance ($D_4 < \mathbb{Z}^4$, universal $-1/2$ non-planar cancellation, strict monotonicity in $N$, finite-$N$ relative advantage amplification), exact finite Neumann-series parametrix contraction, 1-loop $b=2$ AF RG step-count ceilings from `4,691.4` / `1,000` into Color-0 $W_1$, $B_{16}$ sensitivity-halving doubling law crossing $1/12$, and complete Cycle #9 11-model $\mathrm{SU}(2..7)$ suite | 16 |

@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 154,
-  "bridge_modules": 12,
+  "total_modules": 155,
+  "bridge_modules": 13,
   "repo_modules": 13,
   "airr_modules": 129,
-  "total_theorems": 1105,
+  "total_theorems": 1114,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1439,6 +1439,17 @@
       "tag": "all-momentum-so4-ct",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4CombesThomasBianchiSaturation.lean"
+    },
+    {
+      "path": "FrontierLean/D4Cycle10ComposedParametrix.lean",
+      "ok": true,
+      "theorem_count": 9,
+      "bytes": 9725,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "cycle10-ims-parametrix",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle10ComposedParametrix.lean"
     },
     {
       "path": "FrontierLean/D4HellerKarschToronAndGlueball.lean",
