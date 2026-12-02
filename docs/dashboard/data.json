@@ -3,31 +3,31 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-02",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 205 modules, 1,437 theorems, 0 sorry, 0 Classical.choice) + 16 standalone 4D D4 YM repos (Cycles #1-#12) + 227 live AIRR.SCIENCE YM/LGT papers through YM-176.",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (205 Lean 4.36.0 modules, 1,437 theorems) + AST-pure zero-float Z/Q CERT-1..26",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6) + FrontierLean vendored & CI-verified (Lean v4.36.0: 211 modules, 1,470 theorems, 60 bridges, 0 sorry, 0 Classical.choice) + 16 standalone 4D D4 YM repos (Cycles #1-#12) + 228 live AIRR.SCIENCE YM/LGT papers through YM-176.",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (211 Lean 4.36.0 modules, 1,470 theorems, 60 bridges) + AST-pure zero-float Z/Q CERT-1..27",
     "clay_distance": "~1%-2% constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
-    "frontier": "Intermediate-coupling bridge between 4D D4 1-step constructive Balaban RG (1/g_0^2 >= 4,524.7 + FIRST 2-step FineSite-16 composed parametrix in Cycle #10) and Color-0 W1-Dobrushin mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta=0.28972 = 98.21% of ceiling); hRpoly remains open in YangMillsCore.",
+    "frontier": "Intermediate-coupling bridge between 4D D4 nonlinear n=2,3 L->inf constructive Balaban RG (Cycle #12 unconditional L=12->inf 448,508 / 561,890, 1-step 4,524.7) and Color-0 W1-Dobrushin mass-gap basin (ALL SU(2..10) HK > 1/pi^2 zero-seed; Cycle #12 B16 SU(2) Wilson 0.31472 > exact 2-link ceiling 0.30983); hRpoly remains open in YangMillsCore.",
     "research_updates": [
       {
-        "title": "4D D4 Cycle #10: FIRST 2-Step Composed Balaban Parametrix (FineSite-16, 746k DOFs) & 34.48x Collapse to 4,524.7",
+        "title": "4D D4 Cycle #12: Nonlinear n=2,3 L->inf Balaban Closure, 5.14x Quadratic-Pivot Collapse & Ghost-Free D4_Sym_Square MC",
         "date": "2026-12-02",
-        "status": "16 standalone Lean 4.36.0 repos (193 theorems, 0 sorry, 0 Classical.choice) + 205/205 FrontierLean modules (1,437 thms) + AST-pure zero-float Q verifiers (Cycles #1-#12).",
-        "note": "Cycle #10 (ym-d4-2step-parametrix-symanzik-su7-dk @ 490f503b) proves the FIRST contractive 2-step composed gauge-covariant Balaban parametrix (FineSite-16 746,496 DOFs, cut=(0.6748,0.6946)<1, 300x/30x Neumann refinement), collapses 1-step constructive Balaban threshold 34.48x to 4,524.7 (403,356x C1^cov crush), classifies all 282 W(F4) 4-link orbits with exact OS-RP vs Symanzik No-Go + 4 ghost-free rational Symanzik actions (Sym-Chair 20.6x equal-R isotropy), and proves 5 structural obstructions protecting < 1,000. Cycle #11 active.",
+        "status": "16 standalone Lean 4.36.0 repos (193 theorems, 0 sorry, 0 Classical.choice) + 211/211 FrontierLean modules (1,470 thms, 60 bridges) + AST-pure zero-float Q verifiers CERT-1..27 (Cycles #1-#12).",
+        "note": "Cycle #12 (ym-d4-nonlinear-n3-b16-2link-sym-mc @ 0617d525) proves the FIRST full nonlinear gauge-covariant n=2,3 L->inf Balaban closures (eps_param^(2)=0.000858, eps_param^(3)=0.000644, OS-positive 0.000191), collapses unconditional L=12->inf existence 5.14x via O(eps^3)/O(eps^4) quadratic pivot to 448,508/561,890 (conditioned 257,423), delivers the first live L=8 SU(3) confined bridge (<0.1 sigma), and runs the FIRST live ghost-free D4_Sym_Square MC (~10x tighter live isotropy chi2/dof = 0.042).",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/FRONTIER-2026-12.md"
       },
       {
-        "title": "Zero-seed Color-0 W1-Dobrushin breaks Douglas-Kazakov 1/pi^2 across ALL SU(2..7) + Barta-SL 98.21% SU(2) Wilson ceiling",
+        "title": "Zero-seed B16 SU(2) Wilson 0.31472 strictly breaks exact 2-link ceiling + ALL SU(2..10) HK > 1/pi^2 & 2-link Glauber-Poincare SU(3) records",
         "date": "2026-12-02",
-        "status": "100% zero-seed mpmath.iv + Lean 4.36.0 certified on 4D D4 (ym-d4-2step-parametrix-symanzik-su7-dk, 490f503b).",
-        "note": "Mode-Split L^q (110x ||K_t||_14 cut) + Conditional-Jensen positive-kernel lift ALL FIVE SU(3..7) HK strictly above DK 1/pi^2 (SU(3) 0.124040, SU(4) 0.115367, SU(5) 0.110856, SU(6) 0.108900, FIRST zero-seed SU(7) > DK at 0.104268!) alongside SU(2) 2-link HK 0.136093. 6-line Barta-SL theorem on S^3 certifies SU(2) Wilson beta=0.28972 (gamma=0.072430, 98.21% of entire single-link Haar-W1 ceiling 0.29501!) & B16 0.28510, while k=4 & B16 smash SU(7) center barrier in Haar-W1.",
-        "url": "https://github.com/lluiseriksson/ym-d4-2step-parametrix-symanzik-su7-dk"
+        "status": "100% zero-seed mpmath.iv + Lean 4.36.0 certified on 4D D4 (ym-d4-nonlinear-n3-b16-2link-sym-mc, 0617d525).",
+        "note": "Cycle #12 proves the FIRST-EVER zero-seed Wilson mass gap strictly above the exact interacting 2-link ceiling (B16 SU(2) beta=0.31472 > 0.30983 > 0.29501, 93.97% of 1/12) + B16 HK 0.13737, alongside a 3-line group-independent 2-link Glauber-Poincare theorem setting new SU(3) Wilson (0.42880) & HK (0.124532) records and ALL NINE SU(2..10) HK strictly above Douglas-Kazakov 1/pi^2.",
+        "url": "https://github.com/lluiseriksson/ym-d4-nonlinear-n3-b16-2link-sym-mc"
       },
       {
-        "title": "AIRR.SCIENCE Yang-Mills & LGT corpus reaches 222 live papers (through YM-156)",
+        "title": "60 Flagship Bridges Milestone & 228 Live AIRR.SCIENCE Yang-Mills / LGT Papers (through YM-176)",
         "date": "2026-12-02",
-        "status": "222 unique live ARR records (134 post-archive deposits; numbered frontier series YM-96..YM-156).",
-        "note": "Covers 4D D4 multi-step Schur-Woodbury determinant telescoping (YM-153), 4D Euclidean-ball Bessel-IMS localization (YM-152), twisted-circulant Zeeman Hessian spectra (YM-145), universal O'Neill-Faddeev-Popov center-vortex invariance (YM-144), universal Farkas no-go + V_ext/heat-kernel center eradication (YM-116..YM-119), and all-coupling lattice YM/QCD non-perturbative bounds.",
+        "status": "228 unique live ARR records (136 post-archive deposits through YM-176) + 211/211 Lean 4.36.0 modules (1,470 thms, 60 bridges, CERT-1..27).",
+        "note": "Unifies 60 flagship Lean 4.36.0 bridges (including explicit 24-root 4D D4 exact 4th-order O(4) rotational isotropy over all 256 tuples vs. Z^4 defect and Universal Finite-Spectrum Reflection-Positivity Log-Convexity G(t)^2 <= G(t-1)G(t+1)) with all 16 standalone repos and 135 post-archive AIRR Lean certificates through YM-169, YM-170, YM-173, YM-175, and YM-176.",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
       },
       {

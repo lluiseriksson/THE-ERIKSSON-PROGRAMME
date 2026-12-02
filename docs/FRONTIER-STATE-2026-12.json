@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T15:06:29Z",
+  "updated_utc": "2026-12-02T15:42:09Z",
   "date": "2026-12-02",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 193,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 227,
+    "airr_ym_lgt_unique_papers": 228,
     "airr_latest_ym_number": "YM-176",
-    "airr_ym_numbered_count": 38,
-    "airr_post_archive_papers": 139,
+    "airr_ym_numbered_count": 39,
+    "airr_post_archive_papers": 140,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 205,
-    "vendored_frontier_lean_436_theorems": 1437,
-    "unified_master_bridge_theorems": 406,
-    "bibliography_arr_2026_entries": 227,
+    "vendored_frontier_lean_436_modules": 211,
+    "vendored_frontier_lean_436_theorems": 1470,
+    "unified_master_bridge_theorems": 436,
+    "bibliography_arr_2026_entries": 228,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -252,6 +252,13 @@
       "title": "Factorized Cartan-Inverse Infinite-Irrep Tails for SU(N) Heat Kernels, Exact S^3 Bessel-Ratio Glauber-Stein Conditioning with Watson-Product Monotonicity, and the Q_4 Krawtchouk Isomorphism of the Four-Dimensional D_4 Star Block"
     },
     {
+      "ym_num": "YM-169",
+      "id": "ARR-2026-258FXV9ZTJ8RWTMD",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/",
+      "title": "Universal All-k-Link O(g^4) Commutator Equivalence, Exact All-SU(N) Two-Loop Tree-Gauge Duality on K_4, and Fricke-Vogt Spectral Gaps on the Four-Dimensional 16-Cell"
+    },
+    {
       "ym_num": "YM-165",
       "id": "ARR-2026-72QT3JERPK84DVKA",
       "date": "2026-12-02",
@@ -355,13 +362,6 @@
       "date": "2026-12-01",
       "url": "https://airr.science/papers/ARR-2026-6AA2NN2VZT9YQT4N/",
       "title": "Exact Four-Dimensional D_4 Color-0 Interaction-Graph Chromaticity (chi(G_1)=16), Universal Plaquette-Transitive Linearized Bianchi Defect-Energy Law with Non-Abelian K_4 Star Bounds, and Plaquette-Polymer Entropy vs. Hodge-1 Spectral Stiffness"
-    },
-    {
-      "ym_num": "YM-136",
-      "id": "ARR-2026-4E8RE6C52P9TZS16",
-      "date": "2026-12-01",
-      "url": "https://airr.science/papers/ARR-2026-4E8RE6C52P9TZS16/",
-      "title": "Four-Dimensional B_2 Spanning-Tree Hodge-Woodbury Hessian Floors, Non-Commutative Parity-Harmonic Schur O(eta^4) Cancellation, Multiscale Riccati-Thompson-Basel Closure, and Weighted Connes-Kreimer Antipode Truncation"
     }
   ]
 }
