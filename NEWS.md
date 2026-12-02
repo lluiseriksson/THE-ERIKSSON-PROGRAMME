@@ -1,6 +1,6 @@
 # Research news
 
-[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [221-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [YangMills](YangMills/README.md) · [hRpoly status](docs/HRPOLY-STATUS.md) · [Documentation](docs/README.md)
+[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [222-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [YangMills](YangMills/README.md) · [hRpoly status](docs/HRPOLY-STATUS.md) · [Documentation](docs/README.md)
 
 Selected developments with evidence and explicit scope. This is a reader's
 guide, not the complete verification ledger. Entries distinguish work in
@@ -15,7 +15,7 @@ frontier** while preserving the pinned `YangMillsCore` contract
 ([`project-state.json`](project-state.json)):
 
 - **13 new standalone frontier repositories (`177` Lean 4.36.0 theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` certificates):** spanning [`ym-onefactor-zerofree`](https://github.com/lluiseriksson/ym-onefactor-zerofree) (`2026-11-28`) through Cycles #1–#9 of the 4D $D_4$ programme ([`ym-d4-courant-w1-covariant-balaban-rg`](https://github.com/lluiseriksson/ym-d4-courant-w1-covariant-balaban-rg), `2026-12-01`). See [`SATELLITES.md`](SATELLITES.md).
-- **221 unique live Yang–Mills / Lattice Gauge Theory records on [airr.science](https://airr.science/):** including `133` post-archive deposits through **`YM-153`** ([`ARR-2026-0HAB0CNTTX9TY816`](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/), *Multi-Step Balaban Schur–Woodbury Determinant Telescoping and Asymptotic-Freedom...*). See [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+- **222 unique live Yang–Mills / Lattice Gauge Theory records on [airr.science](https://airr.science/):** including `133` post-archive deposits through **`YM-153`** ([`ARR-2026-0HAB0CNTTX9TY816`](https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/), *Multi-Step Balaban Schur–Woodbury Determinant Telescoping and Asymptotic-Freedom...*). See [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 - **Headline verified advances:**
   1. **4D $D_4$ 24-cell root-lattice Yang–Mills:** `0/4096` $O(a^2)$ interacting $SO(4)$ anisotropy residual, Optical-Mode Schur $O(k^4)$ cancellation, exact 24-mirror $W(F_4)$ OS reflection positivity (Site-RP + Link-RP + chessboard RP), and index-4 $Q^{\mathrm{OS}}$ block-spin decimation with exact 1-loop $b_0 = 11N/(48\pi^2)$ telescoping.
   2. **Zero-seed Color-0 $W_1$-Dobrushin breaking Douglas–Kazakov $1/\pi^2 \approx 0.101321$:** $\gamma_c = 0.135624$ on $\mathrm{SU}(2)$ HK (`1.339x` DK, `13.0x` $\mathbb{Z}^4$), $0.121905$ on $\mathrm{SU}(3)$ HK (`1.203x` DK), and $0.109982$ on $\mathrm{SU}(4)$ HK (`1.086x` DK).

@@ -1,9 +1,9 @@
 # Yang–Mills Programme — Archival Closure (`v1.0`) & Active December 2026 Continuation
 
-> **ACTIVE FRONTIER CONTINUATION (`2026-12-02`):** The `yang-mills-archive-v1.0` (`2026-11-23`) checkpoint documented below remains frozen and citable as the historical `~0.1%` baseline (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs). On `2026-11-28`, active Yang–Mills research resumed across the three-node autonomous fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme onto the active **`~1%–2%` constructive-RG frontier**: **13 new standalone Lean 4.36.0 frontier repositories** (`177` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`) and **221 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-153`**, `ARR-2026-0HAB0CNTTX9TY816`).
+> **ACTIVE FRONTIER CONTINUATION (`2026-12-02`):** The `yang-mills-archive-v1.0` (`2026-11-23`) checkpoint documented below remains frozen and citable as the historical `~0.1%` baseline (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs). On `2026-11-28`, active Yang–Mills research resumed across the three-node autonomous fleet (`pc-main`, `msi`, `lenovo-ym`), advancing the programme onto the active **`~1%–2%` constructive-RG frontier**: **13 new standalone Lean 4.36.0 frontier repositories** (`177` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`) and **222 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-153`**, `ARR-2026-0HAB0CNTTX9TY816`).
 >
 > - **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](../docs/FRONTIER-2026-12.md)
-> - **Complete 221-Paper AIRR Catalog:** [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md)
+> - **Complete 222-Paper AIRR Catalog:** [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md)
 > - **Machine-Readable Frontier Manifest:** [`docs/FRONTIER-STATE-2026-12.json`](../docs/FRONTIER-STATE-2026-12.json)
 > - **Updated Satellite & Frontier Fleet:** [`SATELLITES.md`](../SATELLITES.md)
 >

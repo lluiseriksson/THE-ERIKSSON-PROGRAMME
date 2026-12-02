@@ -1,8 +1,8 @@
-# CLAUDE.md — standing instructions (one repo, two programmes)
+# CLAUDE.md — standing instructions (`THE-ERIKSSON-PROGRAMME`)
 
-This repo hosts TWO programmes. PART I is the Surface Theorem closure
-(the paper track): ACTIVE and prioritized by owner instruction of
-2026-07-10 — read it first and work its task queue. PART II is the
+> **LIVE FRONTIER DIRECTIVE (`2026-12-02`):** The Surface Theorem (Part I below) closed and terminally sealed on `2026-07-28`. The active primary mission of this repository is the **4D $D_4$ Constructive-RG Yang–Mills Frontier** (`docs/FRONTIER-2026-12.md`, `FrontierLean/` [143 Lean `4.36.0` modules, `1,025` theorems, `0 sorry`, `0 warnings`, `0 Classical.choice`, CI-verified in `.github/workflows/frontier-lean-436.yml`], `BIBLIOGRAPHY.bib` [222 `ARR-2026` entries through `YM-156`], and `YangMillsCore` pinned at `v4.29.0-rc6` in `project-state.json`). Preserve 100% epistemic honesty: M4–M5 (4D continuum limit & OS/Wightman reconstruction) remain `OPEN` (`0%`).
+
+This repo historically hosted TWO programmes. PART I is the Surface Theorem closure (closed `2026-07-28`). PART II is the
 Yang–Mills Lean formalization programme: its rules remain binding for
 any work under YangMills/**, and it is precisely the “claimed bridge”
 that Part I’s Yang–Mills instruction says must be audited link-by-link

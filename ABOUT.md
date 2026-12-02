@@ -6,7 +6,7 @@ December 2026 constructive-RG frontier while never claiming an unconditional
 
 ## Live About text (≤ 350 chars)
 
-> Machine-checked SU(N) lattice Yang-Mills (Lean 4 YangMillsCore + FrontierLean 4.36.0: 141 modules, 1,001 theorems, 0 sorry, 0 Classical.choice + 13 4D D4 Balaban-RG/Color-0 frontier repos + 221 AIRR.SCIENCE papers through YM-153). No continuum Clay proof claimed.
+> Machine-checked SU(N) lattice Yang-Mills (Lean 4 YangMillsCore + FrontierLean 4.36.0: 143 modules, 1,025 theorems, 0 sorry, 0 Classical.choice + 13 4D D4 Balaban-RG/Color-0 frontier repos + 222 AIRR.SCIENCE papers through YM-156). No continuum Clay proof claimed.
 
 ## Recommended GitHub topics
 

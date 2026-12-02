@@ -24,12 +24,11 @@ automated ones). The short version:
 
 ## Before opening a PR
 
-* `python scripts/check_consistency.py` passes (CI enforces it).
-* `lake build YangMillsCore` is green locally; note the job count.
-* The ledger, the relevant `docs/*-PLAN.md`, and (if the frontier moved)
-  `HYPOTHESIS_FRONTIER.md` are updated in the same PR.
-* The Clay-distance statement (~0%, <0.1%) is unchanged unless you have
-  genuinely reduced a named obstruction — in which case, name it.
+* `python scripts/check_consistency.py` passes (CI enforces `0 sorry` & `0 axiom` across `YangMills/`, `Lean/`, and `FrontierLean/`).
+* `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` passes for any change under `FrontierLean/` (`143/143` modules, `0 sorry`, `0 warnings`, `0 Classical.choice`).
+* `python scripts/validate_documentation_state.py` and `python scripts/validate_dashboard.py` pass for any front-door or dashboard update.
+* `lake build YangMillsCore` is green for any change touching `YangMillsCore` (`project-state.json`).
+* Never claim a 4D continuum limit ($a \to 0$), OS/Wightman reconstruction, or Clay Millennium solution (`M4–M5` remain strictly `OPEN`).
 
 ## Review checklist
 
