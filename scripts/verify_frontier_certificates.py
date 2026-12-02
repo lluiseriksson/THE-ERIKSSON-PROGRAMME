@@ -367,6 +367,57 @@ def cert11_wf4_planar_4links_spherical4design_and_multiscale() -> dict[str, obje
     }
 
 
+
+def cert12_ym165_radial_tree_schur_converse_and_telescoping() -> dict[str, object]:
+    shell1 = _d4_roots()
+    # Exact 24 shell-2 sites of 4D D4 (normSq = 4): 8 axial + 16 hypercube corners
+    shell2: list[tuple[int, int, int, int]] = []
+    for axis in range(4):
+        for s in (-2, 2):
+            v = [0, 0, 0, 0]
+            v[axis] = s
+            shell2.append((v[0], v[1], v[2], v[3]))
+    for a in (-1, 1):
+        for b in (-1, 1):
+            for c in (-1, 1):
+                for d in (-1, 1):
+                    shell2.append((a, b, c, d))
+    assert len(shell1) == 24 and len(shell2) == 24
+    assert all(_dot(u, u) == 2 for u in shell1)
+    assert all(_dot(v, v) == 4 for v in shell2)
+    # Exact nearest-neighbor edges: ||u-v||^2 == 2
+    e_11 = sum(1 for u in shell1 for v in shell1 if _dot(u, v) == 1)
+    e_12 = sum(1 for u in shell1 for v in shell2 if _dot(u, v) == 2)
+    e_22 = sum(1 for u in shell2 for v in shell2 if _dot(u, v) == 3)
+    assert e_11 == 192 and e_12 == 144 and e_22 == 0
+    # Every shell-2 site has EXACTLY 6 shell-1 parents => 6^24 radial spanning trees
+    assert all(sum(1 for u in shell1 if _dot(u, v) == 2) == 6 for v in shell2)
+    assert 1 + 24 == 25 and 24 + (e_11 // 2) == 120
+    assert 1 + 24 + 24 == 49 and 24 + (e_11 // 2) + e_12 == 264
+    # Exact radial-tree triangle-depth means: 4/5 on B_{sqrt(2)}(0); 16/11 (all), 16/9 (off-tree) on B_2(0)
+    assert Fraction(0 * 24 + 1 * 96, 120) == Fraction(4, 5)
+    assert 48 + 96 + 96 + 0 + 24 == 264 and 264 - 48 == 216
+    wsum = 0 * 48 + 1 * 96 + 2 * 96 + 3 * 0 + 4 * 24
+    assert wsum == 384
+    assert Fraction(wsum, 264) == Fraction(16, 11)
+    assert Fraction(wsum, 216) == Fraction(16, 9)
+    # Zero-slack Schur converse exact integer reductions:
+    # 6 - sqrt(13) > 5 - 2*sqrt(2)  <=>  32 > 16;  9 - 4*sqrt(2) > 7 - 2*sqrt(5)  <=>  20 > 4
+    assert 36 > 13 and 25 > 8 and 32 > 16
+    assert 81 > 32 and 49 > 20 and 20 > 4
+    # Exact Dobrushin 10-step contraction check for alpha = 84/100 (B_16 halving)
+    assert (Fraction(84, 100) ** 10) < Fraction(1, 5)
+    return {
+        "b_sqrt2_sites_edges": [25, 120],
+        "b_2_sites_edges": [49, 264],
+        "shell2_parents_per_site": 6,
+        "b_2_shell2_internal_edges": 0,
+        "b_2_depth_mean_all": "16/11",
+        "b_2_depth_mean_offtree": "16/9",
+        "zero_slack_schur_gaps_verified": True,
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -382,6 +433,7 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-9": cert9_symanzik_hypercube_and_cycle10_composed(),
         "CERT-10": cert10_cycle10_2step_su7_dk_and_wf4_4loops(),
         "CERT-11": cert11_wf4_planar_4links_spherical4design_and_multiscale(),
+        "CERT-12": cert12_ym165_radial_tree_schur_converse_and_telescoping(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

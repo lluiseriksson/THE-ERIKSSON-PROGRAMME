@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 160,
-  "bridge_modules": 17,
+  "total_modules": 164,
+  "bridge_modules": 20,
   "repo_modules": 14,
-  "airr_modules": 129,
-  "total_theorems": 1153,
+  "airr_modules": 130,
+  "total_theorems": 1177,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -372,6 +372,17 @@
       "tag": "YM-156",
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM165_ARR-2026-72QT3JERPK84DVKA__Core.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 2573,
+      "kind": "airr",
+      "source_id": "ARR-2026-72QT3JERPK84DVKA",
+      "tag": "YM-165",
+      "date": "2026-12-02",
+      "url": "https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-00TP8EW7F88HR9R2__NondegFlavorQcdCerts.lean",
@@ -1463,6 +1474,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4Cycle10SymanzikBartaNoGo.lean"
     },
     {
+      "path": "FrontierLean/D4DobrushinContractionAndKP.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 8257,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "dobrushin-kp-b16",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DobrushinContractionAndKP.lean"
+    },
+    {
       "path": "FrontierLean/D4FourLinkWF4OrbitsAndMultiscale.lean",
       "ok": true,
       "theorem_count": 9,
@@ -1573,6 +1595,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4ReflectionPositivityVext.lean"
     },
     {
+      "path": "FrontierLean/D4SchurWoodburyTelescopingAndFlow.lean",
+      "ok": true,
+      "theorem_count": 7,
+      "bytes": 6712,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "schur-telescoping-af-flow",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4SchurWoodburyTelescopingAndFlow.lean"
+    },
+    {
       "path": "FrontierLean/D4SymanzikAnisotropyObstruction.lean",
       "ok": true,
       "theorem_count": 6,
@@ -1604,6 +1637,17 @@
       "tag": "fcc-telescoping-ym153",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4TelescopingFccCancellation.lean"
+    },
+    {
+      "path": "FrontierLean/D4YM165RadialTreeAndPolarLaw.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 10092,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "ym165-radial-tree-polar",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4YM165RadialTreeAndPolarLaw.lean"
     },
     {
       "path": "FrontierLean/Repos/ym_4d_hypercubic_rg_barriers__YM4DHypercubicRG.lean",
