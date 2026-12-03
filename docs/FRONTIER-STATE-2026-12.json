@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T04:25:06Z",
+  "updated_utc": "2026-12-03T05:27:29Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 18,
-    "standalone_ym_frontier_lean_theorems": 201,
+    "standalone_ym_frontier_repos": 19,
+    "standalone_ym_frontier_lean_theorems": 206,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 234,
-    "airr_latest_ym_number": "YM-182",
-    "airr_ym_numbered_count": 45,
-    "airr_post_archive_papers": 146,
+    "airr_ym_lgt_unique_papers": 235,
+    "airr_latest_ym_number": "YM-183",
+    "airr_ym_numbered_count": 46,
+    "airr_post_archive_papers": 147,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 579,
-    "vendored_frontier_lean_436_theorems": 2780,
-    "unified_master_bridge_theorems": 1710,
-    "bibliography_arr_2026_entries": 234,
+    "vendored_frontier_lean_436_modules": 601,
+    "vendored_frontier_lean_436_theorems": 2850,
+    "unified_master_bridge_theorems": 1770,
+    "bibliography_arr_2026_entries": 235,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (201 across 18 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (206 across 19 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -240,9 +240,26 @@
       "lean_theorems": 4,
       "homepage": "",
       "description": "Cycle #14: First 100% UNCONDITIONAL infinite-volume (L=12->inf) unified covariant Balaban existence STRICTLY BELOW 100,000 via exact signed K_res (98,368 D4_Qsym k=4 / 98,746 k=2; ThmQ_ExactQuad 71,469 & OS-positive D4_QOS 88,329 < 100,000!), FIRST nonlinear n=4 (b=4) L=12->inf closure & all-n fixed point (inf eps_exist^(n) >= 2.27e-5 under b^2=2 area contraction), Multi-Star 144-anchor B_16 zero-seed records (SU(2) Wilson beta=0.31688 = 94.62% of 1/12 & Joint-Sign HK gamma=0.13833 = 1.3653x DK = 96.20% of 0.14380) + singularity-free S^3 W_1 coupling (C_W1=8/(9pi), coupled B_16 MC alpha=0.5495 << 1), and FIRST infinite-volume Balaban closure on D4_Sym_Square strictly beating D4_Wilson_Tri on ALL 9 metrics at n=2 (cut_inf=0.1102, lam_par=0.3545) + live L=8 SU(3) D4_Sym_Square confined bridge (1.46% bare-MF gap, T3->4 chi2/dof=0.78) - Lean 4.36.0 (4/4, 0 sorry, 0 Classical.choice) + zero-float Q SHA c81b116776ddb3a4"
+    },
+    {
+      "repo": "ym-d4-alln-curv-contraction-os94k-purew1-sym2loop",
+      "url": "https://github.com/lluiseriksson/ym-d4-alln-curv-contraction-os94k-purew1-sym2loop",
+      "commit": "b14730b8",
+      "date": "2026-12-03",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 5,
+      "homepage": "",
+      "description": "Cycle #15: First rigorous L->inf m=3 curvature contraction on D4_Qsym k=4 (bare 0.52544 < 1, RG FP 0.71109 < 1, nonlinear cap 0.87054 < 1) + 1-step k=2 (0.98190 < 1) -> first unconditional all-n scale-uniform existence inf eps_exist^(n) >= 5.3034e-8 > 0; FIRST 100%-unconditional STRICT sub-100k OS-positive D4_QOS = 94,013 (-21,854 vs C14) & D4_Qsym = 75,928 (-22,440 vs C14); FIRST pure non-Poincare W_1 on S^3 (ZERO lam_1) strictly beating Color-0 Bakry-Emery 0.25000 (B_16 beta=0.26866 = 1.0746x BE, 1-link 0.25909 = 1.0364x BE) + new zero-seed SU(2) B_16 records HK gamma=0.13903 (96.68% of 0.14380) & Wilson beta=0.31741 (94.78% of 1/12); exact n=1 Zero-Cancellation Theorem ||D^3 S_SymSq||=30 + n=2 RG healing overtake + FIRST exact 8-10 digit 2-loop c2^{Sym-Sq}(N) (universal All-N c2_Sq < 0 proved in Lean; record-low c2/c1^2 = 0.10439 SU(2), 0.12516 SU(3)) - Lean 4.36.0 (5/5, 0 sorry, 0 Classical.choice) + AST-pure Q 8/8 SHA 56f345d8e8257b25"
     }
   ],
   "latest_airr_ym_series": [
+    {
+      "ym_num": "YM-183",
+      "id": "ARR-2026-7TB0ANQH209CGVV1",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/",
+      "title": "Non-Poincare Two-Stage (alpha, phi) Direct W_1 Optimal Transport Coupling on S^3, Exact Haar Kantorovich Ceiling 9*pi/128, and Partner-Disjoint Multi-Star Vector-Cancelled B_16 Heat-Bath Stein Certification Pushing 4D D_4 SU(2) Wilson Mass Gap to beta = 0.3167"
+    },
     {
       "ym_num": "YM-182",
       "id": "ARR-2026-6QB3660JDR8RDVT0",
@@ -375,13 +392,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/",
       "title": "Exact Four-Dimensional D_4 Color-0 Star Hypergraph Tilings and k-Monomial Stein Invariance, All-SU(N) Determinant-Channel Anomalies in Two-Block Courant-Fischer Gaps (N = 4), and Universal 2-Weingarten m_6-Cancellation"
-    },
-    {
-      "ym_num": "YM-145",
-      "id": "ARR-2026-1Z85PPR07E81A8AZ",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-1Z85PPR07E81A8AZ/",
-      "title": "Exact Twisted-Circulant Zeeman Spectra of Covariant SU(2) Plaquette Hessians, the Four-Dimensional D_4 Bochner-Weitzenbock Non-Cancellation Law, and Universal Plaquette-Transitive U(1) and 1/N^2 Two-Loop Plaquette Identities"
     }
   ]
 }

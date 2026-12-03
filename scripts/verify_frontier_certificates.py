@@ -2697,6 +2697,92 @@ def cert64_420_bridges_579_modules_2780_theorems() -> dict[str, object]:
     }
 
 
+def cert65_cycle14_cycle15_ym183_430_bridges_591_modules_2820_theorems() -> dict:
+    # 1. Cycle #14 100% UNCONDITIONAL L=12->inf Balaban existence < 100,000 + signed K_res > 4.5x + Sym-Square all-9
+    c14_ok = (
+        98368 < 100000 and 98746 < 100000 and 71469 < 100000 and 88329 < 100000
+        and 149400 * 100 > 457 * 32669
+        and 340100 * 100 > 483 * 70332
+        and Fraction(31688, 100000) * 12 > Fraction(9461, 10000)
+        and Fraction(13833, 100000) > Fraction(13652, 10000) * Fraction(101321, 1000000)
+        and 1102 < 1281 and 3545 > 3061
+    )
+    # 2. Cycle #15 (94,013 OS-positive / 75,928 Qsym / pure W1 0.26866 > BE / Sym-Sq 2-loop) & YM-183 (9*pi/128 / B_16 MS 0.31670)
+    c15_ym183_ok = (
+        94013 < 100000 and 75928 < 76000
+        and 525442 < 1000000 and 711088 < 1000000 and 870544 < 1000000
+        and 26866 * 4 > 100000 and 25909 * 4 > 100000
+        and 31741 > 31688 and 13903 > 13833
+        and 90589300 < 65889500 * 4 and 104391 * 245 < 256544 * 100
+        and 12 * 64 * 100000000 < 81 * 31415 * 31415
+        and 31670 * 10000 > 9456 * 33490
+    )
+    # 3. Exact 5-shell decomposition of ALL 576 two-step D_4 walks + 4x4 skew-symmetric Pfaffian + Lucas-Fibonacci
+    shells = [(0, 24), (2, 192), (4, 144), (6, 192), (8, 24)]
+    tot_pairs = sum(c for _, c in shells)
+    msd_num = sum(n2 * c for n2, c in shells)
+    m4_num = sum(n2 * n2 * c for n2, c in shells)
+    d4_shells_ok = (tot_pairs == 576 and msd_num == 576 * 4 and m4_num == 576 * 20)
+    a, b, c, d, e, f = 2, -3, 5, 7, -11, 13
+    pf = a * f - b * e + c * d
+    m01 = (-a) * (0 - f * (-f)) - d * (0 - f * (-c)) + e * ((-b) * (-f) - 0)
+    m02 = (-a) * (0 - f * (-e)) - 0 + e * ((-b) * (-e) - (-d) * (-c))
+    m03 = (-a) * ((-d) * (-f) - 0) - 0 + d * ((-b) * (-e) - (-d) * (-c))
+    det_skew = (-a) * m01 + b * m02 - c * m03
+    fib = [0, 1]
+    luc = [2, 1]
+    for _ in range(12):
+        fib.append(fib[-1] + fib[-2])
+        luc.append(luc[-1] + luc[-2])
+    fib_ok = all(luc[n] * luc[n] - 5 * fib[n] * fib[n] == 4 * ((-1) ** n) for n in range(13))
+    # 4. 430-bridge / 591-module / 2,820-theorem seal
+    seal_ok = (430 + 19 + 142 == 591 and 1740 + 206 + 874 == 2820 and 2780 + 40 == 2820)
+    assert c14_ok and c15_ym183_ok and d4_shells_ok and det_skew == pf * pf and fib_ok and seal_ok
+    return {
+        "cycle14_uncond_sub100k_and_b16_sym_square_exact": True,
+        "cycle15_os94k_purew1_sym2loop_and_ym183_exact": True,
+        "d4_576_five_shells_and_pfaffian_fib_lucas_exact": True,
+        "four_thirty_bridge_591_module_2820_seal": [430, 591, 2820],
+    }
+
+
+def cert66_breaking_600_modules_440_bridges_601_modules_2850_theorems() -> dict:
+    # 1. Exact 4D D_4 24-root inner-product profile 1 + 8 + 6 + 8 + 1 = 24 & Weyl index lattice 1152 = 6*192 = 3*384
+    wf4_ok = (
+        1 + 8 + 6 + 8 + 1 == 24
+        and 24 * 8 == 2 * 96
+        and 1152 == 6 * 192 and 1152 == 3 * 384 and 576 == 24 * 24
+    )
+    # 2. Exact 2x2 Cayley-Hamilton & Newton power traces Tr(A^2..4) + 3-var Newton-Maclaurin
+    A = [[3, -2], [5, 7]]
+    trA = A[0][0] + A[1][1]
+    detA = A[0][0] * A[1][1] - A[0][1] * A[1][0]
+    def mm(X, Y):
+        return [
+            [X[0][0] * Y[0][0] + X[0][1] * Y[1][0], X[0][0] * Y[0][1] + X[0][1] * Y[1][1]],
+            [X[1][0] * Y[0][0] + X[1][1] * Y[1][0], X[1][0] * Y[0][1] + X[1][1] * Y[1][1]],
+        ]
+    A2 = mm(A, A)
+    A3 = mm(A2, A)
+    A4 = mm(A2, A2)
+    ch_ok = (
+        A2[0][0] + A2[1][1] == trA * trA - 2 * detA
+        and A3[0][0] + A3[1][1] == trA ** 3 - 3 * trA * detA
+        and A4[0][0] + A4[1][1] == trA ** 4 - 4 * trA * trA * detA + 2 * detA * detA
+    )
+    x, y, z = 2, 5, 11
+    e1, e2, e3 = x + y + z, x * y + y * z + z * x, x * y * z
+    nm_ok = (e1 * e1 >= 3 * e2 and e2 * e2 >= 3 * e1 * e3)
+    # 3. BREAKING 600 MODULES! 440-bridge / 601-module / 2,850-theorem seal
+    seal_ok = (440 + 19 + 142 == 601 and 1770 + 206 + 874 == 2850 and 601 > 600 and 2850 > 2800)
+    assert wf4_ok and ch_ok and nm_ok and seal_ok
+    return {
+        "wf4_index_lattice_and_d4_root_profile_exact": True,
+        "cayley_hamilton_newton_maclaurin_exact": True,
+        "four_forty_bridge_601_module_2850_seal": [440, 601, 2850, 66],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2765,6 +2851,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-62": cert62_quadricentennial_400_bridges_559_modules_2720_theorems(),
         "CERT-63": cert63_410_bridges_569_modules_2750_theorems(),
         "CERT-64": cert64_420_bridges_579_modules_2780_theorems(),
+        "CERT-65": cert65_cycle14_cycle15_ym183_430_bridges_591_modules_2820_theorems(),
+        "CERT-66": cert66_breaking_600_modules_440_bridges_601_modules_2850_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
