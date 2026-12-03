@@ -215,4 +215,12 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-58"]["transfer_log_convex_and_bell_cumulants_exact"] is True
     assert res["certs"]["CERT-58"]["full_360_circle_24_divisors_and_wf4_commensurable"] is True
     assert res["certs"]["CERT-58"]["full_circle_360_bridge_518_module_2588_seal"] == [360, 518, 2588, 58]
+    assert res["certs"]["CERT-59"]["dirichlet4_tent_greens_and_su3_cubic_pure_gluon_exact"] is True
+    assert res["certs"]["CERT-59"]["ym_dominant_energy_condition_and_pell10_exact"] is True
+    assert res["certs"]["CERT-59"]["exceptional_weyl_indices_and_ym182_hk_1365_dk_exact"] is True
+    assert res["certs"]["CERT-59"]["breaking_2600_thms_370_bridge_529_module_2624_seal"] == [370, 529, 2624]
+    assert res["certs"]["CERT-60"]["su4_tensor_and_all_rank_kstring_binding_exact"] is True
+    assert res["certs"]["CERT-60"]["gaussian_cumulants_4_6_8_zero_and_4actions_exact"] is True
+    assert res["certs"]["CERT-60"]["traceless_mat2_clifford_and_multistep_creutz_exact"] is True
+    assert res["certs"]["CERT-60"]["cert60_380_bridge_539_module_2656_ym182_seal"] == [380, 539, 2656, 60]
     assert len(res["master_sha256_16"]) == 16

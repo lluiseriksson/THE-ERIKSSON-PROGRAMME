@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T02:42:37Z",
+  "updated_utc": "2026-12-03T03:17:35Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 201,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 233,
-    "airr_latest_ym_number": "YM-181",
-    "airr_ym_numbered_count": 44,
-    "airr_post_archive_papers": 145,
+    "airr_ym_lgt_unique_papers": 234,
+    "airr_latest_ym_number": "YM-182",
+    "airr_ym_numbered_count": 45,
+    "airr_post_archive_papers": 146,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 518,
-    "vendored_frontier_lean_436_theorems": 2588,
-    "unified_master_bridge_theorems": 1523,
-    "bibliography_arr_2026_entries": 233,
+    "vendored_frontier_lean_436_modules": 539,
+    "vendored_frontier_lean_436_theorems": 2656,
+    "unified_master_bridge_theorems": 1586,
+    "bibliography_arr_2026_entries": 234,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -244,6 +244,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-182",
+      "id": "ARR-2026-6QB3660JDR8RDVT0",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-6QB3660JDR8RDVT0/",
+      "title": "Exact Wilson-Bessel Measure Matching on S^3, Joint-Sign c_1^eta < 0 Operator-Norm Cancellation, Exact Five-Term G_2 Identities, and Multi-Star Anchor Grouping Certifying Four-Dimensional D_4 SU(2) Heat-Kernel Mass Gap to 1.365 gamma_DK"
+    },
+    {
       "ym_num": "YM-181",
       "id": "ARR-2026-2YQ53P57EQ9919FB",
       "date": "2026-12-03",
@@ -375,13 +382,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-1Z85PPR07E81A8AZ/",
       "title": "Exact Twisted-Circulant Zeeman Spectra of Covariant SU(2) Plaquette Hessians, the Four-Dimensional D_4 Bochner-Weitzenbock Non-Cancellation Law, and Universal Plaquette-Transitive U(1) and 1/N^2 Two-Loop Plaquette Identities"
-    },
-    {
-      "ym_num": "YM-144",
-      "id": "ARR-2026-3DZWZGWQZV9N681W",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/",
-      "title": "Universal Center-Vortex Invariance of O'Neill-Faddeev-Popov Bakry-Emery Curvature, Closed-Form Spectral Laws on Complete-Graph and 4D D_4 Quotient Tori, and Exact Non-Flat SU(2) Curvature Spectra on Elementary Simplices"
     }
   ]
 }
