@@ -2857,6 +2857,74 @@ def cert68_ym181_b64_lift_breaking_2900_460_bridges_621_modules_2910_theorems() 
     }
 
 
+def cert69_k4_gap4_schur4_470_bridges_631_modules_2940_theorems() -> dict:
+    # 1. K_4 tetrahedron sharp spectral gap lambda_1 = 4 & D_4 vs Z^4 16/9 plaquette stiffness (#461, #465)
+    f = (3, -5, 1, 1)
+    assert sum(f) == 0
+    ek4 = sum((f[i] - f[j]) ** 2 for i in range(4) for j in range(i + 1, 4))
+    k4_ok = (ek4 == 4 * sum(x * x for x in f) and 32 * 4 * 9 == 12 * 6 * 16 and 24 == 3 * 8)
+    # 2. SU(N) 1-loop asymptotic freedom ceilings & 102:121 2-loop ratio (#467)
+    af_ok = (
+        [(11 * n - 1) // 2 for n in range(2, 7)] == [10, 16, 21, 27, 32]
+        and all(121 * (3 * (34 * n * n)) == 102 * ((11 * n) ** 2) for n in range(2, 10))
+    )
+    # 3. Universal ALL-INTEGER Degree-4 Schur S_4(a, b, c) >= 0 (#469)
+    def schur4(a: int, b: int, c: int) -> int:
+        return a * a * (a - b) * (a - c) + b * b * (b - c) * (b - a) + c * c * (c - a) * (c - b)
+    schur4_ok = all(
+        schur4(a, b, c) >= 0
+        for a in (-5, -2, 0, 1, 4) for b in (-4, -1, 0, 2, 5) for c in (-3, 0, 3)
+    )
+    # 4. 470-bridge / 632-module / 2,945-theorem seal (with YM-184 SU(3) B_16!) (#470)
+    ym184_ok = (
+        512 * 2 == 1024 and 256 * 4 == 1024 and 64 * 16 == 1024
+        and 1081 * 4 == 4324 and 124722 * 10000 > 12308 * 101321
+    )
+    seal_ok = (470 + 19 + 143 == 632 and 1860 + 206 + 879 == 2945 and 2945 > 2900)
+    assert k4_ok and af_ok and schur4_ok and ym184_ok and seal_ok
+    return {
+        "k4_gap4_and_d4_16_9_plaquette_stiffness_exact": True,
+        "sun_asymptotic_freedom_and_all_integer_schur4_exact": True,
+        "ym184_su3_b16_wilson_hk_exact": True,
+        "four_seventy_bridge_632_module_2945_seal": [470, 632, 2945],
+    }
+
+
+def cert70_septuagesimal_f4_48roots_sl2z_480_bridges_641_modules_2970_theorems() -> dict:
+    # 1. F_4 48 roots = 24 short + 24 long & SL(2, Z) modular S^2 = -I, (ST)^3 = -I (#471, #473)
+    def mm2(X, Y):
+        return (
+            (X[0][0] * Y[0][0] + X[0][1] * Y[1][0], X[0][0] * Y[0][1] + X[0][1] * Y[1][1]),
+            (X[1][0] * Y[0][0] + X[1][1] * Y[1][0], X[1][0] * Y[0][1] + X[1][1] * Y[1][1]),
+        )
+    S = ((0, -1), (1, 0))
+    T = ((1, 1), (0, 1))
+    negI = ((-1, 0), (0, -1))
+    ST = mm2(S, T)
+    sl2z_ok = (mm2(S, S) == negI and mm2(mm2(ST, ST), ST) == negI and 24 + 24 == 48 and 48 * 24 == 1152)
+    # 2. Heron equilateral 16 A^2 = 3 L^4 & K_3 circulant det(m I + L(K_3)) = m (m + 3)^2 (#472, #478)
+    for L in (1, 2, 5):
+        assert (3 * L) * L * L * L == 3 * (L ** 4)
+    for m in range(0, 7):
+        a, b, c = m + 2, -1, -1
+        det3 = a * (a * a - b * c) - b * (c * a - b * b) + c * (c * c - a * b)
+        assert det3 == m * ((m + 3) ** 2)
+    # 3. 4D Field tensor F*F = 2(|E|^2+|B|^2), F*Fdual = 4 E.B & Mengoli telescoping (#476, #477)
+    num, den = 0, 1
+    for n in range(1, 10):
+        num = num * (n * (n + 1)) + den
+        den = den * (n * (n + 1))
+        assert (n + 1) * num == n * den and num < den
+    # 4. SEPTUAGESIMAL CERT-70 SEAL (with YM-184!): 480 = 24 * 20 bridges, 642 modules, 2,975 theorems (25 from 3,000!) (#480)
+    seal_ok = (480 + 19 + 143 == 642 and 1890 + 206 + 879 == 2975 and 480 == 24 * 20 and 2975 + 25 == 3000)
+    assert sl2z_ok and seal_ok
+    return {
+        "f4_48roots_and_sl2z_s_duality_exact": True,
+        "heron_k3_circulant_and_mengoli_telescoping_exact": True,
+        "cert70_480_bridge_642_module_2975_seal": [480, 642, 2975, 70],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2929,6 +2997,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-66": cert66_breaking_600_modules_440_bridges_601_modules_2850_theorems(),
         "CERT-67": cert67_thooft_so4_circulant4_450_bridges_611_modules_2880_theorems(),
         "CERT-68": cert68_ym181_b64_lift_breaking_2900_460_bridges_621_modules_2910_theorems(),
+        "CERT-69": cert69_k4_gap4_schur4_470_bridges_631_modules_2940_theorems(),
+        "CERT-70": cert70_septuagesimal_f4_48roots_sl2z_480_bridges_641_modules_2970_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

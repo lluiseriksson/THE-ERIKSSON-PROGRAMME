@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T06:05:04Z",
+  "updated_utc": "2026-12-03T06:58:35Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 206,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 235,
-    "airr_latest_ym_number": "YM-183",
-    "airr_ym_numbered_count": 46,
-    "airr_post_archive_papers": 147,
+    "airr_ym_lgt_unique_papers": 236,
+    "airr_latest_ym_number": "YM-184",
+    "airr_ym_numbered_count": 47,
+    "airr_post_archive_papers": 148,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 621,
-    "vendored_frontier_lean_436_theorems": 2910,
-    "unified_master_bridge_theorems": 1830,
-    "bibliography_arr_2026_entries": 235,
+    "vendored_frontier_lean_436_modules": 642,
+    "vendored_frontier_lean_436_theorems": 2975,
+    "unified_master_bridge_theorems": 1890,
+    "bibliography_arr_2026_entries": 236,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -254,6 +254,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-184",
+      "id": "ARR-2026-6YX4SVNST39FWRP4",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/",
+      "title": "Physical SU(3) Multi-Block (B_2, B_4, B_16) Heat-Bath Stein Certification on Four-Dimensional D_4: Exact L=2 Character Hypercontractivity, Integrated-Stein Operator-Norm Bounds, Linear-Leading Subtraction, and Breaking the Single-Link Ceiling for Wilson and Heat-Kernel Yang-Mills"
+    },
+    {
       "ym_num": "YM-183",
       "id": "ARR-2026-7TB0ANQH209CGVV1",
       "date": "2026-12-03",
@@ -385,13 +392,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-5PVXGS7FV0812978/",
       "title": "All-Distance Parisi-Petronzio-Rapuano Multihit Exactness on 4D D_4, Even-N Z_2-Parity Wilson Bessel Identities with the SU(2) Pseudoreality Dichotomy, and Sharp SU(N) Irrep Derivative Norms and Zero-IMS Balaban Parametrix Positivity"
-    },
-    {
-      "ym_num": "YM-146",
-      "id": "ARR-2026-2F0MZMCQMH8WZR05",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-2F0MZMCQMH8WZR05/",
-      "title": "Exact Four-Dimensional D_4 Color-0 Star Hypergraph Tilings and k-Monomial Stein Invariance, All-SU(N) Determinant-Channel Anomalies in Two-Block Courant-Fischer Gaps (N = 4), and Universal 2-Weingarten m_6-Cancellation"
     }
   ]
 }
