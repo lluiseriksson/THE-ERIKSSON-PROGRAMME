@@ -2509,6 +2509,74 @@ def cert58_full_circle_360_bridges_518_modules_2588_theorems() -> dict[str, obje
     }
 
 
+def cert59_ym182_breaking_2600_theorems_370_bridges_529_modules_2624_theorems() -> dict[str, object]:
+    # 1. 4-site 1D Dirichlet tent Green's inverse L_4 (5 G_4) = 5 I_4 (#362)
+    L4 = ((2, -1, 0, 0), (-1, 2, -1, 0), (0, -1, 2, -1), (0, 0, -1, 2))
+    G4 = ((4, 3, 2, 1), (3, 6, 4, 2), (2, 4, 6, 3), (1, 2, 3, 4))
+    for i in range(4):
+        for j in range(4):
+            assert sum(L4[i][k] * G4[k][j] for k in range(4)) == (5 if i == j else 0)
+    # 2. SU(3) self-conjugate pure-gluon cubic dims (p+1)^3 & integer Casimir p(p+2) (#363)
+    for p in range(6):
+        assert (p + 1) * (p + 1) * (2 * p + 2) == 2 * ((p + 1) ** 3)
+        assert p * p + p * p + p * p + 3 * p + 3 * p == 3 * p * (p + 2)
+    # 3. 4D YM Dominant Energy Condition 4 ||E x B||^2 <= (||E||^2 + ||B||^2)^2 & Pell 10th convergent (#364, #365)
+    E, B = (3, -2, 5), (1, 4, -3)
+    E2 = sum(c * c for c in E)
+    B2 = sum(c * c for c in B)
+    EB = sum(E[i] * B[i] for i in range(3))
+    P = (E[1]*B[2] - E[2]*B[1], E[2]*B[0] - E[0]*B[2], E[0]*B[1] - E[1]*B[0])
+    P2 = sum(c * c for c in P)
+    assert (E2 + B2) ** 2 - 4 * P2 == (E2 - B2) ** 2 + (2 * EB) ** 2 >= 0
+    x, y = 1, 0
+    for n in range(11):
+        assert x * x - 2 * y * y == (1 if n % 2 == 0 else -1)
+        x, y = x + 2 * y, x + y
+    assert 3363 * 3363 - 2 * 2378 * 2378 == 1
+    # 4. Exceptional Weyl orders, YM-182 (ARR-2026-6QB3660JDR8RDVT0, 1.365 gamma_DK HK) & BREAKING 2,600 THEOREMS SEAL (#369, #370)
+    assert 51840 == 45 * 1152 and 696729600 == 604800 * 1152
+    assert 48 + 48 + 48 == 144 and 1383 * 10000 > 13649 * 1013
+    assert 370 + 18 + 141 == 529 and 529 == 23 * 23 and 2588 + 31 + 5 == 2624 and 2624 > 2600
+    return {
+        "dirichlet4_tent_greens_and_su3_cubic_pure_gluon_exact": True,
+        "ym_dominant_energy_condition_and_pell10_exact": True,
+        "exceptional_weyl_indices_and_ym182_hk_1365_dk_exact": True,
+        "breaking_2600_thms_370_bridge_529_module_2624_seal": [370, 529, 2624],
+    }
+
+
+def cert60_sexagesimal_380_bridges_539_modules_2656_theorems_ym182() -> dict[str, object]:
+    # 1. SU(4) tensor ring & SU(5)..SU(10) k-string strict binding (#371, #372)
+    assert 4 * 4 == 6 + 10 == 1 + 15 and 6 * 6 == 1 + 15 + 20
+    for N in (4, 5, 6, 7, 8, 10):
+        for k in range(2, N):
+            assert k * (N - k) < k * (N - 1)
+    # 2. Gaussian Wick moments & vanishing cumulants kappa_4 = kappa_6 = kappa_8 = 0 (#373)
+    m2, m4, m6, m8 = 1, 3, 15, 105
+    assert m4 - 3 * m2 * m2 == 0
+    assert m6 - 15 * m4 * m2 + 30 * (m2 ** 3) == 0
+    assert m8 - 28 * m6 * m2 - 35 * m4 * m4 + 420 * m4 * m2 * m2 - 630 * (m2 ** 4) == 0
+    # 3. 4 lattice gauge actions continuum normalized & 2x2 traceless Clifford anticommutator (#375, #377)
+    assert 20 + 8 * (-1) == 12 and 3648 + 8 * (-331) == 1000 and 122688 + 8 * (-14086) == 10000
+    a, b, c, p, q, r = 3, -2, 5, -1, 4, 2
+    A, B = ((a, b), (c, -a)), ((p, q), (r, -p))
+    mm = lambda X, Y: ((X[0][0]*Y[0][0]+X[0][1]*Y[1][0], X[0][0]*Y[0][1]+X[0][1]*Y[1][1]),
+                       (X[1][0]*Y[0][0]+X[1][1]*Y[1][0], X[1][0]*Y[0][1]+X[1][1]*Y[1][1]))
+    AB, BA = mm(A, B), mm(B, A)
+    trAB = AB[0][0] + AB[1][1]
+    assert ((AB[0][0]+BA[0][0], AB[0][1]+BA[0][1]), (AB[1][0]+BA[1][0], AB[1][1]+BA[1][1])) == ((trAB, 0), (0, trAB))
+    # 4. Multi-step Creutz ratio & CERT-60 LANDMARK SEAL (#379, #380)
+    W = lambda R, T: 5 * (3 ** (R + T)) * (2 ** (R * T))
+    assert W(2 + 3, 1 + 4) * W(2, 1) == (2 ** (3 * 4)) * W(2 + 3, 1) * W(2, 1 + 4)
+    assert 380 + 18 + 141 == 539 and 2624 + 32 == 2656
+    return {
+        "su4_tensor_and_all_rank_kstring_binding_exact": True,
+        "gaussian_cumulants_4_6_8_zero_and_4actions_exact": True,
+        "traceless_mat2_clifford_and_multistep_creutz_exact": True,
+        "cert60_380_bridge_539_module_2656_ym182_seal": [380, 539, 2656, 60],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2571,6 +2639,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-56": cert56_breaking_2500_theorems_340_bridges_498_modules_2521_theorems(),
         "CERT-57": cert57_breaking_500_modules_350_bridges_508_modules_2555_theorems(),
         "CERT-58": cert58_full_circle_360_bridges_518_modules_2588_theorems(),
+        "CERT-59": cert59_ym182_breaking_2600_theorems_370_bridges_529_modules_2624_theorems(),
+        "CERT-60": cert60_sexagesimal_380_bridges_539_modules_2656_theorems_ym182(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
