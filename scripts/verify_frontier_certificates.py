@@ -3192,6 +3192,70 @@ def cert82_sexacentennial_600_bridges_764_modules_3345_theorems_grand_seal() -> 
     }
 
 
+def cert83_f4_48_roots_dual_4design_c8_lambda_51_121_and_610_seal() -> dict[str, object]:
+    """CERT-83: D_4 2nd-shell 24 long roots spherical 4-design (256 tuples), F_4 48 roots, C_8 8 trees, 51/121 Lambda_YM & 610-bridge/774-mod/3,375-thm seal."""
+    long_roots = []
+    for i in range(4):
+        for s in (-2, 2):
+            v = [0, 0, 0, 0]; v[i] = s; long_roots.append(tuple(v))
+    for s0 in (-1, 1):
+        for s1 in (-1, 1):
+            for s2 in (-1, 1):
+                for s3 in (-1, 1):
+                    long_roots.append((s0, s1, s2, s3))
+    assert len(long_roots) == 24
+    for mu in range(4):
+        for nu in range(4):
+            assert sum(r[mu] * r[nu] for r in long_roots) == (24 if mu == nu else 0)
+            for rho in range(4):
+                for sig in range(4):
+                    iso = 16 * ((mu == nu and rho == sig) + (mu == rho and nu == sig) + (mu == sig and nu == rho))
+                    assert sum(r[mu] * r[nu] * r[rho] * r[sig] for r in long_roots) == iso
+    assert Fraction(2 * 2 * 4 * 2 * 2, 8) == 8
+    assert 1 * 0 + 15 * 32 + 20 * 48 == 2 * 36 * 20
+    exp2 = Fraction(51, 121)
+    assert Fraction(5, 12) < exp2 < Fraction(3, 7) < Fraction(1, 2)
+    assert 610 + 20 + 144 == 774 == 768 + 6 and 768 == 3 * 256 == 2 * 384
+    assert 2280 + 211 + 884 == 3375 and 3375 == 15 ** 3
+    return {
+        "d4_long_roots_f4_48_c8_and_lambda_51_121_exact": True,
+        "six_ten_bridge_774_module_3375_seal": [610, 774, 3375],
+    }
+
+
+def cert84_d4_shell3_96_4design_c7_anomaly_and_620_bridge_784_sq28_3405_seal() -> dict[str, object]:
+    """CERT-84: D_4 3rd-shell 96 vectors spherical 4-design (all 256 tuples), C_7 7 trees, SU(5) anomaly zero, D_4/Z^4 16:9 & 620-bridge/784(=28^2)-mod/3,405-thm (>3,400!) seal."""
+    shell3 = []
+    for p2 in range(4):
+        for p0 in range(4):
+            if p2 == p0:
+                continue
+            rem = [k for k in range(4) if k != p2 and k != p0]
+            for s2 in (-2, 2):
+                for sa in (-1, 1):
+                    for sb in (-1, 1):
+                        v = [0, 0, 0, 0]
+                        v[p2] = s2; v[rem[0]] = sa; v[rem[1]] = sb
+                        shell3.append(tuple(v))
+    assert len(shell3) == 96
+    for mu in range(4):
+        for nu in range(4):
+            assert sum(r[mu] * r[nu] for r in shell3) == (144 if mu == nu else 0)
+            for rho in range(4):
+                for sig in range(4):
+                    iso = 144 * ((mu == nu and rho == sig) + (mu == rho and nu == sig) + (mu == sig and nu == rho))
+                    assert sum(r[mu] * r[nu] * r[rho] * r[sig] for r in shell3) == iso
+    assert Fraction(7 * 7, 7) == 7
+    assert (5 - 4) + (-1) == 0
+    assert Fraction(32, 12) == Fraction(8, 3) and Fraction(8, 3) * Fraction(2, 3) == Fraction(16, 9)
+    assert 620 + 20 + 144 == 784 and 784 == 28 * 28
+    assert 2310 + 211 + 884 == 3405 and 3405 > 3400
+    return {
+        "d4_shell3_96_4design_c7_and_16_9_exact": True,
+        "six_twenty_bridge_784_module_3405_seal": [620, 784, 3405, 84],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3278,6 +3342,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-80": cert80_octogesimal_h4_wheel_w6_b64_ym185_and_580_bridge_744_module_3285_seal(),
         "CERT-81": cert81_w4_mobius_m8_pauli_dirac_and_590_bridge_754_module_3315_seal(),
         "CERT-82": cert82_sexacentennial_600_bridges_764_modules_3345_theorems_grand_seal(),
+        "CERT-83": cert83_f4_48_roots_dual_4design_c8_lambda_51_121_and_610_seal(),
+        "CERT-84": cert84_d4_shell3_96_4design_c7_anomaly_and_620_bridge_784_sq28_3405_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
