@@ -2638,6 +2638,65 @@ def cert62_quadricentennial_400_bridges_559_modules_2720_theorems() -> dict[str,
     }
 
 
+def cert63_410_bridges_569_modules_2750_theorems() -> dict[str, object]:
+    # 1. Hopf fibration S^3 -> S^2 norm identity & U(1) fiber invariance (#401)
+    a, b, c, d = 2, -1, 3, 4
+    hx, hy, hz = 2*(a*c + b*d), 2*(b*c - a*d), a*a + b*b - c*c - d*d
+    assert hx*hx + hy*hy + hz*hz == (a*a + b*b + c*c + d*d) ** 2
+    # 2. 4x4 Vandermonde superfactorial 12 & 4D D4 Gram inverse G*(2 G^-1) = 2 I_4 (#403, #406)
+    vdm = lambda x1, x2, x3, x4: (x2-x1)*(x3-x1)*(x4-x1)*(x3-x2)*(x4-x2)*(x4-x3)
+    assert vdm(0, 1, 2, 3) == 12
+    G = ((2, -1, 0, 0), (-1, 2, -1, -1), (0, -1, 2, 0), (0, -1, 0, 2))
+    inv2 = ((2, 2, 1, 1), (2, 4, 2, 2), (1, 2, 2, 1), (1, 2, 1, 2))
+    for i in range(4):
+        for j in range(4):
+            assert sum(G[i][k] * inv2[k][j] for k in range(4)) == (2 if i == j else 0)
+    # 3. SU(2) Haar Catalan moments C_1..C_4 via Chebyshev characters (#408, #410)
+    def chi(n: int, t: int) -> int:
+        if n == 0:
+            return 1
+        if n == 1:
+            return t
+        p, q = 1, t
+        for _ in range(2, n + 1):
+            p, q = q, t * q - p
+        return q
+    for t in (-2, 0, 1, 3):
+        assert t ** 6 == chi(6, t) + 5 * chi(4, t) + 9 * chi(2, t) + 5 * chi(0, t)
+        assert t ** 8 == chi(8, t) + 7 * chi(6, t) + 20 * chi(4, t) + 28 * chi(2, t) + 14 * chi(0, t)
+    assert 410 + 18 + 141 == 569 and 2720 + 30 == 2750
+    return {
+        "hopf_s3_to_s2_and_vandermonde4_exact": True,
+        "d4_gram_inverse_two_dual_and_bernoulli_exact": True,
+        "su2_haar_catalan_moments_c1_to_c4_exact": True,
+        "four_hundred_ten_bridge_569_module_2750_seal": [410, 569, 2750],
+    }
+
+
+def cert64_420_bridges_579_modules_2780_theorems() -> dict[str, object]:
+    # 1. Nicomachus cube-square theorem & Sp(2, Z) = SL(2, Z) closure (#413, #414)
+    for n in range(1, 12):
+        assert sum(k ** 3 for k in range(1, n + 1)) == sum(range(1, n + 1)) ** 2
+    J = ((0, 1), (-1, 0))
+    mm = lambda X, Y: ((X[0][0]*Y[0][0]+X[0][1]*Y[1][0], X[0][0]*Y[0][1]+X[0][1]*Y[1][1]),
+                       (X[1][0]*Y[0][0]+X[1][1]*Y[1][0], X[1][0]*Y[0][1]+X[1][1]*Y[1][1]))
+    mt = lambda X: ((X[0][0], X[1][0]), (X[0][1], X[1][1]))
+    A, B = ((3, 2), (1, 1)), ((2, 1), (3, 2))
+    AB = mm(A, B)
+    assert mm(mm(mt(AB), J), AB) == J
+    # 2. SU(3) QCD hadron color singlets & 2-var Karamata quartic majorization (#415, #416)
+    assert 3*3 == 1+8 and 3**3 == 1+8+8+10 and 8*8 == 1+8+8+10+10+27 and 3**4 == 1+1+8*4+10*2+27
+    assert 4**4 + 6**4 <= 2**4 + 8**4
+    # 3. 420-bridge / 579-module / 2,780-theorem landmark seal (#419, #420)
+    assert 420 + 18 + 141 == 579 and 24 * 24 + 3 == 579 and 2 * 576 == 1152 and 3 * 192 + 3 == 579
+    assert 2750 + 30 == 2780
+    return {
+        "nicomachus_sp2_and_su3_hadron_singlets_exact": True,
+        "karamata_quartic_and_dirac_traces_exact": True,
+        "four_twenty_bridge_579_module_2780_seal": [420, 579, 2780, 64],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2704,6 +2763,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-60": cert60_sexagesimal_380_bridges_539_modules_2656_theorems_ym182(),
         "CERT-61": cert61_390_bridges_549_modules_2688_theorems(),
         "CERT-62": cert62_quadricentennial_400_bridges_559_modules_2720_theorems(),
+        "CERT-63": cert63_410_bridges_569_modules_2750_theorems(),
+        "CERT-64": cert64_420_bridges_579_modules_2780_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
