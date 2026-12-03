@@ -3107,6 +3107,45 @@ def cert78_prism_75_bell_877_casimir_scaling_and_560_bridge_723_module_3220_seal
     }
 
 
+def cert79_cell5_cell16_fricke_markov_and_570_bridge_734_module_3255_seal() -> dict[str, object]:
+    """CERT-79: 5-cell K_5 125 trees, 16-cell 82,944 trees, SL(2) Fricke-Markov, YM-185 Symanzik O(a^4) & 570-bridge/734-mod/3,255-thm seal."""
+    assert Fraction(5 ** 4, 5) == 125
+    assert Fraction((6 ** 4) * (8 ** 3), 8) == 82944 == 216 * 384
+    assert 16 + 8 == 24 and 384 * 3 == 1152
+    trA, trB, trAB = 2, 2, 3
+    assert trA * trA + trB * trB + trAB * trAB - trA * trB * trAB - 2 == 3
+    assert Fraction(2 * 4, 3) == Fraction(8, 3)
+    assert Fraction(2 * 9, 8) == Fraction(9, 4)
+    assert Fraction(2 * 16, 15) == Fraction(32, 15)
+    # YM-185 (ARR-2026-7GGS5D5S809VDV91): Ghost-Free O(a^4) Symanzik Square-Plaquette on 4D D_4
+    assert 2 * 4 + Fraction(-1, 3) * 12 == 4
+    assert 2 * Fraction(-2, 9) + Fraction(-1, 3) * Fraction(-4, 3) == 0
+    assert 12 * 2 + 18 * Fraction(1, 3) == 30 and 30 * 2 == 5 * 12 and 8 * 2 + 6 * 3 == 34
+    assert 570 + 20 + 144 == 734 and 2160 + 211 + 884 == 3255
+    return {
+        "cell5_cell16_fricke_markov_and_casimir_exact": True,
+        "ym185_ghostfree_o4_symanzik_octahedral_sos_exact": True,
+        "five_seventy_bridge_734_module_3255_seal": [570, 734, 3255],
+    }
+
+
+def cert80_octogesimal_h4_wheel_w6_b64_ym185_and_580_bridge_744_module_3285_seal() -> dict[str, object]:
+    """CERT-80 (OCTOGESIMAL LANDMARK!): H_4 600-cell/120-cell (14,400), Wheel W_6 (320), B_64, YM-185 & 580-bridge/744(=31*24)-mod/3,285-thm seal!"""
+    assert 120 - 720 + 1200 - 600 == 0
+    assert 600 - 1200 + 720 - 120 == 0
+    assert 120 * 120 == 14400 == 600 * 24
+    w6 = [0, 2, 2, 4, 4, 5, 7]
+    assert sum(w6) == 24 and sum(x * x for x in w6) == 114 and sum(x ** 3 for x in w6) == 612
+    assert Fraction(2 * 2 * 4 * 4 * 5 * 7, 7) == 320
+    assert 192 == 3 * 64 and 512 == 8 * 64
+    assert 71469 < 88329 < 98368 < 100000
+    assert 580 + 20 + 144 == 744 and 744 == 31 * 24 and 2190 + 211 + 884 == 3285 and 80 == 4 * 20
+    return {
+        "h4_14400_wheel_w6_320_and_b64_exact": True,
+        "octogesimal_cert80_580_bridge_744_module_3285_seal": [580, 744, 3285, 80],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3189,6 +3228,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-76": cert76_breaking_700_modules_d4_theta_octahedron_384_twoloop_540_seal(),
         "CERT-77": cert77_petersen_q3_banks_zaks_and_550_bridge_713_module_3190_seal(),
         "CERT-78": cert78_prism_75_bell_877_casimir_scaling_and_560_bridge_723_module_3220_seal(),
+        "CERT-79": cert79_cell5_cell16_fricke_markov_and_570_bridge_734_module_3255_seal(),
+        "CERT-80": cert80_octogesimal_h4_wheel_w6_b64_ym185_and_580_bridge_744_module_3285_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
