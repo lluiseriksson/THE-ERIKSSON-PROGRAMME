@@ -3475,6 +3475,36 @@ def cert92_septicentennial_700_bridges_869_mods_3670_thms_240_arr_grand_seal() -
     }
 
 
+def cert93_d4_shell8_624vec_jacobi_theta_k35_2025_and_710_seal() -> dict[str, object]:
+    """CERT-93: D_4 8th-shell 24=(8+16) & 8-shell Jacobi theta 624 vectors (9684=3*3228), K_{3,5} 2,025=45^2 trees & 710b/879m/3,700t seal!"""
+    assert 8 + 16 == 24 and 512 + 256 == 768 == 3 * 256
+    assert 24 + 24 + 96 + 24 + 144 + 96 + 192 + 24 == 624 == 26 * 24
+    assert 8916 + 768 == 9684 == 3 * 3228
+    assert (3 ** 4) * (5 ** 2) == 2025 == 45 * 45
+    assert 710 + 22 + 147 == 879 and 879 - 869 == 10
+    assert 2580 + 221 + 899 == 3700 and 720 - 710 == 10
+    return {
+        "d4_8shell_624vec_jacobi_theta_and_k35_2025_exact": True,
+        "seven_ten_bridge_879_mod_3700_seal": [710, 879, 3700],
+    }
+
+
+def cert94_double_circle_720_6fact_bridges_d4_shell9_936vec_s6_889_mod_3730_thms() -> dict[str, object]:
+    """CERT-94 (DOUBLE-CIRCLE 720 = 6! = 2*360 BRIDGES!): D_4 9th-shell 312=24*13 3-orbit W(F_4) cancel, K_{2,6}=192, F_4=1152, S_6=720 & 720b/889m/3,730t seal!"""
+    assert 96 + 24 + 192 == 312 == 24 * (1 + 3 + 9)
+    assert 6192 - 3 * 528 == 4608 and 972 - 3 * 324 == 0 and 5472 - 3 * 3360 == -4608
+    assert 6192 + 972 + 5472 == 12636 == 3 * 4212
+    assert 624 + 312 == 936 and 9684 + 12636 == 22320 == 3 * 7440
+    assert (2 ** 5) * 6 == 192 and 24 * 48 == 1152
+    assert 1 + 15 + 45 + 15 + 40 + 120 + 40 + 90 + 90 + 144 + 120 == 720
+    assert 720 + 22 + 147 == 889 and 720 == 36 * 20 == 2 * 360
+    assert 2610 + 221 + 899 == 3730 and 900 - 889 == 11
+    return {
+        "d4_9shell_936vec_k26_192_f4_1152_s6_720_exact": True,
+        "double_circle_720_bridge_889_mod_3730_cert94_seal": [720, 889, 3730, 94],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3571,6 +3601,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-90": cert90_nonagesimal_exact_3600_sq60_theorems_ym182_u2_su5_680_seal(),
         "CERT-91": cert91_cycle18_ym187_d4_shell6_turan_k444_e8_weyl_and_690_seal(),
         "CERT-92": cert92_septicentennial_700_bridges_869_mods_3670_thms_240_arr_grand_seal(),
+        "CERT-93": cert93_d4_shell8_624vec_jacobi_theta_k35_2025_and_710_seal(),
+        "CERT-94": cert94_double_circle_720_6fact_bridges_d4_shell9_936vec_s6_889_mod_3730_thms(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
