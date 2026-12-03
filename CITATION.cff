@@ -14,7 +14,7 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
-  suite (FrontierLean: 416 standalone verified modules, 2242
+  suite (FrontierLean: 436 standalone verified modules, 2311
   theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
   232 open-access Yang-Mills and lattice gauge theory manuscripts
   on AIRR.SCIENCE (through YM-180, ARR-2026-4W6R86Q70Y8NZT8C). Verified
