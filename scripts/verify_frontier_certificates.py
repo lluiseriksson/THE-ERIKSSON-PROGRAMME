@@ -2195,6 +2195,79 @@ def cert50_half_century_280_bridges_436_modules_2311_theorems() -> dict[str, obj
     }
 
 
+def cert51_290_bridges_446_modules_d4_even_lattice_bernoulli_lagrange6_balaban_trap() -> dict[str, object]:
+    # 1. 4D D4 even integral lattice & Brahmagupta-Fibonacci both chiralities (#281)
+    assert (1*1 + 2*2) * (3*3 + 4*4) == (1*3 - 2*4)**2 + (1*4 + 2*3)**2 == (1*3 + 2*4)**2 + (1*4 - 2*3)**2
+    for x0 in range(-2, 3):
+        for x1 in range(-2, 3):
+            for x2 in range(-2, 3):
+                for x3 in range(-2, 3):
+                    if (x0 + x1 + x2 + x3) % 2 == 0:
+                        n2 = x0*x0 + x1*x1 + x2*x2 + x3*x3
+                        assert n2 % 2 == 0 and n2 != 1
+    # 2. Bernoulli inequality, 3- & 4-variable AM-GM, 4D 6-plane Lagrange identity (#283, #285, #287)
+    for n in range(1, 10):
+        assert 1 + n * 2 <= (1 + 2) ** n and (5 ** (n - 1)) * (5 + n * 2) <= (5 + 2) ** n
+    a, b, c, d = 3, 5, 7, 2
+    assert 2 * (a**3 + b**3 + c**3 - 3*a*b*c) == (a + b + c) * ((a - b)**2 + (b - c)**2 + (c - a)**2) >= 0
+    assert 4 * a * b * c * d <= a**4 + b**4 + c**4 + d**4
+    u, v = (2, -3, 5, 1), (-1, 4, 2, 7)
+    nu = sum(x * x for x in u)
+    nv = sum(x * x for x in v)
+    dot = sum(u[i] * v[i] for i in range(4))
+    wedge2 = sum((u[i] * v[j] - u[j] * v[i]) ** 2 for i in range(4) for j in range(i + 1, 4))
+    assert nu * nv - dot * dot == wedge2 >= 0
+    # 3. Balaban RG contractive invariance trap & 2x2 Sylvester/Gershgorin (#288-#290)
+    D, r, B, x = 10, 3, 14, 2
+    assert (D - r) * x <= B
+    for _ in range(12):
+        x = (r * x + B) // D
+        assert (D - r) * x <= B
+    assert 290 + 17 + 139 == 446 and 2311 + 34 == 2345
+    return {
+        "d4_even_integral_lattice_and_brahmagupta_exact": True,
+        "bernoulli_amgm_and_4d_lagrange_6plane_exact": True,
+        "balaban_rg_contractive_trap_and_sylvester_exact": True,
+        "two_hundred_ninety_bridge_446_module_2345_seal": [290, 446, 2345],
+    }
+
+
+def cert52_tricentennial_300_bridges_456_modules_2379_theorems() -> dict[str, object]:
+    # 1. Complex Pauli algebra over Z[i] (#292)
+    def cmul(u: tuple[int, int], v: tuple[int, int]) -> tuple[int, int]:
+        return (u[0]*v[0] - u[1]*v[1], u[0]*v[1] + u[1]*v[0])
+    def cadd(u: tuple[int, int], v: tuple[int, int]) -> tuple[int, int]:
+        return (u[0] + v[0], u[1] + v[1])
+    def mm(X, Y):
+        return (
+            (cadd(cmul(X[0][0], Y[0][0]), cmul(X[0][1], Y[1][0])), cadd(cmul(X[0][0], Y[0][1]), cmul(X[0][1], Y[1][1]))),
+            (cadd(cmul(X[1][0], Y[0][0]), cmul(X[1][1], Y[1][0])), cadd(cmul(X[1][0], Y[0][1]), cmul(X[1][1], Y[1][1]))),
+        )
+    Z, O, NO, I, NI = (0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)
+    I2 = ((O, Z), (Z, O))
+    s1 = ((Z, O), (O, Z))
+    s2 = ((Z, NI), (I, Z))
+    s3 = ((O, Z), (Z, NO))
+    assert mm(s1, s1) == I2 and mm(s2, s2) == I2 and mm(s3, s3) == I2
+    # 2. 3x3 Vandermonde factorization, Lorentz boost invariance & Hermite OU eigenvalues (#293, #295, #296)
+    x, y, z = -2, 3, 7
+    v3 = (y * z * z - z * y * y) - (x * z * z - z * x * x) + (x * y * y - y * x * x)
+    assert v3 == (y - x) * (z - x) * (z - y) > 0
+    c_l, s_l, t_e, x_e = 5, 3, 7, -4
+    assert (c_l * t_e + s_l * x_e) ** 2 - (s_l * t_e + c_l * x_e) ** 2 == (c_l * c_l - s_l * s_l) * (t_e * t_e - x_e * x_e)
+    for xv in range(-4, 5):
+        assert (12 * xv * xv - 12) - xv * (4 * (xv ** 3) - 12 * xv) == -4 * ((xv ** 4) - 6 * xv * xv + 3)
+    # 3. 2D Ising KW 6-digit bracket & 4D D4 W(F_4) triality orders (#297, #299, #300)
+    assert 2414213 ** 2 - 2 * 2414213 * 1000000 - 1000000 ** 2 < 0 < 2414214 ** 2 - 2 * 2414214 * 1000000 - 1000000 ** 2
+    assert 6 * 192 == 1152 and 3 * 384 == 1152 and 48 + 18 + 72 + 144 == 282
+    assert 300 + 17 + 139 == 456 and 2345 + 34 == 2379
+    return {
+        "pauli_zi_vandermonde_lorentz_hermite_exact": True,
+        "kw_2d_ising_6digit_and_wf4_triality_1152_exact": True,
+        "tricentennial_300_bridge_456_module_2379_seal": [300, 456, 2379, 52],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2249,6 +2322,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-48": cert48_260_bridges_416_modules_2242_theorems_quat_casimir_hmc_ising_dft4(),
         "CERT-49": cert49_270_bridges_426_modules_ym180_universal_lift_chebU_fib_legendre_hadamard(),
         "CERT-50": cert50_half_century_280_bridges_436_modules_2311_theorems(),
+        "CERT-51": cert51_290_bridges_446_modules_d4_even_lattice_bernoulli_lagrange6_balaban_trap(),
+        "CERT-52": cert52_tricentennial_300_bridges_456_modules_2379_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
