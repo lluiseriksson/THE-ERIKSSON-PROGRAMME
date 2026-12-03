@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T15:50:56Z",
+  "updated_utc": "2026-12-03T18:09:48Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 21,
-    "standalone_ym_frontier_lean_theorems": 216,
+    "standalone_ym_frontier_repos": 22,
+    "standalone_ym_frontier_lean_theorems": 221,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 239,
+    "airr_ym_lgt_unique_papers": 240,
     "airr_latest_ym_number": "YM-188",
-    "airr_ym_numbered_count": 50,
-    "airr_post_archive_papers": 151,
+    "airr_ym_numbered_count": 51,
+    "airr_post_archive_papers": 152,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 847,
-    "vendored_frontier_lean_436_theorems": 3600,
-    "unified_master_bridge_theorems": 2490,
-    "bibliography_arr_2026_entries": 239,
+    "vendored_frontier_lean_436_modules": 869,
+    "vendored_frontier_lean_436_theorems": 3670,
+    "unified_master_bridge_theorems": 2550,
+    "bibliography_arr_2026_entries": 240,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -47,7 +47,7 @@
     "color0_zero_seed_w1_dobrushin_su5_hk": "gamma_c = 0.110856 (Cycle #10; 1.094x DK; zero-seed closes SU(5) center minimum 0.094795)",
     "color0_zero_seed_w1_dobrushin_su6_hk": "gamma_c = 0.108900 (Cycle #10; 1.075x Douglas-Kazakov 1/pi^2)",
     "color0_zero_seed_w1_dobrushin_su7_hk": "gamma_c = 0.104268 (Cycle #10; FIRST 100% zero-seed SU(7) HK > Douglas-Kazakov 1/pi^2 = 1.0291x DK!)",
-    "color0_zero_seed_w1_dobrushin_su2_wilson": "beta = 0.28972, gamma_c = 0.072490 (Cycle #10 6-line Barta-SL on S^3; +15.89% over exact Color-0 BE; 98.21% of entire single-link Haar-W1 ceiling 0.29501!)",
+    "color0_zero_seed_w1_dobrushin_su2_wilson": "beta = 0.28972, gamma_c = 0.072430 (Cycle #10 6-line Barta-SL on S^3; +15.89% over exact Color-0 BE; 98.21% of entire single-link Haar-W1 ceiling 0.29501!)",
     "d4_2loop_plaquette_c2": "c_2^{D4}(N) = (N^2 - 1)(0.009376560(6) - 121/(8192 N^2)) (first exact 6-digit 4D D4 2-loop plaquette; exact U(1) 121/2048; strictly smaller c_2/c_1^2 than Z^4 for all N>=2)",
     "k4_large_field_suppression_upgrade": "exp(-c/g) on K4 T_path (vs exp(-c/g^(2/3)) on Z^4 B2)",
     "vext_su5_gap_restoration": "5.74e6x over Wilson at beta=1600; Farkas no-go for linear character-positive actions at N>=5 escaped by heat kernel K_t(U) closing SU(5) and SU(6) center-minimum windows",
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (216 across 21 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (221 across 22 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -270,6 +270,16 @@
       "lean_theorems": 5,
       "homepage": "",
       "description": "Cycle #17: HISTORIC W_v16 SHATTERS 1-link S^3 HK ceiling gamma=0.14380 zero-seed on 4D D4 SU(2) (gamma_cert=0.14485 = 100.73% of 0.14380, 1.4296x DK, 11.70% margin at 0.14380!) + SU(2) Wilson W_v16 smashes beta>=0.350 at 0.35414 (105.74% of 1/12, 1.4166x BE) + SU(3) W_v16 + full Poincare records (Wilson 0.43633 = 1.2972x BE, HK 0.125105 > 0.125 = 1.2347x DK); FIRST holomorphic BZ-strip Banach contraction for 4D D4 RG (theta_ball(0.4243)=0.937486 < 1, 10x Paley-Wiener cut 1404.9 -> 141.36, Anderson L=12 FP 2.1318e-5) + FIRST strict Banach contraction of 2-step OS-reflection-positive RG map R_OS^(2) (theta_0=0.771266 < 1, plus proven m=4 OS-FP obstruction 2.477 > 1) + 4D-FFT zero-skip-tail signed contractions slash K_res_flat 47.2x (3372.6 -> 71.44) & SMASH all-n existence PAST 1.0e-5 (inf eps_exist^(n) >= 1.024471e-5 = 193.2x C15 / 5.63x C16, strict m=3 6.768e-6); world-record 8-10 digit 2-loop c2^{Sym-Chair}(N) with |c2/c1^2|=3.82% (SU(3), 8.0x < Z^4 Wilson), dual universal All-N negativity in Lean, exact +13.33% (=2/15) D^3 S cancellation, Direct48 pole-free D4_Sym_Square + D4_QOS m=2 0.70610 (-22.44%), and 2-loop g_P^2 scaling cutting chi2/dof 5.5x - Lean 4.36.0 (5/5 100% axiom-free, 0 propext, 0 Classical.choice, 0 Quot.sound) + AST-pure Q 8/8 SHA 88bfd48b97585612"
+    },
+    {
+      "repo": "ym-d4-osfp-m8-contraction-su3-0483-alln-344-zero2loop-L8",
+      "url": "https://github.com/lluiseriksson/ym-d4-osfp-m8-contraction-su3-0483-alln-344-zero2loop-L8",
+      "commit": "123bedfc",
+      "date": "2026-12-03",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 5,
+      "homepage": "",
+      "description": "Cycle #18: FIRST-EVER strict curvature contraction at an OS-reflection-positive RG fixed point on 4D D4 (D4_QOS k=3 crosses < 1 at m=8 0.95985 & m=10 0.48598, cone 0.53675; k=2 m=10 0.59671) + exact Homology Trade-Off Obstruction (4.5x optical-to-optical inflation 1/9 -> 1/2), 3.86x cut in rigorous strip delta_FP_rig (6.622 -> 1.714; theta_ball(0.4243)=0.913241 < 1), 100%-direct L=12->inf m=4 RG-FP contraction (0.574972 << 1, direct L=12 all-n existence > 1.024e-5); sweeping W_v16 zero-seed Wall #3 records across SU(2)..SU(inf) (SU(3) Wilson 0.48315 = 1.4364x BE, SU(3) HK 0.128078 = 1.2641x DK, SU(2) Wilson 0.35626 = 106.38% of 1/12, SU(2) HK 0.14559 = 101.24% of 0.14380, SU(6) Wilson 0.94404 = 1.5106x BE, All-N C_0: 4.02 -> 3.44 N>=11 / 3.06 N>=20 / 2.96 N>=50) + proven W_v32 optimality obstruction (>= 1.0668 Wilson, >= 1.1136 HK); FIRST exact zero-2-loop-plaquette-shift ghost-free 4D action D4_Sym_Zero2Loop (|c2/c1^2| < 1e-6, Lambda_P/Lambda=1.00000000, 6.71x Z^4), complete 3-action Symanzik trilogy (D4_Sym_Rhombus bare m=1 = 0.99300 < 1, universal All-N c2_Rh < 0 in Lean), and first live L=8 SU(3) D4_Sym_Square glueball run (L0*sqrt(sigma)=3.281 > 3.2, 7-shell chi2/dof=0.67, GEVP 3.38-3.41 in continuum) - Lean 4.36.0 (5/5 100% axiom-free, 0 propext, 0 Classical.choice, 0 Quot.sound)"
     }
   ],
   "latest_airr_ym_series": [
@@ -279,6 +289,13 @@
       "date": "2026-12-03",
       "url": "https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/",
       "title": "Uniform All-N (forall N >= 11) Infinite-Family Zero-Seed Mass Gap Theorem for Four-Dimensional D_4 SU(N) Heat-Kernel Yang-Mills via Vertex-Star W_v16 Cancellation and One-Sided H_rem Jensen Tilt"
+    },
+    {
+      "ym_num": "YM-187",
+      "id": "ARR-2026-2G1QJ02B7Y9APRSY",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/",
+      "title": "Pure Non-Poincare Direct W_1 Optimal Transport on SU(3) via Exact Irrep-IBP: Beating the Haar Poincare Constant and Certifying Zero-Spectral-Gap Mass Gaps on Four-Dimensional D_4 Wilson and Heat-Kernel Yang-Mills"
     },
     {
       "ym_num": "YM-186",
@@ -405,13 +422,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/",
       "title": "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy"
-    },
-    {
-      "ym_num": "YM-152",
-      "id": "ARR-2026-4CJ85QR0TE9T9R3H",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-4CJ85QR0TE9T9R3H/",
-      "title": "Four-Dimensional Euclidean-Ball Bessel-IMS Localization, Operator-Square Convexity Floors, Finite-Torus Polyakov-Twist Bianchi Stiffness, and p-Iterated Brillouin-Torus Combes-Thomas Tail Bounds"
     }
   ]
 }
