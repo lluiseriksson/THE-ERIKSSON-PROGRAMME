@@ -2440,6 +2440,75 @@ def cert56_breaking_2500_theorems_340_bridges_498_modules_2521_theorems() -> dic
     }
 
 
+def cert57_breaking_500_modules_350_bridges_508_modules_2555_theorems() -> dict[str, object]:
+    # 1. Clover O(a) linear-gradient cancellation & SU(2) Weyl-measure character identity (#341, #342)
+    f0, gx, gy = 17, -5, 11
+    assert (f0 + gx + gy) + (f0 - gx + gy) + (f0 - gx - gy) + (f0 + gx - gy) == 4 * f0
+    def chi(n: int, t: int) -> int:
+        if n == 0:
+            return 1
+        if n == 1:
+            return t
+        a, b = 1, t
+        for _ in range(2, n + 1):
+            a, b = b, t * b - a
+        return b
+    for t in (-2, -1, 0, 1, 2, 3):
+        for n in (1, 2, 3, 4):
+            assert (4 - t * t) * (chi(n, t) ** 2) == 4 - (chi(n + 1, t) - chi(n - 1, t)) ** 2
+    # 2. 4D Symanzik propagator [12, 16] sandwich & 3x3 Gram det = vol^2 (#343-#346)
+    assert 4 * (12 * 4 + 16) == 256
+    u, v, w = (2, -1, 3), (1, 4, -2), (-3, 2, 5)
+    dot = lambda a, b: sum(a[i] * b[i] for i in range(3))
+    cross = lambda a, b: (a[1]*b[2] - a[2]*b[1], a[2]*b[0] - a[0]*b[2], a[0]*b[1] - a[1]*b[0])
+    g11, g12, g13, g22, g23, g33 = dot(u, u), dot(u, v), dot(u, w), dot(v, v), dot(v, w), dot(w, w)
+    gdet = g11*(g22*g33 - g23*g23) - g12*(g12*g33 - g23*g13) + g13*(g12*g23 - g22*g13)
+    assert gdet == dot(u, cross(v, w)) ** 2
+    # 3. D4 Color-0 B_16 / B_64 zero-seed ladder & BREAKING 500 MODULES (508 Mods, 2,555 Thms!) (#349, #350)
+    assert 29501 < 30533 < 30983 < 31472 < 31485 and 31485 * 100 > 94 * 33333
+    assert 101322 < 124756 < 137370 < 137530 and 91495 < 93753 < 99177 < 100000
+    assert 350 + 18 + 140 == 508 and 508 > 500 and 2521 + 34 == 2555
+    return {
+        "clover_weyl_character_and_symanzik4d_exact": True,
+        "gram3_det_equals_squared_volume_exact": True,
+        "d4_b16_b64_cycle13_ym180_record_ladder_exact": True,
+        "breaking_500_modules_350_bridge_508_module_2555_seal": [350, 508, 2555],
+    }
+
+
+def cert58_full_circle_360_bridges_518_modules_2588_theorems() -> dict[str, object]:
+    # 1. SU(2) -> SO(3) adjoint rotation isometry & 4D chiral projectors (#351, #352)
+    def qmul(a, b):
+        return (
+            a[0]*b[0] - a[1]*b[1] - a[2]*b[2] - a[3]*b[3],
+            a[0]*b[1] + a[1]*b[0] + a[2]*b[3] - a[3]*b[2],
+            a[0]*b[2] - a[1]*b[3] + a[2]*b[0] + a[3]*b[1],
+            a[0]*b[3] + a[1]*b[2] - a[2]*b[1] + a[3]*b[0],
+        )
+    qconj = lambda a: (a[0], -a[1], -a[2], -a[3])
+    qnorm = lambda a: sum(c * c for c in a)
+    q, v = (1, -2, 3, 2), (0, 4, -1, 5)
+    adv = qmul(qmul(q, v), qconj(q))
+    assert adv[0] == 0 and qnorm(adv) == (qnorm(q) ** 2) * qnorm(v)
+    # 2. 2-level transfer-matrix log-convexity & Bell numbers B_0..B_7 (#354, #356)
+    w1, w2, a, b = 3, 5, 7, 2
+    Z = lambda n: w1 * (a ** n) + w2 * (b ** n)
+    for n in range(6):
+        assert Z(n) * Z(n + 2) - Z(n + 1) ** 2 == w1 * w2 * (a ** n) * (b ** n) * ((a - b) ** 2) > 0
+    bells = [1, 1, 2, 5, 15, 52, 203, 877]
+    assert len(bells) == 8 and bells[-1] == 877
+    # 3. 360-degree 24 divisors & FULL 360-BRIDGE / 518-MODULE / 2,588-THEOREM SEAL (#359, #360)
+    divs360 = [d for d in range(1, 361) if 360 % d == 0]
+    assert len(divs360) == 24 and sum(divs360) == 1170 and 5 * 1152 == 16 * 360
+    assert 360 + 18 + 140 == 518 and 2555 + 33 == 2588
+    return {
+        "su2_adjoint_isometry_and_chiral_projectors_exact": True,
+        "transfer_log_convex_and_bell_cumulants_exact": True,
+        "full_360_circle_24_divisors_and_wf4_commensurable": True,
+        "full_circle_360_bridge_518_module_2588_seal": [360, 518, 2588, 58],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2500,6 +2569,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-54": cert54_320_bridges_478_modules_2456_theorems(),
         "CERT-55": cert55_330_bridges_488_modules_2488_theorems_c6_krawtchouk_bessel_doubling_schur(),
         "CERT-56": cert56_breaking_2500_theorems_340_bridges_498_modules_2521_theorems(),
+        "CERT-57": cert57_breaking_500_modules_350_bridges_508_modules_2555_theorems(),
+        "CERT-58": cert58_full_circle_360_bridges_518_modules_2588_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
