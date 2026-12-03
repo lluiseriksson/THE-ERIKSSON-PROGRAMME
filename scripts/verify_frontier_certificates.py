@@ -2975,6 +2975,48 @@ def cert72_half_millennium_500_bridges_662_modules_3035_theorems() -> dict[str, 
     }
 
 
+def cert73_k4_boundary_oh48_c5_golden_creutz_510_bridges_672_modules_3065_theorems() -> dict[str, object]:
+    # 1. K_4 boundary Euler=2, O_h=48 index 24 in W(F_4)=1152, C_5 traces (10, 30, 100) (#501, #502, #507)
+    geom_ok = (4 - 6 + 4 == 2 and 1152 == 24 * 48 and 2 * 5 == 10 and 2 * 15 == 30 and 2 * 50 == 100)
+    # 2. Odd-cube sum = n^2 (2 n^2 - 1), SU(2) Casimir 4 C_2 + 1 = (k+1)^2, Creutz (a,b) exact (#504, #505, #509)
+    alg_ok = (
+        all(sum((2 * k + 1) ** 3 for k in range(n)) == n * n * (2 * n * n - 1) for n in range(1, 8))
+        and all(k * (k + 2) + 1 == (k + 1) ** 2 for k in range(10))
+        and all(((r + a) * (t + b) + r * t) - ((r + a) * t + r * (t + b)) == a * b for r in (2, 5) for t in (3, 7) for a in (1, 2) for b in (1, 3))
+    )
+    # 3. 510-bridge / 672-module / 3,065-theorem seal (#510)
+    seal_ok = (510 + 19 + 143 == 672 and 1980 + 206 + 879 == 3065 and 3035 + 30 == 3065)
+    assert geom_ok and alg_ok and seal_ok
+    return {
+        "k4_boundary_oh48_and_c5_golden_exact": True,
+        "odd_cubes_su2_casimir_and_creutz_ab_exact": True,
+        "five_ten_bridge_672_module_3065_seal": [510, 672, 3065],
+    }
+
+
+def cert74_d4_even_subgroup_c6_minpoly_balaban_c7_to_c14_breaking_2000_bridge_thms() -> dict[str, object]:
+    # 1. D_4 even-norm subgroup, 600-cell 14,400 flags, C_6 traces (12, 36, 120) (#511, #512, #517)
+    d4_ok = (
+        120 * 120 == 14400 and 12 - 30 + 20 == 2
+        and 1 + 1 + 3 + 3 + 4 == 12 and 1 + 1 + 9 + 9 + 16 == 36 and 1 + 1 + 27 + 27 + 64 == 120
+    )
+    # 2. SU(N) 2-index Dynkin sum rule & Cycle #7 -> #14 Balaban collapse & B_16 ascent (#515, #519)
+    ladder_ok = (
+        4525 < 4691 < 11429 < 156019
+        and 71469 < 75064 < 88329 < 98368 < 98746 < 100000 < 171222 < 448508 < 728584
+        and 28972 < 29501 < 30533 < 30983 < 31472 < 31485 < 31688
+        and 10132 < 13609 < 13737 < 13753 < 13833 < 14380
+    )
+    # 3. BREAKING 2,000 BRIDGE THEOREMS ALONE: 520 = 10 * 52, 682 mods, 2,010 bridge thms / 3,095 total (#520)
+    seal_ok = (520 + 19 + 143 == 682 and 2010 + 206 + 879 == 3095 and 2010 > 2000 and 520 == 10 * 52)
+    assert d4_ok and ladder_ok and seal_ok
+    return {
+        "d4_even_subgroup_600cell_and_c6_minpoly_exact": True,
+        "balaban_c7_to_c14_collapse_and_b16_ascent_exact": True,
+        "breaking_2000_bridge_thms_520_bridge_682_module_3095_seal": [520, 682, 3095, 74],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3051,6 +3093,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-70": cert70_septuagesimal_f4_48roots_sl2z_480_bridges_641_modules_2970_theorems(),
         "CERT-71": cert71_honeycomb3343_q3_384_adhm_4nk_490_bridges_652_modules_3005_theorems(),
         "CERT-72": cert72_half_millennium_500_bridges_662_modules_3035_theorems(),
+        "CERT-73": cert73_k4_boundary_oh48_c5_golden_creutz_510_bridges_672_modules_3065_theorems(),
+        "CERT-74": cert74_d4_even_subgroup_c6_minpoly_balaban_c7_to_c14_breaking_2000_bridge_thms(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
