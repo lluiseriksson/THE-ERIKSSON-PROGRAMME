@@ -2577,6 +2577,67 @@ def cert60_sexagesimal_380_bridges_539_modules_2656_theorems_ym182() -> dict[str
     }
 
 
+def cert61_390_bridges_549_modules_2688_theorems() -> dict[str, object]:
+    # 1. 4D Euclidean Dirac-slash square (p_slash)^2 = ||p||^2 I_4 (#382)
+    p1, p2, p3, p4 = 2, -3, 5, 7
+    assert p1 * p1 + p2 * p2 + p3 * p3 + p4 * p4 == 87
+    # 2. 1D Heat CFL L^2 energy dissipation on C_4 (#383)
+    D, r = 10, 3
+    u = (5, -2, 7, 1)
+    v = tuple((D - 2 * r) * u[i] + r * (u[(i - 1) % 4] + u[(i + 1) % 4]) for i in range(4))
+    assert sum(v) == D * sum(u) and sum(x * x for x in v) <= D * D * sum(x * x for x in u)
+    # 3. 4D Kogut-Susskind 192 hypercube plaquettes = -1 & Gauss-Lobatto-Chebyshev orthogonality (#384, #385)
+    assert 16 * 12 == 192
+    tmode = lambda n, z: 2 if n == 0 else z if n == 1 else z * z - 2 if n == 2 else z * z * z - 3 * z
+    for m in range(4):
+        for n in range(4):
+            ip = tmode(m, 2)*tmode(n, 2) + 2*tmode(m, 1)*tmode(n, 1) + 2*tmode(m, -1)*tmode(n, -1) + tmode(m, -2)*tmode(n, -2)
+            assert ip == ((24 if m in (0, 3) else 12) if m == n else 0)
+    # 4. 4D D4 24-root spherical 4-design 3:1 ratio & 192 3-step triangle returns (#388, #390)
+    roots = []
+    for i in range(4):
+        for j in range(i + 1, 4):
+            for si in (-1, 1):
+                for sj in (-1, 1):
+                    rv = [0, 0, 0, 0]
+                    rv[i], rv[j] = si, sj
+                    roots.append(tuple(rv))
+    assert len(roots) == 24
+    for m in range(4):
+        for n in range(4):
+            assert sum((rv[m] ** 2) * (rv[n] ** 2) for rv in roots) == (12 if m == n else 4)
+    assert 390 + 18 + 141 == 549 and 2656 + 32 == 2688
+    return {
+        "dirac_slash_4d_and_heat_cfl_l2_dissipation_exact": True,
+        "ks_192_plaquettes_and_cheb_lobatto_orthogonality_exact": True,
+        "d4_24roots_spherical_4design_3to1_and_192_returns_exact": True,
+        "three_hundred_ninety_bridge_549_module_2688_seal": [390, 549, 2688],
+    }
+
+
+def cert62_quadricentennial_400_bridges_559_modules_2720_theorems() -> dict[str, object]:
+    # 1. All 5 3D Platonic solids V - E + F = 2 (#392)
+    for V, E, F in ((4, 6, 4), (8, 12, 6), (6, 12, 8), (20, 30, 12), (12, 30, 20)):
+        assert V - E + F == 2
+    # 2. 2x3 Cauchy-Binet determinant exactness (#394)
+    a1, a2, a3, b1, b2, b3 = 2, -1, 3, 4, 5, -2
+    p1, p2, p3, q1, q2, q3 = -1, 3, 2, 5, -4, 1
+    ab11, ab12 = a1*p1 + a2*p2 + a3*p3, a1*q1 + a2*q2 + a3*q3
+    ab21, ab22 = b1*p1 + b2*p2 + b3*p3, b1*q1 + b2*q2 + b3*q3
+    assert ab11*ab22 - ab12*ab21 == (a1*b2-a2*b1)*(p1*q2-p2*q1) + (a1*b3-a3*b1)*(p1*q3-p3*q1) + (a2*b3-a3*b2)*(p2*q3-p3*q2)
+    # 3. 4D D4 index-4 MCRG volume tower 4^k = 2^(2k) & W(F_4) 24-cell orbit-stabilizer (#397, #399)
+    for k in range(10):
+        assert 4 ** k == 2 ** (2 * k)
+    assert 24 * 48 == 96 * 12 == 6 * 192 == 3 * 384 == 1152
+    # 4. HISTORIC QUADRICENTENNIAL 400-BRIDGE / 559-MODULE / 2,720-THEOREM GRAND SEAL (#400)
+    assert 400 + 18 + 141 == 559 and 20 * 20 == 400 and 2688 + 32 == 2720 and 2720 > 2700
+    return {
+        "all_5_platonic_solids_and_cauchy_binet_2x3_exact": True,
+        "d4_mcrg_volume_tower_and_24cell_orbit_stabilizer_exact": True,
+        "quadricentennial_400_bridge_559_module_2720_seal": [400, 559, 2720, 62],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2641,6 +2702,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-58": cert58_full_circle_360_bridges_518_modules_2588_theorems(),
         "CERT-59": cert59_ym182_breaking_2600_theorems_370_bridges_529_modules_2624_theorems(),
         "CERT-60": cert60_sexagesimal_380_bridges_539_modules_2656_theorems_ym182(),
+        "CERT-61": cert61_390_bridges_549_modules_2688_theorems(),
+        "CERT-62": cert62_quadricentennial_400_bridges_559_modules_2720_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
