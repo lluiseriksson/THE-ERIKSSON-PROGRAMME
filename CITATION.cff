@@ -14,10 +14,10 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
-  suite (FrontierLean: 456 standalone verified modules, 2379
+  suite (FrontierLean: 478 standalone verified modules, 2456
   theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
-  232 open-access Yang-Mills and lattice gauge theory manuscripts
-  on AIRR.SCIENCE (through YM-180, ARR-2026-4W6R86Q70Y8NZT8C). Verified
+  233 open-access Yang-Mills and lattice gauge theory manuscripts
+  on AIRR.SCIENCE (through YM-181, ARR-2026-2YQ53P57EQ9919FB). Verified
   results span the Kotecky-Preiss / Mayer cluster-expansion engine,
   volume-uniform strong-coupling Wilson-loop area laws, 4D D4 (24-cell)
   exact O(a^2) SO(4) isotropy and 24-mirror W(F4) OS reflection positivity,
@@ -64,12 +64,12 @@ references:
     year: 2026
     url: "https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/"
   - type: article
-    title: "Disjoint 16-Link Star-Block (B_16) Heat-Bath Stein Contraction, Exact Low-Rank Witten-Laplacian Gaps, and Anisotropic Infinite-Volume Mass Gap Beyond the Single-Link Ceiling on Four-Dimensional D_4"
+    title: "Sixty-Four-Link Hyper-Block (B_64) Infinite-Volume Tiling of Four-Dimensional D_4, Entrywise Vectorized Glauber-Poincare Resolvents, and Exact S^3 Bessel Odd-Quadratic Covariance Bounds Breaking the 1-Link Haar-W_1 and 2-Link Adversarial Ceilings for SU(2) Wilson Yang-Mills"
     authors:
       - family-names: "Eriksson"
         given-names: "Lluis"
     year: 2026
-    url: "https://airr.science/papers/ARR-2026-4W6R86Q70Y8NZT8C/"
+    url: "https://airr.science/papers/ARR-2026-2YQ53P57EQ9919FB/"
   - type: article
     title: "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy"
     authors:

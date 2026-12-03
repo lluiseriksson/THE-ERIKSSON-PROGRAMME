@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T00:49:23Z",
-  "date": "2026-12-02",
+  "updated_utc": "2026-12-03T01:25:36Z",
+  "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
     "strict_clay_continuum_theorem": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 17,
-    "standalone_ym_frontier_lean_theorems": 197,
+    "standalone_ym_frontier_repos": 18,
+    "standalone_ym_frontier_lean_theorems": 201,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 232,
-    "airr_latest_ym_number": "YM-180",
-    "airr_ym_numbered_count": 43,
-    "airr_post_archive_papers": 144,
+    "airr_ym_lgt_unique_papers": 233,
+    "airr_latest_ym_number": "YM-181",
+    "airr_ym_numbered_count": 44,
+    "airr_post_archive_papers": 145,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 456,
-    "vendored_frontier_lean_436_theorems": 2379,
-    "unified_master_bridge_theorems": 1323,
-    "bibliography_arr_2026_entries": 232,
+    "vendored_frontier_lean_436_modules": 478,
+    "vendored_frontier_lean_436_theorems": 2456,
+    "unified_master_bridge_theorems": 1391,
+    "bibliography_arr_2026_entries": 233,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -40,9 +40,9 @@
     "d4_reflection_positivity": "Exact 24-mirror W(F4) (12 Site-RP + 12 Link-RP) + L^4 hypercube chessboard RP for all SU(N), all beta > 0; exact x_0=0 Site-OS-RP vs O(a^2) Symanzik No-Go (C_2 <= -1/18) proved in Cycle #10",
     "d4_vs_z4_balaban_internal_ghost_gap": "18.6x larger on D4",
     "d4_vs_z4_balaban_nk_radius": "4.49x-6.04x larger certified L^inf radius on D4",
-    "d4_1step_constructive_balaban_threshold": "4,524.7 (Cycle #10 via Weyl-symmetrized Balaban parametrix 403,356x C1^cov crush & orbit-weighted Bessel-IMS eps_cov=0.03885; 34.48x down from 156,019 in Cycle #7) + FIRST 2-step composed parametrix FineSite-16 (746k DOFs, contractive cut=(0.6748,0.6946)<1)",
-    "color0_zero_seed_w1_dobrushin_su2_hk": "gamma_c = 0.136093 (2-link Cycle #9; 1.343x Douglas-Kazakov 1/pi^2 = 0.101321; >13x Z^4)",
-    "color0_zero_seed_w1_dobrushin_su3_hk": "gamma_c = 0.124040 (1.224x Douglas-Kazakov 1/pi^2)",
+    "d4_1step_constructive_balaban_threshold": "100% UNCONDITIONAL L=12->inf Balaban existence STRICTLY BELOW 100,000: 98,368 (D4_Qsym k=4) / 98,746 (k=2; 91,705 l2 cap linf, 88,912 Banach), ThmQ_ExactQuad 71,469 (Qsym) & 88,329 (OS-positive D4_QOS < 100k!) + FIRST nonlinear n=4 (b=4) closure (eps_param=0.000975, eps_exist=1.91e-5/2.27e-5) & all-n fixed point inf eps_exist^(n)>=2.27e-5 under b^2=2 area contraction + FIRST D4_Sym_Square infinite-volume Balaban closure beating Wilson on ALL 9 metrics at n=2 (cut_inf=0.1102, lam_par=0.3545) (Cycle #14)",
+    "color0_zero_seed_w1_dobrushin_su2_hk": "gamma_cert = 0.13833 (Cycle #14 Joint-Sign B_16 Multi-Star 144-anchor; 1.3653x Douglas-Kazakov 1/pi^2 = 0.101321; 96.20% of 0.14380) & Wilson B_16 beta_cert = 0.31688 (94.62% of 1/12) + singularity-free S^3 W_1 coupling (C_W1=8/(9pi), coupled B_16 MC alpha=0.5495 << 1 past 1/12)",
+    "color0_zero_seed_w1_dobrushin_su3_hk": "gamma_c = 0.124756 (Cycle #13 SU(3) B_16 HK; 1.231x Douglas-Kazakov 1/pi^2) & SU(3) B_16 Wilson beta_cert = 0.43275 + live L=8 SU(3) D4_Sym_Square bridge (1.46% bare-MF gap, T3->4 chi2/dof=0.78, Cycle #14)",
     "color0_zero_seed_w1_dobrushin_su4_hk": "gamma_c = 0.115367 (Cycle #10; 1.139x Douglas-Kazakov 1/pi^2)",
     "color0_zero_seed_w1_dobrushin_su5_hk": "gamma_c = 0.110856 (Cycle #10; 1.094x DK; zero-seed closes SU(5) center minimum 0.094795)",
     "color0_zero_seed_w1_dobrushin_su6_hk": "gamma_c = 0.108900 (Cycle #10; 1.075x Douglas-Kazakov 1/pi^2)",
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (197 across 17 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (201 across 18 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -230,9 +230,26 @@
       "lean_theorems": 4,
       "homepage": "",
       "description": "Cycle #13: First volume-uniform (L=12->inf) unified covariant Balaban existence STRICTLY BELOW 100,000 (99,177 strictest / 93,753 cubic / 91,495 l_inf cap l_2, >25x collapse from C10) & multi-step curl-mismatch telescoping contraction (rho_d = [0.6736, 0.6690, 0.5359] < 1/sqrt(2), slashing n=3 C_2 8.78x), SEVEN new zero-seed mpmath.iv records (SU(2) Wilson B16 0.31485 = 94.01% of 1/12, FIRST-EVER B64 hyper-block 0.30924, SU(2) HK B16 0.13753, FIRST-EVER SU(3) B16 Wilson 0.43275 & HK 0.124756 + B2 records), FIRST live 4D D4 SU(3) ghost-free D4_Sym_Square MC (0.2% 1-loop match, 2.9x lower C_V peak, 2.4x-7.5x tighter isotropy) & FIRST live 2-step MCRG flow (D4 -> 2D4* -> 2D4, -43.9%/-54.8% UV transient cut, RT universality, b^2~2 Creutz scaling) - Lean 4.36.0 + zero-float Q verified"
+    },
+    {
+      "repo": "ym-d4-uncond-sub100k-alln-sym-balaban-w1",
+      "url": "https://github.com/lluiseriksson/ym-d4-uncond-sub100k-alln-sym-balaban-w1",
+      "commit": "5e476615",
+      "date": "2026-12-03",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 4,
+      "homepage": "",
+      "description": "Cycle #14: First 100% UNCONDITIONAL infinite-volume (L=12->inf) unified covariant Balaban existence STRICTLY BELOW 100,000 via exact signed K_res (98,368 D4_Qsym k=4 / 98,746 k=2; ThmQ_ExactQuad 71,469 & OS-positive D4_QOS 88,329 < 100,000!), FIRST nonlinear n=4 (b=4) L=12->inf closure & all-n fixed point (inf eps_exist^(n) >= 2.27e-5 under b^2=2 area contraction), Multi-Star 144-anchor B_16 zero-seed records (SU(2) Wilson beta=0.31688 = 94.62% of 1/12 & Joint-Sign HK gamma=0.13833 = 1.3653x DK = 96.20% of 0.14380) + singularity-free S^3 W_1 coupling (C_W1=8/(9pi), coupled B_16 MC alpha=0.5495 << 1), and FIRST infinite-volume Balaban closure on D4_Sym_Square strictly beating D4_Wilson_Tri on ALL 9 metrics at n=2 (cut_inf=0.1102, lam_par=0.3545) + live L=8 SU(3) D4_Sym_Square confined bridge (1.46% bare-MF gap, T3->4 chi2/dof=0.78) - Lean 4.36.0 (4/4, 0 sorry, 0 Classical.choice) + zero-float Q SHA c81b116776ddb3a4"
     }
   ],
   "latest_airr_ym_series": [
+    {
+      "ym_num": "YM-181",
+      "id": "ARR-2026-2YQ53P57EQ9919FB",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-2YQ53P57EQ9919FB/",
+      "title": "Sixty-Four-Link Hyper-Block (B_64) Infinite-Volume Tiling of Four-Dimensional D_4, Entrywise Vectorized Glauber-Poincare Resolvents, and Exact S^3 Bessel Odd-Quadratic Covariance Bounds Breaking the 1-Link Haar-W_1 and 2-Link Adversarial Ceilings for SU(2) Wilson Yang-Mills"
+    },
     {
       "ym_num": "YM-180",
       "id": "ARR-2026-4W6R86Q70Y8NZT8C",
@@ -365,13 +382,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-3DZWZGWQZV9N681W/",
       "title": "Universal Center-Vortex Invariance of O'Neill-Faddeev-Popov Bakry-Emery Curvature, Closed-Form Spectral Laws on Complete-Graph and 4D D_4 Quotient Tori, and Exact Non-Flat SU(2) Curvature Spectra on Elementary Simplices"
-    },
-    {
-      "ym_num": "YM-143",
-      "id": "ARR-2026-4TYQPE37SK8SRB2A",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-4TYQPE37SK8SRB2A/",
-      "title": "Universal Two-Link BCH Zero-Cubic and Exact O(g^4) Commutator-Softening Laws for Charge-Conjugation-Even Class Functions, Exact O(Z^6) Multi-Trace Bernoulli-Cumulant Structure of V_ext(e^Z), and the K_4 Path-Tree Zero-Cubic vs. d-Hypercube Spanning-Tree Obstruction"
     }
   ]
 }

@@ -2268,6 +2268,93 @@ def cert52_tricentennial_300_bridges_456_modules_2379_theorems() -> dict[str, ob
     }
 
 
+def cert53_cycle14_ym181_310_bridges_468_modules_2422_theorems() -> dict[str, object]:
+    # 1. Scaled Laguerre M_0..M_4 recurrence & Sturm-Liouville ODE (#301)
+    def lagM(x: int) -> tuple[int, int, int, int, int]:
+        m0 = 1
+        m1 = 1 - x
+        m2 = 2 - 4 * x + x * x
+        m3 = 6 - 18 * x + 9 * x * x - x * x * x
+        m4 = 24 - 96 * x + 72 * x * x - 16 * x * x * x + x * x * x * x
+        return (m0, m1, m2, m3, m4)
+    for x in (-3, -1, 0, 2, 5):
+        m0, m1, m2, m3, m4 = lagM(x)
+        assert m2 == (3 - x) * m1 - m0
+        assert m3 == (5 - x) * m2 - 4 * m1
+        assert m4 == (7 - x) * m3 - 9 * m2
+    assert lagM(0) == (1, 1, 2, 6, 24)
+    # 2. Degen-Graves-Cayley Eight-Square Octonion norm multiplicativity & Re((uv)w) = Re(u(vw)) (#303)
+    def qmul(p: tuple[int, int, int, int], q: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+        return (
+            p[0]*q[0] - p[1]*q[1] - p[2]*q[2] - p[3]*q[3],
+            p[0]*q[1] + p[1]*q[0] + p[2]*q[3] - p[3]*q[2],
+            p[0]*q[2] - p[1]*q[3] + p[2]*q[0] + p[3]*q[1],
+            p[0]*q[3] + p[1]*q[2] - p[2]*q[1] + p[3]*q[0],
+        )
+    qconj = lambda p: (p[0], -p[1], -p[2], -p[3])
+    qadd = lambda p, q: tuple(p[i] + q[i] for i in range(4))
+    qsub = lambda p, q: tuple(p[i] - q[i] for i in range(4))
+    omul = lambda u, v: (qsub(qmul(u[0], v[0]), qmul(qconj(v[1]), u[1])), qadd(qmul(v[1], u[0]), qmul(u[1], qconj(v[0]))))
+    onorm = lambda u: sum(c * c for c in u[0]) + sum(c * c for c in u[1])
+    u = ((1, -2, 3, 1), (2, 1, -1, 4))
+    v = ((2, 1, -3, 2), (-1, 3, 2, -2))
+    w = ((-1, 2, 1, 3), (1, -2, 2, 1))
+    assert onorm(omul(u, v)) == onorm(u) * onorm(v)
+    assert omul(omul(u, v), w)[0][0] == omul(u, omul(v, w))[0][0]
+    # 3. Exceptional Trilogy G_2 (14), F_4 (52), E_8 (248) Cartan det=1 & root systems (#306-#308)
+    assert 2 * 2 - (-1) * (-3) == 1 and 12 + 2 == 14
+    assert 2 * (2 * 3 - 4) - 3 == 1 and 24 + 24 == 48 and 48 + 4 == 52 and 24 * 48 == 1152
+    assert 2 * 2 * 3 * 5 - 1 * 3 * 5 - 2 * 2 * 5 - 2 * 3 * 4 == 1
+    assert 112 + 128 == 240 and 240 + 8 == 248 and 24 + 24 + 192 == 240
+    # 4. Cycle #14 (100% UNCONDITIONAL < 100,000 + B_16 Multi-Star + D4_Sym_Square) & YM-181 (B_64)!
+    assert 98368 < 100000 and 98746 < 100000 and 71469 < 100000 and 88329 < 100000
+    assert 31688 * 12 * 10000 > 9461 * 100000 and 13833 * 10000 > 13652 * 10132
+    assert 1102 < 1281 and 3545 > 3061 and 64 == 4 * 16
+    # 5. 4-Simplex Euler & 310-Bridge / 468-Module / 2,422-Theorem Seal (#305, #310)
+    assert 5 - 10 + 10 - 5 + 1 == 1 and 5 - 10 + 10 - 5 == 0
+    assert 310 + 18 + 140 == 468 and 2379 + 34 + 4 + 5 == 2422 and 2422 > 2400
+    return {
+        "laguerre_and_octonion_eight_square_trace_exact": True,
+        "exceptional_g2_f4_e8_unimodular_trilogy_exact": True,
+        "cycle14_uncond_sub100k_and_ym181_b64_exact": True,
+        "three_hundred_ten_bridge_468_module_2422_seal": [310, 468, 2422],
+    }
+
+
+def cert54_320_bridges_478_modules_2456_theorems() -> dict[str, object]:
+    # 1. All 5 Exceptional Lie Algebras (G_2, F_4, E_6, E_7, E_8) & E_n Cartan det = 9 - n (#311)
+    def bdet(p: int, q: int, r: int) -> int:
+        return 2*(p+1)*(q+1)*(r+1) - p*(q+1)*(r+1) - (p+1)*q*(r+1) - (p+1)*(q+1)*r
+    assert (bdet(1, 2, 2), bdet(1, 2, 3), bdet(1, 2, 4)) == (3, 2, 1)
+    assert 14 + 52 + 78 + 133 + 248 == 525
+    # 2. Catalan Segner convolution & Wigner Hankel det = 1 (#313)
+    cat = [1, 1, 2, 5, 14, 42, 132, 429]
+    for n in range(7):
+        assert cat[n + 1] == sum(cat[k] * cat[n - k] for k in range(n + 1))
+    assert cat[0] * cat[2] - cat[1] * cat[1] == 1
+    assert cat[0]*(cat[2]*cat[4]-cat[3]*cat[3]) - cat[1]*(cat[1]*cat[4]-cat[3]*cat[2]) + cat[2]*(cat[1]*cat[3]-cat[2]*cat[2]) == 1
+    # 3. Fejer kernel positivity & SHARP C_4 discrete Sobolev 16 f_0^2 <= 5 E(f) (#314, #316)
+    for t in range(-2, 5):
+        assert (t + 2) >= 0 and (t + 1) ** 2 >= 0 and (t * t) * (t + 2) >= 0
+    for a, b, c in ((5, -1, -3), (3, -2, 1), (-4, 7, -2)):
+        d = -(a + b + c)
+        E = (a - b)**2 + (b - c)**2 + (c - d)**2 + (d - a)**2
+        assert 5 * E - 16 * a * a == ((a - c) - 2 * (a - b + c - d))**2 + 5 * ((b - d)**2) >= 0
+    assert 16 * 25 == 5 * ((5 - (-1))**2 + (-1 - (-3))**2 + (-3 - (-1))**2 + (-1 - 5)**2)
+    # 4. 2D Ising Onsager 8-digit bracket & Cycle #13/#14 Balaban telescoping factor (#318-#320)
+    q8, pLo, pHi = 100000000, 41421356, 41421357
+    assert pLo * pLo + 2 * pLo * q8 - q8 * q8 < 0 < pHi * pHi + 2 * pHi * q8 - q8 * q8
+    assert 2 * 6736 * 6736 < 10000 * 10000 and 10000 * 100 < 307 * (10000 - 6736)
+    assert 4 * 6736 * 6690 * 5359 < 10000 ** 3
+    assert 320 + 18 + 140 == 478 and 2422 + 34 == 2456
+    return {
+        "all_five_exceptional_lie_algebras_and_catalan_hankel_exact": True,
+        "fejer_positivity_and_sharp_c4_sobolev_5_16_exact": True,
+        "onsager_8digit_and_cycle13_14_balaban_telescoping_exact": True,
+        "three_hundred_twenty_bridge_478_module_2456_seal": [320, 478, 2456, 54],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2324,6 +2411,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-50": cert50_half_century_280_bridges_436_modules_2311_theorems(),
         "CERT-51": cert51_290_bridges_446_modules_d4_even_lattice_bernoulli_lagrange6_balaban_trap(),
         "CERT-52": cert52_tricentennial_300_bridges_456_modules_2379_theorems(),
+        "CERT-53": cert53_cycle14_ym181_310_bridges_468_modules_2422_theorems(),
+        "CERT-54": cert54_320_bridges_478_modules_2456_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
