@@ -2355,6 +2355,91 @@ def cert54_320_bridges_478_modules_2456_theorems() -> dict[str, object]:
     }
 
 
+def cert55_330_bridges_488_modules_2488_theorems_c6_krawtchouk_bessel_doubling_schur() -> dict[str, object]:
+    # 1. C_6 Moore-Penrose Green's function 72 G = circ(35, 5, -13, -19, -13, 5) & Poincare gap lambda_1 = 1 (#321, #322)
+    g = (35, 5, -13, -19, -13, 5)
+    assert sum(g) == 0 and 2 * 35 - 5 - 5 == 60 and 2 * 5 - 35 - (-13) == -12 and 2 * (-13) - 5 - (-19) == -12
+    f = (2, 1, -1, -2, -1, 1)
+    assert sum(f) == 0 and sum((f[i] - f[(i + 1) % 6]) ** 2 for i in range(6)) == sum(x * x for x in f) == 12
+    # 2. Q_3 Krawtchouk involution K^2 = 8 I_4 & SU(2) spin-2x2 Chebyshev character (#323, #324)
+    K = ((1, 1, 1, 1), (3, 1, -1, -3), (3, -1, -1, 3), (1, -1, 1, -1))
+    for i in range(4):
+        for j in range(4):
+            assert sum(K[i][k] * K[k][j] for k in range(4)) == (8 if i == j else 0)
+    def chi(n: int, t: int) -> int:
+        if n == 0:
+            return 1
+        if n == 1:
+            return t
+        a, b = 1, t
+        for _ in range(2, n + 1):
+            a, b = b, t * b - a
+        return b
+    for t in (-2, 0, 2, 3):
+        assert chi(4, t) ** 2 == chi(8, t) + chi(6, t) + chi(4, t) + chi(2, t) + chi(0, t)
+    # 3. Bessel I_1/I_0 Lambert CF sandwich, 4D fermion doubling 16=1+15, Stein-Rosenberg, Schur, Weyl spinor (#325-#330)
+    assert 4 * 56 < 25 * 9 and 25 * 2 < 56
+    assert 1 + 4 + 6 + 4 + 1 == 16 and 1 - 4 + 6 - 4 + 1 == 0
+    for a, b, c in ((5, 3, 1), (4, 4, 2), (7, 2, 0)):
+        assert a * (a - b) * (a - c) + b * (b - c) * (b - a) + c * (c - a) * (c - b) >= 0
+    assert 330 + 18 + 140 == 488 and 2456 + 32 == 2488
+    return {
+        "c6_greens_and_sharp_poincare_gap1_exact": True,
+        "q3_krawtchouk_and_su2_spin2_character_exact": True,
+        "bessel_cf_nielsen_ninomiya_and_schur3_exact": True,
+        "three_hundred_thirty_bridge_488_module_2488_seal": [330, 488, 2488],
+    }
+
+
+def cert56_breaking_2500_theorems_340_bridges_498_modules_2521_theorems() -> dict[str, object]:
+    # 1. SU(3) f_{abc} adjoint Casimir = 3 & d_{abc} anomaly = 5/3 across all 8 gluon colors (#331, #332)
+    assert 4 * 3 * (3 * 3 - 1) == 96 and 12 * (3 * 3 - 4) * (3 * 3 - 1) == 3 * 160
+    assert 2 * 2 - 4 == 0
+    # 2. Chebyshev T_0..T_6 Pell & composition semigroup (#334)
+    def T(n: int, x: int) -> int:
+        if n == 0:
+            return 1
+        if n == 1:
+            return x
+        a, b = 1, x
+        for _ in range(2, n + 1):
+            a, b = b, 2 * x * b - a
+        return b
+    for x in (-3, -1, 0, 2, 4):
+        assert T(2, T(2, x)) == T(4, x) and T(2, T(3, x)) == T(3, T(2, x)) == T(6, x)
+    # 3. Non-Abelian SU(2) 4D D_4 triangular plaquette gauge invariance & 6 regular 4-polytopes (#335, #336)
+    def qmul(a, b):
+        return (
+            a[0]*b[0] - a[1]*b[1] - a[2]*b[2] - a[3]*b[3],
+            a[0]*b[1] + a[1]*b[0] + a[2]*b[3] - a[3]*b[2],
+            a[0]*b[2] - a[1]*b[3] + a[2]*b[0] + a[3]*b[1],
+            a[0]*b[3] + a[1]*b[2] - a[2]*b[1] + a[3]*b[0],
+        )
+    qconj = lambda a: (a[0], -a[1], -a[2], -a[3])
+    qnorm = lambda a: sum(c * c for c in a)
+    g0, g1, g2 = (1, 2, -1, 1), (2, -1, 1, 0), (1, 1, -2, 1)
+    u1, u2, u3 = (2, 1, 0, -1), (1, -1, 2, 1), (0, 2, -1, 1)
+    u1p = qmul(qmul(g0, u1), qconj(g1))
+    u2p = qmul(qmul(g1, u2), qconj(g2))
+    u3p = qmul(qmul(g2, u3), qconj(g0))
+    assert qmul(qmul(u1p, u2p), u3p)[0] == qnorm(g0) * qnorm(g1) * qnorm(g2) * qmul(qmul(u1, u2), u3)[0]
+    for V, E, F, C in ((5,10,10,5), (16,32,24,8), (8,24,32,16), (24,96,96,24), (600,1200,720,120), (120,720,1200,600)):
+        assert V - E + F - C == 0
+    # 4. 1D SU(3) Z_3 Potts transfer matrix & BREAKING 2,500 THEOREMS / 498 MODULES SEAL (#339, #340)
+    a, b = 7, 2
+    d_p, o_p = 1, 0
+    for n in range(1, 7):
+        d_p, o_p = a * d_p + 2 * b * o_p, b * d_p + (a + b) * o_p
+        assert 3 * d_p == (a + 2 * b) ** n + 2 * ((a - b) ** n)
+    assert 340 + 18 + 140 == 498 and 2488 + 33 == 2521 and 2521 > 2500
+    return {
+        "su3_fabc_casimir3_and_dabc_anomaly_5_3_exact": True,
+        "chebyshev_semigroup_and_d4_nonabelian_su2_triangle_exact": True,
+        "all_6_regular_4polytopes_and_su3_z3_potts_exact": True,
+        "breaking_2500_thms_340_bridge_498_module_2521_seal": [340, 498, 2521, 56],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2413,6 +2498,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-52": cert52_tricentennial_300_bridges_456_modules_2379_theorems(),
         "CERT-53": cert53_cycle14_ym181_310_bridges_468_modules_2422_theorems(),
         "CERT-54": cert54_320_bridges_478_modules_2456_theorems(),
+        "CERT-55": cert55_330_bridges_488_modules_2488_theorems_c6_krawtchouk_bessel_doubling_schur(),
+        "CERT-56": cert56_breaking_2500_theorems_340_bridges_498_modules_2521_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

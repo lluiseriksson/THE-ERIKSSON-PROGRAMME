@@ -199,4 +199,12 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-54"]["fejer_positivity_and_sharp_c4_sobolev_5_16_exact"] is True
     assert res["certs"]["CERT-54"]["onsager_8digit_and_cycle13_14_balaban_telescoping_exact"] is True
     assert res["certs"]["CERT-54"]["three_hundred_twenty_bridge_478_module_2456_seal"] == [320, 478, 2456, 54]
+    assert res["certs"]["CERT-55"]["c6_greens_and_sharp_poincare_gap1_exact"] is True
+    assert res["certs"]["CERT-55"]["q3_krawtchouk_and_su2_spin2_character_exact"] is True
+    assert res["certs"]["CERT-55"]["bessel_cf_nielsen_ninomiya_and_schur3_exact"] is True
+    assert res["certs"]["CERT-55"]["three_hundred_thirty_bridge_488_module_2488_seal"] == [330, 488, 2488]
+    assert res["certs"]["CERT-56"]["su3_fabc_casimir3_and_dabc_anomaly_5_3_exact"] is True
+    assert res["certs"]["CERT-56"]["chebyshev_semigroup_and_d4_nonabelian_su2_triangle_exact"] is True
+    assert res["certs"]["CERT-56"]["all_6_regular_4polytopes_and_su3_z3_potts_exact"] is True
+    assert res["certs"]["CERT-56"]["breaking_2500_thms_340_bridge_498_module_2521_seal"] == [340, 498, 2521, 56]
     assert len(res["master_sha256_16"]) == 16
