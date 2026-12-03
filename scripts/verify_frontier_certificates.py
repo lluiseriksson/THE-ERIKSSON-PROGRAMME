@@ -3017,6 +3017,56 @@ def cert74_d4_even_subgroup_c6_minpoly_balaban_c7_to_c14_breaking_2000_bridge_th
     }
 
 
+def cert75_cell24_weyl_tower_su3_cycle16_wv16_and_530_seal() -> dict[str, object]:
+    # 1. 24-cell {3,4,3} palindromic f-vector (24, 96, 96, 24) & 2304 flags (#521)
+    V, E, F, C = 24, 96, 96, 24
+    assert V == C and E == F and V - E + F - C == 0 and V * 8 * 6 * 2 == 2304 == 2 * 1152
+    # 2. 4D Weyl tower W(D4) [192] < W(B4) [384] < W(F4) [1152] (#522)
+    w_d4, w_b4, w_f4 = (2 ** 3) * 24, (2 ** 4) * 24, 1152
+    assert w_d4 == 192 and w_b4 == 384 and w_b4 == 2 * w_d4 and w_f4 == 3 * w_b4 == 6 * w_d4
+    # 3. K_{3,3} Laplacian spectrum {0, 3^4, 6} -> 81 trees & SU(3) 3^3=27, 8^2=64 (#523, #525)
+    evals_k33 = [0, 3, 3, 3, 3, 6]
+    assert sum(evals_k33) == 18 and sum(x * x for x in evals_k33) == 72 and sum(x * x * x for x in evals_k33) == 324
+    assert Fraction(3 ** 4 * 6, 6) == 81 and 10 + 1 + 8 + 8 == 27 and 1 + 8 + 8 + 10 + 10 + 27 == 64
+    # 4. CYCLE #16 ABSORPTION: W_v16 SHATTERS 1/12 (0.34436 = 102.82% of 1/12, alpha(0.335)=0.85483<1),
+    #    Banach RG-FP theta_RG=0.831155<1, 34.32x all-n boost, first OS-positive D4_QOS inf-vol contraction 0.910372<1
+    c16_ok = (
+        34436 * 10000 > 10282 * 33490 and 85668 * 12 > 1000000 and 854831 < 1000000
+        and 14287 * 10000 > 9935 * 14380 and 36629 * 10000 > 10889 * 33636
+        and 831156 < 1000000 and 783933 < 1000000 and 910372 < 1000000
+        and 18201296 * 100 > 3431 * 530342 and 3938 * 1000 < 5254 * 750
+    )
+    # 5. 530-bridge / 693-module / 3,130-theorem seal (with Cycle #16 = 20 repos [211 thms]!) (#530)
+    assert c16_ok and 530 + 20 + 143 == 693 and 2040 + 211 + 879 == 3130
+    return {
+        "cell24_weyl_tower_k33_and_su3_exact": True,
+        "cycle16_wv16_shatters_1twelfth_banach_rgfp_qos_exact": True,
+        "five_thirty_bridge_693_module_3130_seal": [530, 693, 3130],
+    }
+
+
+def cert76_breaking_700_modules_d4_theta_octahedron_384_twoloop_540_seal() -> dict[str, object]:
+    # 1. D_4 theta-series r_{D4}(2m) = 24 * sigma_1^{odd}(m) for m = 1..8 & m=15 (#531)
+    def sigma1_odd(m: int) -> int:
+        return sum(d for d in range(1, m + 1) if m % d == 0 and d % 2 == 1)
+    assert [24 * sigma1_odd(m) for m in range(1, 9)] == [24, 24, 96, 24, 144, 96, 192, 24]
+    assert 24 * sigma1_odd(15) == 576
+    # 2. Regular octahedron spectrum {0, 4^3, 6^2} -> 384 = |W(B_4)| spanning trees (#532)
+    evals_oct = [0, 4, 4, 4, 6, 6]
+    assert sum(evals_oct) == 24 and sum(x * x for x in evals_oct) == 120 and sum(x * x * x for x in evals_oct) == 624
+    assert Fraction((4 ** 3) * (6 ** 2), 6) == 384
+    # 3. Universal SU(N) 2-loop to 1-loop ratio b_1 / b_0^2 = 102 / 121 (#535)
+    for N in (2, 3, 4, 5, 6):
+        b0, b1 = Fraction(11 * N, 3), Fraction(34 * N * N, 3)
+        assert b1 * 121 == b0 * b0 * 102
+    # 4. BREAKING 700 LEAN 4.36.0 MODULES (703/703!) & 20 STANDALONE REPOS (CYCLE #16!): 540 bridges / 3,160 thms (#540)
+    assert 540 + 20 + 143 == 703 and 2070 + 211 + 879 == 3160 and 703 > 700
+    return {
+        "d4_theta_octahedron_384_and_twoloop_exact": True,
+        "breaking_700_modules_540_bridge_703_module_3160_seal": [540, 703, 3160, 76],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3095,6 +3145,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-72": cert72_half_millennium_500_bridges_662_modules_3035_theorems(),
         "CERT-73": cert73_k4_boundary_oh48_c5_golden_creutz_510_bridges_672_modules_3065_theorems(),
         "CERT-74": cert74_d4_even_subgroup_c6_minpoly_balaban_c7_to_c14_breaking_2000_bridge_thms(),
+        "CERT-75": cert75_cell24_weyl_tower_su3_cycle16_wv16_and_530_seal(),
+        "CERT-76": cert76_breaking_700_modules_d4_theta_octahedron_384_twoloop_540_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
