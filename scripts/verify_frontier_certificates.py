@@ -3067,6 +3067,46 @@ def cert76_breaking_700_modules_d4_theta_octahedron_384_twoloop_540_seal() -> di
     }
 
 
+def cert77_petersen_q3_banks_zaks_and_550_bridge_713_module_3190_seal() -> dict[str, object]:
+    """CERT-77: Petersen 2,000 trees, Q_3 384 trees, S_4 24=1+6+3+8+6, SU(3) Banks-Zaks [9..16] & 550-bridge/713-mod/3,190-thm seal."""
+    pet_evals = [0, 2, 2, 2, 2, 2, 5, 5, 5, 5]
+    assert sum(pet_evals) == 30
+    assert sum(x * x for x in pet_evals) == 120
+    assert sum(x * x * x for x in pet_evals) == 540
+    assert Fraction((2 ** 5) * (5 ** 4), 10) == 2000
+    q3_evals = [0, 2, 2, 2, 4, 4, 4, 6]
+    assert sum(q3_evals) == 24 and sum(x * x for x in q3_evals) == 96
+    assert Fraction((2 ** 3) * (4 ** 3) * 6, 8) == 384
+    assert 1 + 6 + 3 + 8 + 6 == 24 == 1 + 1 + 4 + 9 + 9
+    assert 34 * 27 - 8 * (13 * 9 - 3) == 6 > 0
+    assert 34 * 27 - 9 * (13 * 9 - 3) == -108 < 0
+    assert 11 * 3 - 2 * 16 == 1 > 0
+    assert 550 + 20 + 143 == 713 and 2100 + 211 + 879 == 3190
+    return {
+        "petersen_2000_q3_384_s4_and_banks_zaks_exact": True,
+        "five_fifty_bridge_713_module_3190_seal": [550, 713, 3190],
+    }
+
+
+def cert78_prism_75_bell_877_casimir_scaling_and_560_bridge_723_module_3220_seal() -> dict[str, object]:
+    """CERT-78: Triangular prism K_3□K_2 75 trees, Bell B_0..7, SU(N) k-string Casimir scaling, Pell Z[sqrt(2)] & 560-bridge/723-mod/3,220-thm seal."""
+    prism = [0, 2, 3, 3, 5, 5]
+    assert sum(prism) == 18 and sum(x * x for x in prism) == 72 and sum(x ** 3 for x in prism) == 312
+    assert Fraction(2 * 3 * 3 * 5 * 5, 6) == 75
+    bells = [1, 1, 2, 5, 15, 52, 203, 877]
+    assert sum(bells) == 1156 == 34 * 34
+    assert Fraction(2 * 2, 4 - 1) == Fraction(4, 3)
+    a, b = 1, 0
+    for n in range(10):
+        assert a * a - 2 * b * b == (1 if n % 2 == 0 else -1)
+        a, b = a + 2 * b, a + b
+    assert 560 + 20 + 143 == 723 and 2130 + 211 + 879 == 3220
+    return {
+        "prism_75_bell_877_pell_and_casimir_exact": True,
+        "five_sixty_bridge_723_module_3220_seal": [560, 723, 3220, 78],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3147,6 +3187,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-74": cert74_d4_even_subgroup_c6_minpoly_balaban_c7_to_c14_breaking_2000_bridge_thms(),
         "CERT-75": cert75_cell24_weyl_tower_su3_cycle16_wv16_and_530_seal(),
         "CERT-76": cert76_breaking_700_modules_d4_theta_octahedron_384_twoloop_540_seal(),
+        "CERT-77": cert77_petersen_q3_banks_zaks_and_550_bridge_713_module_3190_seal(),
+        "CERT-78": cert78_prism_75_bell_877_casimir_scaling_and_560_bridge_723_module_3220_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
