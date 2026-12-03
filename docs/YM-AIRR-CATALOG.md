@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **238** · **Latest numbered frontier deposit:** **`YM-188`** · **Companion standalone Lean 4.36.0 YM repos:** **21** (`216` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **239** · **Latest numbered frontier deposit:** **`YM-188`** · **Companion standalone Lean 4.36.0 YM repos:** **21** (`216` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,13 +8,14 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-188` · 49 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-188` · 50 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM-188 | 2026-12-03 | [`ARR-2026-3RM02XEQ7S92E8BA`](https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/) (v1) | Uniform All-N (forall N >= 11) Infinite-Family Zero-Seed Mass Gap Theorem for Four-Dimensional D_4 SU(N) Heat-Kernel Yang-Mills via Vertex-Star W_v16 Cancellation and One-Sided H_rem Jensen Tilt | — |
+| YM-186 | 2026-12-03 | [`ARR-2026-195A26E9CW9HSA2R`](https://airr.science/papers/ARR-2026-195A26E9CW9HSA2R/) (v1) | Vertex-Star W_v16 Dobrushin-Shlosman Condition C_V on Four-Dimensional D_4: Eliminating All (4,0) Boundary Stars, Convex Z_Q-Variance Bounds, and Shattering the <cos psi> = 1/12 Mass-Gap Ceiling for SU(2) Wilson Yang-Mills | — |
 | YM-185 | 2026-12-03 | [`ARR-2026-7GGS5D5S809VDV91`](https://airr.science/papers/ARR-2026-7GGS5D5S809VDV91/) (v1) | Ghost-Free O(a^4) Symanzik-Improved Square-Plaquette Yang-Mills Theory on Four-Dimensional D_4: Octahedral Walsh-Hadamard Sum-of-Squares Dominance, Cubic Zero-Cancellation Obstruction, and Certified Perturbative Identities | — |
 | YM-184 | 2026-12-03 | [`ARR-2026-6YX4SVNST39FWRP4`](https://airr.science/papers/ARR-2026-6YX4SVNST39FWRP4/) (v1) | Physical SU(3) Multi-Block (B_2, B_4, B_16) Heat-Bath Stein Certification on Four-Dimensional D_4: Exact L=2 Character Hypercontractivity, Integrated-Stein Operator-Norm Bounds, Linear-Leading Subtraction, and Breaking the Single-Link Ceiling for Wilson and Heat-Kernel Yang-Mills | — |
 | YM-183 | 2026-12-03 | [`ARR-2026-7TB0ANQH209CGVV1`](https://airr.science/papers/ARR-2026-7TB0ANQH209CGVV1/) (v1) | Non-Poincare Two-Stage (alpha, phi) Direct W_1 Optimal Transport Coupling on S^3, Exact Haar Kantorovich Ceiling 9*pi/128, and Partner-Disjoint Multi-Star Vector-Cancelled B_16 Heat-Bath Stein Certification Pushing 4D D_4 SU(2) Wilson Mass Gap to beta = 0.3167 | — |

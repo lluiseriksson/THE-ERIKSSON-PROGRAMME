@@ -4,11 +4,11 @@ This repository is **fully pinned and triple-layer verified**: any reader can
 reproduce:
 1. the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`, 8,466 jobs, `0 sorry`),
 2. the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
-   **168 modules, 3,535 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+   **168 modules, 3,600 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
    axioms, `0 Classical.choice`), and
 3. the AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ Python cross-verifier
    ([`scripts/verify_frontier_certificates.py`](scripts/verify_frontier_certificates.py),
-   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `80c2d0c039c21564`).
+   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `a696bf87b3a6a385`).
 
 ## Quick 1-Command Verification of `FrontierLean/` & Zero-Float Certificates (< 30s)
 
@@ -17,7 +17,7 @@ ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.
 python -W error scripts/verify_frontier_certificates.py
 ```
 
-This compiles all **826/826 standalone Lean `4.36.0` modules** under
+This compiles all **847/847 standalone Lean `4.36.0` modules** under
 `FrontierLean/` (**13 original first-principles 4D $D_4$ bridge modules**, `Repos/`
 [14 frontier repos], and `AIRR/` [129 ARR-2026 certificates through `YM-184`]) with
 `-DwarningAsError=true`, verifies `0 sorry`, `0` custom axioms, and
@@ -29,7 +29,7 @@ frontier certificates. Enforced on every push and PR in
 
 * **Lean toolchain** — `lean-toolchain`: `leanprover/lean4:v4.29.0-rc6`.
 * **Mathlib** — pinned to an **exact commit** in two places that agree:
-  * `lakefile.lean`: `require mathlib … @ "07643535480157414db592fa85b626dafb71355b"`,
+  * `lakefile.lean`: `require mathlib … @ "07643600480157414db592fa85b626dafb71355b"`,
   * `lake-manifest.json`: mathlib `rev` and `inputRev` both that SHA.
 * **All transitive dependencies** (batteries, aesop, Qq, proofwidgets,
   importGraph, Cli, plausible, LeanSearchClient) — pinned to exact

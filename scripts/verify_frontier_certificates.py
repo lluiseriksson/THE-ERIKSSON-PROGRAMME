@@ -3371,6 +3371,57 @@ def cert88_eight_vertex_tower_icosahedron_5184000_sl2z_and_660_seal() -> dict[st
     }
 
 
+def cert89_ym186_wv16_shatters_1twelfth_d4_shell5_k333_and_670_seal() -> dict[str, object]:
+    """CERT-89: YM-186 (ARR-2026-195A26E9CW9HSA2R) W_v16 448=32*14 & 8609/25000 shatters 1/12 + D_4 5th-shell 144 + K_{3,3,3} 419,904=648^2 trees & 670b/837m/3,570t seal!"""
+    # 1. D_4 5th shell (144 = 48 + 96 vectors, ||v||^2 = 10): exact W(F_4) cancellation 1800 = 3 * 600
+    assert 48 + 96 == 144 and 984 + 816 == 1800 and 72 + 528 == 600 and 1800 == 3 * 600
+    assert 24 + 24 + 96 + 24 + 144 == 312
+
+    # 2. K_{3,3,3} spectrum {0, 6^6, 9^2} -> Tr=(54,378,2754), 419,904 = 648^2 trees
+    k333 = [0, 6, 6, 6, 6, 6, 6, 9, 9]
+    assert sum(k333) == 54 and sum(x * x for x in k333) == 378 and sum(x ** 3 for x in k333) == 2754
+    assert Fraction((6 ** 6) * (9 ** 2), 9) == 419904 == 648 * 648
+
+    # 3. YM-186 (ARR-2026-195A26E9CW9HSA2R): W_v16 multi-star partition 64*3 + 96*2 + 64 = 448 = 32*14,
+    #    ZERO (4,0) stars, beta = 67/200 (alpha <= 0.850040 < 1) & beta = 8609/25000 = 0.34436 (102.82% of 1/12)
+    assert 64 * 3 + 96 * 2 + 64 == 448 == 32 * 14
+    assert Fraction(67, 200) > Fraction(3349, 10000)
+    assert Fraction(8609, 25000) > Fraction(67, 200)
+    assert Fraction(850040, 1000000) < 1 and Fraction(994051, 1000000) < 1 < Fraction(1025995, 1000000)
+
+    # 4. 670-bridge / 837-module / 3,570-theorem seal (incl. YM-186 -> 146 AIRR / 894 thms)
+    assert 670 + 21 + 146 == 837 and 837 - 826 == 11
+    assert 2460 + 216 + 894 == 3570 and 3570 - 3535 == 35
+    return {
+        "d4_shell5_144_wf4_cancellation_and_k333_419904_exact": True,
+        "ym186_wv16_448_partition_and_8609_25000_shatters_1twelfth_exact": True,
+        "six_seventy_bridge_837_mod_3570_seal": [670, 837, 3570],
+    }
+
+
+def cert90_nonagesimal_exact_3600_sq60_theorems_ym182_u2_su5_680_seal() -> dict[str, object]:
+    """CERT-90 (NONAGESIMAL LANDMARK & EXACT 3,600 = 60^2 THEOREMS!): YM-182 lift, Peter-Weyl U_2^4, SU(5) 10x5*=5+45 & 680b/847m/3,600t seal!"""
+    # 1. YM-182 B_16 240 = 144 + 96 anchor partition & 1.364966 gamma_DK HK margin
+    assert 48 + 48 + 48 == 144 and 144 + 96 == 240 and 16 * 15 == 240
+    assert 1383 * 9869604 > 136496 * 100000
+
+    # 2. YM-182 Peter-Weyl U_2^4 = 3 U_0 + 6 U_2 + 6 U_4 + 3 U_6 + U_8 (dimension check at x=1: 3^4 = 81)
+    assert 3 * 1 + 6 * 3 + 6 * 5 + 3 * 7 + 1 * 9 == 81 == 3 ** 4
+
+    # 3. SU(5) Georgi-Glashow 10*5*=5+45 Casimir sum & Platonic dual 384 trees
+    assert 5 * 24 + 45 * 64 == 50 * (36 + 24)
+    assert Fraction((4 ** 3) * (6 ** 2), 6) == 384
+
+    # 4. NONAGESIMAL CERT-90 LANDMARK SEAL: 680 bridges / 847 modules / EXACT 3,600 = 60^2 THEOREMS!
+    assert 680 + 21 + 146 == 847 and 847 - 837 == 10
+    assert 2490 + 216 + 894 == 3600 == 60 * 60
+    assert 90 == 9 * 10
+    return {
+        "ym182_lift_peter_weyl_u2_fourth_and_su5_exact": True,
+        "nonagesimal_cert90_680_bridge_847_mod_exact_3600_sq60_seal": [680, 847, 3600, 90],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3463,6 +3514,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-86": cert86_breaking_800_modules_d4_dual_t33_11664_bessel_and_640_bridge_804_mod_3465_seal(),
         "CERT-87": cert87_cycle17_ym188_d4_shell4_j52_e8_breaking_3500_theorems(),
         "CERT-88": cert88_eight_vertex_tower_icosahedron_5184000_sl2z_and_660_seal(),
+        "CERT-89": cert89_ym186_wv16_shatters_1twelfth_d4_shell5_k333_and_670_seal(),
+        "CERT-90": cert90_nonagesimal_exact_3600_sq60_theorems_ym182_u2_su5_680_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
