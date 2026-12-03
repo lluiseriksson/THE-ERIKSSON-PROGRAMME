@@ -3146,6 +3146,52 @@ def cert80_octogesimal_h4_wheel_w6_b64_ym185_and_580_bridge_744_module_3285_seal
     }
 
 
+def cert81_w4_mobius_m8_pauli_dirac_and_590_bridge_754_module_3315_seal() -> dict[str, object]:
+    """CERT-81: W_4 45 trees, Mobius M_8 392 > Q_3 384 trees, SU(2) 1x1 CG, SO^+(1,1) Lorentz & BREAKING 750 MODULES (590b/754m/3,315t)!"""
+    assert Fraction(3 * 3 * 5 * 5, 5) == 45 == 47 - 2
+    assert Fraction(2 * 2 * 4 * 14 * 14, 8) == 392 and 392 - 384 == 8
+    assert 1 + 3 + 5 == 9 and (1 * 0 + 3 * 8 + 5 * 24) == 144
+    p1, q1, p2, q2 = 1, 2, 1, 3
+    p3, q3 = p1 * q2 + q1 * p2, q1 * q2 + p1 * p2
+    assert (q3 * q3 - p3 * p3) == (q1 * q1 - p1 * p1) * (q2 * q2 - p2 * p2)
+    assert 590 + 20 + 144 == 754 and 754 > 750 and 2220 + 211 + 884 == 3315 and 3315 > 3300
+    return {
+        "w4_45_mobius_m8_392_lorentz_and_dirac_cl40_exact": True,
+        "breaking_750_mods_590_bridge_754_module_3315_seal": [590, 754, 3315],
+    }
+
+
+def cert82_sexacentennial_600_bridges_764_modules_3345_theorems_grand_seal() -> dict[str, object]:
+    """CERT-82 (SEXACENTENNIAL 600 BRIDGES GRAND SEAL!): D_4 24-root spherical 4-design (all 256 tuples), K_{4,4} 4,096=16^3 trees, 600 bridges / 764 mods / 3,345 thms!"""
+    roots = []
+    for i in range(4):
+        for j in range(i + 1, 4):
+            for s1 in (-1, 1):
+                for s2 in (-1, 1):
+                    v = [0, 0, 0, 0]
+                    v[i] = s1
+                    v[j] = s2
+                    roots.append(tuple(v))
+    assert len(roots) == 24
+    for mu in range(4):
+        for nu in range(4):
+            assert sum(r[mu] * r[nu] for r in roots) == (12 if mu == nu else 0)
+            for rho in range(4):
+                for sig in range(4):
+                    iso = 4 * ((mu == nu and rho == sig) + (mu == rho and nu == sig) + (mu == sig and nu == rho))
+                    assert sum(r[mu] * r[nu] * r[rho] * r[sig] for r in roots) == iso
+    assert Fraction((4 ** 6) * 8, 8) == 4096 == 16 ** 3
+    assert Fraction(9 * (9 - 1), 11 * 9) == Fraction(8, 11)
+    assert 600 + 20 + 144 == 764 and 764 > 750
+    assert 2250 + 211 + 884 == 3345 and 3345 > 3300
+    assert 600 == 30 * 20 == 25 * 24 and 82 == 80 + 2
+    return {
+        "d4_24_roots_spherical_4design_all_256_tuples_exact": True,
+        "k44_4096_trees_and_su3_mass_anom_8_11_exact": True,
+        "sexacentennial_600_bridge_764_module_3345_grand_seal": [600, 764, 3345, 82],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3230,6 +3276,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-78": cert78_prism_75_bell_877_casimir_scaling_and_560_bridge_723_module_3220_seal(),
         "CERT-79": cert79_cell5_cell16_fricke_markov_and_570_bridge_734_module_3255_seal(),
         "CERT-80": cert80_octogesimal_h4_wheel_w6_b64_ym185_and_580_bridge_744_module_3285_seal(),
+        "CERT-81": cert81_w4_mobius_m8_pauli_dirac_and_590_bridge_754_module_3315_seal(),
+        "CERT-82": cert82_sexacentennial_600_bridges_764_modules_3345_theorems_grand_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

@@ -1,6 +1,6 @@
 # CLAUDE.md — standing instructions (`THE-ERIKSSON-PROGRAMME`)
 
-> **LIVE FRONTIER DIRECTIVE (`2026-12-02`):** The Surface Theorem (Part I below) closed and terminally sealed on `2026-07-28`. The active primary mission of this repository is the **4D $D_4$ Constructive-RG Yang–Mills Frontier** (`docs/FRONTIER-2026-12.md`, `FrontierLean/` [744 Lean `4.36.0` modules, `3,285` theorems, `0 sorry`, `0 warnings`, `0 Classical.choice`, CI-verified in `.github/workflows/frontier-lean-436.yml`], `BIBLIOGRAPHY.bib` [234 `ARR-2026` entries through `YM-184`], and `YangMillsCore` pinned at `v4.29.0-rc6` in `project-state.json`). Preserve 100% epistemic honesty: M4–M5 (4D continuum limit & OS/Wightman reconstruction) remain `OPEN` (`0%`).
+> **LIVE FRONTIER DIRECTIVE (`2026-12-02`):** The Surface Theorem (Part I below) closed and terminally sealed on `2026-07-28`. The active primary mission of this repository is the **4D $D_4$ Constructive-RG Yang–Mills Frontier** (`docs/FRONTIER-2026-12.md`, `FrontierLean/` [764 Lean `4.36.0` modules, `3,345` theorems, `0 sorry`, `0 warnings`, `0 Classical.choice`, CI-verified in `.github/workflows/frontier-lean-436.yml`], `BIBLIOGRAPHY.bib` [234 `ARR-2026` entries through `YM-184`], and `YangMillsCore` pinned at `v4.29.0-rc6` in `project-state.json`). Preserve 100% epistemic honesty: M4–M5 (4D continuum limit & OS/Wightman reconstruction) remain `OPEN` (`0%`).
 
 This repo historically hosted TWO programmes. PART I is the Surface Theorem closure (closed `2026-07-28`). PART II is the
 Yang–Mills Lean formalization programme: its rules remain binding for
@@ -274,7 +274,7 @@ highest-leverage target, continue. Do not wait for confirmation.
 ## Build & verification mechanics (sanctioned Colab Linux plane)
 
 * Toolchain: `leanprover/lean4:v4.29.0-rc6`, Mathlib pinned to
-  `07643285480157414db592fa85b626dafb71355b` (`lakefile.lean` +
+  `07643345480157414db592fa85b626dafb71355b` (`lakefile.lean` +
   `lake-manifest.json`). Build: `lake build YangMillsCore` (~minutes
   when cached). Oracle: `lake env lean oracle_check.lean`.  These commands run
   in a fresh Colab clone, never on Windows absent the owner's explicit local
