@@ -1,21 +1,21 @@
 # The Eriksson Programme
 
 <!-- RESEARCH-UPDATE-2026-12-03 -->
-> **Live Frontier Update · 3 December 2026:** Active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme beyond the frozen 2026-11-25 archival closure (`~0.1%`) onto the active **`~1%–2%` constructive-RG frontier**: **`847/847` CI-verified Lean 4.36.0 modules (`3,600` theorems — breaking `3,500`! · `680` flagship bridges + `21` standalone frontier repositories [`216` thms, through Cycle #17] + `146` AIRR Lean certificates [`894` thms, through `YM-188`])**, **`239` unique live Yang–Mills / Lattice Gauge Theory manuscripts on [airr.science](https://airr.science/)**, and AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ **`CERT-1..90`** (`SHA-256 a696bf87b3a6a385`).
-> [December 2026 Frontier Dossier →](docs/FRONTIER-2026-12.md) · [Complete 239-Paper AIRR Catalog →](docs/YM-AIRR-CATALOG.md) · [Machine-Readable Frontier State →](docs/FRONTIER-STATE-2026-12.json) · [Satellite & Frontier Fleet →](SATELLITES.md)
+> **Live Frontier Update · 3 December 2026:** Active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme beyond the frozen 2026-11-25 archival closure (`~0.1%`) onto the active **`~1%–2%` constructive-RG frontier**: **`869/869` CI-verified Lean 4.36.0 modules (`3,670` theorems — breaking `3,500`! · `700` flagship bridges + `22` standalone frontier repositories [`221` thms, through Cycle #18] + `147` AIRR Lean certificates [`899` thms, through `YM-188`])**, **`240` unique live Yang–Mills / Lattice Gauge Theory manuscripts on [airr.science](https://airr.science/)**, and AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ **`CERT-1..92`** (`SHA-256 20ee46af009987af`).
+> [December 2026 Frontier Dossier →](docs/FRONTIER-2026-12.md) · [Complete 240-Paper AIRR Catalog →](docs/YM-AIRR-CATALOG.md) · [Machine-Readable Frontier State →](docs/FRONTIER-STATE-2026-12.json) · [Satellite & Frontier Fleet →](SATELLITES.md)
 > *(Earlier 9 September 2026 dossier: [verified source cards](research/updates/2026-09-09.md) · [JSON](research/updates/2026-09-09.json).)*
 
-**Machine-checked lattice gauge theory — pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) + active 4D $D_4$ constructive-RG frontier (`v4.36.0`, `847/847` modules, `3,600` theorems, `21` standalone repos, `239` AIRR papers).**
+**Machine-checked lattice gauge theory — pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) + active 4D $D_4$ constructive-RG frontier (`v4.36.0`, `869/869` modules, `3,670` theorems, `22` standalone repos, `240` AIRR papers).**
 
 [![Lean](https://img.shields.io/badge/Lean-4.29.0--rc6_core_+_4.36.0_frontier-blue)](lean-toolchain)
 [![Lean Core](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/lean-build.yml/badge.svg?branch=main)](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/lean-build.yml)
 [![FrontierLean 4.36](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/frontier-lean-436.yml/badge.svg?branch=main)](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/frontier-lean-436.yml)
 [![Source scan](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/actions/workflows/ci.yml)
-[![AIRR Corpus](https://img.shields.io/badge/AIRR.SCIENCE-239_YM%2FLGT_papers_(YM--188)-1a7f37)](docs/YM-AIRR-CATALOG.md)
-[![Frontier Theorems](https://img.shields.io/badge/FrontierLean_4.36-826_modules_%7C_3600_theorems-1967d2)](FrontierLean/README.md)
+[![AIRR Corpus](https://img.shields.io/badge/AIRR.SCIENCE-240_YM%2FLGT_papers_(YM--188)-1a7f37)](docs/YM-AIRR-CATALOG.md)
+[![Frontier Theorems](https://img.shields.io/badge/FrontierLean_4.36-826_modules_%7C_3670_theorems-1967d2)](FrontierLean/README.md)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-lightgrey)](LICENSE)
 
-[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [FrontierLean (`847` modules / `3,600` thms)](FrontierLean/README.md) · [239-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](CITATION.cff) · [Satellite Fleet](SATELLITES.md) · [Explore YangMills](YangMills/README.md) · [What's new](NEWS.md) · [Reproduce](REPRODUCIBILITY.md)
+[December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) · [FrontierLean (`869` modules / `3,670` thms)](FrontierLean/README.md) · [240-Paper AIRR Catalog](docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](CITATION.cff) · [Satellite Fleet](SATELLITES.md) · [Explore YangMills](YangMills/README.md) · [What's new](NEWS.md) · [Reproduce](REPRODUCIBILITY.md)
 
 The Eriksson Programme develops Lean 4 proofs and certified exact-arithmetic
 verifications for $\mathrm{SU}(N)$ lattice Yang–Mills theory: polymer cluster
@@ -25,13 +25,13 @@ mass-gap bounds, and constructive Balaban renormalization-group estimates.
 The pinned core and the active research frontier each have explicit scope,
 hypotheses, and evidence.
 
-> **3 December 2026 · Constructive-RG Frontier Highlights (Cycles #1–#17 + `YM-96`–`YM-188`)**
+> **3 December 2026 · Constructive-RG Frontier Highlights (Cycles #1–#18 + `YM-96`–`YM-188`)**
 >
-> - **Cycle #17 (`ea72c3b0`) & `YM-188` (`ARR-2026-3RM02XEQ7S92E8BA`) Historic Triple Breakthrough:** **`W_v16` SHATTERS the 1-link $S^3$ Heat-Kernel ceiling $\gamma = 0.14380$ zero-seed** at **$\gamma_{\mathrm{cert}} = 0.14485$** (`100.73%` of `0.14380`, `1.4296x` DK, `11.70%` margin at `0.14380`), smashes $\mathrm{SU}(2)$ Wilson $\beta \ge 0.350$ at **`0.35414`** (`105.74%` of `1/12`), sets $\mathrm{SU}(3)$ records (**`0.43633`** Wilson, **`0.125105 > 0.125`** HK), and **`YM-188`** proves a **Uniform All-$N$ ($\forall N \ge 11$) Infinite-Family Zero-Seed Mass Gap** ($C_0 = 3.44$, $\alpha_{W_{v16}} \le 0.6324 < 1$, $m_{\mathrm{DS}} \ge 0.2291$). On Wall #1/#2: **FIRST holomorphic BZ-strip Banach contraction** ($\theta_{\mathrm{ball}}(0.4243) = 0.9375 < 1$, `10x` Paley–Wiener cut), **FIRST strict 2-step OS-reflection-positive RG Banach contraction** ($\theta_0 = 0.7713 < 1$), **`47.2x` $K_{\mathrm{res}}$ collapse** smashing unconditional all-$n$ existence past `1.0e-5` (**$\inf_{n\ge 1}\varepsilon_{\mathrm{exist}}^{(n)} \ge 1.0245\times 10^{-5}$**, `193.2x` C15), and world-record 2-loop `D4_Sym_Chair` $|c_2/c_1^2| = \mathbf{3.82\%}$ (`8.0x < \mathbb{Z}^4` Wilson) with exact `+13.33%` ($2/15$) $D^3 S$ cancellation ([`ym-d4-strip-banach-1e5-hk014485-symchair-2loop`](https://github.com/lluiseriksson/ym-d4-strip-banach-1e5-hk014485-symchair-2loop)).
+> - **Cycle #18 (`123bedfc`) & `YM-186..YM-188` Complete Triple Breakthrough:** **FIRST-EVER strict curvature contraction at an OS-reflection-positive RG fixed point on 4D $D_4$** (`D4_QOS` `k=3` crosses `< 1` at **`m=8: 0.95985`** & **`m=10: 0.48598 << 1`**), `3.86x` strip `delta_FP_rig` cut (`6.622 -> 1.714`), direct $L=12\to\infty$ $m=4$ RG-FP contraction (`0.575 < 1`, all-$n$ `> 1.024e-5`); sweeping `W_v16` zero-seed Wall #3 records (**$\mathrm{SU}(3)$ Wilson `0.48315`** = `1.4364x` BE, **$\mathrm{SU}(3)$ HK `0.128078`** = `1.2641x` DK, **$\mathrm{SU}(2)$ Wilson `0.35626`** = `106.38%` of `1/12`, **$\mathrm{SU}(2)$ HK `0.14559`** = `101.24%` of `0.14380`, All-$N$ $C_0: 4.02 \to 3.44$ [$N\ge 11$, `YM-188`], pure non-Poincaré $\mathrm{SU}(3)$ `W_1` `YM-187`) + proven **`W_v32` optimality obstruction**; and **FIRST exact zero-2-loop-plaquette-shift ghost-free 4D action `D4_Sym_Zero2Loop`** ($|c_2/c_1^2| < 10^{-6}$, $\Lambda_P/\Lambda = 1.00000000$) + live $L=8$ $\mathrm{SU}(3)$ glueball run (`GEVP 3.38–3.41`, [`ym-d4-osfp-m8-contraction-su3-0483-alln-344-zero2loop-L8`](https://github.com/lluiseriksson/ym-d4-osfp-m8-contraction-su3-0483-alln-344-zero2loop-L8)).
 > - **4D $D_4$ 24-cell root-lattice Yang–Mills:** exact $O(a^2)$ interacting non-Abelian $SO(4)$ isotropy (`0/4096` BCH residual vs. `1/24` on $\mathbb{Z}^4$), Optical-Mode Schur $O(k^4)$ cancellation, exact 24-mirror $W(F_4)$ OS reflection positivity (Site-RP + Link-RP + hypercube chessboard RP), ghost-free $O(a^4)$ Symanzik square/chair actions (`YM-185`, `489x` RG universality), and index-4 $Q^{\mathrm{OS}}$ decimation with universal $b_0 = 11N/(48\pi^2)$ telescoping ([`ym-d4-isospectral-vext-rg`](https://github.com/lluiseriksson/ym-d4-isospectral-vext-rg), [`ym-d4-index4-rg-holonomy`](https://github.com/lluiseriksson/ym-d4-index4-rg-holonomy), `YM-153`).
 > - **All-$N$ & Multi-Block $W_{v16}/B_{16}/B_{64}$ Strong/Intermediate Mass-Gap Tower:** 100% zero-seed `mpmath.iv`-certified mass gap breaking Douglas–Kazakov $1/\pi^2 \approx 0.101321$ across **ALL NINE $\mathrm{SU}(2..10)$** plus uniform all-$N$ ($\forall N \ge 11$, `YM-188`), shattering both single-link ($\beta = 0.35414 > 0.3349$) and 1-link HK ($\gamma = 0.14485 > 0.14380$) ceilings zero-seed.
 > - **Constructive Infinite-Volume Balaban RG & All-$n$ Existence:** 1-step threshold collapsed `34.48x` to `4,524.7`; infinite-volume ($L=12\to\infty$) unconditional covariant existence smashed below `100,000` (`D4_Qsym = 75,928`, OS-positive `D4_QOS = 94,013`), Banach RG fixed-point closure ($\theta_{\mathrm{RG}} = 0.831 < 1$, strip $0.937 < 1$, 2-step OS-RP $0.771 < 1$), and scale-uniform all-$n$ existence $\inf_{n\ge 1}\varepsilon_{\mathrm{exist}}^{(n)} \ge 1.0245\times 10^{-5}$.
-> - **Honest scope:** No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is proved; the intermediate-coupling window between weak-coupling Balaban and strong-coupling $W_{v16}$ remains **open** (active Cycle #18 target). [Read full technical dossier →](docs/FRONTIER-2026-12.md)
+> - **Honest scope:** No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is proved; the intermediate-coupling window between weak-coupling Balaban and strong-coupling $W_{v16}$ remains **open** (active Cycle #19 target). [Read full technical dossier →](docs/FRONTIER-2026-12.md)
 
 ## Progress Dashboard
 
@@ -41,8 +41,8 @@ hypotheses, and evidence.
 | Strong-coupling area laws and IR clustering (`YangMillsCore`) | Recorded core results, explicit parameter windows | [Headline results](#headline-results-all-oracle-clean-all-in-the-core) |
 | **4D $D_4$ 24-cell OS-RP isotropy & index-4 $Q^{\mathrm{OS}}$ RG** | **Verified standalone frontier (Lean 4.36.0 + zero-float $\mathbb{Q}$)** | [December 2026 Frontier Dossier](docs/FRONTIER-2026-12.md) |
 | **`W_v16` / Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ ($\mathrm{SU}(2..10)$ + $\forall N \ge 11$)** | **Zero-seed `mpmath.iv` + Lean 4.36.0 certified (`0.14485` HK, `0.35414` Wilson)** | [`ym-d4-strip-banach-1e5-hk014485-symchair-2loop`](https://github.com/lluiseriksson/ym-d4-strip-banach-1e5-hk014485-symchair-2loop) |
-| **Constructive Balaban RG, Banach FP & $V_{\mathrm{ext}}$/HK center eradication** | **1-step `4,524.7`; $L\to\infty$ `< 100k`; all-$n$ `1.024e-5`; intermediate bridge open** | [Satellite Repositories (`21` frontier repos, `216` thms)](SATELLITES.md) |
-| **AIRR.SCIENCE Yang–Mills / LGT publication corpus** | **239 unique live papers (through `YM-188`)** | [Complete AIRR Catalog](docs/YM-AIRR-CATALOG.md) |
+| **Constructive Balaban RG, Banach FP & $V_{\mathrm{ext}}$/HK center eradication** | **1-step `4,524.7`; $L\to\infty$ `< 100k`; all-$n$ `1.024e-5`; intermediate bridge open** | [Satellite Repositories (`22` frontier repos, `221` thms)](SATELLITES.md) |
+| **AIRR.SCIENCE Yang–Mills / LGT publication corpus** | **240 unique live papers (through `YM-188`)** | [Complete AIRR Catalog](docs/YM-AIRR-CATALOG.md) |
 | Concrete physical activity bound `hRpoly` (in `YangMillsCore`) | **Open · research branch (`PR #29`)** | [20/41 terminal producers; `TermSource = 0`](docs/HRPOLY-STATUS.md) |
 | Physical Wilson reflection and transfer bridge (in `YangMillsCore`) | **R1/R2 geometry and measure verified; positivity and transfer open** | [39 new headline oracles, saved-log validation and scope](docs/evidence/physical-cylinder-r2-20260906/README.md) |
 | Four-dimensional continuum limit and OS/Wightman reconstruction (M4–M5) | **Open mathematics (`0%` proved)** | [Hypothesis frontier](HYPOTHESIS_FRONTIER.md) · [Horizon](HORIZON.md) |
@@ -331,7 +331,7 @@ documentation update.
 
 | Step | Command | Expected |
 |---|---|---|
-| **Verify FrontierLean (`v4.36.0`)** | `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` | **847/847 modules compiled (`-DwarningAsError=true`), 3,600 theorems/lemmas, `0 sorry`, `0` custom axioms, `0 Classical.choice`** |
+| **Verify FrontierLean (`v4.36.0`)** | `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` | **869/869 modules compiled (`-DwarningAsError=true`), 3,670 theorems/lemmas, `0 sorry`, `0` custom axioms, `0 Classical.choice`** |
 | Core toolchain | `elan` picks up [`lean-toolchain`](lean-toolchain) | `leanprover/lean4:v4.29.0-rc6` |
 | Mathlib cache | `lake exe cache get` | downloads the pinned-commit `.olean` cache |
 | Build the core | `lake build YangMillsCore` | Exit zero (`8,466` jobs in CI) |
@@ -356,7 +356,7 @@ original checkpoint scope.
 
 | Document | What it is |
 |---|---|
-| **[`FrontierLean/README.md`](FrontierLean/README.md)** | **Vendored & CI-Verified Lean `4.36.0` Frontier Suite:** **847/847 modules**, **`3,600` theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` ([`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml)). |
+| **[`FrontierLean/README.md`](FrontierLean/README.md)** | **Vendored & CI-Verified Lean `4.36.0` Frontier Suite:** **869/869 modules**, **`3,670` theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` ([`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml)). |
 | **[`BIBLIOGRAPHY.bib`](BIBLIOGRAPHY.bib)** · **[`CITATION.cff`](CITATION.cff)** | **Complete ARR-2026 Citations:** BibTeX database of all **237 live Yang–Mills / LGT records on AIRR.SCIENCE** (through `YM-185`) + GitHub CFF `v2.0.0-frontier`. |
 | **[`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md)** | **Live December 2026 Frontier Dossier:** 4D $D_4$ 24-cell OS-RP isotropy, zero-seed Color-0 $W_1$-Dobrushin breaking $1/\pi^2$ across $\mathrm{SU}(2..7)$, 1-step constructive Balaban threshold (`4,524.7`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open barriers. |
 | **[`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)** | **Complete 237-Paper AIRR.SCIENCE YM/LGT Catalog:** clickable index of all Yang–Mills & Lattice Gauge Theory records on [airr.science](https://airr.science/) through `YM-185`. |
@@ -395,7 +395,7 @@ Every Yang–Mills and Lattice Gauge Theory manuscript published under The Eriks
 - **Complete BibTeX database (`236` `ARR-2026` entries + software record):** [`BIBLIOGRAPHY.bib`](BIBLIOGRAPHY.bib)
 - **GitHub / CFF citation metadata (`v2.0.0-frontier`):** [`CITATION.cff`](CITATION.cff)
 - **Clickable thematic catalog of all 237 papers:** [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)
-- **Vendored & CI-verified Lean `4.36.0` certificates (`847` modules / `3,600` theorems):** [`FrontierLean/README.md`](FrontierLean/README.md) · [`FrontierLean/MANIFEST.json`](FrontierLean/MANIFEST.json)
+- **Vendored & CI-verified Lean `4.36.0` certificates (`869` modules / `3,670` theorems):** [`FrontierLean/README.md`](FrontierLean/README.md) · [`FrontierLean/MANIFEST.json`](FrontierLean/MANIFEST.json)
 
 *(Historical note: the earlier 2026-08-03 Dobrushin matrix submission dossier remains preserved in [`docs/DOBRUSHIN-MATRIX-V2-SUBMISSION-20260803.md`](docs/DOBRUSHIN-MATRIX-V2-SUBMISSION-20260803.md); all canonical manuscript records now live on [airr.science](https://airr.science/).)*
 

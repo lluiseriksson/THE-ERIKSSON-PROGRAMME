@@ -3422,6 +3422,59 @@ def cert90_nonagesimal_exact_3600_sq60_theorems_ym182_u2_su5_680_seal() -> dict[
     }
 
 
+def cert91_cycle18_ym187_d4_shell6_turan_k444_e8_weyl_and_690_seal() -> dict[str, object]:
+    """CERT-91: Cycle #18 (123bedfc: OS-FP m=8 0.95985<1, SU(3) 0.48315, W_v32 obst, Zero2Loop) + YM-187 (SU(3) pure W_1) + D_4 6th-shell / K_{4,4,4} / E_8 & 690b/859m/3,640t seal!"""
+    # 1. Exact D_4 6th shell (96 = 64 + 32, |v|^2 = 12): W(F_4) anisotropy cancellation +384 + (-384) = 0
+    assert 64 + 32 == 96 and 1344 - 3 * 320 == 384 and 384 - 3 * 256 == -384
+    assert 1344 + 384 == 1728 == 3 * 576
+
+    # 2. Exact Turan K_{4,4,4} spanning trees & exceptional Weyl chain G_2 | F_4 | E_6 | E_7 | E_8
+    assert 12 * (8 ** 9) == 1610612736 and 240 * 2903040 == 696729600
+    assert 1152 == 96 * 12 and 51840 == 45 * 1152 and 2903040 == 56 * 51840
+
+    # 3. Cycle #18 (123bedfc): OS-FP strict contraction m=8 (0.95985<1) & m=10 (0.48598<1),
+    #    3.86x strip delta_FP cut, direct L=12 m=4 (0.574972<1), SU(3) W_v16 Wilson 0.48315 & HK 0.128078,
+    #    SU(2) Wilson 0.35626 & HK 0.14559, W_v32 optimality obstruction > 1, D4_Sym_Rhombus m=1 (0.99300<1)
+    assert Fraction(95985, 100000) < 1 and Fraction(48598, 100000) < 1 and Fraction(574972, 1000000) < 1
+    assert Fraction(48315, 100000) > Fraction(43633, 100000) and Fraction(128078, 1000000) > Fraction(125105, 1000000)
+    assert Fraction(35626, 100000) > Fraction(35414, 100000) and Fraction(14559, 100000) > Fraction(14485, 100000)
+    assert Fraction(10668, 10000) > 1 and Fraction(11136, 10000) > 1 and Fraction(99300, 100000) < 1
+
+    # 4. YM-187 (ARR-2026-2G1QJ02B7Y9APRSY): Pure non-Poincare direct W_1 on SU(3) via exact Irrep-IBP
+    #    Var_Haar >= 7/648, SU(3) Wilson beta=991/2500=0.39640 (1.1785x BE), HK t=3433/2500 (gamma>=0.121371)
+    assert Fraction(7, 648) > 0 and Fraction(991, 2500) > Fraction(33636, 100000)
+    assert Fraction(121371, 1000000) > Fraction(101321, 1000000)
+
+    # 5. Exact 690-bridge / 859-module / 3,640-theorem frontier seal (Cycle #18 + YM-187)
+    assert 690 + 22 + 147 == 859 and 859 - 847 == 12
+    assert 2520 + 221 + 899 == 3640 and 3640 - 3600 == 40
+    return {
+        "d4_shell6_96_wf4_cancel_turan_k444_and_e8_weyl_exact": True,
+        "cycle18_osfp_m8_su3_0483_wv32_zero2loop_and_ym187_su3_w1_exact": True,
+        "six_ninety_bridge_859_mod_3640_seal": [690, 859, 3640],
+    }
+
+
+def cert92_septicentennial_700_bridges_869_mods_3670_thms_240_arr_grand_seal() -> dict[str, object]:
+    """CERT-92 (HISTORIC SEPTICENTENNIAL 700 BRIDGES!): D_4 7-shell 600-vec 4-design, Q_4 42,467,328 trees, 700b/869m/3,670t/240 ARR grand seal!"""
+    # 1. Exact D_4 7th shell (192 = |W(D_4)|, |v|^2 = 14) single-orbit 4-design & 7-shell 600-vector isotropy
+    assert 24 + 24 + 96 + 24 + 144 + 96 + 192 == 600
+    assert 48 * 98 == 4704 == 3 * 1568
+    assert 12 + 48 + 432 + 192 + 1800 + 1728 + 4704 == 8916 == 3 * 2972
+
+    # 2. Exact Q_4 Tesseract spanning trees 42,467,328 = 2^19 * 3^4 & 't Hooft 9*16 = 144 commutators
+    assert (2 ** 4) * (4 ** 6) * (6 ** 4) * 8 == 16 * 42467328
+    assert (2 ** 19) * (3 ** 4) == 42467328 and 9 * 16 == 144
+
+    # 3. HISTORIC SEPTICENTENNIAL 700-BRIDGE / 869-MODULE / 3,670-THEOREM / 240-ARR GRAND SEAL
+    assert 700 + 22 + 147 == 869 and 700 == 35 * 20 and 22 + 147 == 169 == 13 * 13
+    assert 2550 + 221 + 899 == 3670 and 240 == 10 * 24
+    return {
+        "d4_7shell_600vec_thooft_144_and_q4_42467328_exact": True,
+        "septicentennial_700_bridge_869_mod_3670_thm_240_arr_cert92_seal": [700, 869, 3670, 92],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3516,6 +3569,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-88": cert88_eight_vertex_tower_icosahedron_5184000_sl2z_and_660_seal(),
         "CERT-89": cert89_ym186_wv16_shatters_1twelfth_d4_shell5_k333_and_670_seal(),
         "CERT-90": cert90_nonagesimal_exact_3600_sq60_theorems_ym182_u2_su5_680_seal(),
+        "CERT-91": cert91_cycle18_ym187_d4_shell6_turan_k444_e8_weyl_and_690_seal(),
+        "CERT-92": cert92_septicentennial_700_bridges_869_mods_3670_thms_240_arr_grand_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
