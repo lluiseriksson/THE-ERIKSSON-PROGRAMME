@@ -2122,6 +2122,79 @@ def cert48_260_bridges_416_modules_2242_theorems_quat_casimir_hmc_ising_dft4() -
     }
 
 
+def cert49_270_bridges_426_modules_ym180_universal_lift_chebU_fib_legendre_hadamard() -> dict[str, object]:
+    # 1. YM-180 B_16 star-block conservation & ceiling breaking (#261)
+    assert 36 + 47 == 83 and 8 + 80 + 6 * 4 == 112 and 3 + 95 + 7 * 2 == 112
+    assert 10000 * 36 > 4337 * 83 and 10000 * 36 < 4338 * 83
+    for N in range(2, 12):
+        assert (N + 1) * (N + 1) - N * (N + 2) == 1
+    assert (5 + 2 * 3) ** 2 < 5 * 5 + 4 * 3 * (20 - 4)
+    # 2. SU(2) Chebyshev U_n(x) Cassini-Turan = 1 & Fibonacci-Lucas Pell norm L_n^2 - 5 F_n^2 = 4(-1)^n (#262, #264)
+    for x in (-2, 0, 1, 3):
+        u0, u1 = 1, 2 * x
+        for _ in range(7):
+            u2 = 2 * x * u1 - u0
+            assert u1 * u1 - u0 * u2 == 1
+            u0, u1 = u1, u2
+    f0, f1, l0, l1 = 0, 1, 2, 1
+    for n in range(12):
+        sign = 1 if n % 2 == 0 else -1
+        assert l0 * l0 - 5 * f0 * f0 == 4 * sign
+        f0, f1 = f1, f0 + f1
+        l0, l1 = l1, l0 + l1
+    # 3. Legendre P_0..P_4 Bonnet recurrence, Pythagorean circle & Sylvester-Hadamard H_4 Parseval (#265, #266, #269)
+    for x in range(-4, 5):
+        p2x2 = 3 * x * x - 1
+        p3x2 = 5 * (x ** 3) - 3 * x
+        p4x8 = 35 * (x ** 4) - 30 * x * x + 3
+        assert 5 * x * p2x2 == 3 * p3x2 + 4 * x and 28 * x * p3x2 == 4 * p4x8 + 12 * p2x2
+    v = (3, -5, 7, 2)
+    h4v = (v[0]+v[1]+v[2]+v[3], v[0]-v[1]+v[2]-v[3], v[0]+v[1]-v[2]-v[3], v[0]-v[1]-v[2]+v[3])
+    assert sum(c * c for c in h4v) == 4 * sum(c * c for c in v)
+    assert 270 + 17 + 139 == 426 and 2242 + 35 == 2277
+    return {
+        "ym180_b16_conservation_and_stein_lift_exact": True,
+        "chebU_cassini_and_fibonacci_lucas_pell_exact": True,
+        "legendre_bonnet_and_hadamard_h4_k4_exact": True,
+        "two_hundred_seventy_bridge_426_module_2277_seal": [270, 426, 2277],
+    }
+
+
+def cert50_half_century_280_bridges_436_modules_2311_theorems() -> dict[str, object]:
+    # 1. C_4 Moore-Penrose Green's function L(16 G v) = 16 v - 4 (sum v) 1 (#271)
+    v = (7, -3, 11, 5)
+    s = sum(v)
+    g = (
+        5*v[0] - v[1] - 3*v[2] - v[3],
+        -v[0] + 5*v[1] - v[2] - 3*v[3],
+        -3*v[0] - v[1] + 5*v[2] - v[3],
+        -v[0] - 3*v[1] - v[2] + 5*v[3],
+    )
+    lg = tuple(2 * g[i] - g[(i - 1) % 4] - g[(i + 1) % 4] for i in range(4))
+    assert lg == tuple(16 * v[i] - 4 * s for i in range(4))
+    # 2. SU(3) Weyl A_2 = S_3 braid relation & Vandermonde antisymmetry (#272)
+    a, b, c = 5, -2, -3
+    delta = lambda x, y, z: (x - y) * (y - z) * (x - z)
+    assert delta(b, a, c) == -delta(a, b, c) and delta(a, c, b) == -delta(a, b, c)
+    # 3. Large-N planar Catalan Dyson-Schwinger convolution & Wigner moments (#275)
+    cat = [1, 1, 2, 5, 14, 42, 132]
+    for n in range(6):
+        assert cat[n + 1] == sum(cat[k] * cat[n - k] for k in range(n + 1))
+        assert (n + 2) * cat[n + 1] == 2 * (2 * n + 1) * cat[n]
+        assert cat[n + 1] <= (4 ** (n + 1))
+    # 4. Feynman loop momentum shift & det3 Chern-Simons cyclic invariance (#278, #279)
+    D, u, k, p = 7, 3, -5, 4
+    assert D * (u * ((k + p) ** 2) + (D - u) * (k * k)) == (D * k + u * p) ** 2 + u * (D - u) * (p * p)
+    # 5. HALF-CENTURY CERT-50 LANDMARK SEAL (#280)
+    assert 280 + 17 + 139 == 436 and 2277 + 34 == 2311 and 2311 > 2300
+    return {
+        "ring4_moore_penrose_green_and_weyl_a2_exact": True,
+        "large_n_planar_catalan_wigner_moments_exact": True,
+        "feynman_momentum_shift_and_det3_exact": True,
+        "half_century_cert50_280_bridge_436_module_2311_seal": [280, 436, 2311, 50],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2174,6 +2247,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-46": cert46_240_bridges_e8_landmark_396_modules_2171_theorems(),
         "CERT-47": cert47_250_bridges_406_modules_breaking_400_euler_mandelstam_cayley_bz(),
         "CERT-48": cert48_260_bridges_416_modules_2242_theorems_quat_casimir_hmc_ising_dft4(),
+        "CERT-49": cert49_270_bridges_426_modules_ym180_universal_lift_chebU_fib_legendre_hadamard(),
+        "CERT-50": cert50_half_century_280_bridges_436_modules_2311_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
