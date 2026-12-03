@@ -237,4 +237,11 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-64"]["nicomachus_sp2_and_su3_hadron_singlets_exact"] is True
     assert res["certs"]["CERT-64"]["karamata_quartic_and_dirac_traces_exact"] is True
     assert res["certs"]["CERT-64"]["four_twenty_bridge_579_module_2780_seal"] == [420, 579, 2780, 64]
+    assert res["certs"]["CERT-65"]["cycle14_uncond_sub100k_and_b16_sym_square_exact"] is True
+    assert res["certs"]["CERT-65"]["cycle15_os94k_purew1_sym2loop_and_ym183_exact"] is True
+    assert res["certs"]["CERT-65"]["d4_576_five_shells_and_pfaffian_fib_lucas_exact"] is True
+    assert res["certs"]["CERT-65"]["four_thirty_bridge_591_module_2820_seal"] == [430, 591, 2820]
+    assert res["certs"]["CERT-66"]["wf4_index_lattice_and_d4_root_profile_exact"] is True
+    assert res["certs"]["CERT-66"]["cayley_hamilton_newton_maclaurin_exact"] is True
+    assert res["certs"]["CERT-66"]["four_forty_bridge_601_module_2850_seal"] == [440, 601, 2850, 66]
     assert len(res["master_sha256_16"]) == 16
