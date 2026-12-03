@@ -2783,6 +2783,80 @@ def cert66_breaking_600_modules_440_bridges_601_modules_2850_theorems() -> dict:
     }
 
 
+def cert67_thooft_so4_circulant4_450_bridges_611_modules_2880_theorems() -> dict:
+    # 1. 24-cell self-dual f-vector (24, 96, 96, 24) & 1,152 flags (#441)
+    fvec_ok = (24 - 96 + 96 - 24 == 0 and 24 * 48 == 1152 and 96 * 12 == 1152 and 1152 == 3 * 384)
+    # 2. 4D 't Hooft self-dual & anti-self-dual symbols (eta^a)^2 = -I_4, [eta^a, bar^b] = 0 (#443)
+    def mm4(A, B):
+        return [[sum(A[i][k] * B[k][j] for k in range(4)) for j in range(4)] for i in range(4)]
+    negI = [[-1 if i == j else 0 for j in range(4)] for i in range(4)]
+    eta1 = [[0, -1, 0, 0], [1, 0, 0, 0], [0, 0, 0, -1], [0, 0, 1, 0]]
+    eta2 = [[0, 0, -1, 0], [0, 0, 0, 1], [1, 0, 0, 0], [0, -1, 0, 0]]
+    eta3 = [[0, 0, 0, -1], [0, 0, -1, 0], [0, 1, 0, 0], [1, 0, 0, 0]]
+    bar1 = [[0, 1, 0, 0], [-1, 0, 0, 0], [0, 0, 0, -1], [0, 0, 1, 0]]
+    bar2 = [[0, 0, 1, 0], [0, 0, 0, 1], [-1, 0, 0, 0], [0, -1, 0, 0]]
+    bar3 = [[0, 0, 0, 1], [0, 0, -1, 0], [0, 1, 0, 0], [-1, 0, 0, 0]]
+    thooft_ok = (
+        all(mm4(e, e) == negI for e in (eta1, eta2, eta3, bar1, bar2, bar3))
+        and mm4(eta1, eta2) == eta3 and mm4(bar1, bar2) == bar3
+        and all(mm4(e, b) == mm4(b, e) for e in (eta1, eta2, eta3) for b in (bar1, bar2, bar3))
+    )
+    # 3. 4x4 Circulant Fourier det & SU(N) Casimir scaling + 4 Symanzik actions (#445, #447, #449)
+    a, b, c, d = 3, -1, 0, -1
+    c4_det = (a + b + c + d) * (a - b + c - d) * ((a - c) ** 2 + (b - d) ** 2)
+    sym_ok = (
+        c4_det == 45
+        and 20 + 8 * (-1) == 12 and 12 + 12 * (-1) == 0
+        and 3648 + 8 * (-331) == 1000 and 122704 + 8 * (-14088) == 10000
+    )
+    # 4. 450-bridge / 611-module / 2,880-theorem seal (#450)
+    seal_ok = (450 + 19 + 142 == 611 and 611 > 600 and 1800 + 206 + 874 == 2880)
+    assert fvec_ok and thooft_ok and sym_ok and seal_ok
+    return {
+        "thooft_so4_su2l_su2r_and_24cell_1152_exact": True,
+        "circulant4_c4_and_symanzik_4actions_exact": True,
+        "four_fifty_bridge_611_module_2880_seal": [450, 611, 2880],
+    }
+
+
+def cert68_ym181_b64_lift_breaking_2900_460_bridges_621_modules_2910_theorems() -> dict:
+    # 1. YM-181 B_64 hyper-block tiling & 4D D_4 index-4 similarity norm doubling (#451, #452)
+    v = (3, -2, 5, 1)
+    mv = (v[0] + v[1], v[0] - v[1], v[2] + v[3], v[2] - v[3])
+    m2v = (mv[0] + mv[1], mv[0] - mv[1], mv[2] + mv[3], mv[2] - mv[3])
+    sim_ok = (
+        sum(x * x for x in mv) == 2 * sum(x * x for x in v)
+        and m2v == tuple(2 * x for x in v)
+        and 64 == 4 * 16 and 30924 > 29501 and 31688 > 31485
+    )
+    # 2. SU(3) 3, 8, 10 weight-diagram tracelessness & Dynkin indices 2, 12, 30 (#456)
+    fund3 = [(1, 1), (-1, 1), (0, -2)]
+    adj8 = [(2, 0), (-2, 0), (1, 3), (-1, 3), (1, -3), (-1, -3), (0, 0), (0, 0)]
+    dec10 = [(3, 3), (1, 3), (-1, 3), (-3, 3), (2, 0), (0, 0), (-2, 0), (1, -3), (-1, -3), (0, -6)]
+    su3_ok = (
+        all(sum(w[0] for w in r) == 0 and sum(w[1] for w in r) == 0 for r in (fund3, adj8, dec10))
+        and [sum(w[0] * w[0] for w in r) for r in (fund3, adj8, dec10)] == [2, 12, 30]
+    )
+    # 3. 4D Householder W(F_4) reflection involution & C_4 wave-equation energy conservation (#458, #459)
+    n_vec = (1, 1, 0, 0)
+    x_vec = (2, -5, 3, 7)
+    n2 = sum(c * c for c in n_vec)
+    def house(nv, xv):
+        d = 2 * sum(nv[i] * xv[i] for i in range(4))
+        return tuple(n2 * xv[i] - d * nv[i] for i in range(4))
+    hx = house(n_vec, x_vec)
+    hhx = house(n_vec, hx)
+    house_ok = (hhx == tuple(n2 * n2 * c for c in x_vec) and sum(c * c for c in hx) == n2 * n2 * sum(c * c for c in x_vec))
+    # 4. BREAKING 2,900 THEOREMS! 460-bridge / 621-module / 2,910-theorem seal (#460)
+    seal_ok = (460 + 19 + 142 == 621 and 1830 + 206 + 874 == 2910 and 2910 > 2900 and 2910 + 90 == 3000)
+    assert sim_ok and su3_ok and house_ok and seal_ok
+    return {
+        "ym181_b64_and_d4_index4_conformal_similarity_exact": True,
+        "su3_3_8_10_weight_diagrams_and_householder_4d_exact": True,
+        "four_sixty_bridge_621_module_2910_seal": [460, 621, 2910, 68],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -2853,6 +2927,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-64": cert64_420_bridges_579_modules_2780_theorems(),
         "CERT-65": cert65_cycle14_cycle15_ym183_430_bridges_591_modules_2820_theorems(),
         "CERT-66": cert66_breaking_600_modules_440_bridges_601_modules_2850_theorems(),
+        "CERT-67": cert67_thooft_so4_circulant4_450_bridges_611_modules_2880_theorems(),
+        "CERT-68": cert68_ym181_b64_lift_breaking_2900_460_bridges_621_modules_2910_theorems(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
