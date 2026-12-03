@@ -24,7 +24,7 @@ This document closes the active exploratory phase of the **Yang–Mills** formal
 
 Every claim in this archive adheres to the repository's strict epistemic boundary:
 
-* **Verified core (`YangMillsCore`):** compiles in GitHub Actions (`.github/workflows/lean-build.yml` + `.github/workflows/ci.yml`) against pinned Lean `v4.29.0-rc6` and pinned Mathlib `07642850480157414db592fa85b626dafb71355b`, with **zero `sorry`**, **zero project-specific axioms**, and every headline `#print axioms` readout in `oracle_check.lean` restricted to `[propext, Classical.choice, Quot.sound]`.
+* **Verified core (`YangMillsCore`):** compiles in GitHub Actions (`.github/workflows/lean-build.yml` + `.github/workflows/ci.yml`) against pinned Lean `v4.29.0-rc6` and pinned Mathlib `07642910480157414db592fa85b626dafb71355b`, with **zero `sorry`**, **zero project-specific axioms**, and every headline `#print axioms` readout in `oracle_check.lean` restricted to `[propext, Classical.choice, Quot.sound]`.
 * **Honest Clay scope:** **no four-dimensional continuum limit, no Osterwalder–Schrader / Wightman reconstruction, and no Clay Millennium Prize solution is claimed.** Open formalization tasks (fixed-spacing physical $\mathrm{SU}(N)$ reflection positivity and Balaban/Dimock `hRpoly` in draft PR #29) are separated cleanly from open mathematics (4D continuum Yang–Mills existence and mass gap).
 
 ---
@@ -66,7 +66,7 @@ Anyone continuing this programme should start from [`HORIZON.md`](../HORIZON.md)
 
 ## 4. Curated catalog of Yang–Mills & mathematical-physics manuscripts
 
-> **Repository hygiene update (`2026-12-02`):** The 8 unrelated mid-November empirical/audit folders (`caidp-rank-sensitivity`, `neso-price-order`, `nyc-zoning-event-dates`, `mangrove-monitoring`, `phoenix-peak-coincidence`, `acquisition-cost-certificates`, `capital-source-omissions`, `prompt-order-certificates`) and stray non-YM PRs (`#314`–`#391`) were removed on `2026-12-02`. The repository is now 100% focused on the Yang–Mills & mathematical-physics programme. For the complete 234-paper ARR-2026 AIRR.SCIENCE index and BibTeX citations, see [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib); for the 539 compiled Lean `4.36.0` frontier modules (`2,850` theorems), see [`FrontierLean/README.md`](../FrontierLean/README.md).
+> **Repository hygiene update (`2026-12-02`):** The 8 unrelated mid-November empirical/audit folders (`caidp-rank-sensitivity`, `neso-price-order`, `nyc-zoning-event-dates`, `mangrove-monitoring`, `phoenix-peak-coincidence`, `acquisition-cost-certificates`, `capital-source-omissions`, `prompt-order-certificates`) and stray non-YM PRs (`#314`–`#391`) were removed on `2026-12-02`. The repository is now 100% focused on the Yang–Mills & mathematical-physics programme. For the complete 234-paper ARR-2026 AIRR.SCIENCE index and BibTeX citations, see [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib); for the 539 compiled Lean `4.36.0` frontier modules (`2,910` theorems), see [`FrontierLean/README.md`](../FrontierLean/README.md).
 
 ### A. Core Lattice Gauge Theory, Cluster Expansions & RG Obstructions (6 compiled PDFs)
 * [`papers/yang-mills-archival-overview/`](../papers/yang-mills-archival-overview/) — *The Eriksson Programme (Yang–Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier* ([`ARR-2026-7DYZAEKGJP8FPTJ1` v3](https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/versions/v3/))
