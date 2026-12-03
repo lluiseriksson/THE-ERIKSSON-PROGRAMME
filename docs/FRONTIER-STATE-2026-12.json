@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T13:35:56Z",
+  "updated_utc": "2026-12-03T14:34:14Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 20,
-    "standalone_ym_frontier_lean_theorems": 211,
+    "standalone_ym_frontier_repos": 21,
+    "standalone_ym_frontier_lean_theorems": 216,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 237,
-    "airr_latest_ym_number": "YM-185",
-    "airr_ym_numbered_count": 48,
-    "airr_post_archive_papers": 149,
+    "airr_ym_lgt_unique_papers": 238,
+    "airr_latest_ym_number": "YM-188",
+    "airr_ym_numbered_count": 49,
+    "airr_post_archive_papers": 150,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 804,
-    "vendored_frontier_lean_436_theorems": 3465,
-    "unified_master_bridge_theorems": 2370,
-    "bibliography_arr_2026_entries": 237,
+    "vendored_frontier_lean_436_modules": 826,
+    "vendored_frontier_lean_436_theorems": 3535,
+    "unified_master_bridge_theorems": 2430,
+    "bibliography_arr_2026_entries": 238,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (211 across 20 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (216 across 21 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -260,9 +260,26 @@
       "lean_theorems": 5,
       "homepage": "",
       "description": "Cycle #16: HISTORIC W_v16 Vertex-Star Block SHATTERS <cos psi>=1/12 (0.3349) zero-seed on 4D D4 SU(2) Wilson (beta_cert=0.34436 = 102.82% of 1/12, 1.3774x BE, 14.52% margin at 0.33500, ZERO (4,0) stars!) + W_v16 HK gamma_cert=0.14287 (99.35% of 0.14380, 1.4101x DK) + pure non-Poincare W_1 (ZERO lam_1) on SU(3) (Haar bound 1/4 - 7/13824, Wilson W_v16 0.36629 = 1.0890x BE, HK W_v16 0.118717 = 1.1717x DK); 100%-rigorous infinite-volume Banach RG fixed-point closure (theta_RG=0.831155 < 1, FP18 m=3 0.783932 < 1), 29.40x-34.32x unconditional all-n existence boost (5.3034e-8 -> 1.8201e-6), FIRST infinite-volume OS-positive D4_QOS curvature contraction (gamma_LP^(2),inf=0.910372 < 1); Symanzik RG fixed-point universality (489x spectral / 544x l_inf collapse), bare m=3 contraction 0.3938 (-25.05%), Lambda_{Sym-Sq}/Lambda_{Z^4,Wil}=5.542x, and live L=6 SU(3) m_{0++}/sqrt(sigma)=3.261 +/- 0.281 (within 1.0 sigma of continuum) - Lean 4.36.0 (5/5 100% axiom-free, 0 propext, 0 Classical.choice, 0 Quot.sound)"
+    },
+    {
+      "repo": "ym-d4-strip-banach-1e5-hk014485-symchair-2loop",
+      "url": "https://github.com/lluiseriksson/ym-d4-strip-banach-1e5-hk014485-symchair-2loop",
+      "commit": "ea72c3b0",
+      "date": "2026-12-03",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 5,
+      "homepage": "",
+      "description": "Cycle #17: HISTORIC W_v16 SHATTERS 1-link S^3 HK ceiling gamma=0.14380 zero-seed on 4D D4 SU(2) (gamma_cert=0.14485 = 100.73% of 0.14380, 1.4296x DK, 11.70% margin at 0.14380!) + SU(2) Wilson W_v16 smashes beta>=0.350 at 0.35414 (105.74% of 1/12, 1.4166x BE) + SU(3) W_v16 + full Poincare records (Wilson 0.43633 = 1.2972x BE, HK 0.125105 > 0.125 = 1.2347x DK); FIRST holomorphic BZ-strip Banach contraction for 4D D4 RG (theta_ball(0.4243)=0.937486 < 1, 10x Paley-Wiener cut 1404.9 -> 141.36, Anderson L=12 FP 2.1318e-5) + FIRST strict Banach contraction of 2-step OS-reflection-positive RG map R_OS^(2) (theta_0=0.771266 < 1, plus proven m=4 OS-FP obstruction 2.477 > 1) + 4D-FFT zero-skip-tail signed contractions slash K_res_flat 47.2x (3372.6 -> 71.44) & SMASH all-n existence PAST 1.0e-5 (inf eps_exist^(n) >= 1.024471e-5 = 193.2x C15 / 5.63x C16, strict m=3 6.768e-6); world-record 8-10 digit 2-loop c2^{Sym-Chair}(N) with |c2/c1^2|=3.82% (SU(3), 8.0x < Z^4 Wilson), dual universal All-N negativity in Lean, exact +13.33% (=2/15) D^3 S cancellation, Direct48 pole-free D4_Sym_Square + D4_QOS m=2 0.70610 (-22.44%), and 2-loop g_P^2 scaling cutting chi2/dof 5.5x - Lean 4.36.0 (5/5 100% axiom-free, 0 propext, 0 Classical.choice, 0 Quot.sound) + AST-pure Q 8/8 SHA 88bfd48b97585612"
     }
   ],
   "latest_airr_ym_series": [
+    {
+      "ym_num": "YM-188",
+      "id": "ARR-2026-3RM02XEQ7S92E8BA",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/",
+      "title": "Uniform All-N (forall N >= 11) Infinite-Family Zero-Seed Mass Gap Theorem for Four-Dimensional D_4 SU(N) Heat-Kernel Yang-Mills via Vertex-Star W_v16 Cancellation and One-Sided H_rem Jensen Tilt"
+    },
     {
       "ym_num": "YM-185",
       "id": "ARR-2026-7GGS5D5S809VDV91",
@@ -395,13 +412,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-3XTR1Z7XKA9TBVZG/",
       "title": "Exact SU(2) Polar-Blocking Octahedron Bounds, Skew-Symmetric Path-Commutator Spectrum cot(pi/(2m)), Gauge-Free Cosine-Window IMS Kernels, and Exact Two-Hop Star Control on 4D D_4 vs. Z^4"
-    },
-    {
-      "ym_num": "YM-148",
-      "id": "ARR-2026-4B5F6CXKBE9649S2",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-4B5F6CXKBE9649S2/",
-      "title": "Exact SO(3)-Equivariant Two-Link Dirichlet Form on SU(2)^2, Universal Multi-Link Dobrushin-Shlosman Conservation Defect on 4D D_4, and Sharp All-SU(N) Weyl-Casimir Hypercontractive Heat-Kernel Tails"
     }
   ]
 }
