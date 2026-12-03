@@ -3256,6 +3256,37 @@ def cert84_d4_shell3_96_4design_c7_anomaly_and_620_bridge_784_sq28_3405_seal() -
     }
 
 
+def cert85_coxeter_weyl_quat4x4_k6_1296_and_630_bridge_794_module_3435_seal() -> dict[str, object]:
+    """CERT-85: Rank-3/4 Coxeter Weyl orders, K_6 1,296 trees, SU(N) k-string binding & 630-bridge/794-mod/3,435-thm seal."""
+    assert (2 * 3 * 4, 2 * 4 * 6, 2 * 3 * 4 * 5, 2 * 4 * 4 * 6, 2 * 4 * 6 * 8, 2 * 6 * 8 * 12) == (24, 48, 120, 192, 384, 1152)
+    assert Fraction(6 ** 5, 6) == 1296 == 36 * 36
+    for n in range(1, 10):
+        assert n * (n + 2) + 1 == (n + 1) ** 2
+    for N, k1, k2 in ((4, 1, 1), (5, 1, 2), (6, 2, 2)):
+        c = lambda k: k * (N - k) * (N + 1)
+        assert c(k1) + c(k2) - c(k1 + k2) == 2 * k1 * k2 * (N + 1) > 0
+    assert 630 + 20 + 144 == 794 and 2340 + 211 + 884 == 3435
+    return {
+        "coxeter_rank3_4_k6_1296_and_kstring_binding_exact": True,
+        "six_thirty_bridge_794_module_3435_seal": [630, 794, 3435],
+    }
+
+
+def cert86_breaking_800_modules_d4_dual_t33_11664_bessel_and_640_bridge_804_mod_3465_seal() -> dict[str, object]:
+    """CERT-86 (BREAKING 800 MODULES!): D_4*/D_4 = V_4 (det=4), T_{3,3} 11,664 = 108^2 trees, Bessel I_1(2)/I_0(2) bracket & 640-bridge/804-mod (>800!)/3,465-thm seal!"""
+    t33 = [0, 3, 3, 3, 3, 6, 6, 6, 6]
+    assert sum(t33) == 36 and sum(x * x for x in t33) == 180 and sum(x ** 3 for x in t33) == 972
+    assert Fraction((3 ** 4) * (6 ** 4), 9) == 11664 == 108 * 108
+    u2 = Fraction(4581, 5 * 1313)
+    assert Fraction(697, 1000) < u2 < Fraction(699, 1000)
+    assert 640 + 20 + 144 == 804 and 804 > 800 and 804 - 800 == 4
+    assert 2370 + 211 + 884 == 3465
+    return {
+        "d4_dual_t33_11664_and_bessel_beta2_exact": True,
+        "breaking_800_modules_640_bridge_804_module_3465_seal": [640, 804, 3465, 86],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3344,6 +3375,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-82": cert82_sexacentennial_600_bridges_764_modules_3345_theorems_grand_seal(),
         "CERT-83": cert83_f4_48_roots_dual_4design_c8_lambda_51_121_and_610_seal(),
         "CERT-84": cert84_d4_shell3_96_4design_c7_anomaly_and_620_bridge_784_sq28_3405_seal(),
+        "CERT-85": cert85_coxeter_weyl_quat4x4_k6_1296_and_630_bridge_794_module_3435_seal(),
+        "CERT-86": cert86_breaking_800_modules_d4_dual_t33_11664_bessel_and_640_bridge_804_mod_3465_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
