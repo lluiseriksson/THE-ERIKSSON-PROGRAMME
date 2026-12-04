@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T18:47:26Z",
+  "updated_utc": "2026-12-04T02:54:57Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 22,
-    "standalone_ym_frontier_lean_theorems": 221,
+    "standalone_ym_frontier_repos": 24,
+    "standalone_ym_frontier_lean_theorems": 267,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 240,
-    "airr_latest_ym_number": "YM-188",
-    "airr_ym_numbered_count": 51,
-    "airr_post_archive_papers": 152,
+    "airr_ym_lgt_unique_papers": 246,
+    "airr_latest_ym_number": "YM-194",
+    "airr_ym_numbered_count": 57,
+    "airr_post_archive_papers": 158,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 889,
-    "vendored_frontier_lean_436_theorems": 3730,
-    "unified_master_bridge_theorems": 2610,
-    "bibliography_arr_2026_entries": 240,
+    "vendored_frontier_lean_436_modules": 917,
+    "vendored_frontier_lean_436_theorems": 3867,
+    "unified_master_bridge_theorems": 2670,
+    "bibliography_arr_2026_entries": 246,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (221 across 22 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (267 across 24 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -79,7 +79,7 @@
       "lean_toolchain": "4.36.0",
       "lean_theorems": 29,
       "homepage": "",
-      "description": "Beyond Single-Scale Bakry-Emery in Lattice Yang-Mills: Spectral-Casimir Compression (10^170x over 2610.35286), Weak-Coupling Global-LSI No-Go, Non-Abelian Covariant Frustration Gaps, & Multiscale Polchinski-Riccati 4D Hierarchical Flow (Lean 4.36.0 + zero-float Q certs)"
+      "description": "Beyond Single-Scale Bakry-Emery in Lattice Yang-Mills: Spectral-Casimir Compression (10^170x over 2670.35286), Weak-Coupling Global-LSI No-Go, Non-Abelian Covariant Frustration Gaps, & Multiscale Polchinski-Riccati 4D Hierarchical Flow (Lean 4.36.0 + zero-float Q certs)"
     },
     {
       "repo": "ym-4d-hypercubic-rg-barriers",
@@ -280,9 +280,71 @@
       "lean_theorems": 5,
       "homepage": "",
       "description": "Cycle #18: FIRST-EVER strict curvature contraction at an OS-reflection-positive RG fixed point on 4D D4 (D4_QOS k=3 crosses < 1 at m=8 0.95985 & m=10 0.48598, cone 0.53675; k=2 m=10 0.59671) + exact Homology Trade-Off Obstruction (4.5x optical-to-optical inflation 1/9 -> 1/2), 3.86x cut in rigorous strip delta_FP_rig (6.622 -> 1.714; theta_ball(0.4243)=0.913241 < 1), 100%-direct L=12->inf m=4 RG-FP contraction (0.574972 << 1, direct L=12 all-n existence > 1.024e-5); sweeping W_v16 zero-seed Wall #3 records across SU(2)..SU(inf) (SU(3) Wilson 0.48315 = 1.4364x BE, SU(3) HK 0.128078 = 1.2641x DK, SU(2) Wilson 0.35626 = 106.38% of 1/12, SU(2) HK 0.14559 = 101.24% of 0.14380, SU(6) Wilson 0.94404 = 1.5106x BE, All-N C_0: 4.02 -> 3.44 N>=11 / 3.06 N>=20 / 2.96 N>=50) + proven W_v32 optimality obstruction (>= 1.0668 Wilson, >= 1.1136 HK); FIRST exact zero-2-loop-plaquette-shift ghost-free 4D action D4_Sym_Zero2Loop (|c2/c1^2| < 1e-6, Lambda_P/Lambda=1.00000000, 6.71x Z^4), complete 3-action Symanzik trilogy (D4_Sym_Rhombus bare m=1 = 0.99300 < 1, universal All-N c2_Rh < 0 in Lean), and first live L=8 SU(3) D4_Sym_Square glueball run (L0*sqrt(sigma)=3.281 > 3.2, 7-shell chi2/dof=0.67, GEVP 3.38-3.41 in continuum) - Lean 4.36.0 (5/5 100% axiom-free, 0 propext, 0 Classical.choice, 0 Quot.sound)"
+    },
+    {
+      "repo": "ym-d4-zero-margin-alln-osfp-infvol-su11dk-sym-v24-z2l-mc",
+      "url": "https://github.com/lluiseriksson/ym-d4-zero-margin-alln-osfp-infvol-su11dk-sym-v24-z2l-mc",
+      "commit": "23efd1f6",
+      "date": "2026-12-03",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 5,
+      "homepage": "",
+      "description": "Cycle #19: FIRST-EVER 100%-zero-empirical-margin all-n infinite-volume existence theorem on 4D D4 (D4_Qsym k=4 m=4: gamma_LP^(4),inf(H*)<=0.842196<1 direct / 0.768514<1 pure R^k; inf eps_exist^(n) >= 2.141e-6 / 3.716e-6); FIRST-EVER 100%-pole-free infinite-volume OS-RP RG fixed-point curvature contraction (D4_QOS k=3, L=12->inf: m=18 0.655324<1, m=20 0.340857<1, all-n existence >= 8.135e-10); FIRST zero-seed infinite-volume Gibbs uniqueness for O(a^2)-improved D4_Sym_Square via V_24 (SU(2) 0.10749 = 3.010x BE, SU(3) 0.14400 = 1.792x BE); SHATTERS N=10 Douglas-Kazakov wall on SU(11) (0.10147 > 1/pi^2, all 10 groups SU(2..11) > DK zero-seed!) + SU(3) W_v16 records (0.48472 Wilson, 0.128563 HK) + Uniform All-N C_0: 4.02 -> 3.08 (N>=11); world-first live SU(3) MC of exact D4_Sym_Zero2Loop (FIRST 4D D4 SU(3) action < 3.0 in 2-loop g_P^2: 2.833 +- 0.100, -30.8% bare drop) & 4-action nonlinear n=2 champion D4_Sym_Rhombus (eps_param^(2)=0.0011120) - Lean 4.36.0 (5/5 100% axiom-free, 0 propext, 0 Classical.choice, 0 Quot.sound)"
+    },
+    {
+      "repo": "ym-continuum-architecture-v2",
+      "url": "https://github.com/lluiseriksson/ym-continuum-architecture-v2",
+      "commit": "730972bd",
+      "date": "2026-12-03",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 41,
+      "homepage": "https://airr.science/papers/ARR-2026-1P88SB34HC8V492J/",
+      "description": "Zero-dependency Lean 4.36.0 formalization (41 theorems, 0 sorry, 0 Classical.choice) for ARR-2026-1P88SB34HC8V492J v2: Projective-Limit C*-Algebras, Finite-Temperature Transfer-Matrix Gap Extraction, Gaussian Perimeter Obstructions, and a Unified Diagonal Continuum Architecture for SU(N_c) Lattice Yang-Mills Theory (dyadic gauge covariance, Creutz perimeter-corner cancellation, RG Cauchy telescoping, projective positivity inheritance & uniqueness, thermal cosh gap lower bounds, SU(2..4) explicit diagonal window certificates, 2D vs 4D Gaussian perimeter dichotomy)"
     }
   ],
   "latest_airr_ym_series": [
+    {
+      "ym_num": "YM-194",
+      "id": "ARR-2026-34YNCGS7808J6BDN",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/",
+      "title": "Shattering the Four-Dimensional D4 SU(11) and SU(12) Douglas-Kazakov Threshold via Exact Z_N N-ality Binomial Telescoping, Rational Asymmetric Holder Bounds, and Degree-3/4 Tensor-Product Character Norms"
+    },
+    {
+      "ym_num": "YM-193",
+      "id": "ARR-2026-3PXESMF1939EBRXQ",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/",
+      "title": "Exact Elementary-Symmetric Collapse of the SU(3) One-Link Integral, Jensen Exponential-Tilting Enclosures, and Infinite-Volume Mass Gaps for 4D D4 SU(3) Wilson Yang-Mills up to beta = 527/1000"
+    },
+    {
+      "ym_num": "YM-192",
+      "id": "ARR-2026-5TJCG3TPCX8D7S03",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/",
+      "title": "Sharpened Uniform All-N (forall N >= 11) Infinite-Volume Mass Gaps on Four-Dimensional D4 SU(N) Heat-Kernel Yang-Mills via Exact Homogeneous-Degree Moments, Convex Binary-Entropy Tails, and Perron-Frobenius 3-Block Spectral Gaps"
+    },
+    {
+      "ym_num": "YM-191",
+      "id": "ARR-2026-7EYWQ171AR8T5AZH",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/",
+      "title": "Universal All-SU(N) 2-Weingarten Skew-Hermitian Cancellation, Z_N N-ality 3-Block Witten-Schrodinger Spectral Gaps, and Four-Dimensional Lattice Yang-Mills Applications"
+    },
+    {
+      "ym_num": "YM-190",
+      "id": "ARR-2026-1BSFPHXQTD9BBRYK",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-1BSFPHXQTD9BBRYK/",
+      "title": "Exact Dobrushin Conservation-Cancellation Law and Universal All-SU(N) Vertex-Star W_v16 Block-Size Optimality Peak on Four-Dimensional D_4 Lattice Yang-Mills Theory"
+    },
+    {
+      "ym_num": "YM-189",
+      "id": "ARR-2026-1RHJ8WJ8MT8HCTF2",
+      "date": "2026-12-03",
+      "url": "https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/",
+      "title": "Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for the Four-Dimensional D_4 O(a^2)-Improved Symanzik Square-Plaquette Action via Monochromatic Decimation Obstruction and Vertex-Star V_24 Haar-Invariance Cancellation"
+    },
     {
       "ym_num": "YM-188",
       "id": "ARR-2026-3RM02XEQ7S92E8BA",
@@ -380,48 +442,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-7174GCEW2D8S4TWA/",
       "title": "One-Step Covariant Newton-Pivot Quartic Amplification and All-alpha Davidenko-Newton Homotopy Thresholds, Dimension-Independent Signed-Commutator O(m^-1) Compression on Z^d, and Exact D_4 Multi-Loop Area-Tensor and Octahedral Blocking Laws"
-    },
-    {
-      "ym_num": "YM-173",
-      "id": "ARR-2026-4BCX1JTCJG8BYSQH",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-4BCX1JTCJG8BYSQH/",
-      "title": "Large-N Douglas-Kazakov Character-Expansion Obstructions and Uniform All-N Heat-Kernel Envelopes, Plaquette-Transitive Two-Loop Projector Laws on D_4 vs. Z^4, and N-Independent Conditioned-Jensen Partition-Function Floors"
-    },
-    {
-      "ym_num": "YM-170",
-      "id": "ARR-2026-2TQV0KGDGQ876BFZ",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-2TQV0KGDGQ876BFZ/",
-      "title": "Factorized Cartan-Inverse Infinite-Irrep Tails for SU(N) Heat Kernels, Exact S^3 Bessel-Ratio Glauber-Stein Conditioning with Watson-Product Monotonicity, and the Q_4 Krawtchouk Isomorphism of the Four-Dimensional D_4 Star Block"
-    },
-    {
-      "ym_num": "YM-169",
-      "id": "ARR-2026-258FXV9ZTJ8RWTMD",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-258FXV9ZTJ8RWTMD/",
-      "title": "Universal All-k-Link O(g^4) Commutator Equivalence, Exact All-SU(N) Two-Loop Tree-Gauge Duality on K_4, and Fricke-Vogt Spectral Gaps on the Four-Dimensional 16-Cell"
-    },
-    {
-      "ym_num": "YM-165",
-      "id": "ARR-2026-72QT3JERPK84DVKA",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-72QT3JERPK84DVKA/",
-      "title": "Exact Schur-Complement Zero-IMS Overlapping-Patch Spectral Bounds and Zero-Slack Converse, the All-SU(N) Polar-Averaging Parallelogram Law, and the Exact 4D D4 Radial-Tree Triangle-Depth Law"
-    },
-    {
-      "ym_num": "YM-156",
-      "id": "ARR-2026-0WQZ77CV718SSBZX",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-0WQZ77CV718SSBZX/",
-      "title": "Exact Z_2-Symmetrized Parity-Tilt Compression and Wigner-Semicircle Neyman-Pearson Envelopes, All-Dimension S^d Kantorovich-Rubinstein-to-Poincare Dipole Ratios, and Sharp All-SU(N) K-Staple Quadratic Decimation Hessians"
-    },
-    {
-      "ym_num": "YM-153",
-      "id": "ARR-2026-0HAB0CNTTX9TY816",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-0HAB0CNTTX9TY816/",
-      "title": "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy"
     }
   ]
 }
