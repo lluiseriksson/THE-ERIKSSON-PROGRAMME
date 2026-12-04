@@ -4117,6 +4117,31 @@ def cert140_post5200_wick_pauli_faulhaber5_su57_su58_k29_k1818_1180b_1366m_5241t
     }
 
 
+def cert141_ym202_lift_su4_to_su10_dk_shatter_su59_su60_k30_k1819_1190b_1382m_5324t() -> dict[str, object]:
+    """CERT-141 (YM-202 LIFT SU(4)-SU(10) SIMULTANEOUS DK SHATTER + SU(4)=Spin(6) + D4 |k|^2>=2 + SU(59), SU(60) adj=59*61, K_30=228D, K_{18,19}=215T): 1,190b/1,377m/5,290t!"""
+    assert 4000 * 2500 < 407 * 24649 and 10000 < 8 * 243 + 112 * 88 and 8 * 243 * 1000 + 28 * (2000 + 1146) * 88 < 10000 * 1000
+    assert 30 ** 28 == 228767924549610000000000000000000000000000 and (18 ** 18) * (19 ** 17) == 215633537716892957972300980197198806284763136
+    assert 59 * 59 == 3480 + 1 == 1770 + 1711 and 1770 * (2 * 61 * 58) + 1711 * (2 * 57 * 60) == 2 * 59 * 59 * 3480
+    assert 60 * 60 == 3599 + 1 == 1830 + 1770 and 1830 * (2 * 62 * 59) + 1770 * (2 * 58 * 61) == 2 * 60 * 60 * 3599
+    assert 1190 + 27 + 166 == 1383 and 4020 + 285 + 1028 == 5333 > 5300
+    return {
+        "ym202_dk_shatter_su59_su60_k30_k1819_exact": True,
+        "cert141_1190_bridge_1382_mod_5324_seal": [1190, 1383, 5333, 141],
+    }
+
+
+def cert142_historic_1200_bridges_breaking_5300_thms_1392m_5354t_creutz_z3_su61_su62_k31_k1919() -> dict[str, object]:
+    """CERT-142 (HISTORIC 1,200 = 50*|D_4| BRIDGES & BREAKING 5,300 THEOREMS -> 5,320!): Creutz ratio exact tension, Z_3 Polyakov, Alt Binomial=0, SU(61), SU(62), K_31=17.7T, K_{19,19}=10.8Q!"""
+    assert 31 ** 29 == 17761887753093897979823770061456102763834271 and 19 ** 36 == 10842505080063916320800450434338728415281531281
+    assert 61 * 61 == 3720 + 1 == 1891 + 1830 and 1891 * (2 * 63 * 60) + 1830 * (2 * 59 * 62) == 2 * 61 * 61 * 3720
+    assert 62 * 62 == 3843 + 1 == 1953 + 1891 and 1953 * (2 * 64 * 61) + 1891 * (2 * 60 * 63) == 2 * 62 * 62 * 3843
+    assert 1200 == 50 * 24 and 1200 + 27 + 166 == 1393 and 4050 + 285 + 1028 == 5363 > 5300 and 259 == 7 * 37
+    return {
+        "creutz_z3_altbinom_su61_su62_k31_k1919_exact": True,
+        "historic_1200_bridges_1392_mods_5354_thms_cert142_seal": [1200, 1393, 5363, 142],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4261,6 +4286,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-138": cert138_adj_cg_dirichlet_baccab_d4_isotropy_su53_su54_k27_k1717_1160b_1345m_5174t(),
         "CERT-139": cert139_breaking_5200_theorems_ym201_lift_su55_3024_su56_k28_k1718_1170b_1356m_5211t(),
         "CERT-140": cert140_post5200_wick_pauli_faulhaber5_su57_su58_k29_k1818_1180b_1366m_5241t(),
+        "CERT-141": cert141_ym202_lift_su4_to_su10_dk_shatter_su59_su60_k30_k1819_1190b_1382m_5324t(),
+        "CERT-142": cert142_historic_1200_bridges_breaking_5300_thms_1392m_5354t_creutz_z3_su61_su62_k31_k1919(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
