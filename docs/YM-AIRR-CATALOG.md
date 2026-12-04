@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **240** · **Latest numbered frontier deposit:** **`YM-188`** · **Companion standalone Lean 4.36.0 YM repos:** **22** (`221` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **246** · **Latest numbered frontier deposit:** **`YM-194`** · **Companion standalone Lean 4.36.0 YM repos:** **24** (`267` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,18 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-188` · 51 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-194` · 57 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-194 | 2026-12-03 | [`ARR-2026-34YNCGS7808J6BDN`](https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/) (v1) | Shattering the Four-Dimensional D4 SU(11) and SU(12) Douglas-Kazakov Threshold via Exact Z_N N-ality Binomial Telescoping, Rational Asymmetric Holder Bounds, and Degree-3/4 Tensor-Product Character Norms | — |
+| YM-193 | 2026-12-03 | [`ARR-2026-3PXESMF1939EBRXQ`](https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/) (v1) | Exact Elementary-Symmetric Collapse of the SU(3) One-Link Integral, Jensen Exponential-Tilting Enclosures, and Infinite-Volume Mass Gaps for 4D D4 SU(3) Wilson Yang-Mills up to beta = 527/1000 | — |
+| YM-192 | 2026-12-03 | [`ARR-2026-5TJCG3TPCX8D7S03`](https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/) (v1) | Sharpened Uniform All-N (forall N >= 11) Infinite-Volume Mass Gaps on Four-Dimensional D4 SU(N) Heat-Kernel Yang-Mills via Exact Homogeneous-Degree Moments, Convex Binary-Entropy Tails, and Perron-Frobenius 3-Block Spectral Gaps | — |
+| YM-191 | 2026-12-03 | [`ARR-2026-7EYWQ171AR8T5AZH`](https://airr.science/papers/ARR-2026-7EYWQ171AR8T5AZH/) (v1) | Universal All-SU(N) 2-Weingarten Skew-Hermitian Cancellation, Z_N N-ality 3-Block Witten-Schrodinger Spectral Gaps, and Four-Dimensional Lattice Yang-Mills Applications | — |
+| YM-190 | 2026-12-03 | [`ARR-2026-1BSFPHXQTD9BBRYK`](https://airr.science/papers/ARR-2026-1BSFPHXQTD9BBRYK/) (v1) | Exact Dobrushin Conservation-Cancellation Law and Universal All-SU(N) Vertex-Star W_v16 Block-Size Optimality Peak on Four-Dimensional D_4 Lattice Yang-Mills Theory | — |
+| YM-189 | 2026-12-03 | [`ARR-2026-1RHJ8WJ8MT8HCTF2`](https://airr.science/papers/ARR-2026-1RHJ8WJ8MT8HCTF2/) (v1) | Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for the Four-Dimensional D_4 O(a^2)-Improved Symanzik Square-Plaquette Action via Monochromatic Decimation Obstruction and Vertex-Star V_24 Haar-Invariance Cancellation | — |
 | YM-188 | 2026-12-03 | [`ARR-2026-3RM02XEQ7S92E8BA`](https://airr.science/papers/ARR-2026-3RM02XEQ7S92E8BA/) (v1) | Uniform All-N (forall N >= 11) Infinite-Family Zero-Seed Mass Gap Theorem for Four-Dimensional D_4 SU(N) Heat-Kernel Yang-Mills via Vertex-Star W_v16 Cancellation and One-Sided H_rem Jensen Tilt | — |
 | YM-187 | 2026-12-03 | [`ARR-2026-2G1QJ02B7Y9APRSY`](https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/) (v1) | Pure Non-Poincare Direct W_1 Optimal Transport on SU(3) via Exact Irrep-IBP: Beating the Haar Poincare Constant and Certifying Zero-Spectral-Gap Mass Gaps on Four-Dimensional D_4 Wilson and Heat-Kernel Yang-Mills | — |
 | YM-186 | 2026-12-03 | [`ARR-2026-195A26E9CW9HSA2R`](https://airr.science/papers/ARR-2026-195A26E9CW9HSA2R/) (v1) | Vertex-Star W_v16 Dobrushin-Shlosman Condition C_V on Four-Dimensional D_4: Eliminating All (4,0) Boundary Stars, Convex Z_Q-Variance Bounds, and Shattering the <cos psi> = 1/12 Mass-Gap Ceiling for SU(2) Wilson Yang-Mills | — |

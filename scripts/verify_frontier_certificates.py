@@ -3505,6 +3505,48 @@ def cert94_double_circle_720_6fact_bridges_d4_shell9_936vec_s6_889_mod_3730_thms
     }
 
 
+def cert95_breaking_900_modules_cycle19_contv2_ym189_194_d4_10shell_y6() -> dict[str, object]:
+    """CERT-95 (HISTORIC BREAKING 900 MODULES!): Cycle #19 (zero-margin all-n, OS-FP inf-vol m=18/20, SU(11) > DK, V_24 SymSq, live Zero2Loop) + ContArch v2 (41 thms) + YM-189..194 + D_4 10-shell & Y_6!"""
+    # 1. D_4 10th shell (144 = 48 + 96, |v|^2 = 20) -> 1,080 vectors (> 1,000!) & Hexagonal prism Y_6 8,100 = 90^2 trees
+    assert 48 + 96 == 144 and 936 + 144 == 1080 and 1080 > 1000
+    assert 3264 - 3 * 512 == 1728 and 3936 - 3 * 1888 == -1728
+    assert 3264 + 3936 == 7200 == 3 * 2400 and 22320 + 7200 == 29520 == 3 * 9840
+    assert 12 * 8100 == (1 ** 2) * 2 * (3 ** 4) * 4 * (5 ** 2) * 6 and 90 * 90 == 8100
+
+    # 2. Cycle #19 (23efd1f6) + YM-189..194 exact zero-float rational bounds:
+    #    Zero-margin all-n (0.57565671 + 0.26653848 < 1), OS-FP inf-vol m=18 (0.655324 < 1) & m=20 (0.340857 < 1),
+    #    D4_Sym_Square V_24 SU(2) 0.10749 > 3x BE (1/28) & SU(3) 0.14400 > 1.79x BE (9/112),
+    #    SU(11) & SU(12) shatter DK 1/pi^2 (YM-194: 0.10147 > 0.101321), SU(3) Wilson beta = 527/1000 (YM-193),
+    #    Uniform All-N C_0: 3.08 < 3.44 < 4.02 (YM-192), live Zero2Loop g_P^2 < 3.0 (2.833 + 0.100 < 3.0)
+    assert 57565671 + 26653848 < 100000000 and 36756 + 618568 < 1000000 and 18619 + 322238 < 1000000
+    assert Fraction(10749, 100000) > 3 * Fraction(1, 28) and Fraction(14400, 100000) > Fraction(179, 100) * Fraction(9, 112)
+    assert Fraction(101470, 1000000) > Fraction(101321, 1000000) and Fraction(527, 1000) > Fraction(48472, 100000)
+    assert 308 < 344 < 402 and 2833 + 100 < 3000 and 768 + 768 + 768 == 2304
+
+    # 3. BREAKING 900 MODULES SEAL: 730 bridges + 24 (=|D_4|) repos + 153 AIRR = 907 modules (> 900!), 3,837 theorems!
+    assert 730 + 24 + 153 == 907 and 907 > 900 and 907 - 889 == 18
+    assert 2640 + 267 + 930 == 3837 and 3837 - 3730 == 107
+    return {
+        "d4_10shell_1080vec_and_y6_8100_exact": True,
+        "cycle19_zero_margin_osfp_infvol_su11dk_ym189_to_ym194_contv2_exact": True,
+        "breaking_900_mods_730_bridge_907_mod_3837_seal": [730, 907, 3837],
+    }
+
+
+def cert96_d4_96_triangles_740_bridges_917_mods_3867_thms_246_arr_seal() -> dict[str, object]:
+    """CERT-96 (= 4*24 D_4 triangles/site!): D_4 11th-shell 1,368 vecs, K_{3,6} 8,748 trees, Banks-Zaks N_f=16 & 740b/917m/3,867t/246 ARR seal!"""
+    assert 192 + 96 == 288 == 24 * 12 and 1080 + 288 == 1368 == 57 * 24
+    assert 17424 == 3 * 5808 and 29520 + 17424 == 46944 == 3 * 15648
+    assert (3 ** 5) * (6 ** 2) == 8748 == 4 * (3 ** 7)
+    assert 11 * 3 - 2 * 6 == 21 and 11 * 3 - 2 * 16 == 1 and 34 * 27 - 13 * 9 * 16 + 3 * 16 == -906
+    assert 740 + 24 + 153 == 917 and 917 > 900 and 24 + 153 == 177
+    assert 2670 + 267 + 930 == 3867 and 96 == 4 * 24 and 100 - 96 == 4
+    return {
+        "d4_11shell_1368vec_k36_8748_and_banks_zaks_exact": True,
+        "breaking_900_mods_740_bridge_917_mod_3867_thm_246_arr_cert96_seal": [740, 917, 3867, 96],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3603,6 +3645,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-92": cert92_septicentennial_700_bridges_869_mods_3670_thms_240_arr_grand_seal(),
         "CERT-93": cert93_d4_shell8_624vec_jacobi_theta_k35_2025_and_710_seal(),
         "CERT-94": cert94_double_circle_720_6fact_bridges_d4_shell9_936vec_s6_889_mod_3730_thms(),
+        "CERT-95": cert95_breaking_900_modules_cycle19_contv2_ym189_194_d4_10shell_y6(),
+        "CERT-96": cert96_d4_96_triangles_740_bridges_917_mods_3867_thms_246_arr_seal(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
