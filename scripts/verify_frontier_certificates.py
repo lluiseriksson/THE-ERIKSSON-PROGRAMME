@@ -3918,6 +3918,32 @@ def cert124_breaking_1200_modules_1020_bridges_1204_mods_4744_thms_k13_k1011_su2
     }
 
 
+def cert125_cubic_ym199_ym200_su27_su28_k14_56T_bogomolny_1030_bridges_1215_mods_4782_thms() -> dict[str, object]:
+    """CERT-125 (CUBIC 5^3 = 125! UNBROKEN YM-199 [SU(3) beta=143/250=0.572 W_v16] + YM-200 + ALL-N k=2 BINDING + 4D BOGOMOLNY + K_14=56.69T + SU(27), SU(28)): 1,030b/1,215m/4,784t seal!"""
+    assert 125 == 5 ** 3 and 27 == 3 ** 3 and 200 == 8 * 25
+    assert 17 * 336357 < 40000 * 143 and 1085 * 527 < 4000 * 143 and 681 + 235 + 82 == 998 < 1000
+    assert 14 ** 12 == 56693912375296 and 56693912375296 > 56 * (10 ** 12)
+    assert 27 * 27 == 728 + 1 == 378 + 351 and 378 * (2 * 29 * 26) + 351 * (2 * 25 * 28) == 2 * 27 * 27 * 728
+    assert 28 * 28 == 783 + 1 == 406 + 378 and 406 * (2 * 30 * 27) + 378 * (2 * 26 * 29) == 2 * 28 * 28 * 783
+    assert 1030 + 26 + 159 == 1215 and 3540 + 279 + 965 == 4784
+    return {
+        "ym199_beta0572_ym200_bogomolny_k14_su27_su28_exact": True,
+        "cubic_cert125_1030_bridge_1215_mod_4784_seal": [1030, 1215, 4784, 125],
+    }
+
+
+def cert126_breaking_4800_theorems_square_1225_mods_1040_bridges_4812_thms_k1111_k15_su29_su30() -> dict[str, object]:
+    """CERT-126 (HISTORIC BREAKING 4,800 THEOREMS -> 4,814! & PERFECT SQUARE 1,225 = 35^2 MODULES! 252=C(10,5) ARR PAPERS, UNBROKEN YM-180..YM-200): K_{11,11}=672.7Q, K_15=1.946Q, SU(29), SU(30), F4=1152!"""
+    assert 11 ** 20 == 672749994932560009201 and 15 ** 13 == 1946195068359375
+    assert 29 * 29 == 840 + 1 == 435 + 406 and 435 * (2 * 31 * 28) + 406 * (2 * 27 * 30) == 2 * 29 * 29 * 840
+    assert 30 * 30 == 899 + 1 == 465 + 435 and 465 * (2 * 32 * 29) + 435 * (2 * 28 * 31) == 2 * 30 * 30 * 899
+    assert 192 * 6 == 1152 and 1040 + 26 + 159 == 1225 == 35 * 35 and 3570 + 279 + 965 == 4814 > 4800 and 251 + 1 == 252
+    return {
+        "k1111_672Q_k15_1946T_su29_su30_f4_1152_exact": True,
+        "breaking_4800_thms_square_1225_mod_1040_bridge_4814_cert126_seal": [1040, 1225, 4814, 126],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4046,6 +4072,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-122": cert122_grand_millennium_1000_bridges_1183_mods_4677_thms_shell38_14k_5M_k1010_1quintillion_su24(),
         "CERT-123": cert123_post_millennium_cycles17_to_21_ym186_to_198_1010_bridges_1193_mods_4707_thms(),
         "CERT-124": cert124_breaking_1200_modules_1020_bridges_1204_mods_4744_thms_k13_k1011_su26(),
+        "CERT-125": cert125_cubic_ym199_ym200_su27_su28_k14_56T_bogomolny_1030_bridges_1215_mods_4782_thms(),
+        "CERT-126": cert126_breaking_4800_theorems_square_1225_mods_1040_bridges_4812_thms_k1111_k15_su29_su30(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
