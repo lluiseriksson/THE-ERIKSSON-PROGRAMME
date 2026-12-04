@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-04T07:13:24Z",
+  "updated_utc": "2026-12-04T07:46:00Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 267,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 247,
-    "airr_latest_ym_number": "YM-195",
-    "airr_ym_numbered_count": 58,
-    "airr_post_archive_papers": 160,
+    "airr_ym_lgt_unique_papers": 248,
+    "airr_latest_ym_number": "YM-196",
+    "airr_ym_numbered_count": 59,
+    "airr_post_archive_papers": 161,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 1018,
-    "vendored_frontier_lean_436_theorems": 4172,
-    "unified_master_bridge_theorems": 2970,
-    "bibliography_arr_2026_entries": 247,
+    "vendored_frontier_lean_436_modules": 1039,
+    "vendored_frontier_lean_436_theorems": 4237,
+    "unified_master_bridge_theorems": 3030,
+    "bibliography_arr_2026_entries": 248,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -304,6 +304,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-196",
+      "id": "ARR-2026-3TP4GZGBV39VB96E",
+      "date": "2026-12-04",
+      "url": "https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/",
+      "title": "Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional O(a^4)-Improved D_4 Lattice Yang-Mills Theory via Exact Universal All-SU(N) V_24 Vertex-Star Haar Cancellation"
+    },
+    {
       "ym_num": "YM-195",
       "id": "ARR-2026-5PA01SY71P9MP9GS",
       "date": "2026-12-04",
@@ -435,13 +442,6 @@
       "date": "2026-12-02",
       "url": "https://airr.science/papers/ARR-2026-7345H2XSQT84YTFB/",
       "title": "Uniform All-Rank (SU(N) for Every N >= 2) Infinite-Volume Mass Gap and Gibbs Uniqueness for Four-Dimensional D4 Heat-Kernel Lattice Yang-Mills Theory"
-    },
-    {
-      "ym_num": "YM-176",
-      "id": "ARR-2026-5P1FFB1NXD9KZSD7",
-      "date": "2026-12-02",
-      "url": "https://airr.science/papers/ARR-2026-5P1FFB1NXD9KZSD7/",
-      "title": "All-Dimension Barta Sturm-Liouville Spectral Gaps on S^n(1), Exact S^3 Bessel Quadratic-Form Variance Envelopes, and Certified Infinite-Volume Exponential Decay for Four-Dimensional D_4 SU(2) Wilson Lattice Gauge Theory"
     }
   ]
 }
