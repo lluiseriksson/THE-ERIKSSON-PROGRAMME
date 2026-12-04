@@ -86,10 +86,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 47 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 48 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-04 | [`ARR-2026-7PRDH0DHH280HRKH`](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/) (v1) | From the Gibbs Weight to the Spectral Gap: A Complete Machine-Checked Osterwalder-Seiler Chain for the Z_2 Lattice Gauge Chain | — |
 | YM | 2026-12-04 | [`ARR-2026-1P88SB34HC8V492J`](https://airr.science/papers/ARR-2026-1P88SB34HC8V492J/) (v2) | Projective C*-Algebraic Continuum Architecture, Finite-beta Thermal-Trace OS Gap Bounds, Diagonal Window Scaling, and d=2 vs. d>=3 Gaussian Dichotomy for Lattice Yang-Mills Theory | [ym-continuum-architecture-v2](https://github.com/lluiseriksson/ym-continuum-architecture-v2) |
 | YM | 2026-12-01 | [`ARR-2026-118K63M6KB9BVT2T`](https://airr.science/papers/ARR-2026-118K63M6KB9BVT2T/) (v1) | Non-Abelian Gauge-Covariant Brouwer Theory: Universal d-Independent k^(4/3) Bounds, Clifford-Radon-Hurwitz Bott Periodicity, and Strict Gauge-Rank Non-Monotonicity | [nonabelian-clifford-brouwer](https://github.com/lluiseriksson/nonabelian-clifford-brouwer) |
 | YM | 2026-11-30 | [`ARR-2026-7QJ1HPN56J8JN92P`](https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/) (v1) | Exact Non-Perturbative Bounds for Lattice Yang-Mills Glueball Correlators and Plaquette Spectral Gaps: All-Coupling Reflection-Positivity Spectral Ceilings, Exact 2D SU(2) and SU(3) Character-Expansion Benchmarks, and Volume-Independent 4D Bakry-Emery Concentration | — |
@@ -198,13 +199,12 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 87 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 86 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | Core | 2026-11-23 | [`ARR-2026-7DYZAEKGJP8FPTJ1`](https://airr.science/papers/ARR-2026-7DYZAEKGJP8FPTJ1/) (v3) | The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0) | — |
 | Core | 2026-11-23 | [`ARR-2026-5FKM2GGK348CPTE9`](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/) (v3) | A Wronskian Identity for Antisymmetrized Sine Sums: unconditional denominator positivity via circular convolution, sharp monotonicity distinctions, and counterexamples to naive sine-series principles | — |
-| Core | 2026-11-22 | [`ARR-2026-7PRDH0DHH280HRKH`](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/) (v1) | From the Gibbs Weight to the Spectral Gap: A Complete Machine-Checked Osterwalder-Seiler Chain for the Z_2 Lattice Gauge Chain | — |
 | Core | 2026-11-12 | [`ARR-2026-451FW8N5MC8KYV5S`](https://airr.science/papers/ARR-2026-451FW8N5MC8KYV5S/) (v1) | Coverage and coexactness in checkerboard slice observations | — |
 | Core | 2026-11-12 | [`ARR-2026-0MKJW2Y51J8AQ96A`](https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/) (v2) | Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model | — |
 | Core | 2026-11-11 | [`ARR-2026-597T88D7WZ98HR0Z`](https://airr.science/papers/ARR-2026-597T88D7WZ98HR0Z/) (v2) | Canonical and unrestricted observations in a finite checkerboard gradient model | — |
