@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **250** · **Latest numbered frontier deposit:** **`YM-198`** · **Companion standalone Lean 4.36.0 YM repos:** **25** (`272` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **250** · **Latest numbered frontier deposit:** **`YM-198`** · **Companion standalone Lean 4.36.0 YM repos:** **26** (`277` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
