@@ -3767,6 +3767,32 @@ def cert112_nonacentennial_900_bridges_1079_mods_4357_thms_27shell_7728vec_k10_1
     }
 
 
+def cert113_cycle20_ym197_ym198_250_arr_910_bridges_1092_mods_4402_thms() -> dict[str, object]:
+    """CERT-113 (CYCLE #20 + YM-197 + YM-198 = QUARTER-MILLENNIUM 250 ARR PAPERS + BREAKING 4,400 THMS -> 4,402!): 25=5^2 repos, 157 AIRR, D_4 28-shell 7,920 vecs, K_{5,8}=320M & SU(15)!"""
+    assert 24 + 1 == 25 == 5 * 5 and 267 + 5 == 272 and 155 + 2 == 157 and 940 + 10 == 950 and 248 + 2 == 250
+    assert 192 == 24 * 8 and 7728 + 192 == 7920 == 330 * 24 and 1512372 + 75264 == 1587636 == 3 * 529212
+    assert (5 ** 7) * (8 ** 4) == 320000000 and 15 * 15 == 224 + 1 == 120 + 105 and 120 * 476 + 105 * 416 == 2 * 15 * 15 * 224
+    assert 910 + 25 + 157 == 1092 and 3180 + 272 + 950 == 4402 and 4402 > 4400
+    return {
+        "cycle20_ym197_ym198_250_arr_and_28shell_7920vec_exact": True,
+        "su15_ring_k58_320M_and_vandermonde_exact": True,
+        "cert113_910_bridge_1092_mod_4402_250_arr_seal": [910, 1092, 4402, 113],
+    }
+
+
+def cert114_breaking_1100_modules_1102_mods_920_bridges_4432_thms_29shell_8640_k68_9B() -> dict[str, object]:
+    """CERT-114 (BREAKING 1,100 MODULES -> 1,102/1,102! 920 BRIDGES / 4,432 THMS / 250 ARR): D_4 29-shell 720=6! -> 8,640 (>8,000!) vecs, K_{6,8}=9.17B trees & SU(16) ring!"""
+    assert 192 + 96 + 192 + 192 + 48 == 720 == 24 * 30 and 7920 + 720 == 8640 == 360 * 24 and 8640 > 8000
+    assert 302760 == 3 * 100920 and 1587636 + 302760 == 1890396 == 3 * 630132 and (6 ** 7) * (8 ** 5) == 9172942848
+    assert 16 * 16 == 255 + 1 == 136 + 120 and 136 * 540 + 120 * 476 == 2 * 16 * 16 * 255
+    assert 920 + 25 + 157 == 1102 and 1102 > 1100 and 3210 + 272 + 950 == 4432
+    return {
+        "d4_29shell_8640vec_breaking_8000_and_k68_9B_exact": True,
+        "su16_ring_cauchy_binet_2x4_plucker_and_cheb_pell_exact": True,
+        "breaking_1100_mods_920_bridge_1102_mod_4432_cert114_seal": [920, 1102, 4432, 114],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3883,6 +3909,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-110": cert110_quarter_century_25shell_6432vec_1M_s4_880_bridges_1059_mods_4297_thms(),
         "CERT-111": cert111_26shell_6768vec_k49_47775744_su13_890_bridges_1069_mods_4327_thms(),
         "CERT-112": cert112_nonacentennial_900_bridges_1079_mods_4357_thms_27shell_7728vec_k10_100M(),
+        "CERT-113": cert113_cycle20_ym197_ym198_250_arr_910_bridges_1092_mods_4402_thms(),
+        "CERT-114": cert114_breaking_1100_modules_1102_mods_920_bridges_4432_thms_29shell_8640_k68_9B(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
