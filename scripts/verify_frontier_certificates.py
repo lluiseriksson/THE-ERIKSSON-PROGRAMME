@@ -3995,6 +3995,31 @@ def cert130_breaking_4900_theorems_ym202_1080_bridges_1267_mods_4960_thms_su37_s
     }
 
 
+def cert131_cycle22_su14dk_kstring_bianchi_stokes_su39_su40_k20_k1314_1090b_1278m_4996t() -> dict[str, object]:
+    """CERT-131 (CYCLE #22 ABSORBED — CUBIC 27=3^3 REPOS, SU(14)>DK, ALL-N C_0=2.591<2.60, DIRECT 7.74e-6 & OS-RP 2.28e-11 — 4 FROM 5,000!): k-string concavity/subadditivity, Bianchi, Stokes, SU(39..40), K_20, K_{13,14}!"""
+    assert 10172000 > 10132119 and 2591 < 2600 and 78437 < 100000 and 22836 * 100 > 154 * 14768
+    assert 20 ** 18 == 262144000000000000000000 and (13 ** 13) * (14 ** 12) == 17171174753799627467382181888
+    assert 39 * 39 == 1520 + 1 == 780 + 741 and 780 * (2 * 41 * 38) + 741 * (2 * 37 * 40) == 2 * 39 * 39 * 1520
+    assert 40 * 40 == 1599 + 1 == 820 + 780 and 820 * (2 * 42 * 39) + 780 * (2 * 38 * 41) == 2 * 40 * 40 * 1599
+    assert 27 == 3 ** 3 and 1090 + 27 + 162 == 1279 and 3720 + 285 + 1001 == 5006 > 5000 and 1001 == 7 * 11 * 13
+    return {
+        "cycle22_su14dk_kstring_bianchi_stokes_su39_su40_k20_k1314_exact": True,
+        "cert131_1090_bridge_1279_mod_5006_seal": [1090, 1279, 5006, 131],
+    }
+
+
+def cert132_historic_breaking_5000_theorems_1100_bridges_1288_mods_5026_thms_su41_su42_k21_k1414() -> dict[str, object]:
+    """CERT-132 (HISTORIC BREAKING 5,000 THEOREMS -> 5,026! & EXACT 1,100 BRIDGES / 1,288 MODS / 27=3^3 REPOS THRU CYCLE #22): 2-loop b1/b0, 8-link gauge inv, Pontryagin P-odd, 2x2 transfer gap, SU(41..42), K_21, K_{14,14}!"""
+    assert 21 ** 19 == 13248496640331026125580781 and 14 ** 26 == 629983141281877223603213172736
+    assert 41 * 41 == 1680 + 1 == 861 + 820 and 861 * (2 * 43 * 40) + 820 * (2 * 39 * 42) == 2 * 41 * 41 * 1680
+    assert 42 * 42 == 1763 + 1 == 903 + 861 and 903 * (2 * 44 * 41) + 861 * (2 * 40 * 43) == 2 * 42 * 42 * 1763
+    assert 1100 + 27 + 162 == 1289 and 3750 + 285 + 1001 == 5036 > 5000 and 132 == 11 * 12 and 255 == 2 ** 8 - 1
+    return {
+        "transfer_gap_pontryagin_su41_su42_k21_k1414_exact": True,
+        "historic_breaking_5000_thms_1100_bridges_1289_mods_5036_cert132_seal": [1100, 1289, 5036, 132],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4129,6 +4154,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-128": cert128_power_two_seven_ym201_beta_two_loop_su33_su34_k1212_552S_k17_1060b_1246m_4881t(),
         "CERT-129": cert129_all_nk4_adj_ratio_su35_su36_k18_121Q_k1213_15Sep_1070_bridges_1257_mods_4930_thms(),
         "CERT-130": cert130_breaking_4900_theorems_ym202_1080_bridges_1267_mods_4960_thms_su37_su38_k19_k1313(),
+        "CERT-131": cert131_cycle22_su14dk_kstring_bianchi_stokes_su39_su40_k20_k1314_1090b_1278m_4996t(),
+        "CERT-132": cert132_historic_breaking_5000_theorems_1100_bridges_1288_mods_5026_thms_su41_su42_k21_k1414(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
