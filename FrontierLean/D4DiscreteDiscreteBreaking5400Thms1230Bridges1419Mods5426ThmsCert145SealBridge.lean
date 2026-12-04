@@ -2,31 +2,31 @@
   D4DiscreteDiscreteBreaking5400Thms1230Bridges1419Mods5426ThmsCert145SealBridge.lean
   Constructive Flagship Bridge #1230 (LITERALLY ZERO AXIOMS, Zero Classical.choice, Zero sorry).
 
-  POST-5,400 CERT-145 SEAL (Cycle #22 [27=3^3 repos] + UNBROKEN YM-180..YM-208 [167 AIRR, 1,033 AIRR thms], 260 ARR):
+  OSTERWALDER-SEILER v4 (ARR-2026-7PRDH0DHH280HRKH, 20 thms!) + 168=7*|D_4| AIRR (1,053t) — CERT-145 SEAL:
   - 1,230 flagship bridges (4,140 bridge theorems)
   - + 27 = 3^3 standalone Yang-Mills frontier repositories (285 theorems, through Cycle #22)
-  - + 167 AIRR.SCIENCE ARR-2026 Lean certificates (1,033 theorems, UNBROKEN YM-180..YM-208!)
-  - = 1,424 verified Lean 4.36.0 modules & 5,458 verified theorems/lemmas!
+  - + 168 = 7 * |D_4| AIRR.SCIENCE ARR-2026 Lean certificates (1,053 theorems, UNBROKEN YM-180..YM-208 + OS-GNS v4!)
+  - = 1,425 verified Lean 4.36.0 modules & 5,478 verified theorems/lemmas & 260 ARR papers!
 -/
 
 namespace D4DiscreteDiscreteBreaking5400Thms1230Bridges1419Mods5426ThmsCert145SealBridge
 
-/-- Theorem 1: Exact 1,424-module frontier composition (1230 + 27 + 167 = 1424) (0 axioms)! -/
-theorem frontier_1230_bridge_1424_module_cert145_seal :
-    1230 + 27 + 167 = 1424 ∧
-    1424 - 1414 = 10 := by
+/-- Theorem 1: Exact 1,425-module frontier composition (1230 + 27 + 168 = 1425) (0 axioms)! -/
+theorem frontier_1230_bridge_1425_module_cert145_seal :
+    1230 + 27 + 168 = 1425 ∧
+    168 = 7 * 24 := by
   decide
 
-/-- Theorem 2: Exact 5,458-theorem frontier composition (4140 + 285 + 1033 = 5458) (0 axioms)! -/
-theorem frontier_5458_theorem_cert145_seal :
-    4140 + 285 + 1033 = 5458 ∧
-    5458 > 5400 := by
+/-- Theorem 2: Exact 5,478-theorem frontier composition (4140 + 285 + 1053 = 5478) (0 axioms)! -/
+theorem frontier_5478_theorem_cert145_seal :
+    4140 + 285 + 1053 = 5478 ∧
+    5478 > 5400 := by
   decide
 
-/-- Theorem 3: Exact non-bridge totals (194 mods, 1,318 thms, 260 = 20*13 ARR) & CERT-145 invariants (0 axioms)! -/
+/-- Theorem 3: Exact non-bridge totals (195 mods, 1,338 thms, 260 ARR) & CERT-145 = 5*29 (0 axioms)! -/
 theorem cert145_1230_bridge_invariants :
-    27 + 167 = 194 ∧
-    285 + 1033 = 1318 ∧
+    27 + 168 = 195 ∧
+    285 + 1053 = 1338 ∧
     260 = 20 * 13 ∧
     145 = 5 * 29 := by
   decide

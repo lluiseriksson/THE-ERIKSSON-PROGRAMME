@@ -8,7 +8,7 @@ reproduce:
    axioms, `0 Classical.choice`), and
 3. the AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ Python cross-verifier
    ([`scripts/verify_frontier_certificates.py`](scripts/verify_frontier_certificates.py),
-   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `f76b009e62d470d9`).
+   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `9db14638e0aeb7af`).
 
 ## Quick 1-Command Verification of `FrontierLean/` & Zero-Float Certificates (< 30s)
 
