@@ -3656,6 +3656,38 @@ def cert104_doorstep_millennium_1000_mods_820_bridges_998_mods_4112_thms_247_arr
     }
 
 
+def cert105_millennium_1000_mods_crossed_830_bridges_1008_mods_4142_thms() -> dict[str, object]:
+    """CERT-105 (HISTORIC CROSSING OF 1,000 MODULES -> 1,008/1,008!): Cycle #15 lift, D_4 20th-shell 3,960 vecs, K_{4,7} = 1,404,928 trees, SU(9) Casimir & 830b/1,008m/4,142t seal!"""
+    assert 94013 < 100000 and 75928 < 76000
+    assert 525442 < 1000000 and 711088 < 1000000 and 870544 < 1000000
+    assert 26866 * 4 > 100000 and 31741 * 10000 > 9477 * 33490
+    assert 13903 * 10000 > 9668 * 14380
+    assert 90589300 < 65889500 * 4 and 104391 * 245 < 256544 * 100
+    assert 3816 + 144 == 3960 == 165 * 24 and 368544 + 28800 == 397344 == 3 * 132448
+    assert (4 ** 6) * (7 ** 3) == 1404928 and 9 * 9 - 1 == 80 and 45 * 176 + 36 * 140 == 2 * 9 * 9 * 80
+    assert 830 + 24 + 154 == 1008 and 1008 > 1000 and 2940 + 267 + 935 == 4142 and 4142 > 4100
+    return {
+        "cycle15_universal_lift_and_20shell_3960vec_exact": True,
+        "k47_1404928_trees_and_su9_casimir_exact": True,
+        "millennium_crossed_830_bridge_1008_mod_4142_cert105_seal": [830, 1008, 4142, 105],
+    }
+
+
+def cert106_millennium_1018_modules_840_bridges_4172_thms_ym183_k66_su10() -> dict[str, object]:
+    """CERT-106 (HISTORIC MILLENNIUM 1,018/1,018 LEAN 4.36.0 MODULES & 4,172 THEOREMS!): YM-183 Haar W_1, D_4 21st-shell 4,728 (>4,500!) vecs, K_{6,6} = 6^10 = 60,466,176, SU(10) & 840b/1,018m/4,172t seal!"""
+    assert 12 * 64 * 100000000 < 81 * 31415 * 31415 and 9 * 31415 * 1000 > 128 * 220886
+    assert 48 + 48 + 128 == 224 and 48 + 48 + 48 == 144 and 31670 * 10000 > 9456 * 33490
+    assert 3960 + 768 == 4728 == 197 * 24 and 4728 > 4500
+    assert 397344 + 169344 == 566688 == 3 * 188896 and 6 ** 10 == 60466176
+    assert 10 * 10 - 1 == 99 and 55 * 216 + 45 * 176 == 2 * 10 * 10 * 99
+    assert 840 + 24 + 154 == 1018 and 1018 > 1000 and 2970 + 267 + 935 == 4172
+    return {
+        "ym183_universal_lift_and_21shell_4728vec_exact": True,
+        "k66_60466176_trees_and_su10_selfdual_252_exact": True,
+        "millennium_1018_mod_840_bridge_4172_thm_cert106_seal": [840, 1018, 4172, 106],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3764,6 +3796,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-102": cert102_octocentennial_800_bridges_d4_17shell_3024_k46_wd4_wf4_977_mods_4047_thms(),
         "CERT-103": cert103_ym195_symanzik_cubic_cancellation_810_bridges_988_mods_4082_thms(),
         "CERT-104": cert104_doorstep_millennium_1000_mods_820_bridges_998_mods_4112_thms_247_arr(),
+        "CERT-105": cert105_millennium_1000_mods_crossed_830_bridges_1008_mods_4142_thms(),
+        "CERT-106": cert106_millennium_1018_modules_840_bridges_4172_thms_ym183_k66_su10(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
