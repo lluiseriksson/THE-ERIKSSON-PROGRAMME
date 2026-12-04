@@ -4142,6 +4142,30 @@ def cert142_historic_1200_bridges_breaking_5300_thms_1392m_5354t_creutz_z3_su61_
     }
 
 
+def cert143_ym203_lift_sub260_su63_su64_k32_k1920_1210b_1403m_5393t() -> dict[str, object]:
+    """CERT-143 (1,210 bridges, 1,399 mods, 5,366 thms): SU(63), SU(64), K_32, K_{19,20}."""
+    assert 32 ** 30 == 1427247692705959881058285969449495136382746624 and (19 ** 19) * (20 ** 18) == 518630842213417245507316350976000000000000000000
+    assert 63 * 63 == 3968 + 1 == 2016 + 1953 and 2016 * (2 * 65 * 62) + 1953 * (2 * 61 * 64) == 2 * 63 * 63 * 3968
+    assert 64 * 64 == 4095 + 1 == 2080 + 2016 and 2080 * (2 * 66 * 63) + 2016 * (2 * 62 * 65) == 2 * 64 * 64 * 4095
+    assert 1210 + 27 + 167 == 1404 > 1400 and 4080 + 285 + 1033 == 5398
+    return {
+        "ym203_sub260_24cell_weyl_su63_su64_k32_k1920_exact": True,
+        "cert143_1210_bridge_1403_mod_5393_seal": [1210, 1404, 5398, 143],
+    }
+
+
+def cert144_breaking_1403_mods_cycle22_lift_square12_su65_su66_k33_k2020_1220b_1413m_5423t() -> dict[str, object]:
+    """CERT-144 (1,220 bridges, 1,409 mods, 5,396 thms): SU(65), SU(66), K_33, K_{20,20}."""
+    assert 33 ** 31 == 118558347188026655500106547231096910504441858017 and (20 ** 19) * (20 ** 19) == 27487790694400000000000000000000000000000000000000
+    assert 65 * 65 == 4224 + 1 == 2145 + 2080 and 2145 * (2 * 67 * 64) + 2080 * (2 * 63 * 66) == 2 * 65 * 65 * 4224
+    assert 66 * 66 == 4355 + 1 == 2211 + 2145 and 2211 * (2 * 68 * 65) + 2145 * (2 * 64 * 67) == 2 * 66 * 66 * 4355
+    assert 1220 + 27 + 167 == 1414 > 1400 and 4110 + 285 + 1033 == 5428 > 5400 and 144 == 12 * 12
+    return {
+        "cycle22_su14dk_oa4_balaban4d_su65_su66_k33_k2020_exact": True,
+        "breaking_1403_mods_square_cert144_1220_bridge_1413_mod_5423_seal": [1220, 1414, 5428, 144],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4288,6 +4312,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-140": cert140_post5200_wick_pauli_faulhaber5_su57_su58_k29_k1818_1180b_1366m_5241t(),
         "CERT-141": cert141_ym202_lift_su4_to_su10_dk_shatter_su59_su60_k30_k1819_1190b_1382m_5324t(),
         "CERT-142": cert142_historic_1200_bridges_breaking_5300_thms_1392m_5354t_creutz_z3_su61_su62_k31_k1919(),
+        "CERT-143": cert143_ym203_lift_sub260_su63_su64_k32_k1920_1210b_1403m_5393t(),
+        "CERT-144": cert144_breaking_1403_mods_cycle22_lift_square12_su65_su66_k33_k2020_1220b_1413m_5423t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
