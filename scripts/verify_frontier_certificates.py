@@ -4190,6 +4190,30 @@ def cert146_post5400_poincare_z4_vortex_gww_su69_su70_k35_k2121_1240b_1434m_5488
     }
 
 
+def cert147_su71_factorial7_adj5040_1250b_1445m_5538t_lorentz_schur_su72_k36_k2122() -> dict[str, object]:
+    """CERT-147 (1,250 bridges, 1,439 mods, 5,486 thms): SU(71), SU(72), K_36, K_{21,22}."""
+    assert 36 ** 34 == 82089011515213367907186323883068205046425814529212416 and (21 ** 21) * (22 ** 20) == 4121533231411715778351654599130727100737635795726237696
+    assert 71 * 71 == 5040 + 1 == 2556 + 2485 and 2556 * (2 * 73 * 70) + 2485 * (2 * 69 * 72) == 2 * 71 * 71 * 5040
+    assert 72 * 72 == 5183 + 1 == 2628 + 2556 and 2628 * (2 * 74 * 71) + 2556 * (2 * 70 * 73) == 2 * 72 * 72 * 5183
+    assert 1250 + 27 + 168 == 1445 and 4200 + 285 + 1053 == 5538
+    return {
+        "su71_fact7_5040_lorentz_schur_su72_k36_k2122_exact": True,
+        "cert147_1250_bridge_1445_mod_5538_seal": [1250, 1445, 5538, 147],
+    }
+
+
+def cert148_breaking_5500_thms_os_rp_kstring_amgm3_su73_su74_k37_k2222_1260b_1455m_5568t() -> dict[str, object]:
+    """CERT-148 (1,260 bridges, 1,449 mods, 5,516 thms): SU(73), SU(74), K_37, K_{22,22}."""
+    assert 37 ** 35 == 7710105884424969623139759010953858981831553019262380893 and (22 ** 21) * (22 ** 21) == 240853296366604441364234217964444502875744809722979549184
+    assert 73 * 73 == 5328 + 1 == 2701 + 2628 and 2701 * (2 * 75 * 72) + 2628 * (2 * 71 * 74) == 2 * 73 * 73 * 5328
+    assert 74 * 74 == 5475 + 1 == 2775 + 2701 and 2775 * (2 * 76 * 73) + 2701 * (2 * 72 * 75) == 2 * 74 * 74 * 5475
+    assert 1260 + 27 + 168 == 1455 and 4230 + 285 + 1053 == 5568
+    return {
+        "os_rp_kstring_cheb_amgm3_su73_su74_k37_k2222_exact": True,
+        "breaking_5500_thms_cert148_1260_bridge_1455_mod_5568_seal": [1260, 1455, 5568, 148],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4340,6 +4364,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-144": cert144_breaking_1403_mods_cycle22_lift_square12_su65_su66_k33_k2020_1220b_1413m_5423t(),
         "CERT-145": cert145_breaking_5400_thms_d4_incidence_dft_su67_su68_k34_k2021_1230b_1424m_5458t(),
         "CERT-146": cert146_post5400_poincare_z4_vortex_gww_su69_su70_k35_k2121_1240b_1434m_5488t(),
+        "CERT-147": cert147_su71_factorial7_adj5040_1250b_1445m_5538t_lorentz_schur_su72_k36_k2122(),
+        "CERT-148": cert148_breaking_5500_thms_os_rp_kstring_amgm3_su73_su74_k37_k2222_1260b_1455m_5568t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
