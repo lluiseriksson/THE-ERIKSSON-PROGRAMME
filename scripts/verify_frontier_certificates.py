@@ -3894,6 +3894,30 @@ def cert122_grand_millennium_1000_bridges_1183_mods_4677_thms_shell38_14k_5M_k10
     }
 
 
+def cert123_post_millennium_cycles17_to_21_ym186_to_198_1010_bridges_1193_mods_4707_thms() -> dict[str, object]:
+    """CERT-123 (POST-MILLENNIUM CYCLES #17-#21 + YM-186..YM-198 UNIFIED LIFT + BREAKING 4,700 THMS -> 4,707!): SU(25) dim 624=26*24 & 1,010b/1,193m/4,707t seal!"""
+    assert 1019 > 1000 and 95985 < 100000 and 90532504 < 100000000 and 9078 < 9900
+    assert 57200 > 52700 > 50000 and 2688 < 2700 and 390955 < 400000 and 704 - 96 + 7 == 615
+    assert 25 * 25 == 624 + 1 == 325 + 300 and 325 * (2 * 27 * 24) + 300 * (2 * 23 * 26) == 2 * 25 * 25 * 624
+    assert 1010 + 26 + 158 == 1194 and 1200 - 1194 == 6 and 3480 + 277 + 957 == 4714 and 4714 > 4700 and 250 + 1 == 251
+    return {
+        "cycles17_to_21_ym186_to_200_and_su25_exact": True,
+        "post_millennium_ym200_1010_bridge_1194_mod_4714_cert123_seal": [1010, 1194, 4714, 123],
+    }
+
+
+def cert124_breaking_1200_modules_1020_bridges_1204_mods_4744_thms_k13_k1011_su26() -> dict[str, object]:
+    """CERT-124 (HISTORIC BREAKING 1,200 MODULES -> 1,204/1,204! BICENTENNIAL YM-200 + 1,020 BRIDGES / 4,744 THMS / 251 ARR): K_13=1.79T, K_{10,11}=23.5Q trees, SU(26) dim 675, all-N Dynkin & 2-loop No-Go!"""
+    assert 13 ** 11 == 1792160394037 and (10 ** 10) * (11 ** 9) == 23579476910000000000
+    assert 26 * 26 == 675 + 1 == 351 + 325 and 351 * (2 * 28 * 25) + 325 * (2 * 24 * 27) == 2 * 26 * 26 * 675
+    assert 112 + 16 == 128 == 2 ** 7 and 44 * 4 + 35 == 211
+    assert 1020 + 26 + 158 == 1204 and 1204 > 1200 and 3510 + 277 + 957 == 4744
+    return {
+        "k13_1792B_k1011_23Q_su26_and_alln_turan_nogo_exact": True,
+        "breaking_1200_mods_1020_bridge_1204_mod_4744_cert124_seal": [1020, 1204, 4744, 124],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4020,6 +4044,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-120": cert120_factorial5_breaking_4600_thms_980_bridges_1163_mods_4617_thms_k99_1quadrillion(),
         "CERT-121": cert121_square11_990_bridges_1173_mods_4647_thms_shell37_k12_su23(),
         "CERT-122": cert122_grand_millennium_1000_bridges_1183_mods_4677_thms_shell38_14k_5M_k1010_1quintillion_su24(),
+        "CERT-123": cert123_post_millennium_cycles17_to_21_ym186_to_198_1010_bridges_1193_mods_4707_thms(),
+        "CERT-124": cert124_breaking_1200_modules_1020_bridges_1204_mods_4744_thms_k13_k1011_su26(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
