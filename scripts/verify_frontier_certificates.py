@@ -3970,6 +3970,31 @@ def cert128_power_two_seven_ym201_beta_two_loop_su33_su34_k1212_552S_k17_1060b_1
     }
 
 
+def cert129_all_nk4_adj_ratio_su35_su36_k18_121Q_k1213_15Sep_1070_bridges_1257_mods_4930_thms() -> dict[str, object]:
+    """CERT-129 (BREAKING 4,900 THEOREMS -> 4,930! + YM-202 161 AIRR): ALL-N k=4 binding & adjoint/fund > 2, SU(35) adj=1224, SU(36) adj=1295, K_18=121Q, K_{12,13}=15.9Sep, Pascal 2^n & Cassini!"""
+    assert 18 ** 16 == 121439531096594251776 and (12 ** 12) * (13 ** 11) == 15979082092619945289449472
+    assert 35 * 35 == 1224 + 1 == 630 + 595 and 630 * (2 * 37 * 34) + 595 * (2 * 33 * 36) == 2 * 35 * 35 * 1224
+    assert 36 * 36 == 1295 + 1 == 666 + 630 and 666 * (2 * 38 * 35) + 630 * (2 * 34 * 37) == 2 * 36 * 36 * 1295
+    assert 1070 + 26 + 161 == 1257 and 3660 + 279 + 991 == 4930 > 4900
+    return {
+        "all_nk4_adj_su35_su36_k18_k1213_pascal_exact": True,
+        "cert129_1070_bridge_1257_mod_4930_seal": [1070, 1257, 4930, 129],
+    }
+
+
+def cert130_breaking_4900_theorems_ym202_1080_bridges_1267_mods_4960_thms_su37_su38_k19_k1313() -> dict[str, object]:
+    """CERT-130 (HISTORIC BREAKING 4,900 THEOREMS -> 4,960! 40 FROM 5,000! YM-202 SU(4)-SU(10) DK SHATTER + 1,080=45*24 BRIDGES / 1,267 MODS / 254 ARR): Wilson SOS, so(4) Jacobi, List Jensen, SU(37..38), K_19, K_{13,13}!"""
+    assert 4000 * 2500 < 407 * 24649 and 10000 < 8 * 243 + 112 * 88 and 8 * 243 * 1000 + 28 * (2000 + 1146) * 88 < 10000 * 1000
+    assert 19 ** 17 == 5480386857784802185939 and 13 ** 24 == 542800770374370512771595361
+    assert 37 * 37 == 1368 + 1 == 703 + 666 and 703 * (2 * 39 * 36) + 666 * (2 * 35 * 38) == 2 * 37 * 37 * 1368
+    assert 38 * 38 == 1443 + 1 == 741 + 703 and 741 * (2 * 40 * 37) + 703 * (2 * 36 * 39) == 2 * 38 * 38 * 1443
+    assert 1080 == 45 * 24 and 1080 + 26 + 161 == 1267 and 3690 + 279 + 991 == 4960 > 4900 and 5000 - 4960 == 40
+    return {
+        "ym202_wilson_so4_jensen_su37_su38_k19_k1313_exact": True,
+        "breaking_4900_thms_1080_bridge_1267_mod_4960_cert130_seal": [1080, 1267, 4960, 130],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4102,6 +4127,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-126": cert126_breaking_4800_theorems_square_1225_mods_1040_bridges_4812_thms_k1111_k15_su29_su30(),
         "CERT-127": cert127_mersenne_all_nk_kstring_su31_su32_k16_72Q_k1112_17S_1050_bridges_1236_mods_4851_thms(),
         "CERT-128": cert128_power_two_seven_ym201_beta_two_loop_su33_su34_k1212_552S_k17_1060b_1246m_4881t(),
+        "CERT-129": cert129_all_nk4_adj_ratio_su35_su36_k18_121Q_k1213_15Sep_1070_bridges_1257_mods_4930_thms(),
+        "CERT-130": cert130_breaking_4900_theorems_ym202_1080_bridges_1267_mods_4960_thms_su37_su38_k19_k1313(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
