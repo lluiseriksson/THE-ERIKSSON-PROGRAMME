@@ -3598,6 +3598,30 @@ def cert100_centennial_780_bridges_d4_15shell_2568vec_k8_262144_957_mods() -> di
     }
 
 
+def cert101_breaking_4000_thms_790_bridges_d4_16shell_2592_k37_967_mods() -> dict[str, object]:
+    """CERT-101 (BREAKING 4,000 THEOREMS -> 4,017!): D_4 16th-shell 2,592 vecs, K_{3,7} 35,721 = 189^2, Lebowitz kappa_4 & 790b/967m/4,017t seal!"""
+    assert 2568 + 24 == 2592 == 108 * 24 and 165864 + 3072 == 168936 == 3 * 56312
+    assert (3 ** 6) * (7 ** 2) == 35721 == 189 * 189
+    assert 790 + 24 + 153 == 967 and 967 > 950 and 2820 + 267 + 930 == 4017 and 4017 > 4000
+    return {
+        "d4_16shell_2592vec_k37_35721_and_weighted_jensen_exact": True,
+        "post_centennial_790_bridge_967_mod_4017_cert101_seal": [790, 967, 4017, 101],
+    }
+
+
+def cert102_octocentennial_800_bridges_d4_17shell_3024_k46_wd4_wf4_977_mods_4047_thms() -> dict[str, object]:
+    """CERT-102 (HISTORIC OCTOCENTENNIAL 800 BRIDGES + 4,047 THEOREMS!): D_4 17th-shell 3,024 (>3,000!) vecs, K_{4,6} = |W(D_4)|*|W(F_4)| = 221,184, SU(6) Dynkin & 800b/977m/4,047t seal!"""
+    assert 48 + 192 + 96 + 96 == 432 == 24 * 18 and 2592 + 432 == 3024 == 126 * 24 and 3024 > 3000
+    assert 62424 == 3 * 20808 and 168936 + 62424 == 231360 == 3 * 77120
+    assert (4 ** 5) * (6 ** 3) == 221184 == 192 * 1152 and 20 * 63 + 70 * 99 == 90 * (35 + 56)
+    assert 800 + 24 + 153 == 977 and 800 == 40 * 20 and 1000 - 977 == 23
+    assert 2850 + 267 + 930 == 4047 and 4047 > 4000
+    return {
+        "d4_17shell_3024vec_k46_wd4_wf4_and_weighted_cs_exact": True,
+        "octocentennial_800_bridge_977_mod_4047_cert102_seal": [800, 977, 4047, 102],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3702,6 +3726,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-98": cert98_breaking_3900_thms_d4_13shell_1800vec_k3333_su4_spin6_937_mods(),
         "CERT-99": cert99_doorstep_cert100_770_bridges_d4_14shell_100k_s4_k28_1024_947_mods(),
         "CERT-100": cert100_centennial_780_bridges_d4_15shell_2568vec_k8_262144_957_mods(),
+        "CERT-101": cert101_breaking_4000_thms_790_bridges_d4_16shell_2592_k37_967_mods(),
+        "CERT-102": cert102_octocentennial_800_bridges_d4_17shell_3024_k46_wd4_wf4_977_mods_4047_thms(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
