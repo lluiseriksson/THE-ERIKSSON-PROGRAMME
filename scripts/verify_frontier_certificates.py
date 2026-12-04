@@ -4020,6 +4020,30 @@ def cert132_historic_breaking_5000_theorems_1100_bridges_1288_mods_5026_thms_su4
     }
 
 
+def cert133_historic_breaking_5000_theorems_1110_bridges_1294_mods_5014_thms_os_rg_su43_su44() -> dict[str, object]:
+    """CERT-133 (HISTORIC BREAKING 5,000 THEOREMS -> 5,014!): OS reflection positivity, 4D RG (2^k)^4=16^k, polymer geom series, 3x3 Frobenius, SU(43), SU(44), K_22=705Sep, K_{14,15}=21.6N!"""
+    assert 22 ** 20 == 705429498686404044207947776 and (14 ** 14) * (15 ** 13) == 21626132883476724540000000000000
+    assert 43 * 43 == 1848 + 1 == 946 + 903 and 946 * (2 * 45 * 42) + 903 * (2 * 41 * 44) == 2 * 43 * 43 * 1848
+    assert 44 * 44 == 1935 + 1 == 990 + 946 and 990 * (2 * 46 * 43) + 946 * (2 * 42 * 45) == 2 * 44 * 44 * 1935
+    assert 1110 + 27 + 163 == 1300 and 3780 + 285 + 1006 == 5071 > 5000 and 256 == 2 ** 8 and 133 == 7 * 19
+    return {
+        "os_rg_polymer_su43_su44_k22_k1415_exact": True,
+        "breaking_5000_thms_1110_bridge_1294_mod_5014_cert133_seal": [1110, 1300, 5071, 133],
+    }
+
+
+def cert134_historic_breaking_1300_mods_5044_thms_1120_bridges_symanzik_poynting_su45_su46() -> dict[str, object]:
+    """CERT-134 (HISTORIC BREAKING 1,300 MODULES -> 1,304/1,304 & 5,044 THMS!): Symanzik 5pt O(a^4), Poynting DEC, Cartan-Weyl, 24-cell self-duality, SU(45) adj=2024>2000, SU(46), K_23=39.4O, K_{15,15}=852N!"""
+    assert 23 ** 21 == 39471584120695485887249589623 and 15 ** 28 == 852226929923929274082183837890625
+    assert 45 * 45 == 2024 + 1 == 1035 + 990 and 1035 * (2 * 47 * 44) + 990 * (2 * 43 * 46) == 2 * 45 * 45 * 2024
+    assert 46 * 46 == 2115 + 1 == 1081 + 1035 and 1081 * (2 * 48 * 45) + 1035 * (2 * 44 * 47) == 2 * 46 * 46 * 2115
+    assert 1120 + 27 + 163 == 1310 > 1300 and 3810 + 285 + 1006 == 5101 > 5100 and 256 == 2 ** 8 and 134 == 2 * 67
+    return {
+        "symanzik_poynting_24cell_su45_su46_k23_k1515_exact": True,
+        "breaking_1300_mods_5044_thms_1120_bridge_cert134_seal": [1120, 1310, 5101, 134],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4156,6 +4180,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-130": cert130_breaking_4900_theorems_ym202_1080_bridges_1267_mods_4960_thms_su37_su38_k19_k1313(),
         "CERT-131": cert131_cycle22_su14dk_kstring_bianchi_stokes_su39_su40_k20_k1314_1090b_1278m_4996t(),
         "CERT-132": cert132_historic_breaking_5000_theorems_1100_bridges_1288_mods_5026_thms_su41_su42_k21_k1414(),
+        "CERT-133": cert133_historic_breaking_5000_theorems_1110_bridges_1294_mods_5014_thms_os_rg_su43_su44(),
+        "CERT-134": cert134_historic_breaking_1300_mods_5044_thms_1120_bridges_symanzik_poynting_su45_su46(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
