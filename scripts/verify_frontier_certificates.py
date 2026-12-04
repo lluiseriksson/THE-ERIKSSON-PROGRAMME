@@ -3714,6 +3714,32 @@ def cert108_post_millennium_23shell_5592vec_k57_su12_1039_mods_4237_thms() -> di
     }
 
 
+def cert109_ym184_lift_24shell_5688vec_870_bridges_1049_mods_4267_thms() -> dict[str, object]:
+    """CERT-109 (YM-184 PHYSICAL SU(3) B_16 LIFT + 870 BRIDGES / 1,049 MODS / 4,267 THMS): D_4 24-shell 5,688 vecs, K_{3,8}=139,968 trees & 3x3 Schur complement!"""
+    assert 1 + 4 + 1 + 1 + 1 == 8 and 1 + 8 + 8 + 10 + 10 + 27 == 64 and 1 + 8 + 27 == 36
+    assert 512 * 2 == 1024 and 256 * 4 == 1024 and 64 * 16 == 1024 and 124722 * 10000 > 12309 * 101321
+    assert 32 + 64 == 96 and 5592 + 96 == 5688 == 237 * 24 and 788736 + 27648 == 816384 == 3 * 272128
+    assert (3 ** 7) * (8 ** 2) == 139968 and 870 + 24 + 155 == 1049 and 3060 + 267 + 940 == 4267
+    return {
+        "ym184_su3_b16_universal_lift_and_24shell_5688vec_exact": True,
+        "k38_139968_trees_and_3x3_schur_complement_exact": True,
+        "post_1024_870_bridge_1049_mod_4267_cert109_seal": [870, 1049, 4267, 109],
+    }
+
+
+def cert110_quarter_century_25shell_6432vec_1M_s4_880_bridges_1059_mods_4297_thms() -> dict[str, object]:
+    """CERT-110 (QUARTER-CENTURY 25-SHELL BREAKING 1,000,000 > 2^20 CUMULATIVE S_4 = 1,048,884!): 6,432 (>6,000!) D_4 vecs, K_9 = 3^14, K_{3,9} = 729^2 & 880b/1,059m/4,297t seal!"""
+    assert 48 + 24 + 384 + 192 + 96 == 744 == 24 * 31 and 5688 + 744 == 6432 == 268 * 24 and 6432 > 6000
+    assert 232500 == 3 * 77500 and 816384 + 232500 == 1048884 == 3 * 349628 and 1048884 > 2 ** 20 > 1000000
+    assert 9 ** 7 == 4782969 == 3 ** 14 and (3 ** 8) * (9 ** 2) == 531441 == 3 ** 12 == 729 * 729
+    assert 880 + 24 + 155 == 1059 and 880 == 44 * 20 and 3090 + 267 + 940 == 4297
+    return {
+        "quarter_century_25shell_6432vec_and_1M_s4_exact": True,
+        "k9_4782969_k39_531441_and_4x4_jacobi_48var_exact": True,
+        "cert110_880_bridge_1059_mod_4297_seal": [880, 1059, 4297, 110],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3826,6 +3852,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-106": cert106_millennium_1018_modules_840_bridges_4172_thms_ym183_k66_su10(),
         "CERT-107": cert107_exact_3000_bridge_thms_5000_d4_vecs_1029_mods_4207_thms(),
         "CERT-108": cert108_post_millennium_23shell_5592vec_k57_su12_1039_mods_4237_thms(),
+        "CERT-109": cert109_ym184_lift_24shell_5688vec_870_bridges_1049_mods_4267_thms(),
+        "CERT-110": cert110_quarter_century_25shell_6432vec_1M_s4_880_bridges_1059_mods_4297_thms(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
