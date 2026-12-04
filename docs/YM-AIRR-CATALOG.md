@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **260** · **Latest numbered frontier deposit:** **`YM-208`** · **Companion standalone Lean 4.36.0 YM repos:** **27** (`283` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **260** · **Latest numbered frontier deposit:** **`YM-208`** · **Companion standalone Lean 4.36.0 YM repos:** **28** (`289` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -210,7 +210,6 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-11-11 | [`ARR-2026-597T88D7WZ98HR0Z`](https://airr.science/papers/ARR-2026-597T88D7WZ98HR0Z/) (v2) | Canonical and unrestricted observations in a finite checkerboard gradient model | — |
 | Core | 2026-11-08 | [`ARR-2026-7EPM3V3DP796BBRR`](https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/) (v13) | Coarse information and finite rank obstructions for flat lattice Hodge forms | — |
 | Core | 2026-11-08 | [`ARR-2026-72G1SSCNNG8YDVC2`](https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/) (v2) | A Weighted Turan Unit-Step Inequality for Modified Bessel Functions and Its Determinant Corollary | — |
-| Core | 2026-11-08 | [`ARR-2026-5HRC3PS9HZ9WDAA5`](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/) (v1) | Parity Barriers for Decoupling Inequalities: Why No Comparison Functional of Bounded Marginal Order Can Certify Uniform Decoupling | — |
 | Core | 2026-11-08 | [`ARR-2026-1A608PTGTC9XX9JZ`](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/) (v2) | Finite Source-Weighted Kernels: Strict Peripheral Separation and an Explicit Shrinking-Gap Family | — |
 | Core | 2026-09-14 | [`ARR-2026-31ED4MTKC18JPSDE`](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/) (v2) | Clustering and the Transfer-Operator Gap: A Machine-Checked Dense-Family Criterion | — |
 | Core | 2026-08-15 | [`ARR-2026-7D2BBEC8MJ8BM80S`](https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/) (v1) | Cellulation-Independent Boundary Gauge Averaging and Sharp Class-Sector Gaps in Two-Dimensional Yang--Mills | — |
@@ -247,6 +246,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-07-12 | [`ARR-2026-17K7KRR6NH9ZVAEJ`](https://airr.science/papers/ARR-2026-17K7KRR6NH9ZVAEJ/) (v1) | A Machine-Checked Proof of the Amos Bound for Modified Bessel Function Ratios | — |
 | Core | 2026-07-11 | [`ARR-2026-505NQZHR7P9TQ8SA`](https://airr.science/papers/ARR-2026-505NQZHR7P9TQ8SA/) (v1) | Machine-Checked Rooted-Tree Majorants for Polymer Expansions with Holes | — |
 | Core | 2026-07-09 | [`ARR-2026-5PXDYNR2ER89HTQG`](https://airr.science/papers/ARR-2026-5PXDYNR2ER89HTQG/) (v1) | Recurrence-Amos Proof of the Unit-Step Order-Monotonicity of (log I_nu)', with a Feynman-Hellmann Application to Two-Dimensional Lattice Gauge Theory | — |
+| Core | 2026-07-09 | [`ARR-2026-5HRC3PS9HZ9WDAA5`](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/) (v1) | Parity Barriers for Decoupling Inequalities: Why No Comparison Functional of Bounded Marginal Order Can Certify Uniform Decoupling | — |
 | Core | 2026-07-09 | [`ARR-2026-1FPFA1TSMY9M3T9S`](https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/) (v1) | Ratio Monotonicity for a Killed von Mises Bridge: Exact Bridge Structure, Certified Negative Results, a Single-Bessel Reduction, and a Two-Scale Closure Map for a Surface Expansion in Two-Dimensional Lattice Gauge Theory | — |
 | Core | 2026-07-02 | [`ARR-2026-70YEZS0RW882CVNM`](https://airr.science/papers/ARR-2026-70YEZS0RW882CVNM/) (v1) | A Machine-Verified Bijective Proof of the Rooted Child-Factorial Catalan Identity over Spanning Trees of the Complete Graph | — |
 | Core | 2026-07-02 | [`ARR-2026-2ZQ6F57N2H8MG91V`](https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/) (v1) | A Machine-Checked Volume-Uniform Wilson-Loop Area Law via a Formalized Cluster Expansion | — |
