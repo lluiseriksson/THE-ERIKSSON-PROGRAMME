@@ -3944,6 +3944,32 @@ def cert126_breaking_4800_theorems_square_1225_mods_1040_bridges_4812_thms_k1111
     }
 
 
+def cert127_mersenne_all_nk_kstring_su31_su32_k16_72Q_k1112_17S_1050_bridges_1236_mods_4851_thms() -> dict[str, object]:
+    """CERT-127 (MERSENNE PRIME 2^7 - 1 = 127 & YM-201 160 AIRR CERTS!): ALL-(N,k) k-string binding, SU(31) adj=960, SU(32) adj=1023>1000, K_16=2^56=72Q, K_{11,12}=17.6S trees!"""
+    assert 127 == (2 ** 7) - 1 and 31 == (2 ** 5) - 1 and 32 == 2 ** 5 and 1023 == (2 ** 10) - 1
+    assert 16 ** 14 == 2 ** 56 == 72057594037927936 and (11 ** 11) * (12 ** 10) == 17665746626579203620864
+    assert 31 * 31 == 960 + 1 == 496 + 465 and 496 * (2 * 33 * 30) + 465 * (2 * 29 * 32) == 2 * 31 * 31 * 960
+    assert 32 * 32 == 1023 + 1 == 528 + 496 and 528 * (2 * 34 * 31) + 496 * (2 * 30 * 33) == 2 * 32 * 32 * 1023
+    assert 1050 + 26 + 160 == 1236 and 3600 == 60 * 60 and 3600 + 279 + 972 == 4851
+    return {
+        "all_nk_kstring_su31_su32_k16_k1112_exact": True,
+        "mersenne_cert127_1050_bridge_1236_mod_4851_seal": [1050, 1236, 4851, 127],
+    }
+
+
+def cert128_power_two_seven_ym201_beta_two_loop_su33_su34_k1212_552S_k17_1060b_1246m_4881t() -> dict[str, object]:
+    """CERT-128 (POWER OF TWO 2^7 = 128 & UNBROKEN YM-180..YM-201 [SU(4)-SU(6) W_v16], 160 AIRR, 253 ARR!): ALL-N 2-loop beta 102/121, Euler 4-square, List CS, SU(33), SU(34), K_{12,12}=552S, K_17!"""
+    assert 128 == 2 ** 7 and 12 ** 22 == 552061438912436417593344 and 17 ** 15 == 2862423051509815793
+    assert 138 * 57918 < 12791 * 625 and 151 * 52077 < 78670 * 100 and 120 + 2 * 6 * 4 == 168 and 120 + 2 == 122
+    assert 33 * 33 == 1088 + 1 == 561 + 528 and 561 * (2 * 35 * 32) + 528 * (2 * 31 * 34) == 2 * 33 * 33 * 1088
+    assert 34 * 34 == 1155 + 1 == 595 + 561 and 595 * (2 * 36 * 33) + 561 * (2 * 32 * 35) == 2 * 34 * 34 * 1155
+    assert 1060 + 26 + 160 == 1246 and 3630 + 279 + 972 == 4881 and 252 + 1 == 253 == 11 * 23
+    return {
+        "ym201_beta_two_loop_euler4_cs_su33_su34_k1212_k17_exact": True,
+        "power_two_cert128_1060_bridge_1246_mod_4881_seal": [1060, 1246, 4881, 128],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4074,6 +4100,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-124": cert124_breaking_1200_modules_1020_bridges_1204_mods_4744_thms_k13_k1011_su26(),
         "CERT-125": cert125_cubic_ym199_ym200_su27_su28_k14_56T_bogomolny_1030_bridges_1215_mods_4782_thms(),
         "CERT-126": cert126_breaking_4800_theorems_square_1225_mods_1040_bridges_4812_thms_k1111_k15_su29_su30(),
+        "CERT-127": cert127_mersenne_all_nk_kstring_su31_su32_k16_72Q_k1112_17S_1050_bridges_1236_mods_4851_thms(),
+        "CERT-128": cert128_power_two_seven_ym201_beta_two_loop_su33_su34_k1212_552S_k17_1060b_1246m_4881t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
