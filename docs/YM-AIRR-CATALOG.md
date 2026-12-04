@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **250** · **Latest numbered frontier deposit:** **`YM-198`** · **Companion standalone Lean 4.36.0 YM repos:** **26** (`277` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **251** · **Latest numbered frontier deposit:** **`YM-200`** · **Companion standalone Lean 4.36.0 YM repos:** **26** (`277` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-198` · 61 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-200` · 62 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-200 | 2026-12-04 | [`ARR-2026-7487Z0A3188AJSQG`](https://airr.science/papers/ARR-2026-7487Z0A3188AJSQG/) (v1) | Exact All-SU(N) Signed-Star Covariant Cubic Cancellation, Six-Pattern Block Classification, and Rhombus Global Optimality Across the Four-Dimensional D_4 O(a^2) Symanzik Simplex | — |
 | YM-198 | 2026-12-04 | [`ARR-2026-3XH6E98J2W9HGR3M`](https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/) (v1) | Shattering the 2D Douglas-Kazakov Barrier on Four-Dimensional D_4 SU(13) Heat-Kernel Lattice Yang-Mills Theory and Reaching 99.38% of Douglas-Kazakov on SU(14) | — |
 | YM-197 | 2026-12-04 | [`ARR-2026-2PZ036B89H8FHBW1`](https://airr.science/papers/ARR-2026-2PZ036B89H8FHBW1/) (v1) | Weingarten-Free Hook-Content Cyclic-Trace Moment Bounds on SU(N) and Sub-2.70 Uniform All-N Infinite-Volume Mass Gaps for Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory | — |
 | YM-196 | 2026-12-04 | [`ARR-2026-3TP4GZGBV39VB96E`](https://airr.science/papers/ARR-2026-3TP4GZGBV39VB96E/) (v1) | Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional O(a^4)-Improved D_4 Lattice Yang-Mills Theory via Exact Universal All-SU(N) V_24 Vertex-Star Haar Cancellation | — |
