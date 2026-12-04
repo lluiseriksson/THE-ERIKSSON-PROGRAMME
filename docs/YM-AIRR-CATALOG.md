@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **246** · **Latest numbered frontier deposit:** **`YM-194`** · **Companion standalone Lean 4.36.0 YM repos:** **24** (`267` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **247** · **Latest numbered frontier deposit:** **`YM-195`** · **Companion standalone Lean 4.36.0 YM repos:** **24** (`267` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-194` · 57 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-195` · 58 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-195 | 2026-12-04 | [`ARR-2026-5PA01SY71P9MP9GS`](https://airr.science/papers/ARR-2026-5PA01SY71P9MP9GS/) (v1) | Exact Universal Rational Cancellation Law for the Infinite-Volume Four-Dimensional D_4 O(a^2)-Improved Symanzik Cubic Derivative Tensor D^3 S_lambda\|_{U=I} across All SU(N) Gauge Groups | — |
 | YM-194 | 2026-12-04 | [`ARR-2026-34YNCGS7808J6BDN`](https://airr.science/papers/ARR-2026-34YNCGS7808J6BDN/) (v1) | Shattering the Four-Dimensional D4 SU(11) and SU(12) Douglas-Kazakov Threshold via Exact Z_N N-ality Binomial Telescoping, Rational Asymmetric Holder Bounds, and Degree-3/4 Tensor-Product Character Norms | — |
 | YM-193 | 2026-12-04 | [`ARR-2026-3PXESMF1939EBRXQ`](https://airr.science/papers/ARR-2026-3PXESMF1939EBRXQ/) (v1) | Exact Elementary-Symmetric Collapse of the SU(3) One-Link Integral, Jensen Exponential-Tilting Enclosures, and Infinite-Volume Mass Gaps for 4D D4 SU(3) Wilson Yang-Mills up to beta = 527/1000 | — |
 | YM-192 | 2026-12-03 | [`ARR-2026-5TJCG3TPCX8D7S03`](https://airr.science/papers/ARR-2026-5TJCG3TPCX8D7S03/) (v1) | Sharpened Uniform All-N (forall N >= 11) Infinite-Volume Mass Gaps on Four-Dimensional D4 SU(N) Heat-Kernel Yang-Mills via Exact Homogeneous-Degree Moments, Convex Binary-Entropy Tails, and Perron-Frobenius 3-Block Spectral Gaps | — |

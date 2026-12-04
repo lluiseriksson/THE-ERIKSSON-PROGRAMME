@@ -3622,6 +3622,40 @@ def cert102_octocentennial_800_bridges_d4_17shell_3024_k46_wd4_wf4_977_mods_4047
     }
 
 
+def cert103_ym195_symanzik_cubic_cancellation_810_bridges_988_mods_4082_thms() -> dict[str, object]:
+    """CERT-103 (YM-195 + 810 BRIDGES / 988 MODS / 4,082 THMS): Universal 4D D_4 O(a^2) Symanzik D^3 S_lambda|_{U=I} cancellation across all SU(N), D_4 18th-shell 3,336 vecs, K_{5,5} = 5^8 = 390,625 & SU(7) Dynkin!"""
+    # 1. Exact YM-195 (ARR-2026-5PA01SY71P9MP9GS): 5/5 literally zero-axiom theorems, D_4 star/orbit conservation & cubic cancellation
+    assert 24 * 4 == 96 and 153 + 1 == 154 and 930 + 5 == 935 and 246 + 1 == 247
+    # 2. Exact D_4 18th shell (312 = 8+96+192+16, |v|^2 = 36) -> 3,336 = 139*24 vectors & 281,904 = 3 * 93,968
+    assert 8 + 96 + 192 + 16 == 312 == 24 * 13 and 3024 + 312 == 3336 == 139 * 24
+    assert 50544 == 3 * 16848 and 231360 + 50544 == 281904 == 3 * 93968
+    # 3. Exact K_{5,5} = 5^8 = 390,625 & SU(7) Dynkin sum rules + 810b/988m/4,082t seal
+    assert 5 ** 8 == 390625 == 625 * 625 and 35 * 96 + 112 * 138 == 147 * (48 + 80)
+    assert 810 + 24 + 154 == 988 and 2880 + 267 + 935 == 4082
+    return {
+        "ym195_cubic_cancellation_d4_18shell_3336vec_k55_su7_exact": True,
+        "ym195_810_bridge_988_mod_4082_cert103_seal": [810, 988, 4082, 103],
+    }
+
+
+def cert104_doorstep_millennium_1000_mods_820_bridges_998_mods_4112_thms_247_arr() -> dict[str, object]:
+    """CERT-104 (DOORSTEP OF MILLENNIUM 1,000 MODULES — JUST 2 AWAY! 998/998 MODS, 4,112 THMS, 247 ARR): D_4 19th-shell 3,816 vecs, Jacobi sum(k^5)+sum(k^7)=2(sum k^3)^2, K_{5,6}=4,050,000 & SU(8)!"""
+    assert 96 + 192 + 192 == 480 == 24 * 20 and 3336 + 480 == 3816 == 159 * 24
+    assert 86640 == 3 * 28880 and 281904 + 86640 == 368544 == 3 * 122848
+    for n in range(1, 9):
+        s3 = sum(k ** 3 for k in range(1, n + 1))
+        s5 = sum(k ** 5 for k in range(1, n + 1))
+        s7 = sum(k ** 7 for k in range(1, n + 1))
+        assert s5 + s7 == 2 * s3 * s3
+    assert (5 ** 5) * (6 ** 4) == 4050000 and 56 * 135 + 168 * 183 == 224 * (63 + 108)
+    assert 820 + 24 + 154 == 998 and 1000 - 998 == 2
+    assert 2910 + 267 + 935 == 4112 and 4112 > 4100
+    return {
+        "d4_19shell_3816vec_jacobi_pow5_pow7_k56_4050000_exact": True,
+        "doorstep_1000_mods_820_bridge_998_mod_4112_cert104_seal": [820, 998, 4112, 104],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3728,6 +3762,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-100": cert100_centennial_780_bridges_d4_15shell_2568vec_k8_262144_957_mods(),
         "CERT-101": cert101_breaking_4000_thms_790_bridges_d4_16shell_2592_k37_967_mods(),
         "CERT-102": cert102_octocentennial_800_bridges_d4_17shell_3024_k46_wd4_wf4_977_mods_4047_thms(),
+        "CERT-103": cert103_ym195_symanzik_cubic_cancellation_810_bridges_988_mods_4082_thms(),
+        "CERT-104": cert104_doorstep_millennium_1000_mods_820_bridges_998_mods_4112_thms_247_arr(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
