@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **257** · **Latest numbered frontier deposit:** **`YM-206`** · **Companion standalone Lean 4.36.0 YM repos:** **27** (`283` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **258** · **Latest numbered frontier deposit:** **`YM-207`** · **Companion standalone Lean 4.36.0 YM repos:** **27** (`283` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-206` · 68 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-207` · 69 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-207 | 2026-12-04 | [`ARR-2026-27S5JHEEXS9ZMT6A`](https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/) (v1) | Exact Non-Abelian Lattice Stokes--Bianchi Signed-Bundling Theorem, D_4-Root-Diagonal vs. Four-Triangle Pyramid Obstruction Dichotomy, and Skew-Matrix Singular-Value Cancellation on Four-Dimensional D_4 | — |
 | YM-206 | 2026-12-04 | [`ARR-2026-1Z51DEJX0G8CNRV8`](https://airr.science/papers/ARR-2026-1Z51DEJX0G8CNRV8/) (v1) | Exact 3+4-Link O(a^4) No-Go Theorem, Universal Optical-Hydrodynamic Backreaction Law, and Minimal Three-Orbit Planar O(a^4) Gauge Action Classification on Four-Dimensional D_4 | — |
 | YM-205 | 2026-12-04 | [`ARR-2026-176BX714XG8S8VR8`](https://airr.science/papers/ARR-2026-176BX714XG8S8VR8/) (v1) | Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional D_4 O(a^4) Planar-Hexagon Symanzik Actions and Complete Seven-Action V_24 Ranking | — |
 | YM-203 | 2026-12-04 | [`ARR-2026-6CD36BY8DY9Q3TDC`](https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/) (v1) | Uniform All-N Zero-Seed Mass Gaps Breaking C_0 < 2.60 on Four-Dimensional D_4 SU(N) Heat-Kernel Lattice Yang-Mills Theory via Exact Degree-3 Character/Gradient Splitting and Chord-Slope Holley-Stroock | — |

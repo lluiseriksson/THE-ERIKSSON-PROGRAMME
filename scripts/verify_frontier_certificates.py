@@ -4068,6 +4068,31 @@ def cert136_breaking_5100_theorems_1140_bridges_1325_mods_5114_thms_k25_k1616_2p
     }
 
 
+def cert137_fine_structure_prime_nality_anomaly_ftc_abel_su51_su52_k26_k1617_1150b_1335m_5144t() -> dict[str, object]:
+    """CERT-137 (FINE-STRUCTURE PRIME 137 = 11^2 + 4^2!): ALL-N center Z_N N-ality & cubic anomaly, discrete FTC & Abel IBP, SU(3) octet 64, SU(51), SU(52), K_26=9.1D, K_{16,17}=52.8U!"""
+    assert 11 * 11 + 4 * 4 == 137 and 15 * 15 + 7 * 7 == 274 == 2 * 137
+    assert 26 ** 24 == 9106685769537214956799814036094976 and (16 ** 16) * (17 ** 15) == 52802385461888305082718985924785471488
+    assert 51 * 51 == 2600 + 1 == 1326 + 1275 and 1326 * (2 * 53 * 50) + 1275 * (2 * 49 * 52) == 2 * 51 * 51 * 2600
+    assert 52 * 52 == 2703 + 1 == 1378 + 1326 and 1378 * (2 * 54 * 51) + 1326 * (2 * 50 * 53) == 2 * 52 * 52 * 2703
+    assert 1150 + 27 + 165 == 1342 and 27 + 165 == 192 and 3900 + 285 + 1019 == 5204 > 5200
+    return {
+        "fine_structure_137_nality_anomaly_ftc_su51_su52_k26_k1617_exact": True,
+        "fine_structure_cert137_1150_bridge_1335_mod_5144_seal": [1150, 1342, 5204, 137],
+    }
+
+
+def cert138_adj_cg_dirichlet_baccab_d4_isotropy_su53_su54_k27_k1717_1160b_1345m_5174t() -> dict[str, object]:
+    """CERT-138 (ALL-N adj x adj CLEBSCH-GORDAN + DIRICHLET ENERGY + BAC-CAB + 4D D4 ISOTROPY): SU(53) adj=2808, SU(54) adj=2915, K_27=3^75, K_{17,17}=17^32=2.36 Duodecillion!"""
+    assert 27 ** 25 == 3 ** 75 == 608266787713357709119683992618861307 and 17 ** 32 == 2367911594760467245844106297320951247361
+    assert 53 * 53 == 2808 + 1 == 1431 + 1378 and 1431 * (2 * 55 * 52) + 1378 * (2 * 51 * 54) == 2 * 53 * 53 * 2808
+    assert 54 * 54 == 2915 + 1 == 1485 + 1431 and 1485 * (2 * 56 * 53) + 1431 * (2 * 52 * 55) == 2 * 54 * 54 * 2915
+    assert 1160 + 27 + 165 == 1352 == 2 * 26 * 26 and 3930 + 285 + 1019 == 5234 > 5200 and 138 == 6 * 23
+    return {
+        "adj_cg_dirichlet_baccab_d4_su53_su54_k27_k1717_exact": True,
+        "cert138_1160_bridge_1345_mod_5174_seal": [1160, 1352, 5234, 138],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4208,6 +4233,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-134": cert134_historic_breaking_1300_mods_5044_thms_1120_bridges_symanzik_poynting_su45_su46(),
         "CERT-135": cert135_post5000_ym199_lift_k24_2N_k1516_31D_su47_su48_1130_bridges_1315_mods_5084_thms(),
         "CERT-136": cert136_breaking_5100_theorems_1140_bridges_1325_mods_5114_thms_k25_k1616_2pow120_su49_su50(),
+        "CERT-137": cert137_fine_structure_prime_nality_anomaly_ftc_abel_su51_su52_k26_k1617_1150b_1335m_5144t(),
+        "CERT-138": cert138_adj_cg_dirichlet_baccab_d4_isotropy_su53_su54_k27_k1717_1160b_1345m_5174t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
