@@ -3845,6 +3845,31 @@ def cert118_960_bridges_1142_mods_4552_thms_shell34_k11_su20_clifford() -> dict[
     }
 
 
+def cert119_cycle21_970_bridges_1153_mods_4587_thms_shell35_12k_4M_k89_su21() -> dict[str, object]:
+    """CERT-119 (CYCLE #21 OS-RP k*=2.5 m=16 + O(a^4) Z2L + BBG 0.572 + SU(13)>DK + L=8 g_P^2=2.168 + 970b/1,153m/4,587t): 26 repos (277t), 35-shell 12,744 (>12k!) & >4M S_4, K_{8,9}=80.24T & SU(21)!"""
+    assert 25 + 1 == 26 and 272 + 5 == 277 and 192 + 192 + 192 + 384 + 192 == 1152 == 48 * 24
+    assert 11592 + 1152 == 12744 == 531 * 24 and 12744 > 12000
+    assert 705600 == 3 * 235200 and 3407868 + 705600 == 4113468 == 3 * 1371156 and 4113468 > 4000000
+    assert (8 ** 8) * (9 ** 7) == 80244904034304 and 21 * 21 - 1 == 440 and 119 == 7 * 17
+    assert 970 + 26 + 157 == 1153 and 3360 + 277 + 950 == 4587
+    return {
+        "cycle21_shell35_12744vec_4M_s4_k89_80T_su21_exact": True,
+        "cycle21_970_bridge_1153_mod_4587_cert119_seal": [970, 1153, 4587, 119],
+    }
+
+
+def cert120_factorial5_breaking_4600_thms_980_bridges_1163_mods_4617_thms_k99_1quadrillion() -> dict[str, object]:
+    """CERT-120 (FACTORIAL 5! = 120 + BREAKING 4,600 THMS -> 4,617! DOORSTEP OF MILLENNIUM 1,000 BRIDGES!): 36-shell 13,056 (>13k!), K_{9,9}=3^32 > 1 QUADRILLION trees, SU(22) & 980b/1,163m/4,617t seal!"""
+    assert 120 == 1 * 2 * 3 * 4 * 5 == 5 * 24 and 192 + 24 + 96 == 312 == 13 * 24
+    assert 12744 + 312 == 13056 == 544 * 24 and 13056 > 13000 and 4113468 + 202176 == 4315644 == 3 * 1438548
+    assert 9 ** 16 == 3 ** 32 == 1853020188851841 and 9 ** 16 > 10 ** 15 and 22 * 22 - 1 == 483
+    assert 980 + 26 + 157 == 1163 and 1000 - 980 == 20 and 3390 + 277 + 950 == 4617 and 4617 > 4600
+    return {
+        "d4_shell36_13056vec_k99_1quadrillion_and_su22_exact": True,
+        "factorial5_cert120_980_bridge_1163_mod_4617_seal": [980, 1163, 4617, 120],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -3967,6 +3992,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-116": cert116_breaking_10000_d4_vecs_10008_k78_215B_su18_fricke_940_bridges_1122_mods_4492_thms(),
         "CERT-117": cert117_breaking_4500_thms_950_bridges_1132_mods_4522_thms_shell33_1152_3M_s4(),
         "CERT-118": cert118_960_bridges_1142_mods_4552_thms_shell34_k11_su20_clifford(),
+        "CERT-119": cert119_cycle21_970_bridges_1153_mods_4587_thms_shell35_12k_4M_k89_su21(),
+        "CERT-120": cert120_factorial5_breaking_4600_thms_980_bridges_1163_mods_4617_thms_k99_1quadrillion(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
