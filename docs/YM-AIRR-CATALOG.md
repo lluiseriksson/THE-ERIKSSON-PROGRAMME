@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **254** · **Latest numbered frontier deposit:** **`YM-202`** · **Companion standalone Lean 4.36.0 YM repos:** **26** (`277` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **255** · **Latest numbered frontier deposit:** **`YM-203`** · **Companion standalone Lean 4.36.0 YM repos:** **27** (`283` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-202` · 65 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-203` · 66 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-203 | 2026-12-04 | [`ARR-2026-6CD36BY8DY9Q3TDC`](https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/) (v1) | Uniform All-N Zero-Seed Mass Gaps Breaking C_0 < 2.60 on Four-Dimensional D_4 SU(N) Heat-Kernel Lattice Yang-Mills Theory via Exact Degree-3 Character/Gradient Splitting and Chord-Slope Holley-Stroock | — |
 | YM-202 | 2026-12-04 | [`ARR-2026-60H3H37B2G8ZASFJ`](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/) (v1) | Shattering the Two-Dimensional Douglas-Kazakov Barrier Across SU(4)--SU(10) Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory via Vertex-Star W_{v16} Contraction | — |
 | YM-201 | 2026-12-04 | [`ARR-2026-3WT6N7GW4Q9RQ8CC`](https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/) (v1) | Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mills Theory | — |
 | YM-200 | 2026-12-04 | [`ARR-2026-7487Z0A3188AJSQG`](https://airr.science/papers/ARR-2026-7487Z0A3188AJSQG/) (v1) | Exact All-SU(N) Signed-Star Covariant Cubic Cancellation, Six-Pattern Block Classification, and Rhombus Global Optimality Across the Four-Dimensional D_4 O(a^2) Symanzik Simplex | — |
