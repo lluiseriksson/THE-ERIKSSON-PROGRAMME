@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-04T12:37:26Z",
+  "updated_utc": "2026-12-04T13:14:06Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 277,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 252,
-    "airr_latest_ym_number": "YM-200",
-    "airr_ym_numbered_count": 63,
-    "airr_post_archive_papers": 165,
+    "airr_ym_lgt_unique_papers": 253,
+    "airr_latest_ym_number": "YM-201",
+    "airr_ym_numbered_count": 64,
+    "airr_post_archive_papers": 166,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 1225,
-    "vendored_frontier_lean_436_theorems": 4814,
-    "unified_master_bridge_theorems": 3570,
-    "bibliography_arr_2026_entries": 252,
+    "vendored_frontier_lean_436_modules": 1246,
+    "vendored_frontier_lean_436_theorems": 4881,
+    "unified_master_bridge_theorems": 3630,
+    "bibliography_arr_2026_entries": 253,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -324,6 +324,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-201",
+      "id": "ARR-2026-3WT6N7GW4Q9RQ8CC",
+      "date": "2026-12-04",
+      "url": "https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/",
+      "title": "Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mills Theory"
+    },
+    {
       "ym_num": "YM-200",
       "id": "ARR-2026-7487Z0A3188AJSQG",
       "date": "2026-12-04",
@@ -455,13 +462,6 @@
       "date": "2026-12-03",
       "url": "https://airr.science/papers/ARR-2026-6QB3660JDR8RDVT0/",
       "title": "Exact Wilson-Bessel Measure Matching on S^3, Joint-Sign c_1^eta < 0 Operator-Norm Cancellation, Exact Five-Term G_2 Identities, and Multi-Star Anchor Grouping Certifying Four-Dimensional D_4 SU(2) Heat-Kernel Mass Gap to 1.365 gamma_DK"
-    },
-    {
-      "ym_num": "YM-181",
-      "id": "ARR-2026-2YQ53P57EQ9919FB",
-      "date": "2026-12-03",
-      "url": "https://airr.science/papers/ARR-2026-2YQ53P57EQ9919FB/",
-      "title": "Sixty-Four-Link Hyper-Block (B_64) Infinite-Volume Tiling of Four-Dimensional D_4, Entrywise Vectorized Glauber-Poincare Resolvents, and Exact S^3 Bessel Odd-Quadratic Covariance Bounds Breaking the 1-Link Haar-W_1 and 2-Link Adversarial Ceilings for SU(2) Wilson Yang-Mills"
     }
   ]
 }

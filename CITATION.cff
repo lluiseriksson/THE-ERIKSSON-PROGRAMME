@@ -14,10 +14,10 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
-  suite (FrontierLean: 1225 standalone verified modules, 4814
+  suite (FrontierLean: 1246 standalone verified modules, 4881
   theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
-  252 open-access Yang-Mills and lattice gauge theory manuscripts
-  on AIRR.SCIENCE (through YM-200, ARR-2026-7487Z0A3188AJSQG). Verified
+  253 open-access Yang-Mills and lattice gauge theory manuscripts
+  on AIRR.SCIENCE (through YM-201, ARR-2026-3WT6N7GW4Q9RQ8CC). Verified
   results span the Kotecky-Preiss / Mayer cluster-expansion engine,
   volume-uniform strong-coupling Wilson-loop area laws, 4D D4 (24-cell)
   exact O(a^2) SO(4) isotropy and 24-mirror W(F4) OS reflection positivity,
@@ -64,12 +64,12 @@ references:
     year: 2026
     url: "https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/"
   - type: article
-    title: "Exact All-SU(N) Signed-Star Covariant Cubic Cancellation, Six-Pattern Block Classification, and Rhombus Global Optimality Across the Four-Dimensional D_4 O(a^2) Symanzik Simplex"
+    title: "Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mills Theory"
     authors:
       - family-names: "Eriksson"
         given-names: "Lluis"
     year: 2026
-    url: "https://airr.science/papers/ARR-2026-7487Z0A3188AJSQG/"
+    url: "https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/"
   - type: article
     title: "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy"
     authors:
