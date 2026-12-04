@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **258** · **Latest numbered frontier deposit:** **`YM-207`** · **Companion standalone Lean 4.36.0 YM repos:** **27** (`283` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **259** · **Latest numbered frontier deposit:** **`YM-207`** · **Companion standalone Lean 4.36.0 YM repos:** **27** (`283` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,7 +8,7 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-207` · 69 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-207` · 70 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
@@ -17,6 +17,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-207 | 2026-12-04 | [`ARR-2026-27S5JHEEXS9ZMT6A`](https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/) (v1) | Exact Non-Abelian Lattice Stokes--Bianchi Signed-Bundling Theorem, D_4-Root-Diagonal vs. Four-Triangle Pyramid Obstruction Dichotomy, and Skew-Matrix Singular-Value Cancellation on Four-Dimensional D_4 | — |
 | YM-206 | 2026-12-04 | [`ARR-2026-1Z51DEJX0G8CNRV8`](https://airr.science/papers/ARR-2026-1Z51DEJX0G8CNRV8/) (v1) | Exact 3+4-Link O(a^4) No-Go Theorem, Universal Optical-Hydrodynamic Backreaction Law, and Minimal Three-Orbit Planar O(a^4) Gauge Action Classification on Four-Dimensional D_4 | — |
 | YM-205 | 2026-12-04 | [`ARR-2026-176BX714XG8S8VR8`](https://airr.science/papers/ARR-2026-176BX714XG8S8VR8/) (v1) | Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional D_4 O(a^4) Planar-Hexagon Symanzik Actions and Complete Seven-Action V_24 Ranking | — |
+| YM-204 | 2026-12-04 | [`ARR-2026-09PT6QYVWD83ZS62`](https://airr.science/papers/ARR-2026-09PT6QYVWD83ZS62/) (v1) | Shattering the Two-Dimensional Douglas-Kazakov Barrier on Four-Dimensional D_4 SU(14) Heat-Kernel Lattice Yang-Mills Theory and Reaching 99.21% of Douglas-Kazakov on SU(15) | — |
 | YM-203 | 2026-12-04 | [`ARR-2026-6CD36BY8DY9Q3TDC`](https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/) (v1) | Uniform All-N Zero-Seed Mass Gaps Breaking C_0 < 2.60 on Four-Dimensional D_4 SU(N) Heat-Kernel Lattice Yang-Mills Theory via Exact Degree-3 Character/Gradient Splitting and Chord-Slope Holley-Stroock | — |
 | YM-202 | 2026-12-04 | [`ARR-2026-60H3H37B2G8ZASFJ`](https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/) (v1) | Shattering the Two-Dimensional Douglas-Kazakov Barrier Across SU(4)--SU(10) Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory via Vertex-Star W_{v16} Contraction | — |
 | YM-201 | 2026-12-04 | [`ARR-2026-3WT6N7GW4Q9RQ8CC`](https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/) (v1) | Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mills Theory | — |
@@ -200,9 +201,9 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
-| Core | 2026-11-23 | [`ARR-2026-7PRDH0DHH280HRKH`](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/) (v1) | From the Gibbs Weight to the Spectral Gap: A Complete Machine-Checked Osterwalder-Seiler Chain for the Z_2 Lattice Gauge Chain | — |
 | Core | 2026-11-23 | [`ARR-2026-7DYZAEKGJP8FPTJ1`](https://airr.science/papers/ARR-2026-7DYZAEKGJP8FPTJ1/) (v3) | The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0) | — |
 | Core | 2026-11-23 | [`ARR-2026-5FKM2GGK348CPTE9`](https://airr.science/papers/ARR-2026-5FKM2GGK348CPTE9/) (v3) | A Wronskian Identity for Antisymmetrized Sine Sums: unconditional denominator positivity via circular convolution, sharp monotonicity distinctions, and counterexamples to naive sine-series principles | — |
+| Core | 2026-11-22 | [`ARR-2026-7PRDH0DHH280HRKH`](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/) (v1) | From the Gibbs Weight to the Spectral Gap: A Complete Machine-Checked Osterwalder-Seiler Chain for the Z_2 Lattice Gauge Chain | — |
 | Core | 2026-11-12 | [`ARR-2026-451FW8N5MC8KYV5S`](https://airr.science/papers/ARR-2026-451FW8N5MC8KYV5S/) (v1) | Coverage and coexactness in checkerboard slice observations | — |
 | Core | 2026-11-12 | [`ARR-2026-0MKJW2Y51J8AQ96A`](https://airr.science/papers/ARR-2026-0MKJW2Y51J8AQ96A/) (v2) | Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model | — |
 | Core | 2026-11-11 | [`ARR-2026-597T88D7WZ98HR0Z`](https://airr.science/papers/ARR-2026-597T88D7WZ98HR0Z/) (v2) | Canonical and unrestricted observations in a finite checkerboard gradient model | — |
