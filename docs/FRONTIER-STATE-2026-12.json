@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-04T15:57:44Z",
+  "updated_utc": "2026-12-04T16:36:09Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 283,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 256,
+    "airr_ym_lgt_unique_papers": 257,
     "airr_latest_ym_number": "YM-206",
-    "airr_ym_numbered_count": 67,
-    "airr_post_archive_papers": 169,
+    "airr_ym_numbered_count": 68,
+    "airr_post_archive_papers": 170,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 1310,
-    "vendored_frontier_lean_436_theorems": 5101,
-    "unified_master_bridge_theorems": 3810,
-    "bibliography_arr_2026_entries": 256,
+    "vendored_frontier_lean_436_modules": 1331,
+    "vendored_frontier_lean_436_theorems": 5169,
+    "unified_master_bridge_theorems": 3870,
+    "bibliography_arr_2026_entries": 257,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -341,6 +341,13 @@
       "title": "Exact 3+4-Link O(a^4) No-Go Theorem, Universal Optical-Hydrodynamic Backreaction Law, and Minimal Three-Orbit Planar O(a^4) Gauge Action Classification on Four-Dimensional D_4"
     },
     {
+      "ym_num": "YM-205",
+      "id": "ARR-2026-176BX714XG8S8VR8",
+      "date": "2026-12-04",
+      "url": "https://airr.science/papers/ARR-2026-176BX714XG8S8VR8/",
+      "title": "Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional D_4 O(a^4) Planar-Hexagon Symanzik Actions and Complete Seven-Action V_24 Ranking"
+    },
+    {
       "ym_num": "YM-203",
       "id": "ARR-2026-6CD36BY8DY9Q3TDC",
       "date": "2026-12-04",
@@ -465,13 +472,6 @@
       "date": "2026-12-03",
       "url": "https://airr.science/papers/ARR-2026-195A26E9CW9HSA2R/",
       "title": "Vertex-Star W_v16 Dobrushin-Shlosman Condition C_V on Four-Dimensional D_4: Eliminating All (4,0) Boundary Stars, Convex Z_Q-Variance Bounds, and Shattering the <cos psi> = 1/12 Mass-Gap Ceiling for SU(2) Wilson Yang-Mills"
-    },
-    {
-      "ym_num": "YM-185",
-      "id": "ARR-2026-7GGS5D5S809VDV91",
-      "date": "2026-12-03",
-      "url": "https://airr.science/papers/ARR-2026-7GGS5D5S809VDV91/",
-      "title": "Ghost-Free O(a^4) Symanzik-Improved Square-Plaquette Yang-Mills Theory on Four-Dimensional D_4: Octahedral Walsh-Hadamard Sum-of-Squares Dominance, Cubic Zero-Cancellation Obstruction, and Certified Perturbative Identities"
     }
   ]
 }
