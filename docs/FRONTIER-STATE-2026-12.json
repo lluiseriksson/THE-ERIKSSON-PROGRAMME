@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-04T16:36:09Z",
+  "updated_utc": "2026-12-04T17:15:33Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 283,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 257,
-    "airr_latest_ym_number": "YM-206",
-    "airr_ym_numbered_count": 68,
-    "airr_post_archive_papers": 170,
+    "airr_ym_lgt_unique_papers": 258,
+    "airr_latest_ym_number": "YM-207",
+    "airr_ym_numbered_count": 69,
+    "airr_post_archive_papers": 171,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 1331,
-    "vendored_frontier_lean_436_theorems": 5169,
-    "unified_master_bridge_theorems": 3870,
-    "bibliography_arr_2026_entries": 257,
+    "vendored_frontier_lean_436_modules": 1352,
+    "vendored_frontier_lean_436_theorems": 5234,
+    "unified_master_bridge_theorems": 3930,
+    "bibliography_arr_2026_entries": 258,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -334,6 +334,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-207",
+      "id": "ARR-2026-27S5JHEEXS9ZMT6A",
+      "date": "2026-12-04",
+      "url": "https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/",
+      "title": "Exact Non-Abelian Lattice Stokes--Bianchi Signed-Bundling Theorem, D_4-Root-Diagonal vs. Four-Triangle Pyramid Obstruction Dichotomy, and Skew-Matrix Singular-Value Cancellation on Four-Dimensional D_4"
+    },
+    {
       "ym_num": "YM-206",
       "id": "ARR-2026-1Z51DEJX0G8CNRV8",
       "date": "2026-12-04",
@@ -465,13 +472,6 @@
       "date": "2026-12-03",
       "url": "https://airr.science/papers/ARR-2026-2G1QJ02B7Y9APRSY/",
       "title": "Pure Non-Poincare Direct W_1 Optimal Transport on SU(3) via Exact Irrep-IBP: Beating the Haar Poincare Constant and Certifying Zero-Spectral-Gap Mass Gaps on Four-Dimensional D_4 Wilson and Heat-Kernel Yang-Mills"
-    },
-    {
-      "ym_num": "YM-186",
-      "id": "ARR-2026-195A26E9CW9HSA2R",
-      "date": "2026-12-03",
-      "url": "https://airr.science/papers/ARR-2026-195A26E9CW9HSA2R/",
-      "title": "Vertex-Star W_v16 Dobrushin-Shlosman Condition C_V on Four-Dimensional D_4: Eliminating All (4,0) Boundary Stars, Convex Z_Q-Variance Bounds, and Shattering the <cos psi> = 1/12 Mass-Gap Ceiling for SU(2) Wilson Yang-Mills"
     }
   ]
 }
