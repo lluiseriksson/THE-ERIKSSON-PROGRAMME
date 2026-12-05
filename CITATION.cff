@@ -14,10 +14,10 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
-  suite (FrontierLean: 1784 standalone verified modules, 6594
+  suite (FrontierLean: 1805 standalone verified modules, 6659
   theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
-  265 open-access Yang-Mills and lattice gauge theory manuscripts
-  on AIRR.SCIENCE (through YM-214, ARR-2026-7AWPF1AS2H9CFADE). Verified
+  266 open-access Yang-Mills and lattice gauge theory manuscripts
+  on AIRR.SCIENCE (through YM-216, ARR-2026-7CGHWPRQN19V3RX7). Verified
   results span the Kotecky-Preiss / Mayer cluster-expansion engine,
   volume-uniform strong-coupling Wilson-loop area laws, 4D D4 (24-cell)
   exact O(a^2) SO(4) isotropy and 24-mirror W(F4) OS reflection positivity,
@@ -64,12 +64,12 @@ references:
     year: 2026
     url: "https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/"
   - type: article
-    title: "Holomorphic Strip-Amplification Cascades and Multi-Step Linearized Telescoping for Balaban Renormalization-Group Fixed Points Beyond the Single-Step Banach Barrier"
+    title: "Sharp All-SU(N) Bochner-Zeeman-Toeplitz Covariant Hessian Bounds, Exact D4 vs. Z4 Curvature Suppression, and Conditional All-Scale Geometric Tower Envelopes"
     authors:
       - family-names: "Eriksson"
         given-names: "Lluis"
     year: 2026
-    url: "https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/"
+    url: "https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/"
   - type: article
     title: "Multi-Step Balaban Schur-Woodbury Determinant Telescoping and Asymptotic-Freedom Scaling on D_4 -> 2D_4* -> 2D_4, Exact Anisotropic 4D D_4 Speed-of-Light Conservation, and Temporal-Link Cancellation of 3D FCC Octahedral Anisotropy"
     authors:
