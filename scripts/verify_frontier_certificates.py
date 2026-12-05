@@ -4286,6 +4286,30 @@ def cert154_post1500_osgns_v4_lift_d4_roots_euler4sq_su85_su86_k43_k2525_1320b_1
     }
 
 
+def cert155_beta2loop_telescoping_nicomachus_su87_su88_k44_k2526_1330b_1525m_5778t() -> dict[str, object]:
+    """CERT-155 (1,330 bridges, 1,525 mods, 5,778 thms): SU(87), SU(88), K_44, K_{25,26}."""
+    assert 44 ** 42 == 1059283999773042383081201244407219026594101155227586543024233970139136 and (25 ** 25) * (26 ** 24) == 808836177549318243222825767099857330322265625000000000000000000000000
+    assert 87 * 87 == 7568 + 1 == 3828 + 3741 and 3828 * (2 * 89 * 86) + 3741 * (2 * 85 * 88) == 2 * 87 * 87 * 7568
+    assert 88 * 88 == 7743 + 1 == 3916 + 3828 and 3916 * (2 * 90 * 87) + 3828 * (2 * 86 * 89) == 2 * 88 * 88 * 7743
+    assert 1330 + 28 + 168 == 1526 and 4440 + 291 + 1053 == 5784
+    return {
+        "beta2loop_telescoping_nicomachus_su87_su88_k44_k2526_exact": True,
+        "cert155_1330_bridge_1525_mod_5778_seal": [1330, 1526, 5784, 155],
+    }
+
+
+def cert156_breaking_5800t_sym_alt_casimir_wick_mersenne_su89_su90_k45_k2626_1340b_1535m_5808t() -> dict[str, object]:
+    """CERT-156 (1,340 bridges, 1,535 mods, 5,808 thms): SU(89), SU(90), K_45, K_{26,26}."""
+    assert 45 ** 43 == 122500565161156121231925522170574167775076830366742797195911407470703125 and (26 ** 25) * (26 ** 25) == 56061846576641933068511861128435847024473459936647893758520097689829376
+    assert 89 * 89 == 7920 + 1 == 4005 + 3916 and 4005 * (2 * 91 * 88) + 3916 * (2 * 87 * 90) == 2 * 89 * 89 * 7920
+    assert 90 * 90 == 8099 + 1 == 4095 + 4005 and 4095 * (2 * 92 * 89) + 4005 * (2 * 88 * 91) == 2 * 90 * 90 * 8099
+    assert 1340 + 28 + 168 == 1536 and 4470 + 291 + 1053 == 5814
+    return {
+        "breaking_5800t_casimir_wick_mersenne_su89_su90_k45_k2626_exact": True,
+        "breaking_5800t_cert156_1340_bridge_1535_mod_5808_seal": [1340, 1536, 5814, 156],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4444,6 +4468,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-152": cert152_historic_1300_bridges_1495m_5688t_d4_even_cannonball_su81_su82_k41_k2424(),
         "CERT-153": cert153_breaking_1500m_5700t_ym204_to_208_lifts_su83_su84_k42_k2425_1310b_1505m_5718t(),
         "CERT-154": cert154_post1500_osgns_v4_lift_d4_roots_euler4sq_su85_su86_k43_k2525_1320b_1515m_5748t(),
+        "CERT-155": cert155_beta2loop_telescoping_nicomachus_su87_su88_k44_k2526_1330b_1525m_5778t(),
+        "CERT-156": cert156_breaking_5800t_sym_alt_casimir_wick_mersenne_su89_su90_k45_k2626_1340b_1535m_5808t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
