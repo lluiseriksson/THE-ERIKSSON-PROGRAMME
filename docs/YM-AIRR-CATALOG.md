@@ -86,12 +86,14 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 48 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 50 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM | 2026-12-04 | [`ARR-2026-7PRDH0DHH280HRKH`](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/) (v1) | From the Gibbs Weight to the Spectral Gap: A Complete Machine-Checked Osterwalder-Seiler Chain for the Z_2 Lattice Gauge Chain | — |
+| YM | 2026-12-04 | [`ARR-2026-5HRC3PS9HZ9WDAA5`](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/) (v1) | Parity Barriers for Decoupling Inequalities: Why No Comparison Functional of Bounded Marginal Order Can Certify Uniform Decoupling | — |
 | YM | 2026-12-04 | [`ARR-2026-1P88SB34HC8V492J`](https://airr.science/papers/ARR-2026-1P88SB34HC8V492J/) (v2) | Projective C*-Algebraic Continuum Architecture, Finite-beta Thermal-Trace OS Gap Bounds, Diagonal Window Scaling, and d=2 vs. d>=3 Gaussian Dichotomy for Lattice Yang-Mills Theory | [ym-continuum-architecture-v2](https://github.com/lluiseriksson/ym-continuum-architecture-v2) |
+| YM | 2026-12-04 | [`ARR-2026-1A608PTGTC9XX9JZ`](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/) (v2) | Finite Source-Weighted Kernels: Strict Peripheral Separation and an Explicit Shrinking-Gap Family | — |
 | YM | 2026-12-01 | [`ARR-2026-118K63M6KB9BVT2T`](https://airr.science/papers/ARR-2026-118K63M6KB9BVT2T/) (v1) | Non-Abelian Gauge-Covariant Brouwer Theory: Universal d-Independent k^(4/3) Bounds, Clifford-Radon-Hurwitz Bott Periodicity, and Strict Gauge-Rank Non-Monotonicity | [nonabelian-clifford-brouwer](https://github.com/lluiseriksson/nonabelian-clifford-brouwer) |
 | YM | 2026-11-30 | [`ARR-2026-7QJ1HPN56J8JN92P`](https://airr.science/papers/ARR-2026-7QJ1HPN56J8JN92P/) (v1) | Exact Non-Perturbative Bounds for Lattice Yang-Mills Glueball Correlators and Plaquette Spectral Gaps: All-Coupling Reflection-Positivity Spectral Ceilings, Exact 2D SU(2) and SU(3) Character-Expansion Benchmarks, and Volume-Independent 4D Bakry-Emery Concentration | — |
 | YM | 2026-11-30 | [`ARR-2026-7K7VSFS8DM8YNV8T`](https://airr.science/papers/ARR-2026-7K7VSFS8DM8YNV8T/) (v1) | Exact Non-Perturbative Bounds for Lattice Yang-Mills Polyakov-Loop Susceptibility: All-Coupling Reflection-Positivity Spectral Floors, Exact 2D SU(2) and SU(3) Closed Forms, and Volume-Independent 4D Bakry-Emery Confinement Ceilings | — |
@@ -199,7 +201,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 86 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 84 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -210,7 +212,6 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-11-11 | [`ARR-2026-597T88D7WZ98HR0Z`](https://airr.science/papers/ARR-2026-597T88D7WZ98HR0Z/) (v2) | Canonical and unrestricted observations in a finite checkerboard gradient model | — |
 | Core | 2026-11-08 | [`ARR-2026-7EPM3V3DP796BBRR`](https://airr.science/papers/ARR-2026-7EPM3V3DP796BBRR/) (v13) | Coarse information and finite rank obstructions for flat lattice Hodge forms | — |
 | Core | 2026-11-08 | [`ARR-2026-72G1SSCNNG8YDVC2`](https://airr.science/papers/ARR-2026-72G1SSCNNG8YDVC2/) (v2) | A Weighted Turan Unit-Step Inequality for Modified Bessel Functions and Its Determinant Corollary | — |
-| Core | 2026-11-08 | [`ARR-2026-1A608PTGTC9XX9JZ`](https://airr.science/papers/ARR-2026-1A608PTGTC9XX9JZ/) (v2) | Finite Source-Weighted Kernels: Strict Peripheral Separation and an Explicit Shrinking-Gap Family | — |
 | Core | 2026-09-14 | [`ARR-2026-31ED4MTKC18JPSDE`](https://airr.science/papers/ARR-2026-31ED4MTKC18JPSDE/) (v2) | Clustering and the Transfer-Operator Gap: A Machine-Checked Dense-Family Criterion | — |
 | Core | 2026-08-15 | [`ARR-2026-7D2BBEC8MJ8BM80S`](https://airr.science/papers/ARR-2026-7D2BBEC8MJ8BM80S/) (v1) | Cellulation-Independent Boundary Gauge Averaging and Sharp Class-Sector Gaps in Two-Dimensional Yang--Mills | — |
 | Core | 2026-08-10 | [`ARR-2026-3SDH8JSK73925RXK`](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/) (v1) | Reflection Positivity and Exact Gap Certificates from Forgotten Quantum Order | — |
@@ -246,7 +247,6 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-07-12 | [`ARR-2026-17K7KRR6NH9ZVAEJ`](https://airr.science/papers/ARR-2026-17K7KRR6NH9ZVAEJ/) (v1) | A Machine-Checked Proof of the Amos Bound for Modified Bessel Function Ratios | — |
 | Core | 2026-07-11 | [`ARR-2026-505NQZHR7P9TQ8SA`](https://airr.science/papers/ARR-2026-505NQZHR7P9TQ8SA/) (v1) | Machine-Checked Rooted-Tree Majorants for Polymer Expansions with Holes | — |
 | Core | 2026-07-09 | [`ARR-2026-5PXDYNR2ER89HTQG`](https://airr.science/papers/ARR-2026-5PXDYNR2ER89HTQG/) (v1) | Recurrence-Amos Proof of the Unit-Step Order-Monotonicity of (log I_nu)', with a Feynman-Hellmann Application to Two-Dimensional Lattice Gauge Theory | — |
-| Core | 2026-07-09 | [`ARR-2026-5HRC3PS9HZ9WDAA5`](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/) (v1) | Parity Barriers for Decoupling Inequalities: Why No Comparison Functional of Bounded Marginal Order Can Certify Uniform Decoupling | — |
 | Core | 2026-07-09 | [`ARR-2026-1FPFA1TSMY9M3T9S`](https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/) (v1) | Ratio Monotonicity for a Killed von Mises Bridge: Exact Bridge Structure, Certified Negative Results, a Single-Bessel Reduction, and a Two-Scale Closure Map for a Surface Expansion in Two-Dimensional Lattice Gauge Theory | — |
 | Core | 2026-07-02 | [`ARR-2026-70YEZS0RW882CVNM`](https://airr.science/papers/ARR-2026-70YEZS0RW882CVNM/) (v1) | A Machine-Verified Bijective Proof of the Rooted Child-Factorial Catalan Identity over Spanning Trees of the Complete Graph | — |
 | Core | 2026-07-02 | [`ARR-2026-2ZQ6F57N2H8MG91V`](https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/) (v1) | A Machine-Checked Volume-Uniform Wilson-Loop Area Law via a Formalized Cluster Expansion | — |
