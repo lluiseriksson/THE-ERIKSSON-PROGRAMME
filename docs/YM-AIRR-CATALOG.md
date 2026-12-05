@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **266** · **Latest numbered frontier deposit:** **`YM-216`** · **Companion standalone Lean 4.36.0 YM repos:** **29** (`295` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **268** · **Latest numbered frontier deposit:** **`YM-216`** · **Companion standalone Lean 4.36.0 YM repos:** **29** (`295` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,14 +8,16 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-216` · 77 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-216` · 79 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM-216 | 2026-12-05 | [`ARR-2026-7CGHWPRQN19V3RX7`](https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/) (v1) | Sharp All-SU(N) Bochner-Zeeman-Toeplitz Covariant Hessian Bounds, Exact D4 vs. Z4 Curvature Suppression, and Conditional All-Scale Geometric Tower Envelopes | — |
+| YM-215 | 2026-12-05 | [`ARR-2026-0H54CWCGV782VRRK`](https://airr.science/papers/ARR-2026-0H54CWCGV782VRRK/) (v1) | Complete Reflection-Hyperplane Classification of All 3- and 4-Link W(F4) Gauge-Loop Orbits and the Universal Finite-Torus One-Loop Optical-Gap Equipartition Law on Four-Dimensional D4 | — |
 | YM-214 | 2026-12-05 | [`ARR-2026-7AWPF1AS2H9CFADE`](https://airr.science/papers/ARR-2026-7AWPF1AS2H9CFADE/) (v1) | Holomorphic Strip-Amplification Cascades and Multi-Step Linearized Telescoping for Balaban Renormalization-Group Fixed Points Beyond the Single-Step Banach Barrier | — |
+| YM-213 | 2026-12-05 | [`ARR-2026-7KXM0DEFQH9N58V6`](https://airr.science/papers/ARR-2026-7KXM0DEFQH9N58V6/) (v1) | Path-Weighted and In-Slice Spatial-Staple Blocking Kernels Q_OS^{pw}(alpha_s1, alpha_s2, f_diag_t2, alpha_t1) on Four-Dimensional D_4: Exact Spatial-Staple Factorization, Universal Composite Frobenius Law, and Complex-Strip Coercivity Enhancement under Strict Lattice OS Reflection Positivity | — |
 | YM-212 | 2026-12-05 | [`ARR-2026-4342F6H37V88P8B8`](https://airr.science/papers/ARR-2026-4342F6H37V88P8B8/) (v1) | Irreducible W(F_4) Optical Super-Decoupling on Four-Dimensional D_4: Exact Resolution of the Basepoint Rank-3 Schur O(a^4) Obstruction and Universal O(a^6) Physical-Propagator Protection | — |
 | YM-211 | 2026-12-04 | [`ARR-2026-04NRECNHPF95B96Y`](https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/) (v1) | Complex-Strip Analyticity, Exact D_4 l_1-Shell Generating Function, and Two-Zone Discrete Summation-by-Parts Combes-Thomas Bounds for the Strictly OS-Reflection-Positive Blocking Kernel Q_OS | — |
 | YM-210 | 2026-12-04 | [`ARR-2026-6MV7WB72BQ88N8AJ`](https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/) (v1) | Strictly Osterwalder-Schrader Reflection-Positive Two-Parameter Anisotropic Blocking Kernel Q_OS(kappa_t, kappa_s) on Four-Dimensional D_4: Exact Schur-Woodbury Equivalence, Gauge-Fixing Independence, and Continuum Maxwell Invariance | — |
