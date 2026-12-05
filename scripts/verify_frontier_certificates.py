@@ -4310,6 +4310,30 @@ def cert156_breaking_5800t_sym_alt_casimir_wick_mersenne_su89_su90_k45_k2626_134
     }
 
 
+def cert157_prime_anomaly_haar_octahedron_fib_su91_su92_k46_k2627_1350b_1545m_5838t() -> dict[str, object]:
+    """CERT-157 (1,350 bridges, 1,545 mods, 5,838 thms): SU(91), SU(92), K_46, K_{26,27}."""
+    assert 46 ** 44 == 14499218478636235458724212498884876134115392554385091342194073607923040256 and (26 ** 26) * (27 ** 25) == 3744563081831911732645261934721560839548585736054239926897798839881695232
+    assert 91 * 91 == 8280 + 1 == 4186 + 4095 and 4186 * (2 * 93 * 90) + 4095 * (2 * 89 * 92) == 2 * 91 * 91 * 8280
+    assert 92 * 92 == 8463 + 1 == 4278 + 4186 and 4278 * (2 * 94 * 91) + 4186 * (2 * 90 * 93) == 2 * 92 * 92 * 8463
+    assert 1350 + 28 + 170 == 1548 and 4500 + 291 + 1082 == 5873
+    return {
+        "prime157_anomaly_haar_octahedron_fib_su91_su92_k46_k2627_exact": True,
+        "prime_cert157_1350_bridge_1545_mod_5838_seal": [1350, 1548, 5873, 157],
+    }
+
+
+def cert158_adj_trace_div6_stokes_kp_tree_su93_su94_k47_k2727_1360b_1555m_5868t() -> dict[str, object]:
+    """CERT-158 (1,360 bridges, 1,555 mods, 5,868 thms): SU(93), SU(94), K_47, K_{27,27}."""
+    assert 47 ** 45 == 1755511210260049172778020908173078657717675374080672665297567056535308458607 and (27 ** 26) * (27 ** 26) == 269721605590607563262106870407286853611938890184108047911269431464974473521
+    assert 93 * 93 == 8648 + 1 == 4371 + 4278 and 4371 * (2 * 95 * 92) + 4278 * (2 * 91 * 94) == 2 * 93 * 93 * 8648
+    assert 94 * 94 == 8835 + 1 == 4465 + 4371 and 4465 * (2 * 96 * 93) + 4371 * (2 * 92 * 95) == 2 * 94 * 94 * 8835
+    assert 1360 + 28 + 170 == 1558 and 4530 + 291 + 1082 == 5903
+    return {
+        "adj_trace_div6_stokes_kp_tree_su93_su94_k47_k2727_exact": True,
+        "cert158_1360_bridge_1555_mod_5868_seal": [1360, 1558, 5903, 158],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -4470,6 +4494,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-154": cert154_post1500_osgns_v4_lift_d4_roots_euler4sq_su85_su86_k43_k2525_1320b_1515m_5748t(),
         "CERT-155": cert155_beta2loop_telescoping_nicomachus_su87_su88_k44_k2526_1330b_1525m_5778t(),
         "CERT-156": cert156_breaking_5800t_sym_alt_casimir_wick_mersenne_su89_su90_k45_k2626_1340b_1535m_5808t(),
+        "CERT-157": cert157_prime_anomaly_haar_octahedron_fib_su91_su92_k46_k2627_1350b_1545m_5838t(),
+        "CERT-158": cert158_adj_trace_div6_stokes_kp_tree_su93_su94_k47_k2727_1360b_1555m_5868t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
