@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **260** · **Latest numbered frontier deposit:** **`YM-208`** · **Companion standalone Lean 4.36.0 YM repos:** **28** (`289` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **264** · **Latest numbered frontier deposit:** **`YM-212`** · **Companion standalone Lean 4.36.0 YM repos:** **28** (`289` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,16 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-208` · 71 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-212` · 75 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-212 | 2026-12-05 | [`ARR-2026-4342F6H37V88P8B8`](https://airr.science/papers/ARR-2026-4342F6H37V88P8B8/) (v1) | Irreducible W(F_4) Optical Super-Decoupling on Four-Dimensional D_4: Exact Resolution of the Basepoint Rank-3 Schur O(a^4) Obstruction and Universal O(a^6) Physical-Propagator Protection | — |
+| YM-211 | 2026-12-04 | [`ARR-2026-04NRECNHPF95B96Y`](https://airr.science/papers/ARR-2026-04NRECNHPF95B96Y/) (v1) | Complex-Strip Analyticity, Exact D_4 l_1-Shell Generating Function, and Two-Zone Discrete Summation-by-Parts Combes-Thomas Bounds for the Strictly OS-Reflection-Positive Blocking Kernel Q_OS | — |
+| YM-210 | 2026-12-04 | [`ARR-2026-6MV7WB72BQ88N8AJ`](https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/) (v1) | Strictly Osterwalder-Schrader Reflection-Positive Two-Parameter Anisotropic Blocking Kernel Q_OS(kappa_t, kappa_s) on Four-Dimensional D_4: Exact Schur-Woodbury Equivalence, Gauge-Fixing Independence, and Continuum Maxwell Invariance | — |
+| YM-209 | 2026-12-04 | [`ARR-2026-2R9HDNHC9C8HKV5Z`](https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/) (v1) | Hexagon-Free Zero-Propagator-Distortion O(a^4) Bent-Tetrahedron Symanzik Gauge Family on Four-Dimensional D_4: Exact Dispersion Invariance, Analytical Covariant Derivative Cancellation, and Record Zero-Seed V_24 Uniqueness Frontiers | — |
 | YM-208 | 2026-12-04 | [`ARR-2026-0XBV0Q6XPJ9ECAY2`](https://airr.science/papers/ARR-2026-0XBV0Q6XPJ9ECAY2/) (v1) | Strict Osterwalder--Schrader Reflection Positivity, Exact Zero-Propagator-Distortion Bent-Tetrahedron Coupling, and Analytical Covariant Derivative Scaling on the Four-Dimensional D_4 Lattice | — |
 | YM-207 | 2026-12-04 | [`ARR-2026-27S5JHEEXS9ZMT6A`](https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/) (v1) | Exact Non-Abelian Lattice Stokes--Bianchi Signed-Bundling Theorem, D_4-Root-Diagonal vs. Four-Triangle Pyramid Obstruction Dichotomy, and Skew-Matrix Singular-Value Cancellation on Four-Dimensional D_4 | — |
 | YM-206 | 2026-12-04 | [`ARR-2026-1Z51DEJX0G8CNRV8`](https://airr.science/papers/ARR-2026-1Z51DEJX0G8CNRV8/) (v1) | Exact 3+4-Link O(a^4) No-Go Theorem, Universal Optical-Hydrodynamic Backreaction Law, and Minimal Three-Orbit Planar O(a^4) Gauge Action Classification on Four-Dimensional D_4 | — |
