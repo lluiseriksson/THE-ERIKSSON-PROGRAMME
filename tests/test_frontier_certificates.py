@@ -477,4 +477,8 @@ def test_frontier_certificates_zero_float_ast_and_all_pillars_pass() -> None:
     assert res["certs"]["CERT-173"]["prime_cert173_1510_bridge_1712_mod_6373_seal"] == [1510, 1712, 6373, 173]
     assert res["certs"]["CERT-174"]["breaking_6400t_su125_su128_lagrange4d_su126_k63_k3535_exact"] is True
     assert res["certs"]["CERT-174"]["breaking_6400t_cert174_1520_bridge_1722_mod_6403_seal"] == [1520, 1722, 6403, 174]
+    assert res["certs"]["CERT-175"]["mersenne_su127_binary_su128_k64_k3536_exact"] is True
+    assert res["certs"]["CERT-175"]["cert175_1530_bridge_1732_mod_6433_seal"] == [1530, 1732, 6433, 175]
+    assert res["certs"]["CERT-176"]["tetrahedral_1540b_c4_poincare_su129_su130_k65_k3636_exact"] is True
+    assert res["certs"]["CERT-176"]["cert176_1540_bridge_1742_mod_6463_seal"] == [1540, 1742, 6463, 176]
     assert len(res["master_sha256_16"]) == 16
