@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **264** · **Latest numbered frontier deposit:** **`YM-212`** · **Companion standalone Lean 4.36.0 YM repos:** **28** (`289` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **265** · **Latest numbered frontier deposit:** **`YM-212`** · **Companion standalone Lean 4.36.0 YM repos:** **28** (`289` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -90,10 +90,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 50 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 51 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-05 | [`ARR-2026-19688YG9VD9R0S14`](https://airr.science/papers/ARR-2026-19688YG9VD9R0S14/) (v1) | The Universal Simplex Lorentzian Wall for Biased-Graph Cycle-Rooted Spanning Forests: Exact 2r/(r-1) Threshold, Unitary Holonomy Optimality, and Isolated-Point Real-Stability Collapse | [biased-graph-lorentzian-wall-chasm](https://github.com/lluiseriksson/biased-graph-lorentzian-wall-chasm) |
 | YM | 2026-12-04 | [`ARR-2026-7PRDH0DHH280HRKH`](https://airr.science/papers/ARR-2026-7PRDH0DHH280HRKH/) (v1) | From the Gibbs Weight to the Spectral Gap: A Complete Machine-Checked Osterwalder-Seiler Chain for the Z_2 Lattice Gauge Chain | — |
 | YM | 2026-12-04 | [`ARR-2026-5HRC3PS9HZ9WDAA5`](https://airr.science/papers/ARR-2026-5HRC3PS9HZ9WDAA5/) (v1) | Parity Barriers for Decoupling Inequalities: Why No Comparison Functional of Bounded Marginal Order Can Certify Uniform Decoupling | — |
 | YM | 2026-12-04 | [`ARR-2026-1P88SB34HC8V492J`](https://airr.science/papers/ARR-2026-1P88SB34HC8V492J/) (v2) | Projective C*-Algebraic Continuum Architecture, Finite-beta Thermal-Trace OS Gap Bounds, Diagonal Window Scaling, and d=2 vs. d>=3 Gaussian Dichotomy for Lattice Yang-Mills Theory | [ym-continuum-architecture-v2](https://github.com/lluiseriksson/ym-continuum-architecture-v2) |
