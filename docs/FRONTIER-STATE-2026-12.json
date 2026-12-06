@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-06T05:58:53Z",
+  "updated_utc": "2026-12-06T06:30:53Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,8 +19,8 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 29,
-    "standalone_ym_frontier_lean_theorems": 295,
+    "standalone_ym_frontier_repos": 31,
+    "standalone_ym_frontier_lean_theorems": 390,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
     "airr_ym_lgt_unique_papers": 268,
@@ -28,9 +28,9 @@
     "airr_ym_numbered_count": 79,
     "airr_post_archive_papers": 184,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 1987,
-    "vendored_frontier_lean_436_theorems": 7209,
-    "unified_master_bridge_theorems": 5790,
+    "vendored_frontier_lean_436_modules": 2009,
+    "vendored_frontier_lean_436_theorems": 7364,
+    "unified_master_bridge_theorems": 5850,
     "bibliography_arr_2026_entries": 268,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (295 across 29 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (390 across 31 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -350,6 +350,26 @@
       "lean_theorems": 6,
       "homepage": "",
       "description": "4D D4 Lattice Yang-Mills Cycle #24: First-ever 100%-zero-empirical-margin, 100%-direct strictly OS-RP all-n infinite-volume existence theorem on 4D D_4 (m=72, delta_FP^OS slashed 160.5x to 0.942834<1, 6.576e-13 2-hop), unpinned OS-RP s55_f100_k35 shattering m_min=8 (0.9112<1, 6.0515e-9 = 3.88x boost / 265x over Cycle #22), 100%-direct zero-margin D4_Qsym smashing >1.0e-5 (1.0827e-5 SIG / 1.0359e-5 BAL, m=3 0.7758<0.80), SU(16)>DK zero-seed (15 consecutive strictly OS-RP groups SU(2..16)>DK!), uniform All-N C_0=2.358<2.40 (N>=50: 2.358, N>=20: 2.462, N>=15: 2.505), Dual-Gauge BBG SU(3) Wilson OS-RP mass gap beta=0.59000 (1.7541x BE), 11-action V_24 master suite & 10-action SchurOa4 / L=8 3-orbit shootout (5/5 100% axiom-free Lean 4.36.0)"
+    },
+    {
+      "repo": "exact-2d-su2-yang-mills-lean-v2",
+      "url": "https://github.com/lluiseriksson/exact-2d-su2-yang-mills-lean-v2",
+      "commit": "6709c58f",
+      "date": "2026-12-06",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 45,
+      "homepage": "https://airr.science/papers/ARR-2026-1DNF7Z9F579X8SQA/",
+      "description": "Exact 2D SU(2) Yang-Mills v2 (ARR-2026-1DNF7Z9F579X8SQA): standalone zero-Mathlib Lean 4.36.0 (45 theorems, 0 sorry, 0 Classical.choice) & AST-audited zero-float SymPy verification"
+    },
+    {
+      "repo": "exact-2d-su2-wilson-evaluation-v2",
+      "url": "https://github.com/lluiseriksson/exact-2d-su2-wilson-evaluation-v2",
+      "commit": "a0842afa",
+      "date": "2026-12-06",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 50,
+      "homepage": "https://airr.science/papers/ARR-2026-2PB36YR0B89WSB71/",
+      "description": "Standalone Lean 4.36.0 formalization (50 theorems, 0 sorry, 0 Classical.choice) and zero-float SymPy verification for exact 2D SU(2) heat-kernel lattice evaluation on combinatorial disk cellulations (ARR-2026-2PB36YR0B89WSB71 v2)"
     }
   ],
   "latest_airr_ym_series": [
