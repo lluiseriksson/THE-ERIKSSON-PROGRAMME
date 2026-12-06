@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-06T18:04:04Z",
+  "updated_utc": "2026-12-06T19:10:37Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 32,
-    "standalone_ym_frontier_lean_theorems": 398,
+    "standalone_ym_frontier_repos": 33,
+    "standalone_ym_frontier_lean_theorems": 404,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 291,
+    "airr_ym_lgt_unique_papers": 292,
     "airr_latest_ym_number": "YM-233",
     "airr_ym_numbered_count": 95,
-    "airr_post_archive_papers": 213,
+    "airr_post_archive_papers": 214,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 2246,
-    "vendored_frontier_lean_436_theorems": 8110,
-    "unified_master_bridge_theorems": 6510,
-    "bibliography_arr_2026_entries": 291,
+    "vendored_frontier_lean_436_modules": 2267,
+    "vendored_frontier_lean_436_theorems": 8176,
+    "unified_master_bridge_theorems": 6570,
+    "bibliography_arr_2026_entries": 292,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (398 across 32 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (404 across 33 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -380,6 +380,16 @@
       "lean_theorems": 6,
       "homepage": "",
       "description": "4D D_4 Lattice Yang-Mills Cycle #25: Zero-Margin Direct OS-RP m_min=34 (8.83x), Unpinned OS-RP m_min=6 (6.53e-8), L=20 Direct Qsym 1.22e-5, BBG SU(3) 0.605, SU(17)>DK, Bessel All-N C0=2.221, Live L=10 Continuum Hit & 4-Scale n=4 Balaban"
+    },
+    {
+      "repo": "ym-d4-osrp-m24-10x-unpin-m4-direct-1p89e5-su18dk-c02034-bbg0625-L12-n5",
+      "url": "https://github.com/lluiseriksson/ym-d4-osrp-m24-10x-unpin-m4-direct-1p89e5-su18dk-c02034-bbg0625-L12-n5",
+      "commit": "90114700",
+      "date": "2026-12-06",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 6,
+      "homepage": "",
+      "description": "4D D4 YM Cycle #26: OS-RP m=24 (10.23x), unpin m=4/2.87e-6, Qsym 1.89e-5, BBG 0.625, SU(18)>DK, All-N 2.034, L=12 0.83%, n=5 Wilson #1, Tri50_Chair50 bare m=2<1 (Lean 4.36.0 5/5 axiom-free)"
     }
   ],
   "latest_airr_ym_series": [
