@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-06T10:01:08Z",
+  "updated_utc": "2026-12-06T11:26:59Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 398,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 268,
-    "airr_latest_ym_number": "YM-216",
-    "airr_ym_numbered_count": 79,
-    "airr_post_archive_papers": 184,
+    "airr_ym_lgt_unique_papers": 285,
+    "airr_latest_ym_number": "YM-229",
+    "airr_ym_numbered_count": 92,
+    "airr_post_archive_papers": 207,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 2110,
-    "vendored_frontier_lean_436_theorems": 7670,
-    "unified_master_bridge_theorems": 6150,
-    "bibliography_arr_2026_entries": 268,
+    "vendored_frontier_lean_436_modules": 2143,
+    "vendored_frontier_lean_436_theorems": 7795,
+    "unified_master_bridge_theorems": 6210,
+    "bibliography_arr_2026_entries": 285,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -384,6 +384,97 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-229",
+      "id": "ARR-2026-2ZAG430E1A932R35",
+      "date": "2026-12-06",
+      "url": "https://airr.science/papers/ARR-2026-2ZAG430E1A932R35/",
+      "title": "Exact All-SU(N) Constructive Newton-Kantorovich Existence, Uniqueness, and Quantitative Frechet Regularity of the Balaban Landau-Gauge Classical Saddle-Point Minimizer on 4D tilde-D4/2*tilde-D4 vs. Z^4/2Z^4"
+    },
+    {
+      "ym_num": "YM-228",
+      "id": "ARR-2026-49D4VSMGP3803T2B",
+      "date": "2026-12-06",
+      "url": "https://airr.science/papers/ARR-2026-49D4VSMGP3803T2B/",
+      "title": "Exact All-SU(N) Balaban Single-Step (b = 2) Fluctuation-Covariance Spectrum, 4D Hubbard-Stratonovich Heat-Kernel Collapse, and Block-Commuting Combes-Thomas Decay on 4D tilde-D4 vs. Z^4"
+    },
+    {
+      "ym_num": "YM-227",
+      "id": "ARR-2026-50FTQHAK5S851T1K",
+      "date": "2026-12-06",
+      "url": "https://airr.science/papers/ARR-2026-50FTQHAK5S851T1K/",
+      "title": "Exact All-SU(N) Balaban Block-Dirichlet Faddeev-Popov Determinant Stability, Curved-Background Axial Wilson Hessian Coercivity, and Non-Gaussian Remainder Bounds on 4D D4 vs. Z^4"
+    },
+    {
+      "ym_num": "YM-226",
+      "id": "ARR-2026-65SSZVF5X69H3VM3",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-65SSZVF5X69H3VM3/",
+      "title": "Exact All-SU(N) Balaban Large-Field Wilson-Action Coercivity, Sharp Single-Plaquette Peierls Floors, and Certified Four-Dimensional D4 vs. Z^4 Connected-Contour Peierls Suppression"
+    },
+    {
+      "ym_num": "YM-225",
+      "id": "ARR-2026-4HYBT2R9SQ9AJRYP",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-4HYBT2R9SQ9AJRYP/",
+      "title": "Exact All-SU(N) Scale-Matched (b = 2) Balaban Polar Blocking on Four-Dimensional D4 vs. Z^4: Sharp Unitary Polar-Angle Contraction, Constructive Van Kampen Curvature Envelopes, and Multi-Scale Inductive Small-Field Stability"
+    },
+    {
+      "ym_num": "YM-224",
+      "id": "ARR-2026-2AEFVB7NTX8XVA1F",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-2AEFVB7NTX8XVA1F/",
+      "title": "Exact All-SU(N) 't Hooft Magnetic-Vortex Free Energy, Electric-Magnetic Z_N Fourier Duality via Transfer-Matrix Positivity, Exact Tomboulis-Yaffe Confinement Transfer, and Four-Dimensional D4 vs. Z4 Vortex-Condensation Envelopes"
+    },
+    {
+      "ym_num": "YM-223",
+      "id": "ARR-2026-5CZBRCBAWK9MBSZ3",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-5CZBRCBAWK9MBSZ3/",
+      "title": "Exact All-SU(N) W(F4) Osterwalder-Schrader Reflection-Positivity Dichotomy, Self-Adjoint Slab Transfer Matrix, and Certified Non-Perturbative k-String Binding, Casimir-Scaling, and Sine-Law Envelopes on Four-Dimensional D4 vs. Z4"
+    },
+    {
+      "ym_num": "YM-222",
+      "id": "ARR-2026-307BYMDH4J9TJVTH",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/",
+      "title": "Exact All-SU(N) Schwinger-Dyson Riccati-Bessel Bounds, Edge-Peeling L^{N_p} Character-Positivity Collapse, and Certified Non-Perturbative Osterwalder-Seiler Area-Law and Glueball Mass-Gap Envelopes on Four-Dimensional D4 vs. Z4"
+    },
+    {
+      "ym_num": "YM-221",
+      "id": "ARR-2026-0F0YCNK55F9ZN8EY",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/",
+      "title": "Exact All-SU(N) Wilson-Plaquette Lie-Derivative Hierarchy, 3-/4-Gluon BCH Square-Completion, Split-Basepoint Hessian-Lipschitz Background-Field Contraction, and Non-Gaussian Stability Radii on Four-Dimensional D4 vs. Z4"
+    },
+    {
+      "ym_num": "YM-220",
+      "id": "ARR-2026-0BA895MCWC8Y0B2W",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/",
+      "title": "Exact Non-Abelian Covariant Combes-Thomas Decay via Hyperbolic cosh/sinh Factorization, Universal W(F4) Four-Dimensional D4 Propagator-Mass Dominance, and All-SU(N) Gauge-Invariant Determinant-Ratio Bounds"
+    },
+    {
+      "ym_num": "YM-219",
+      "id": "ARR-2026-000P1PK6C481HRBN",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-000P1PK6C481HRBN/",
+      "title": "Exact All-SU(N) Non-Abelian Polar-Projection Blocking Maps on Four-Dimensional D4 vs. Z4: Center-Winding M=2 Zero-Phase Dichotomy, O(eps^3) Determinant-Phase Drift, Sharp Sylvester-Integral Frechet Bounds, and Coarse-Plaquette Curvature Envelopes"
+    },
+    {
+      "ym_num": "YM-218",
+      "id": "ARR-2026-6YFZ1AP9SR8HAB2F",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-6YFZ1AP9SR8HAB2F/",
+      "title": "Exact All-SU(N) Determinant-Constrained Plaquette Action Floors, Non-Abelian 3-Simplex and 3-Octahedron Bianchi-Star Peierls Coercivity (17/7 vs. 9/5), and Fernandez-Procacci Clique-Cover Large-Field Polymer Thresholds on Four-Dimensional D4 vs. Z4"
+    },
+    {
+      "ym_num": "YM-217",
+      "id": "ARR-2026-7AY14R954B9DVAC2",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-7AY14R954B9DVAC2/",
+      "title": "Exact Commutator-Difference Signless-Laplacian Gribov-Horizon Radii, Spanning-Tree Plaquette Tiling, and Geodesic-Convex All-SU(N) Discrete Landau Gauge on Four-Dimensional D4 vs. Z4 Balaban Blocks"
+    },
+    {
       "ym_num": "YM-216",
       "id": "ARR-2026-7CGHWPRQN19V3RX7",
       "date": "2026-12-05",
@@ -431,97 +522,6 @@
       "date": "2026-12-04",
       "url": "https://airr.science/papers/ARR-2026-6MV7WB72BQ88N8AJ/",
       "title": "Strictly Osterwalder-Schrader Reflection-Positive Two-Parameter Anisotropic Blocking Kernel Q_OS(kappa_t, kappa_s) on Four-Dimensional D_4: Exact Schur-Woodbury Equivalence, Gauge-Fixing Independence, and Continuum Maxwell Invariance"
-    },
-    {
-      "ym_num": "YM-209",
-      "id": "ARR-2026-2R9HDNHC9C8HKV5Z",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-2R9HDNHC9C8HKV5Z/",
-      "title": "Hexagon-Free Zero-Propagator-Distortion O(a^4) Bent-Tetrahedron Symanzik Gauge Family on Four-Dimensional D_4: Exact Dispersion Invariance, Analytical Covariant Derivative Cancellation, and Record Zero-Seed V_24 Uniqueness Frontiers"
-    },
-    {
-      "ym_num": "YM-208",
-      "id": "ARR-2026-0XBV0Q6XPJ9ECAY2",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-0XBV0Q6XPJ9ECAY2/",
-      "title": "Strict Osterwalder--Schrader Reflection Positivity, Exact Zero-Propagator-Distortion Bent-Tetrahedron Coupling, and Analytical Covariant Derivative Scaling on the Four-Dimensional D_4 Lattice"
-    },
-    {
-      "ym_num": "YM-207",
-      "id": "ARR-2026-27S5JHEEXS9ZMT6A",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-27S5JHEEXS9ZMT6A/",
-      "title": "Exact Non-Abelian Lattice Stokes--Bianchi Signed-Bundling Theorem, D_4-Root-Diagonal vs. Four-Triangle Pyramid Obstruction Dichotomy, and Skew-Matrix Singular-Value Cancellation on Four-Dimensional D_4"
-    },
-    {
-      "ym_num": "YM-206",
-      "id": "ARR-2026-1Z51DEJX0G8CNRV8",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-1Z51DEJX0G8CNRV8/",
-      "title": "Exact 3+4-Link O(a^4) No-Go Theorem, Universal Optical-Hydrodynamic Backreaction Law, and Minimal Three-Orbit Planar O(a^4) Gauge Action Classification on Four-Dimensional D_4"
-    },
-    {
-      "ym_num": "YM-205",
-      "id": "ARR-2026-176BX714XG8S8VR8",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-176BX714XG8S8VR8/",
-      "title": "Zero-Seed Infinite-Volume Gibbs Uniqueness and Exponential Decay for Four-Dimensional D_4 O(a^4) Planar-Hexagon Symanzik Actions and Complete Seven-Action V_24 Ranking"
-    },
-    {
-      "ym_num": "YM-204",
-      "id": "ARR-2026-09PT6QYVWD83ZS62",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-09PT6QYVWD83ZS62/",
-      "title": "Shattering the Two-Dimensional Douglas-Kazakov Barrier on Four-Dimensional D_4 SU(14) Heat-Kernel Lattice Yang-Mills Theory and Reaching 99.21% of Douglas-Kazakov on SU(15)"
-    },
-    {
-      "ym_num": "YM-203",
-      "id": "ARR-2026-6CD36BY8DY9Q3TDC",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-6CD36BY8DY9Q3TDC/",
-      "title": "Uniform All-N Zero-Seed Mass Gaps Breaking C_0 < 2.60 on Four-Dimensional D_4 SU(N) Heat-Kernel Lattice Yang-Mills Theory via Exact Degree-3 Character/Gradient Splitting and Chord-Slope Holley-Stroock"
-    },
-    {
-      "ym_num": "YM-202",
-      "id": "ARR-2026-60H3H37B2G8ZASFJ",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-60H3H37B2G8ZASFJ/",
-      "title": "Shattering the Two-Dimensional Douglas-Kazakov Barrier Across SU(4)--SU(10) Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory via Vertex-Star W_{v16} Contraction"
-    },
-    {
-      "ym_num": "YM-201",
-      "id": "ARR-2026-3WT6N7GW4Q9RQ8CC",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-3WT6N7GW4Q9RQ8CC/",
-      "title": "Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mills Theory"
-    },
-    {
-      "ym_num": "YM-200",
-      "id": "ARR-2026-7487Z0A3188AJSQG",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-7487Z0A3188AJSQG/",
-      "title": "Exact All-SU(N) Signed-Star Covariant Cubic Cancellation, Six-Pattern Block Classification, and Rhombus Global Optimality Across the Four-Dimensional D_4 O(a^2) Symanzik Simplex"
-    },
-    {
-      "ym_num": "YM-199",
-      "id": "ARR-2026-324VWVK95S817V8D",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-324VWVK95S817V8D/",
-      "title": "Second-Order Cumulant-Taylor Branch-and-Bound, Co-Rotating Gauge-B Pullback, and Zero-Seed W_v16 Mass Gaps up to beta = 143/250 for Four-Dimensional D_4 SU(3) Wilson Lattice Yang-Mills Theory"
-    },
-    {
-      "ym_num": "YM-198",
-      "id": "ARR-2026-3XH6E98J2W9HGR3M",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-3XH6E98J2W9HGR3M/",
-      "title": "Shattering the 2D Douglas-Kazakov Barrier on Four-Dimensional D_4 SU(13) Heat-Kernel Lattice Yang-Mills Theory and Reaching 99.38% of Douglas-Kazakov on SU(14)"
-    },
-    {
-      "ym_num": "YM-197",
-      "id": "ARR-2026-2PZ036B89H8FHBW1",
-      "date": "2026-12-04",
-      "url": "https://airr.science/papers/ARR-2026-2PZ036B89H8FHBW1/",
-      "title": "Weingarten-Free Hook-Content Cyclic-Trace Moment Bounds on SU(N) and Sub-2.70 Uniform All-N Infinite-Volume Mass Gaps for Four-Dimensional D_4 Heat-Kernel Lattice Yang-Mills Theory"
     }
   ]
 }
