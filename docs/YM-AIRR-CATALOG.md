@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **291** · **Latest numbered frontier deposit:** **`YM-233`** · **Companion standalone Lean 4.36.0 YM repos:** **32** (`398` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **292** · **Latest numbered frontier deposit:** **`YM-233`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -178,10 +178,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-11-27 | [`ARR-2026-122QQ7Z79D8N7R1E`](https://airr.science/papers/ARR-2026-122QQ7Z79D8N7R1E/) (v1) | Torus-Holonomy Obstructions, Complex-vs-Real Signing Dichotomies, and Clifford-Cube Lifting Beyond Huang | [torus-holonomy-unitary-signings-beyond-huang](https://github.com/lluiseriksson/torus-holonomy-unitary-signings-beyond-huang) |
 | YM | 2026-11-26 | [`ARR-2026-6H3EBH0NN99BJTTE`](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/) (v1) | Exact Dilogarithm Higher-Loop Collapse, All-Moments Gravitational-Clock Tauberian Law, and Matter-Content Sign Barrier in Null-Cone Quantum Gravity | [null-cone-gravity-sharp-resummation-tauberian](https://github.com/lluiseriksson/null-cone-gravity-sharp-resummation-tauberian) |
 
-## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 55 papers)
+## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 56 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| LQCD | 2026-12-06 | [`ARR-2026-376DG2KD309J4SMZ`](https://airr.science/papers/ARR-2026-376DG2KD309J4SMZ/) (v1) | Quantum Coleman-Weinberg CP^2 Condensation, Exact Weak/Strong-Coupling Plaquette Dualities, Negative SU(3) K_4 Baryon Sign Flip, and the Finite-Beta SU(3) Quantum Phase Diagram of O(a^2)-Improved D_4 Lattice Yang-Mills | [d4-ym-sun-quantum-phase](https://github.com/lluiseriksson/d4-ym-sun-quantum-phase) |
 | LQCD | 2026-12-01 | [`ARR-2026-77Z7PB3RQK8SNAEV`](https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/) (v1) | Exact 1D Polyakov-Chiral Anti-Correlation and Non-Perturbative 4D Bakry-Emery Cross-Covariance Bounds in Staggered Lattice QCD | — |
 | LQCD | 2026-12-01 | [`ARR-2026-0QGVEMW0D78A8B2M`](https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/) (v1) | Exact Non-Perturbative Bounds for Finite-Temperature Spatial Screening Correlators and Thermal Screening Masses in Lattice QCD: Non-Vanishing Chiral-Limit Matsubara Floor, Z_N Center-Sector Splitting, and 4 arcsinh(m) Bakry-Emery Concentration | — |
 | LQCD | 2026-11-30 | [`ARR-2026-7ZG0RHJRM685QS75`](https://airr.science/papers/ARR-2026-7ZG0RHJRM685QS75/) (v1) | Exact Non-Perturbative Bounds for Lattice QCD Chiral-Condensate Susceptibilities and U(1)_A Chiral-Partner Splitting: All-Coupling Spectral Envelopes, Exact 1D SU(2) and SU(3) N_f = 2 Algebraic Solutions, and Volume-Independent 4D Bakry-Emery Concentration | — |
