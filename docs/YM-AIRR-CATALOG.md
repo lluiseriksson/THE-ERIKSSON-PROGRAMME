@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **289** · **Latest numbered frontier deposit:** **`YM-232`** · **Companion standalone Lean 4.36.0 YM repos:** **32** (`398` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **291** · **Latest numbered frontier deposit:** **`YM-233`** · **Companion standalone Lean 4.36.0 YM repos:** **32** (`398` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-232` · 94 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-233` · 95 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-233 | 2026-12-06 | [`ARR-2026-1FQBY2MRF589YTN6`](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/) (v1) | Exact 16-Cell Bochner-Weitzenbock Dominance, Infinite-Volume 1D Landau-Slab IMS Eradication of the Savvidy Tachyon under b=2 Balaban Blocking, and m^2=0 IR-Finite All-SU(N) One-Loop RG Flow on 4D tilde-D4 vs. Z^4 | — |
 | YM-232 | 2026-12-06 | [`ARR-2026-4T0VQ1KQ4H8SP9QR`](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/) (v1) | Exact All-SU(N) One-Loop Continuum-Matching Constants via 1D Modified-Bessel Reduction on Z^4, 12x12 Magnetic Weyl-Symbol Moyal Expansion on 4D tilde-D4, and Lambda_{tilde-D4}(N)/Lambda_{Z^4}(N) Scaling | — |
 | YM-231 | 2026-12-06 | [`ARR-2026-6XXQY9PF5F8CA8N6`](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/) (v1) | Exact All-SU(N) Non-Abelian Background-Field Magnetic Plaquette Zeeman Factorization, Exact Rational Wilson Cosine-Softening, Savvidy Tachyon Dispersion, and One-Loop Asymptotic-Freedom Flow on 4D tilde-D4 vs. Z^4 | — |
 | YM-229 | 2026-12-06 | [`ARR-2026-2ZAG430E1A932R35`](https://airr.science/papers/ARR-2026-2ZAG430E1A932R35/) (v1) | Exact All-SU(N) Constructive Newton-Kantorovich Existence, Uniqueness, and Quantitative Frechet Regularity of the Balaban Landau-Gauge Classical Saddle-Point Minimizer on 4D tilde-D4/2*tilde-D4 vs. Z^4/2Z^4 | — |
@@ -109,7 +110,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 62 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 63 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -118,6 +119,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-06 | [`ARR-2026-4J58MGMZPX8F9AQ0`](https://airr.science/papers/ARR-2026-4J58MGMZPX8F9AQ0/) (v1) | Frobenius-Schur RP^2 Selection Rules, Calibration-Dual Wilson Area Laws, Z_2-Parity Glueball Splitting, and Two-Species Kotecky-Preiss Convergence for 4D D_4 Lattice Yang-Mills | [d4-ym-rp2-kotecky-preiss](https://github.com/lluiseriksson/d4-ym-rp2-kotecky-preiss) |
 | YM | 2026-12-06 | [`ARR-2026-4E0Z96CF2294DSQJ`](https://airr.science/papers/ARR-2026-4E0Z96CF2294DSQJ/) (v1) | Topological Z_2 Vacuum Obstruction, 1-Loop Coleman-Weinberg Instability, and All-Lengths Symanzik-Positivity Rigidity on 4D D_4 Lattice Yang-Mills | [d4-petrie-ym-vacuum-rigidity](https://github.com/lluiseriksson/d4-petrie-ym-vacuum-rigidity) |
 | YM | 2026-12-06 | [`ARR-2026-3SDH8JSK73925RXK`](https://airr.science/papers/ARR-2026-3SDH8JSK73925RXK/) (v2) | Reflection Positivity and Exact Gap Certificates from Forgotten Quantum Order | [reflection-positivity-forgotten-order-v2](https://github.com/lluiseriksson/reflection-positivity-forgotten-order-v2) |
+| YM | 2026-12-06 | [`ARR-2026-2S3H8DQ00G9MZ875`](https://airr.science/papers/ARR-2026-2S3H8DQ00G9MZ875/) (v1) | Exact SU(N) Involution Grassmannian Vacua, Anticommuting Coset Lattice Higgs Spectrum, and Universal w_{K_3}=1/2 Gradient-Flow Phase Boundary on the 4D D_4 Lattice | [d4-ym-sun-involution-flow](https://github.com/lluiseriksson/d4-ym-sun-involution-flow) |
 | YM | 2026-12-06 | [`ARR-2026-2Q44JCGQ3Q81W8RN`](https://airr.science/papers/ARR-2026-2Q44JCGQ3Q81W8RN/) (v1) | Exact All-Momentum Tree-Level Duality, K_4 Hodge-Complement Spectral Radius, O(a^2)-Isotropic Improvement, and Z_2 False-Vacuum Phase Boundary for the 4D D_4 Yang-Mills Gradient Flow | [d4-ym-gradient-flow](https://github.com/lluiseriksson/d4-ym-gradient-flow) |
 | YM | 2026-12-06 | [`ARR-2026-2PB36YR0B89WSB71`](https://airr.science/papers/ARR-2026-2PB36YR0B89WSB71/) (v2) | A Machine-Checked Exact Evaluation of the Two-Dimensional SU(2) Heat-Kernel Lattice Model on Certified Finite Combinatorial Disk Cellulations: From Haar Measure to Original-Edge Boundary Expectations | [exact-2d-su2-wilson-evaluation-v2](https://github.com/lluiseriksson/exact-2d-su2-wilson-evaluation-v2) |
 | YM | 2026-12-06 | [`ARR-2026-1FPFA1TSMY9M3T9S`](https://airr.science/papers/ARR-2026-1FPFA1TSMY9M3T9S/) (v2) | Ratio Monotonicity for a Killed von Mises Bridge: Exact Bridge Structure, Sharp TP2 Threshold, Certified Negative Couplings, Single-Bessel Reduction, and a Two-Scale Closure Map | [killed-von-mises-bridge-ratio-monotonicity-v2](https://github.com/lluiseriksson/killed-von-mises-bridge-ratio-monotonicity-v2) |
