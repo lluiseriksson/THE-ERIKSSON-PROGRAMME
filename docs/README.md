@@ -17,7 +17,7 @@
 
 | Resource | Purpose |
 |---|---|
-| **[`FrontierLean/` (`2185` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`7,925` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
+| **[`FrontierLean/` (`2205` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`7,985` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
 | **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 289 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
 | **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active 4D $D_4$ 24-cell OS-RP Yang–Mills, Color-0 $W_1$-Dobrushin breaking $1/\pi^2$, 1-step constructive Balaban RG threshold (`4,524.7`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open walls** |
 | **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the 32 standalone Lean 4.36.0 YM frontier repos (`267` theorems) and 246 AIRR.SCIENCE YM/LGT records** |
