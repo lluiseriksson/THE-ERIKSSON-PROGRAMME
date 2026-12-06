@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **292** · **Latest numbered frontier deposit:** **`YM-233`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **294** · **Latest numbered frontier deposit:** **`YM-236`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,14 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-233` · 95 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-236` · 97 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-236 | 2026-12-06 | [`ARR-2026-1FSA48XWQG8Z2TST`](https://airr.science/papers/ARR-2026-1FSA48XWQG8Z2TST/) (v1) | Exact All-SU(N) Haar Exponential-Coordinate Jacobian Bounds, Gribov-Free Curved-Background Faddeev-Popov Ghost Positivity at m^2=0, and Full Wilson-Haar-Ghost Coupled Kotecky-Preiss Convergence on 4D Z^4 and tilde-D4 | — |
+| YM-235 | 2026-12-06 | [`ARR-2026-4EB1CR1Q828SBTQ5`](https://airr.science/papers/ARR-2026-4EB1CR1Q828SBTQ5/) (v1) | Exact Gauge-Invariant Non-Abelian Curved-Background Bochner-Weitzenbock Dominance on 4D Z^4 and tilde-D4, Explicit PSD White-Noise Finite-Range Decomposition of the Hard-Blocking m^2=0 Balaban Covariance, and Coupled Finite-Range Kotecky-Preiss Convergence | — |
 | YM-233 | 2026-12-06 | [`ARR-2026-1FQBY2MRF589YTN6`](https://airr.science/papers/ARR-2026-1FQBY2MRF589YTN6/) (v1) | Exact 16-Cell Bochner-Weitzenbock Dominance, Infinite-Volume 1D Landau-Slab IMS Eradication of the Savvidy Tachyon under b=2 Balaban Blocking, and m^2=0 IR-Finite All-SU(N) One-Loop RG Flow on 4D tilde-D4 vs. Z^4 | — |
 | YM-232 | 2026-12-06 | [`ARR-2026-4T0VQ1KQ4H8SP9QR`](https://airr.science/papers/ARR-2026-4T0VQ1KQ4H8SP9QR/) (v1) | Exact All-SU(N) One-Loop Continuum-Matching Constants via 1D Modified-Bessel Reduction on Z^4, 12x12 Magnetic Weyl-Symbol Moyal Expansion on 4D tilde-D4, and Lambda_{tilde-D4}(N)/Lambda_{Z^4}(N) Scaling | — |
 | YM-231 | 2026-12-06 | [`ARR-2026-6XXQY9PF5F8CA8N6`](https://airr.science/papers/ARR-2026-6XXQY9PF5F8CA8N6/) (v1) | Exact All-SU(N) Non-Abelian Background-Field Magnetic Plaquette Zeeman Factorization, Exact Rational Wilson Cosine-Softening, Savvidy Tachyon Dispersion, and One-Loop Asymptotic-Freedom Flow on 4D tilde-D4 vs. Z^4 | — |
