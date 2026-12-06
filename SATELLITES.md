@@ -1,6 +1,6 @@
 # SATELLITES — fleet ledger of THE-ERIKSSON-PROGRAMME
 
-> **Live Frontier Synchronization (`2026-12-06`):** Between `2026-11-28` and `2026-12-06`, the Yang–Mills frontier expanded by **32 standalone zero-`Classical.choice` Lean 4.36.0 repositories** (`398` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **287 live AIRR.SCIENCE YM/LGT papers** (through `YM-231`, unbroken `YM-180..YM-216`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+> **Live Frontier Synchronization (`2026-12-06`):** Between `2026-11-28` and `2026-12-06`, the Yang–Mills frontier expanded by **32 standalone zero-`Classical.choice` Lean 4.36.0 repositories** (`398` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **289 live AIRR.SCIENCE YM/LGT papers** (through `YM-232`, unbroken `YM-180..YM-216`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 >
 > For the canonical pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) proof-state contract, see [`project-state.json`](project-state.json).
 
@@ -47,6 +47,7 @@
 
 ### Companion Classical-Axiom Yang–Mills / Lattice Gauge Repositories (Cited, Not Vendored into Zero-Choice `FrontierLean/`)
 These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custom axioms, but depend on standard `Classical.choice` (`[propext, Classical.choice, Quot.sound]`). To preserve `FrontierLean/`'s strict **`0 Classical.choice`** guarantee, they are cited and tracked here as companion satellites rather than vendored into `FrontierLean/`:
+- [`d4-ym-gradient-flow`](https://github.com/lluiseriksson/d4-ym-gradient-flow) (`ARR-2026-2Q44JCGQ3Q81W8RN`, `12` Lean `4.36.0` theorems): Exact all-momentum tree-level duality $H_{P_{\mathrm{tet}}}(p) = 3 H_{K_3}(p)$, $K_4$ Hodge-complement spectral radius ceiling, RK3 CFL ceiling, and sharp $\mathbb{Z}_2$ false-vacuum phase transition on 4D $D_4$.
 - [`d4-ym-topological-admissibility`](https://github.com/lluiseriksson/d4-ym-topological-admissibility) (`6438593`, `ARR-2026-60RBETQ7DM9Y3TP6`, `16` Lean `4.36.0` theorems): Universal mod-12 periodic torus coloring, 5-line recursive geodesic-cone topological admissibility ($D + \tfrac{5}{2}K < \pi$), and 49,152-simplex link-driven Chern reconstruction on 4D $D_4$.
 - [`d4-ym-rp2-kotecky-preiss`](https://github.com/lluiseriksson/d4-ym-rp2-kotecky-preiss) (`57b77df`, `ARR-2026-4J58MGMZPX8F9AQ0`, `12` Lean `4.36.0` theorems): Strong-coupling $\mathbb{R}P^2$ Frobenius–Schur selection rules, calibration-dual area laws, $\mathbb{Z}_2$-parity glueball splitting, and two-species Kotecký–Preiss domains on 4D $D_4$.
 - [`d4-petrie-ym-vacuum-rigidity`](https://github.com/lluiseriksson/d4-petrie-ym-vacuum-rigidity) (`607eb9cb`, `ARR-2026-4E0Z96CF2294DSQJ`, `10` Lean `4.36.0` theorems): Topological $\mathbb{Z}_2$ vacuum obstruction ($\pi_1(D_4, P_{\mathrm{tet}}) = \mathbb{Z}_2$), 1-loop Coleman–Weinberg instability ($\Delta f_{\mathrm{CW}} = -0.0830175(54)$), all-lengths zero-straddling rigidity, and Cure I/II on 4D $D_4$.
@@ -58,7 +59,7 @@ These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custo
 ### Cross-Programme Knowledge & Catalog Hubs
 - [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **287 unique YM/LGT records** (through `YM-231`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **289 unique YM/LGT records** (through `YM-232`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 

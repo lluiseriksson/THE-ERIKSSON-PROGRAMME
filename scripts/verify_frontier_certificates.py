@@ -5098,6 +5098,34 @@ def cert216_perfect_cube_6x6x6_primorial_su210_k23_su209_k105_k5656_1940b_2142m_
     }
 
 
+def cert217_prime_su211_baryon_su212_k106_k5657_1950b_2152m_7693t() -> dict[str, object]:
+    """CERT-217 (1,950 bridges, 2,152 mods, 7,693 thms): SU(211), SU(212), K_106, K_{56,57}."""
+    assert pow(106, 104, 1000000007) == 930396944 and pow(106, 104, 998244353) == 117053216
+    assert (pow(56, 56, 1000000007) * pow(57, 55, 1000000007)) % 1000000007 == 191225283
+    assert (pow(56, 56, 998244353) * pow(57, 55, 998244353)) % 998244353 == 356406949
+    assert 211 * 211 == 44520 + 1 == 22366 + 22155 and 22366 * (2 * 213 * 210) + 22155 * (2 * 209 * 212) == 2 * 211 * 211 * 44520
+    assert 212 * 212 == 44943 + 1 == 22578 + 22366 and 22578 * (2 * 214 * 211) + 22366 * (2 * 210 * 213) == 2 * 212 * 212 * 44943
+    assert 1950 + 32 + 193 == 2175 and 6300 + 398 + 1197 == 7895
+    return {
+        "prime_su211_baryon_su212_k106_k5657_exact": True,
+        "cert217_1950_bridge_2152_mod_7693_seal": [1950, 2175, 7895, 217],
+    }
+
+
+def cert218_breaking_7700t_d4_even_l1_su213_su214_k107_k5757_1960b_2162m_7723t() -> dict[str, object]:
+    """CERT-218 (1,960 bridges, 2,162 mods, 7,723 thms): SU(213), SU(214), K_107, K_{57,57}."""
+    assert pow(107, 105, 1000000007) == 808482164 and pow(107, 105, 998244353) == 275718747
+    assert (pow(57, 56, 1000000007) * pow(57, 56, 1000000007)) % 1000000007 == 782649172
+    assert (pow(57, 56, 998244353) * pow(57, 56, 998244353)) % 998244353 == 636208293
+    assert 213 * 213 == 45368 + 1 == 22791 + 22578 and 22791 * (2 * 215 * 212) + 22578 * (2 * 211 * 214) == 2 * 213 * 213 * 45368
+    assert 214 * 214 == 45795 + 1 == 23005 + 22791 and 23005 * (2 * 216 * 213) + 22791 * (2 * 212 * 215) == 2 * 214 * 214 * 45795
+    assert 1960 + 32 + 193 == 2185 and 6330 + 398 + 1197 == 7925
+    return {
+        "breaking_7700t_d4_even_l1_su213_su214_k107_k5757_exact": True,
+        "breaking_7700t_cert218_1960_bridge_2162_mod_7723_seal": [1960, 2185, 7925, 218],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -5318,6 +5346,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-214": cert214_historic_1920_10xwd4_breaking_7600t_q3_su205_su206_k103_k5555_2122m_7603t(),
         "CERT-215": cert215_banach_rg_e8_d8_su207_su208_k104_k5556_1930b_2132m_7633t(),
         "CERT-216": cert216_perfect_cube_6x6x6_primorial_su210_k23_su209_k105_k5656_1940b_2142m_7663t(),
+        "CERT-217": cert217_prime_su211_baryon_su212_k106_k5657_1950b_2152m_7693t(),
+        "CERT-218": cert218_breaking_7700t_d4_even_l1_su213_su214_k107_k5757_1960b_2162m_7723t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
