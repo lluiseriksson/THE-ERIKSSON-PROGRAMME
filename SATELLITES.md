@@ -1,6 +1,6 @@
 # SATELLITES — fleet ledger of THE-ERIKSSON-PROGRAMME
 
-> **Live Frontier Synchronization (`2026-12-07`):** Between `2026-11-28` and `2026-12-07`, the Yang–Mills frontier expanded by **34 standalone zero-`Classical.choice` Lean 4.36.0 repositories** (`410` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **303 live AIRR.SCIENCE YM/LGT papers** (`101` YM-numbered papers through `YM-240`, BICENTENNIAL `200` vendored zero-choice AIRR certificates [`1,232` at], unbroken `YM-180..YM-229` + `YM-231..YM-233` + `YM-235..YM-240`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+> **Live Frontier Synchronization (`2026-12-07`):** Between `2026-11-28` and `2026-12-07`, the Yang–Mills frontier expanded by **34 standalone zero-`Classical.choice` Lean 4.36.0 repositories** (`410` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **304 live AIRR.SCIENCE YM/LGT papers** (`101` YM-numbered papers through `YM-240`, BICENTENNIAL `200` vendored zero-choice AIRR certificates [`1,232` at], unbroken `YM-180..YM-229` + `YM-231..YM-233` + `YM-235..YM-240`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 >
 > For the canonical pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) proof-state contract, see [`project-state.json`](project-state.json).
 
@@ -49,6 +49,7 @@
 
 ### Companion Classical-Axiom Yang–Mills / Lattice Gauge Repositories (Cited, Not Vendored into Zero-Choice `FrontierLean/`)
 These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custom axioms, but depend on standard `Classical.choice` (`[propext, Classical.choice, Quot.sound]`). To preserve `FrontierLean/`'s strict **`0 Classical.choice`** guarantee, they are cited and tracked here as companion satellites rather than vendored into `FrontierLean/`:
+- [`d4-ym-global-coset-gap-sos-and-l6-isotropy`](https://github.com/lluiseriksson/d4-ym-global-coset-gap-sos-and-l6-isotropy) (`d1e66d10`, [`ARR-2026-3CR3AT82KJ841821`](https://airr.science/papers/ARR-2026-3CR3AT82KJ841821/), `7.85/10 [8*]`, `14` main / `58` total zero-import Lean `4.36.0` theorems, `[propext, Classical.choice, Quot.sound]`): Global 4D $D_4$ coset spectral enclosure $[8, 72]$ via exact $W(F_4)$ 11-isotypic Positivstellensatz (3,026 lines), zero-quadrature Hermite–Rolle log-determinant bounds, and equilibrated large-volume $L=6$ $\mathrm{SU}(3)$ QMC.
 - [`ARR-2026-4H8JZ663XA9XCBMN` v2](https://airr.science/papers/ARR-2026-4H8JZ663XA9XCBMN/) (`42` Lean `4.36.0` theorems, `6.45/10 [6*]`): Positive-area calculus, exact adjoint-orbit defect, genus-$g$ regularity, and $\mathrm{SU}(2)$ Migdal crossing (`SU2MigdalCrossing.lean`).
 - [`cartan-killing-deligne-quantum-ricci`](https://github.com/lluiseriksson/cartan-killing-deligne-quantum-ricci) (`ARR-2026-74AQQY7PQ69B2A2F`, `20` Lean `4.36.0` theorems): Complete Cartan–Killing classification of complete Bakry–Émery Ricci curvature across all 9 irreducible root systems ($A_n, B_n, C_n, D_n, E_6, E_7, E_8, F_4, G_2$) and the Deligne exceptional series.
 - [`nonlocal-bochner-davies-d4-minimal-healing`](https://github.com/lluiseriksson/nonlocal-bochner-davies-d4-minimal-healing) (`ARR-2026-598NVGA40Z8Z980X`, `17` Lean `4.36.0` theorems): Exact nonlocal quantum Bochner–Sherman–Morrison formula for Davies graphs, exponential hypercube $Q_n$ collapse, exact $D_4$ root-system curvature $19/24$, and minimal dimension $d_{\min}=3$ irreducible positive healing.
@@ -70,7 +71,7 @@ These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custo
 ### Cross-Programme Knowledge & Catalog Hubs
 - [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **303 unique YM/LGT records** (through `YM-240`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **304 unique YM/LGT records** (through `YM-240`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 
