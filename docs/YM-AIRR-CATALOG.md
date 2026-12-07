@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **297** · **Latest numbered frontier deposit:** **`YM-237`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **298** · **Latest numbered frontier deposit:** **`YM-238`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-237` · 98 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-238` · 99 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-238 | 2026-12-07 | [`ARR-2026-171AWD58C89ACBKZ`](https://airr.science/papers/ARR-2026-171AWD58C89ACBKZ/) (v1) | Exact Quantitative Nonlinear Hard-Blocking Slice Reparameterization, Full Shifted-Slice Coupled Kotecky-Preiss Convergence, and Infinite-Range (J -> infinity) Radon-Nikodym Free-Energy Control at m^2=0 on 4D Z^4 and tilde-D4 | — |
 | YM-237 | 2026-12-06 | [`ARR-2026-5S0KGFVZ8Y9KNSBW`](https://airr.science/papers/ARR-2026-5S0KGFVZ8Y9KNSBW/) (v1) | All-Order Off-Block Faddeev-Popov Ghost-Loop Resummation, Exact Nonlinear b=2 Balaban Hard-Blocking Constraint Jacobians, and Complete Single-Step Kotecky-Preiss Convergence on 4D Z^4 and tilde-D4 | — |
 | YM-236 | 2026-12-06 | [`ARR-2026-1FSA48XWQG8Z2TST`](https://airr.science/papers/ARR-2026-1FSA48XWQG8Z2TST/) (v1) | Exact All-SU(N) Haar Exponential-Coordinate Jacobian Bounds, Gribov-Free Curved-Background Faddeev-Popov Ghost Positivity at m^2=0, and Full Wilson-Haar-Ghost Coupled Kotecky-Preiss Convergence on 4D Z^4 and tilde-D4 | — |
 | YM-235 | 2026-12-06 | [`ARR-2026-4EB1CR1Q828SBTQ5`](https://airr.science/papers/ARR-2026-4EB1CR1Q828SBTQ5/) (v1) | Exact Gauge-Invariant Non-Abelian Curved-Background Bochner-Weitzenbock Dominance on 4D Z^4 and tilde-D4, Explicit PSD White-Noise Finite-Range Decomposition of the Hard-Blocking m^2=0 Balaban Covariance, and Coupled Finite-Range Kotecky-Preiss Convergence | — |
@@ -113,12 +114,13 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 68 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 69 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM | 2026-12-07 | [`ARR-2026-7NN1GPAPAZ9TVB4H`](https://airr.science/papers/ARR-2026-7NN1GPAPAZ9TVB4H/) (v1) | Exact O(a^4 F^4) Rotational Isotropy at the Magic Supercritical Cure II Point w_{K_3}^* = 2/3, All-N One-Loop Lambda-Parameter Ratios, and Triality Coset Decomposition for 4D D_4 Lattice Yang-Mills | [d4-ym-magic-isotropic-lambda](https://github.com/lluiseriksson/d4-ym-magic-isotropic-lambda) |
 | YM | 2026-12-07 | [`ARR-2026-3BQ8ENXN868SKV43`](https://airr.science/papers/ARR-2026-3BQ8ENXN868SKV43/) (v2) | The Row Sums Were the Method, Not the Theorem: A Self-Contained Machine-Checked Chain from a Positive Weight to a Volume-Uniform Transfer-Operator Gap | [row-sums-method-not-theorem-v2](https://github.com/lluiseriksson/row-sums-method-not-theorem-v2) |
+| YM | 2026-12-07 | [`ARR-2026-2ZQ6F57N2H8MG91V`](https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/) (v2) | A Machine-Checked Volume-Uniform Wilson-Loop Area Law via Finite-Volume Cluster Recursion and Joint Constructive Non-Vacuity | [wilson-area-law-cluster-lean-v2](https://github.com/lluiseriksson/wilson-area-law-cluster-lean-v2) |
 | YM | 2026-12-07 | [`ARR-2026-29YZ0PQA699GV8T9`](https://airr.science/papers/ARR-2026-29YZ0PQA699GV8T9/) (v2) | Petz Recoverability Versus Wilson-Loop Diagnostics in (2+1)D Z2 Lattice Gauge Theory: Exact Closed-Loop Duality, Geometric Collars Versus MPS Flux Cuts, and Anisotropic Gap-Tension Separation | [z2-lgt-petz-wilson-benchmarks-v2](https://github.com/lluiseriksson/z2-lgt-petz-wilson-benchmarks-v2) |
 | YM | 2026-12-07 | [`ARR-2026-17K7KRR6NH9ZVAEJ`](https://airr.science/papers/ARR-2026-17K7KRR6NH9ZVAEJ/) (v2) | A Dual-Barrier Proof and Standalone Lean 4 Formalization of the Two-Sided Amos Bounds and Unconditional Consumers for Modified Bessel Function Ratios | [amos-bound-modified-bessel-lean-v2](https://github.com/lluiseriksson/amos-bound-modified-bessel-lean-v2) |
 | YM | 2026-12-06 | [`ARR-2026-66QFBXGVM58MPV18`](https://airr.science/papers/ARR-2026-66QFBXGVM58MPV18/) (v1) | Universal Degree-2 Commutator-Closure Criterion for Complete Bakry-Emery Finiteness, Exact All-(N, lambda) su(N) Cartan-Berger Curvature, so(N) Three-Level Spectrum with D_4 Triality, and Constructive Milnor Saturation | [universal-commutator-closure-ricci](https://github.com/lluiseriksson/universal-commutator-closure-ricci) |
@@ -247,7 +249,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 75 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 74 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -287,7 +289,6 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-07-11 | [`ARR-2026-505NQZHR7P9TQ8SA`](https://airr.science/papers/ARR-2026-505NQZHR7P9TQ8SA/) (v1) | Machine-Checked Rooted-Tree Majorants for Polymer Expansions with Holes | — |
 | Core | 2026-07-09 | [`ARR-2026-5PXDYNR2ER89HTQG`](https://airr.science/papers/ARR-2026-5PXDYNR2ER89HTQG/) (v1) | Recurrence-Amos Proof of the Unit-Step Order-Monotonicity of (log I_nu)', with a Feynman-Hellmann Application to Two-Dimensional Lattice Gauge Theory | — |
 | Core | 2026-07-02 | [`ARR-2026-70YEZS0RW882CVNM`](https://airr.science/papers/ARR-2026-70YEZS0RW882CVNM/) (v1) | A Machine-Verified Bijective Proof of the Rooted Child-Factorial Catalan Identity over Spanning Trees of the Complete Graph | — |
-| Core | 2026-07-02 | [`ARR-2026-2ZQ6F57N2H8MG91V`](https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/) (v1) | A Machine-Checked Volume-Uniform Wilson-Loop Area Law via a Formalized Cluster Expansion | — |
 | Core | 2026-02-26 | [`ARR-2026-07WK42E0ZR9H8AXE`](https://airr.science/papers/ARR-2026-07WK42E0ZR9H8AXE/) (v1) | THE MASTER MAP - Audit Experiments Report: Mechanical Audit Experiments and Reproducibility Appendix for the 2602-Series Programme on 4D SU(N) Yang-Mills | — |
 | Core | 2026-02-20 | [`ARR-2026-6XR934XYNJ9V1B0P`](https://airr.science/papers/ARR-2026-6XR934XYNJ9V1B0P/) (v1) | THE MASTER MAP: An Audit-First Navigation Guide to the Conditional Construction of 4D SU(N) Yang-Mills with Mass Gap - the Audited-Ledger | — |
 | Core | 2026-02-19 | [`ARR-2026-2A2CRNRPDC9WCRDQ`](https://airr.science/papers/ARR-2026-2A2CRNRPDC9WCRDQ/) (v1) | Rotational Symmetry Restoration and the Wightman Axioms for Four-Dimensional SU(N) Yang-Mills Theory | — |

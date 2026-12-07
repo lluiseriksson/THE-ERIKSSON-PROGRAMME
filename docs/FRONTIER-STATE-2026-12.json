@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-07T04:27:55Z",
+  "updated_utc": "2026-12-07T05:35:21Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 404,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 297,
-    "airr_latest_ym_number": "YM-237",
-    "airr_ym_numbered_count": 98,
-    "airr_post_archive_papers": 222,
+    "airr_ym_lgt_unique_papers": 298,
+    "airr_latest_ym_number": "YM-238",
+    "airr_ym_numbered_count": 99,
+    "airr_post_archive_papers": 224,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 2350,
-    "vendored_frontier_lean_436_theorems": 8431,
-    "unified_master_bridge_theorems": 6810,
-    "bibliography_arr_2026_entries": 297,
+    "vendored_frontier_lean_436_modules": 2371,
+    "vendored_frontier_lean_436_theorems": 8496,
+    "unified_master_bridge_theorems": 6870,
+    "bibliography_arr_2026_entries": 298,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -394,6 +394,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-238",
+      "id": "ARR-2026-171AWD58C89ACBKZ",
+      "date": "2026-12-07",
+      "url": "https://airr.science/papers/ARR-2026-171AWD58C89ACBKZ/",
+      "title": "Exact Quantitative Nonlinear Hard-Blocking Slice Reparameterization, Full Shifted-Slice Coupled Kotecky-Preiss Convergence, and Infinite-Range (J -> infinity) Radon-Nikodym Free-Energy Control at m^2=0 on 4D Z^4 and tilde-D4"
+    },
+    {
       "ym_num": "YM-237",
       "id": "ARR-2026-5S0KGFVZ8Y9KNSBW",
       "date": "2026-12-06",
@@ -525,13 +532,6 @@
       "date": "2026-12-05",
       "url": "https://airr.science/papers/ARR-2026-7AY14R954B9DVAC2/",
       "title": "Exact Commutator-Difference Signless-Laplacian Gribov-Horizon Radii, Spanning-Tree Plaquette Tiling, and Geodesic-Convex All-SU(N) Discrete Landau Gauge on Four-Dimensional D4 vs. Z4 Balaban Blocks"
-    },
-    {
-      "ym_num": "YM-216",
-      "id": "ARR-2026-7CGHWPRQN19V3RX7",
-      "date": "2026-12-05",
-      "url": "https://airr.science/papers/ARR-2026-7CGHWPRQN19V3RX7/",
-      "title": "Sharp All-SU(N) Bochner-Zeeman-Toeplitz Covariant Hessian Bounds, Exact D4 vs. Z4 Curvature Suppression, and Conditional All-Scale Geometric Tower Envelopes"
     }
   ]
 }
