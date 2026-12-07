@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **294** · **Latest numbered frontier deposit:** **`YM-236`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **295** · **Latest numbered frontier deposit:** **`YM-236`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -112,10 +112,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 63 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 64 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-07 | [`ARR-2026-7NN1GPAPAZ9TVB4H`](https://airr.science/papers/ARR-2026-7NN1GPAPAZ9TVB4H/) (v1) | Exact O(a^4 F^4) Rotational Isotropy at the Magic Supercritical Cure II Point w_{K_3}^* = 2/3, All-N One-Loop Lambda-Parameter Ratios, and Triality Coset Decomposition for 4D D_4 Lattice Yang-Mills | [d4-ym-magic-isotropic-lambda](https://github.com/lluiseriksson/d4-ym-magic-isotropic-lambda) |
 | YM | 2026-12-06 | [`ARR-2026-60RBETQ7DM9Y3TP6`](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/) (v1) | Exact Recursive Geodesic-Cone Topological Admissibility, Non-Abelian Petrie-Square Bootstrap, and Second Chern Number Reconstruction on the 4D D_4 16-Cell Honeycomb {3,3,4,3} | [d4-ym-topological-admissibility](https://github.com/lluiseriksson/d4-ym-topological-admissibility) |
 | YM | 2026-12-06 | [`ARR-2026-58SZXJ9RTC8KW88Z`](https://airr.science/papers/ARR-2026-58SZXJ9RTC8KW88Z/) (v1) | The Tetrahedral Petrie 4-Cycle Action on 4D D4 Lattice Yang-Mills: Exact Non-Abelian O(a^2) On-Shell Symanzik Improvement, Unconditional Osterwalder-Schrader Positivity, and the Spherical Bianchi Defect | [d4-petrie-ym-symanzik-action](https://github.com/lluiseriksson/d4-petrie-ym-symanzik-action) |
 | YM | 2026-12-06 | [`ARR-2026-4J58MGMZPX8F9AQ0`](https://airr.science/papers/ARR-2026-4J58MGMZPX8F9AQ0/) (v1) | Frobenius-Schur RP^2 Selection Rules, Calibration-Dual Wilson Area Laws, Z_2-Parity Glueball Splitting, and Two-Species Kotecky-Preiss Convergence for 4D D_4 Lattice Yang-Mills | [d4-ym-rp2-kotecky-preiss](https://github.com/lluiseriksson/d4-ym-rp2-kotecky-preiss) |
