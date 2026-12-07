@@ -25,7 +25,7 @@ automated ones). The short version:
 ## Before opening a PR
 
 * `python scripts/check_consistency.py` passes (CI enforces `0 sorry` & `0 axiom` across `YangMills/`, `Lean/`, and `FrontierLean/`).
-* `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` passes for any change under `FrontierLean/` (`2614/2614` modules, `0 sorry`, `0 warnings`, `0 Classical.choice`).
+* `ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.py` passes for any change under `FrontierLean/` (`2634/2634` modules, `0 sorry`, `0 warnings`, `0 Classical.choice`).
 * `python scripts/validate_documentation_state.py` and `python scripts/validate_dashboard.py` pass for any front-door or dashboard update.
 * `lake build YangMillsCore` is green for any change touching `YangMillsCore` (`project-state.json`).
 * Never claim a 4D continuum limit ($a \to 0$), OS/Wightman reconstruction, or Clay Millennium solution (`M4–M5` remain strictly `OPEN`).
