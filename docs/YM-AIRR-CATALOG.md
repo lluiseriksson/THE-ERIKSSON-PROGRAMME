@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **304** · **Latest numbered frontier deposit:** **`YM-240`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **305** · **Latest numbered frontier deposit:** **`YM-240`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -116,7 +116,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 74 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 75 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -129,6 +129,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-07 | [`ARR-2026-3BQ8ENXN868SKV43`](https://airr.science/papers/ARR-2026-3BQ8ENXN868SKV43/) (v2) | The Row Sums Were the Method, Not the Theorem: A Self-Contained Machine-Checked Chain from a Positive Weight to a Volume-Uniform Transfer-Operator Gap | [row-sums-method-not-theorem-v2](https://github.com/lluiseriksson/row-sums-method-not-theorem-v2) |
 | YM | 2026-12-07 | [`ARR-2026-2ZQ6F57N2H8MG91V`](https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/) (v2) | A Machine-Checked Volume-Uniform Wilson-Loop Area Law via Finite-Volume Cluster Recursion and Joint Constructive Non-Vacuity | [wilson-area-law-cluster-lean-v2](https://github.com/lluiseriksson/wilson-area-law-cluster-lean-v2) |
 | YM | 2026-12-07 | [`ARR-2026-29YZ0PQA699GV8T9`](https://airr.science/papers/ARR-2026-29YZ0PQA699GV8T9/) (v2) | Petz Recoverability Versus Wilson-Loop Diagnostics in (2+1)D Z2 Lattice Gauge Theory: Exact Closed-Loop Duality, Geometric Collars Versus MPS Flux Cuts, and Anisotropic Gap-Tension Separation | [z2-lgt-petz-wilson-benchmarks-v2](https://github.com/lluiseriksson/z2-lgt-petz-wilson-benchmarks-v2) |
+| YM | 2026-12-07 | [`ARR-2026-1K4F6BC1KC9D5SS3`](https://airr.science/papers/ARR-2026-1K4F6BC1KC9D5SS3/) (v1) | Signed W(F_4) Positivstellensatz Coercivity of H_ord, Zero-Quadrature Proof of the 4D D_4 Coleman-Weinberg Antiparadox, and Wrap-Free L=8 SU(3) Lattice Yang-Mills QMC | [d4-ym-hord-coercivity-cw-proof-and-l8-qmc](https://github.com/lluiseriksson/d4-ym-hord-coercivity-cw-proof-and-l8-qmc) |
 | YM | 2026-12-07 | [`ARR-2026-17K7KRR6NH9ZVAEJ`](https://airr.science/papers/ARR-2026-17K7KRR6NH9ZVAEJ/) (v2) | A Dual-Barrier Proof and Standalone Lean 4 Formalization of the Two-Sided Amos Bounds and Unconditional Consumers for Modified Bessel Function Ratios | [amos-bound-modified-bessel-lean-v2](https://github.com/lluiseriksson/amos-bound-modified-bessel-lean-v2) |
 | YM | 2026-12-06 | [`ARR-2026-66QFBXGVM58MPV18`](https://airr.science/papers/ARR-2026-66QFBXGVM58MPV18/) (v1) | Universal Degree-2 Commutator-Closure Criterion for Complete Bakry-Emery Finiteness, Exact All-(N, lambda) su(N) Cartan-Berger Curvature, so(N) Three-Level Spectrum with D_4 Triality, and Constructive Milnor Saturation | [universal-commutator-closure-ricci](https://github.com/lluiseriksson/universal-commutator-closure-ricci) |
 | YM | 2026-12-06 | [`ARR-2026-60RBETQ7DM9Y3TP6`](https://airr.science/papers/ARR-2026-60RBETQ7DM9Y3TP6/) (v1) | Exact Recursive Geodesic-Cone Topological Admissibility, Non-Abelian Petrie-Square Bootstrap, and Second Chern Number Reconstruction on the 4D D_4 16-Cell Honeycomb {3,3,4,3} | [d4-ym-topological-admissibility](https://github.com/lluiseriksson/d4-ym-topological-admissibility) |
