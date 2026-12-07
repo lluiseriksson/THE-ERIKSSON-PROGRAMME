@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **303** · **Latest numbered frontier deposit:** **`YM-240`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **304** · **Latest numbered frontier deposit:** **`YM-240`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -116,7 +116,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 73 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 74 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -125,6 +125,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-07 | [`ARR-2026-6MT5W3ZHWR807SHW`](https://airr.science/papers/ARR-2026-6MT5W3ZHWR807SHW/) (v1) | Irreducibly Coherent Positive Hamiltonian Healing, Exact Dimensional Phase Transitions of Davies Path/Cycle/Star Curvature, and the KMS Entropic-Bakry-Emery Thermal Sign-Chasm | [irreducible-healing-davies-phase-ricci](https://github.com/lluiseriksson/irreducible-healing-davies-phase-ricci) |
 | YM | 2026-12-07 | [`ARR-2026-598NVGA40Z8Z980X`](https://airr.science/papers/ARR-2026-598NVGA40Z8Z980X/) (v1) | The Nonlocal Quantum Bochner-Sherman-Morrison Formula for Davies Graphs, Exponential Hypercube Collapse, Exact D_4 Root-System Curvature, and Minimal Dimension d_min = 3 for Irreducibly Coherent Positive Healing | [nonlocal-bochner-davies-d4-minimal-healing](https://github.com/lluiseriksson/nonlocal-bochner-davies-d4-minimal-healing) |
 | YM | 2026-12-07 | [`ARR-2026-4H8JZ663XA9XCBMN`](https://airr.science/papers/ARR-2026-4H8JZ663XA9XCBMN/) (v2) | Positive-Area Calculus, Exact Adjoint-Orbit Defect, Genus-g Regularity, and All-Spin Makeenko-Migdal Crossing Equations for the SU(2) Heat Kernel | — |
+| YM | 2026-12-07 | [`ARR-2026-3CR3AT82KJ841821`](https://airr.science/papers/ARR-2026-3CR3AT82KJ841821/) (v1) | Global 4D D_4 Coset Spectral Enclosure [8, 72] via an Exact W(F_4) 11-Isotypic Positivstellensatz, Zero-Quadrature Hermite-Rolle Log-Determinant Bounds, and Large-Volume L=6 SU(3) Rotational-Isotropy QMC | [d4-ym-global-coset-gap-sos-and-l6-isotropy](https://github.com/lluiseriksson/d4-ym-global-coset-gap-sos-and-l6-isotropy) |
 | YM | 2026-12-07 | [`ARR-2026-3BQ8ENXN868SKV43`](https://airr.science/papers/ARR-2026-3BQ8ENXN868SKV43/) (v2) | The Row Sums Were the Method, Not the Theorem: A Self-Contained Machine-Checked Chain from a Positive Weight to a Volume-Uniform Transfer-Operator Gap | [row-sums-method-not-theorem-v2](https://github.com/lluiseriksson/row-sums-method-not-theorem-v2) |
 | YM | 2026-12-07 | [`ARR-2026-2ZQ6F57N2H8MG91V`](https://airr.science/papers/ARR-2026-2ZQ6F57N2H8MG91V/) (v2) | A Machine-Checked Volume-Uniform Wilson-Loop Area Law via Finite-Volume Cluster Recursion and Joint Constructive Non-Vacuity | [wilson-area-law-cluster-lean-v2](https://github.com/lluiseriksson/wilson-area-law-cluster-lean-v2) |
 | YM | 2026-12-07 | [`ARR-2026-29YZ0PQA699GV8T9`](https://airr.science/papers/ARR-2026-29YZ0PQA699GV8T9/) (v2) | Petz Recoverability Versus Wilson-Loop Diagnostics in (2+1)D Z2 Lattice Gauge Theory: Exact Closed-Loop Duality, Geometric Collars Versus MPS Flux Cuts, and Anisotropic Gap-Tension Separation | [z2-lgt-petz-wilson-benchmarks-v2](https://github.com/lluiseriksson/z2-lgt-petz-wilson-benchmarks-v2) |
