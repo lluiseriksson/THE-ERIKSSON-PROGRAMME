@@ -1,6 +1,6 @@
 # SATELLITES — fleet ledger of THE-ERIKSSON-PROGRAMME
 
-> **Live Frontier Synchronization (`2026-12-07`):** Between `2026-11-28` and `2026-12-07`, the Yang–Mills frontier expanded by **33 standalone zero-`Classical.choice` Lean 4.36.0 repositories** (`404` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **297 live AIRR.SCIENCE YM/LGT papers** (through `YM-237`, unbroken `YM-180..YM-229` + `YM-231..YM-233` + `YM-235..YM-237`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
+> **Live Frontier Synchronization (`2026-12-07`):** Between `2026-11-28` and `2026-12-07`, the Yang–Mills frontier expanded by **33 standalone zero-`Classical.choice` Lean 4.36.0 repositories** (`404` verified theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, AST-pure zero-float $\mathbb{Q}$ / `mpmath.iv` verifiers, compiled PDFs) plus **298 live AIRR.SCIENCE YM/LGT papers** (through `YM-238`, unbroken `YM-180..YM-229` + `YM-231..YM-233` + `YM-235..YM-238`). See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), and [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md).
 >
 > For the canonical pinned `YangMillsCore` (`v4.29.0-rc6`, 8466 jobs) proof-state contract, see [`project-state.json`](project-state.json).
 
@@ -65,7 +65,7 @@ These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custo
 ### Cross-Programme Knowledge & Catalog Hubs
 - [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **297 unique YM/LGT records** (through `YM-237`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **298 unique YM/LGT records** (through `YM-238`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 
