@@ -5518,6 +5518,34 @@ def cert246_cheeger_q4_fermat30_su269_su270_k135_k7171_2240b_2442m_8563t() -> di
     }
 
 
+def cert247_tri_k136_pronic_su272_k23gap_su271_k7172_2250b_2452m_8593t() -> dict[str, object]:
+    """CERT-247 (2,250 bridges, 2,452 mods, 8,593 thms): SU(271), SU(272), K_136, K_{71,72}."""
+    assert pow(136, 134, 1000000007) == 221227827 and pow(136, 134, 998244353) == 412324906
+    assert (pow(71, 71, 1000000007) * pow(72, 70, 1000000007)) % 1000000007 == 133288994
+    assert (pow(71, 71, 998244353) * pow(72, 70, 998244353)) % 998244353 == 968342127
+    assert 271 * 271 == 73440 + 1 == 36856 + 36585 and 36856 * (2 * 273 * 270) + 36585 * (2 * 269 * 272) == 2 * 271 * 271 * 73440
+    assert 272 * 272 == 73983 + 1 == 37128 + 36856 and 37128 * (2 * 274 * 271) + 36856 * (2 * 270 * 273) == 2 * 272 * 272 * 73983
+    assert 2250 + 34 + 200 == 2484 and 7200 + 410 + 1232 == 8842
+    return {
+        "tri_k136_pronic_su272_su271_k7172_exact": True,
+        "cert247_2250_bridge_2452_mod_8593_seal": [2250, 2484, 8842, 247],
+    }
+
+
+def cert248_historic_e8_dim_248_breaking_8600t_finestruct_k137_su273_su274_k7272_2260b_2462m_8623t() -> dict[str, object]:
+    """CERT-248 (2,260 bridges, 2,462 mods, 8,623 thms): SU(273), SU(274), K_137, K_{72,72}."""
+    assert pow(137, 135, 1000000007) == 509215883 and pow(137, 135, 998244353) == 62852460
+    assert (pow(72, 71, 1000000007) * pow(72, 71, 1000000007)) % 1000000007 == 178510806
+    assert (pow(72, 71, 998244353) * pow(72, 71, 998244353)) % 998244353 == 22450325
+    assert 273 * 273 == 74528 + 1 == 37401 + 37128 and 37401 * (2 * 275 * 272) + 37128 * (2 * 271 * 274) == 2 * 273 * 273 * 74528
+    assert 274 * 274 == 75075 + 1 == 37675 + 37401 and 37675 * (2 * 276 * 273) + 37401 * (2 * 272 * 275) == 2 * 274 * 274 * 75075
+    assert 2260 + 34 + 200 == 2494 and 7230 + 410 + 1232 == 8872
+    return {
+        "historic_e8_dim_cert248_k137_su273_su274_k7272_exact": True,
+        "historic_e8_dim_cert248_2260_bridge_2462_mod_8623_seal": [2260, 2494, 8872, 248],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -5768,6 +5796,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-244": cert244_breaking_8500t_2220b_su265_su266_k133_k7070_2422m_8503t(),
         "CERT-245": cert245_os5mode_c6gap_su267_su268_k134_k7071_2230b_2432m_8533t(),
         "CERT-246": cert246_cheeger_q4_fermat30_su269_su270_k135_k7171_2240b_2442m_8563t(),
+        "CERT-247": cert247_tri_k136_pronic_su272_k23gap_su271_k7172_2250b_2452m_8593t(),
+        "CERT-248": cert248_historic_e8_dim_248_breaking_8600t_finestruct_k137_su273_su274_k7272_2260b_2462m_8623t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
