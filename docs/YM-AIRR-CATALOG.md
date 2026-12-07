@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **301** · **Latest numbered frontier deposit:** **`YM-239`** · **Companion standalone Lean 4.36.0 YM repos:** **33** (`404` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **302** · **Latest numbered frontier deposit:** **`YM-239`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -115,11 +115,12 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 71 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 72 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM | 2026-12-07 | [`ARR-2026-7NN1GPAPAZ9TVB4H`](https://airr.science/papers/ARR-2026-7NN1GPAPAZ9TVB4H/) (v1) | Exact O(a^4 F^4) Rotational Isotropy at the Magic Supercritical Cure II Point w_{K_3}^* = 2/3, All-N One-Loop Lambda-Parameter Ratios, and Triality Coset Decomposition for 4D D_4 Lattice Yang-Mills | [d4-ym-magic-isotropic-lambda](https://github.com/lluiseriksson/d4-ym-magic-isotropic-lambda) |
+| YM | 2026-12-07 | [`ARR-2026-74AQQY7PQ69B2A2F`](https://airr.science/papers/ARR-2026-74AQQY7PQ69B2A2F/) (v1) | The Complete Cartan-Killing Classification of Complete Bakry-Emery Ricci Curvature Across All Nine Irreducible Root Systems and the Deligne Exceptional Series | [cartan-killing-deligne-quantum-ricci](https://github.com/lluiseriksson/cartan-killing-deligne-quantum-ricci) |
 | YM | 2026-12-07 | [`ARR-2026-6MT5W3ZHWR807SHW`](https://airr.science/papers/ARR-2026-6MT5W3ZHWR807SHW/) (v1) | Irreducibly Coherent Positive Hamiltonian Healing, Exact Dimensional Phase Transitions of Davies Path/Cycle/Star Curvature, and the KMS Entropic-Bakry-Emery Thermal Sign-Chasm | [irreducible-healing-davies-phase-ricci](https://github.com/lluiseriksson/irreducible-healing-davies-phase-ricci) |
 | YM | 2026-12-07 | [`ARR-2026-598NVGA40Z8Z980X`](https://airr.science/papers/ARR-2026-598NVGA40Z8Z980X/) (v1) | The Nonlocal Quantum Bochner-Sherman-Morrison Formula for Davies Graphs, Exponential Hypercube Collapse, Exact D_4 Root-System Curvature, and Minimal Dimension d_min = 3 for Irreducibly Coherent Positive Healing | [nonlocal-bochner-davies-d4-minimal-healing](https://github.com/lluiseriksson/nonlocal-bochner-davies-d4-minimal-healing) |
 | YM | 2026-12-07 | [`ARR-2026-3BQ8ENXN868SKV43`](https://airr.science/papers/ARR-2026-3BQ8ENXN868SKV43/) (v2) | The Row Sums Were the Method, Not the Theorem: A Self-Contained Machine-Checked Chain from a Positive Weight to a Volume-Uniform Transfer-Operator Gap | [row-sums-method-not-theorem-v2](https://github.com/lluiseriksson/row-sums-method-not-theorem-v2) |
