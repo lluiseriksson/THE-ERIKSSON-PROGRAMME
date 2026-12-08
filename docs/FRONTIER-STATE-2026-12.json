@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-08T06:10:26Z",
+  "updated_utc": "2026-12-08T07:33:21Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -19,19 +19,19 @@
   "metrics": {
     "pinned_lean_core_jobs": 8466,
     "pinned_lean_core_toolchain": "leanprover/lean4:v4.29.0-rc6",
-    "standalone_ym_frontier_repos": 34,
-    "standalone_ym_frontier_lean_theorems": 410,
+    "standalone_ym_frontier_repos": 35,
+    "standalone_ym_frontier_lean_theorems": 416,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 310,
-    "airr_latest_ym_number": "YM-242",
-    "airr_ym_numbered_count": 103,
-    "airr_post_archive_papers": 239,
+    "airr_ym_lgt_unique_papers": 312,
+    "airr_latest_ym_number": "YM-243",
+    "airr_ym_numbered_count": 104,
+    "airr_post_archive_papers": 242,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 2796,
-    "vendored_frontier_lean_436_theorems": 9782,
-    "unified_master_bridge_theorems": 8130,
-    "bibliography_arr_2026_entries": 310,
+    "vendored_frontier_lean_436_modules": 2818,
+    "vendored_frontier_lean_436_theorems": 9853,
+    "unified_master_bridge_theorems": 8190,
+    "bibliography_arr_2026_entries": 312,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -57,7 +57,7 @@
     "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
     "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
     "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
-    "Unifying standalone Lean 4.36.0 frontier theorems (410 across 34 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (416 across 35 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
@@ -400,9 +400,26 @@
       "lean_theorems": 6,
       "homepage": "",
       "description": "4D D4 YM Cycle #27: OS-RP m=22/1.47e-10, unpin 1.19e-5, direct m=2<1, All-N C0=1.975<2.00, SU(19)>DK, BBG 0.645, 2,415-orbit site-OS-RP & n=6 OS-RP sweep (Lean 4.36.0 5/5 axiom-free)"
+    },
+    {
+      "repo": "ym-d4-osrp-4p22e9-unpin-2p47e5-qsym-6p38e5-su20dk-allN-c01883-bbg06625-n7",
+      "url": "https://github.com/lluiseriksson/ym-d4-osrp-4p22e9-unpin-2p47e5-qsym-6p38e5-su20dk-allN-c01883-bbg06625-n7",
+      "commit": "fa61a0ef",
+      "date": "2026-12-08",
+      "lean_toolchain": "4.36.0",
+      "lean_theorems": 6,
+      "homepage": "",
+      "description": "4D D4 YM Cycle #28: OS-RP 4-shell 4.22e-9 (28.8x vs C27), unpin 2.47e-5 (>C27 Qsym!), L=20 direct Qsym 6.38e-5 (m=2: 3.08e-5), SU(20)>DK (19 groups!), All-N C0=1.883<1.90 (N>=50) & 1.995<2.00 (N>=20), BBG SU(3) 0.66250, L=12 OS-RP MC & n=7 sweep (Lean 4.36.0 6/6 axiom-free)"
     }
   ],
   "latest_airr_ym_series": [
+    {
+      "ym_num": "YM-243",
+      "id": "ARR-2026-08GM4VER428Q0R19",
+      "date": "2026-12-08",
+      "url": "https://airr.science/papers/ARR-2026-08GM4VER428Q0R19/",
+      "title": "Symmetrized Agmon-Combes-Thomas cosh(gamma)-1 Decay (10^8-10^13x Collapse), Curved-Background Exact Karcher-Mean Minimizer Curvature delta^2 U_K^*(V), and Unfrozen lambda_Lag(U) Complex Polymer Analyticity for Bottleneck-Free Quantum PSD FRDs at m^2=0 on 4D Z^4 and tilde-D4"
+    },
     {
       "ym_num": "YM-242",
       "id": "ARR-2026-1NWNY25DD08JRBXF",
@@ -535,13 +552,6 @@
       "date": "2026-12-05",
       "url": "https://airr.science/papers/ARR-2026-307BYMDH4J9TJVTH/",
       "title": "Exact All-SU(N) Schwinger-Dyson Riccati-Bessel Bounds, Edge-Peeling L^{N_p} Character-Positivity Collapse, and Certified Non-Perturbative Osterwalder-Seiler Area-Law and Glueball Mass-Gap Envelopes on Four-Dimensional D4 vs. Z4"
-    },
-    {
-      "ym_num": "YM-221",
-      "id": "ARR-2026-0F0YCNK55F9ZN8EY",
-      "date": "2026-12-05",
-      "url": "https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/",
-      "title": "Exact All-SU(N) Wilson-Plaquette Lie-Derivative Hierarchy, 3-/4-Gluon BCH Square-Completion, Split-Basepoint Hessian-Lipschitz Background-Field Contraction, and Non-Gaussian Stability Radii on Four-Dimensional D4 vs. Z4"
     }
   ]
 }
