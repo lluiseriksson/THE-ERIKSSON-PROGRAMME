@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **306** · **Latest numbered frontier deposit:** **`YM-240`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **309** · **Latest numbered frontier deposit:** **`YM-241`** · **Companion standalone Lean 4.36.0 YM repos:** **34** (`410` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-240` · 101 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-241` · 102 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-241 | 2026-12-08 | [`ARR-2026-1BZRAYAYPT95FAFZ`](https://airr.science/papers/ARR-2026-1BZRAYAYPT95FAFZ/) (v1) | Unfrozen U-Varying Blocking-Subspace One-Loop Determinant Hessians via Orthogonal Tree Frames, Volume-Uniform Cluster-by-Cluster Cauchy Polymer-Hessian Bounds, and Strictly Finite-Range K-Shell Two-Step (b=2 -> b=4) Coarse FRDs at m^2=0 on 4D Z^4 and tilde-D4 | — |
 | YM-240 | 2026-12-07 | [`ARR-2026-2GRZJ9NWT191SSP5`](https://airr.science/papers/ARR-2026-2GRZJ9NWT191SSP5/) (v1) | Background-Transporter Karcher-Mean Blocking Tangent-Frame Positivity, Volume-Uniform su(N) One-Loop Determinant Hessian Bounds, and Quantum-Corrected Two-Step (b=2 -> b=4) Curved Positivity at m^2=0 on 4D Z^4 and tilde-D4 | — |
 | YM-239 | 2026-12-07 | [`ARR-2026-5XEZKW3EXP920987`](https://airr.science/papers/ARR-2026-5XEZKW3EXP920987/) (v1) | Exact Second-Fundamental-Form Hessian Absorption for Constrained Balaban Minimizers (mu_Lag > 0), Coarse-Link Effective-Action Control, and Iterated Two-Step (b=2 -> b=4) Curved Non-Abelian Schur-Complement Positivity at m^2=0 on 4D Z^4 and tilde-D4 | — |
 | YM-238 | 2026-12-07 | [`ARR-2026-171AWD58C89ACBKZ`](https://airr.science/papers/ARR-2026-171AWD58C89ACBKZ/) (v1) | Exact Quantitative Nonlinear Hard-Blocking Slice Reparameterization, Full Shifted-Slice Coupled Kotecky-Preiss Convergence, and Infinite-Range (J -> infinity) Radon-Nikodym Free-Energy Control at m^2=0 on 4D Z^4 and tilde-D4 | — |
@@ -116,10 +117,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 76 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 77 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-08 | [`ARR-2026-7F4W67VFQW9MS81Q`](https://airr.science/papers/ARR-2026-7F4W67VFQW9MS81Q/) (v1) | Exact b = 2 Balaban Block-Spin Fluctuation-Field Mass Gap, O(a^2)-Perfect Renormalization-Group Blocking, Scale-Matched Wrap-Free L = 8 SU(3) Isotropy, and Variational 0++ Scalar Glueball Mass-Gap Extraction on the 4D D_4 Lattice | [d4-ym-balaban-b2-fluctuation-gap-and-scale-matched-glueball-qmc](https://github.com/lluiseriksson/d4-ym-balaban-b2-fluctuation-gap-and-scale-matched-glueball-qmc) |
 | YM | 2026-12-07 | [`ARR-2026-7NN1GPAPAZ9TVB4H`](https://airr.science/papers/ARR-2026-7NN1GPAPAZ9TVB4H/) (v1) | Exact O(a^4 F^4) Rotational Isotropy at the Magic Supercritical Cure II Point w_{K_3}^* = 2/3, All-N One-Loop Lambda-Parameter Ratios, and Triality Coset Decomposition for 4D D_4 Lattice Yang-Mills | [d4-ym-magic-isotropic-lambda](https://github.com/lluiseriksson/d4-ym-magic-isotropic-lambda) |
 | YM | 2026-12-07 | [`ARR-2026-74AQQY7PQ69B2A2F`](https://airr.science/papers/ARR-2026-74AQQY7PQ69B2A2F/) (v1) | The Complete Cartan-Killing Classification of Complete Bakry-Emery Ricci Curvature Across All Nine Irreducible Root Systems and the Deligne Exceptional Series | [cartan-killing-deligne-quantum-ricci](https://github.com/lluiseriksson/cartan-killing-deligne-quantum-ricci) |
 | YM | 2026-12-07 | [`ARR-2026-6MT5W3ZHWR807SHW`](https://airr.science/papers/ARR-2026-6MT5W3ZHWR807SHW/) (v1) | Irreducibly Coherent Positive Hamiltonian Healing, Exact Dimensional Phase Transitions of Davies Path/Cycle/Star Curvature, and the KMS Entropic-Bakry-Emery Thermal Sign-Chasm | [irreducible-healing-davies-phase-ricci](https://github.com/lluiseriksson/irreducible-healing-davies-phase-ricci) |
@@ -197,10 +199,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-11-27 | [`ARR-2026-122QQ7Z79D8N7R1E`](https://airr.science/papers/ARR-2026-122QQ7Z79D8N7R1E/) (v1) | Torus-Holonomy Obstructions, Complex-vs-Real Signing Dichotomies, and Clifford-Cube Lifting Beyond Huang | [torus-holonomy-unitary-signings-beyond-huang](https://github.com/lluiseriksson/torus-holonomy-unitary-signings-beyond-huang) |
 | YM | 2026-11-26 | [`ARR-2026-6H3EBH0NN99BJTTE`](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/) (v1) | Exact Dilogarithm Higher-Loop Collapse, All-Moments Gravitational-Clock Tauberian Law, and Matter-Content Sign Barrier in Null-Cone Quantum Gravity | [null-cone-gravity-sharp-resummation-tauberian](https://github.com/lluiseriksson/null-cone-gravity-sharp-resummation-tauberian) |
 
-## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 56 papers)
+## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 57 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| LQCD | 2026-12-08 | [`ARR-2026-3W6P35E7QP93TV2F`](https://airr.science/papers/ARR-2026-3W6P35E7QP93TV2F/) (v1) | Exact O(a^4)-Accurate and O(a^4)-Isotropic Elementary-Plaquette Field-Strength Clover Tensor F_{mu nu}^{D_4,*}, Self-Dual Chiral Algebra, 0-+ Pseudoscalar Glueball, and Non-Abelian BPST Instanton Scaling on Four-Dimensional D_4 | [d4-ym-oa4-isotropic-clover-topology-and-bpst-instanton](https://github.com/lluiseriksson/d4-ym-oa4-isotropic-clover-topology-and-bpst-instanton) |
 | LQCD | 2026-12-06 | [`ARR-2026-376DG2KD309J4SMZ`](https://airr.science/papers/ARR-2026-376DG2KD309J4SMZ/) (v1) | Quantum Coleman-Weinberg CP^2 Condensation, Exact Weak/Strong-Coupling Plaquette Dualities, Negative SU(3) K_4 Baryon Sign Flip, and the Finite-Beta SU(3) Quantum Phase Diagram of O(a^2)-Improved D_4 Lattice Yang-Mills | [d4-ym-sun-quantum-phase](https://github.com/lluiseriksson/d4-ym-sun-quantum-phase) |
 | LQCD | 2026-12-01 | [`ARR-2026-77Z7PB3RQK8SNAEV`](https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/) (v1) | Exact 1D Polyakov-Chiral Anti-Correlation and Non-Perturbative 4D Bakry-Emery Cross-Covariance Bounds in Staggered Lattice QCD | — |
 | LQCD | 2026-12-01 | [`ARR-2026-0QGVEMW0D78A8B2M`](https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/) (v1) | Exact Non-Perturbative Bounds for Finite-Temperature Spatial Screening Correlators and Thermal Screening Masses in Lattice QCD: Non-Vanishing Chiral-Limit Matsubara Floor, Z_N Center-Sector Splitting, and 4 arcsinh(m) Bakry-Emery Concentration | — |
