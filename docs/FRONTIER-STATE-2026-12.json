@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-08T03:42:04Z",
+  "updated_utc": "2026-12-08T05:02:35Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 410,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 309,
-    "airr_latest_ym_number": "YM-241",
-    "airr_ym_numbered_count": 102,
-    "airr_post_archive_papers": 236,
+    "airr_ym_lgt_unique_papers": 310,
+    "airr_latest_ym_number": "YM-242",
+    "airr_ym_numbered_count": 103,
+    "airr_post_archive_papers": 239,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 2755,
-    "vendored_frontier_lean_436_theorems": 9657,
-    "unified_master_bridge_theorems": 8010,
-    "bibliography_arr_2026_entries": 309,
+    "vendored_frontier_lean_436_modules": 2776,
+    "vendored_frontier_lean_436_theorems": 9722,
+    "unified_master_bridge_theorems": 8070,
+    "bibliography_arr_2026_entries": 310,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -404,6 +404,13 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-242",
+      "id": "ARR-2026-1NWNY25DD08JRBXF",
+      "date": "2026-12-08",
+      "url": "https://airr.science/papers/ARR-2026-1NWNY25DD08JRBXF/",
+      "title": "Nonlinear Constrained-Minimizer Second-Variation Curvature delta^2 U^*(V), K_II-Shifted Unfrozen One-Loop Determinant Hessians via Implicit Lagrange-Multiplier Differentiation, and Strictly Finite-Range L-Shell Quantum-Corrected Coarse PSD FRDs at m^2=0 on 4D Z^4 and tilde-D4"
+    },
+    {
       "ym_num": "YM-241",
       "id": "ARR-2026-1BZRAYAYPT95FAFZ",
       "date": "2026-12-08",
@@ -535,13 +542,6 @@
       "date": "2026-12-05",
       "url": "https://airr.science/papers/ARR-2026-0F0YCNK55F9ZN8EY/",
       "title": "Exact All-SU(N) Wilson-Plaquette Lie-Derivative Hierarchy, 3-/4-Gluon BCH Square-Completion, Split-Basepoint Hessian-Lipschitz Background-Field Contraction, and Non-Gaussian Stability Radii on Four-Dimensional D4 vs. Z4"
-    },
-    {
-      "ym_num": "YM-220",
-      "id": "ARR-2026-0BA895MCWC8Y0B2W",
-      "date": "2026-12-05",
-      "url": "https://airr.science/papers/ARR-2026-0BA895MCWC8Y0B2W/",
-      "title": "Exact Non-Abelian Covariant Combes-Thomas Decay via Hyperbolic cosh/sinh Factorization, Universal W(F4) Four-Dimensional D4 Propagator-Mass Dominance, and All-SU(N) Gauge-Invariant Determinant-Ratio Bounds"
     }
   ]
 }
