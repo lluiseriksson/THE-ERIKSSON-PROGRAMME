@@ -14,9 +14,9 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
-  suite (FrontierLean: 2960 standalone verified modules, 10285
+  suite (FrontierLean: 2981 standalone verified modules, 10386
   theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
-  318 open-access Yang-Mills and lattice gauge theory manuscripts
+  319 open-access Yang-Mills and lattice gauge theory manuscripts
   on AIRR.SCIENCE (through YM-246, ARR-2026-3CCKMJ43D99DATBP). Verified
   results span the Kotecky-Preiss / Mayer cluster-expansion engine,
   volume-uniform strong-coupling Wilson-loop area laws, 4D D4 (24-cell)
