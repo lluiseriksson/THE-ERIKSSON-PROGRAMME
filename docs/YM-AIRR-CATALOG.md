@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **343** · **Latest numbered frontier deposit:** **`YM-257`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **348** · **Latest numbered frontier deposit:** **`YM-259`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,14 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-257` · 118 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-259` · 120 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-259 | 2026-12-10 | [`ARR-2026-4NP808DGZP9JFS3C`](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/) (v1) | Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs | — |
+| YM-258 | 2026-12-10 | [`ARR-2026-6JAJ26C2XC8WYRZZ`](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/) (v1) | Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups | — |
 | YM-257 | 2026-12-10 | [`ARR-2026-4K19KQHDYR8XG9EW`](https://airr.science/papers/ARR-2026-4K19KQHDYR8XG9EW/) (v1) | Exact Theta(n^-4) Entropic Ricci Curvature of Discrete Cycles, Paths, Tori, and Finite Abelian Cayley Graphs | — |
 | YM-256 | 2026-12-10 | [`ARR-2026-5B7GJ824969W5ARQ`](https://airr.science/papers/ARR-2026-5B7GJ824969W5ARQ/) (v1) | Complete Classification of Nonnegative Entropic Ricci Curvature for Finite Coxeter Groups and High-Girth Transposition Graphs via Parabolic Localization | — |
 | YM-255 | 2026-12-10 | [`ARR-2026-7CSENQWT9N8GMTYS`](https://airr.science/papers/ARR-2026-7CSENQWT9N8GMTYS/) (v1) | Exact Entropic Ricci Curvature Scaling Order Theta(1/(n log n)) for Random Transpositions on S_n and Negative-Curvature Collapse of Star Transpositions | — |
@@ -133,16 +135,19 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 124 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 127 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-10 | [`ARR-2026-7QXF52VMVG9TN8XC`](https://airr.science/papers/ARR-2026-7QXF52VMVG9TN8XC/) (v1) | Spectral Reflection-Positivity Trace-Ratio Bounds, Exact Kummer–Turán Decomposition, and Breaking the Theta(N^2) Fröhlich–Simon–Spencer Barrier to Linear O(alpha N) Scaling for Projective Spin Models FP^{N-1} | [projective-spectral-rp-ir-bounds](https://github.com/lluiseriksson/projective-spectral-rp-ir-bounds) |
 | YM | 2026-12-10 | [`ARR-2026-7GMYV3Z39S8FDBFR`](https://airr.science/papers/ARR-2026-7GMYV3Z39S8FDBFR/) (v1) | Unconditional Resolution of the Real Rank-2 Permanent-on-Top Conjecture via SU(2) Clebsch-Gordan Parity-Involution Matrix Sum-of-Squares | — |
 | YM | 2026-12-10 | [`ARR-2026-3XXRNV28659VS9SR`](https://airr.science/papers/ARR-2026-3XXRNV28659VS9SR/) (v1) | Order-8 Refutation of the Real Permanent-on-Top Conjecture via D_4d Square Antiprisms and an Exact All-Even-k Chebyshev-Catalan Bifurcation Law | — |
+| YM | 2026-12-10 | [`ARR-2026-3QBZE3EYPV8Y6RPX`](https://airr.science/papers/ARR-2026-3QBZE3EYPV8Y6RPX/) (v2) | Split-Regularized Recoverability in Type III AQFT: Double-Split Tripartite Geometry, Split-Choice Non-Invariance, Accardi-Cecchini versus Takesaki Separation, and Exact Collar-Width Benchmarks | [split-regularized-recoverability-aqft-v2](https://github.com/lluiseriksson/split-regularized-recoverability-aqft-v2) |
 | YM | 2026-12-10 | [`ARR-2026-31EDA6E44R9WVB90`](https://airr.science/papers/ARR-2026-31EDA6E44R9WVB90/) (v1) | Multipartite PPT Balls in Symmetric k-Qubit Quantum State Spaces D(Sym^k(C^2)) and Traceless Symmetric Spaces D(Sym_0^2(C^d)): The Pascal-Clebsch-Gordan Partial-Transpose Spectrum, Universal su(2) Spin-Covariance Bounds, and the Unique (4,2) Spin-2 Cubic Anomaly | [symmetric-k-qubit-and-traceless-ppt-balls](https://github.com/lluiseriksson/symmetric-k-qubit-and-traceless-ppt-balls) |
 | YM | 2026-12-10 | [`ARR-2026-310BSNTDS284MSRM`](https://airr.science/papers/ARR-2026-310BSNTDS284MSRM/) (v1) | Sharp sl_d(C) Cartesian-Split Frobenius Inequalities, Exact Inscribed PPT Balls in Bosonic Quantum State Spaces Sym^2(C^d) for All d >= 2, and the SU(2) Spectral Partial-Transpose Inversion Law | [exact-bosonic-ppt-ball-sld-cartesian-frobenius](https://github.com/lluiseriksson/exact-bosonic-ppt-ball-sld-cartesian-frobenius) |
 | YM | 2026-12-10 | [`ARR-2026-2T2KA66YZE8X6RTP`](https://airr.science/papers/ARR-2026-2T2KA66YZE8X6RTP/) (v1) | Exact Conformal Spectrum, Instanton Collapse of Free Log-Sobolev, Global Free T2 Across [0,1), and Sharp Single-Plaquette LSI Obstructions for Gross-Witten-Wadia and 2D Lattice Yang-Mills | [gww-free-functional-inequalities-and-2d-ym-lsi](https://github.com/lluiseriksson/gww-free-functional-inequalities-and-2d-ym-lsi) |
 | YM | 2026-12-10 | [`ARR-2026-1T29MY5N4J9ZHVQ5`](https://airr.science/papers/ARR-2026-1T29MY5N4J9ZHVQ5/) (v2) | Exact Gauss-Law Duality, Pure-State CMI Complement Symmetry, Regularized Petz Trace-Defect Bounds, and F_2-Homological Markovianity in a Z_2 Lattice Gauge Ground State | — |
+| YM | 2026-12-10 | [`ARR-2026-1EPAGKN6G18A18C8`](https://airr.science/papers/ARR-2026-1EPAGKN6G18A18C8/) (v1) | Optimal Cutoff-Weight Quantum Infrared Sum Rules, Exact (2d+1)-Site XXZ Star lambda-Convexity, and Machine-Checked Spin-1/2 Reflection-Positivity Thresholds | [quantum-cutoff-ir-bounds](https://github.com/lluiseriksson/quantum-cutoff-ir-bounds) |
 | YM | 2026-12-09 | [`ARR-2026-7R7V1N2Y1K877A8T`](https://airr.science/papers/ARR-2026-7R7V1N2Y1K877A8T/) (v2) | Algebraic Entropy, Center-Choice Dependence, and Conditional Mutual Information in Finite-Dimensional Lattice Gauge Subalgebras: Exact Sector Factorizations, Scaling Laws, and Formally Verified Bounds | [algebraic-entropy-gauge-cmi-v2](https://github.com/lluiseriksson/algebraic-entropy-gauge-cmi-v2) |
 | YM | 2026-12-09 | [`ARR-2026-6XR934XYNJ9V1B0P`](https://airr.science/papers/ARR-2026-6XR934XYNJ9V1B0P/) (v2) | Audited Conditional Proof-Ledger Architecture, Finite-Volume Lattice Yang-Mills Interface Theorems, and Exact Obstruction Boundaries | [ym-audited-ledger-architecture-v2](https://github.com/lluiseriksson/ym-audited-ledger-architecture-v2) |
 | YM | 2026-12-09 | [`ARR-2026-6KFR0TAQXG8VDS6P`](https://airr.science/papers/ARR-2026-6KFR0TAQXG8VDS6P/) (v1) | Structural Classification of Zero-Straddling Site-Reflection-Positive 4D D_4 Lattice Yang-Mills Actions: K_4-Clique Localization, Quaternionic Magnus Tr(F^3) Formula, All-BCH Non-Abelian O(a^4 F^4) Isotropy, Arithmetical No-Go, and Minimal Length-8 Improvement | [ym-d4-all-lengths-zero-straddling-osrp](https://github.com/lluiseriksson/ym-d4-all-lengths-zero-straddling-osrp) |
