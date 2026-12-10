@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **335** · **Latest numbered frontier deposit:** **`YM-254`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **339** · **Latest numbered frontier deposit:** **`YM-256`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,14 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-254` · 115 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-256` · 117 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-256 | 2026-12-10 | [`ARR-2026-5B7GJ824969W5ARQ`](https://airr.science/papers/ARR-2026-5B7GJ824969W5ARQ/) (v1) | Complete Classification of Nonnegative Entropic Ricci Curvature for Finite Coxeter Groups and High-Girth Transposition Graphs via Parabolic Localization | — |
+| YM-255 | 2026-12-10 | [`ARR-2026-7CSENQWT9N8GMTYS`](https://airr.science/papers/ARR-2026-7CSENQWT9N8GMTYS/) (v1) | Exact Entropic Ricci Curvature Scaling Order Theta(1/(n log n)) for Random Transpositions on S_n and Negative-Curvature Collapse of Star Transpositions | — |
 | YM-254 | 2026-12-09 | [`ARR-2026-4GVAE3AFKS9ADRFT`](https://airr.science/papers/ARR-2026-4GVAE3AFKS9ADRFT/) (v1) | The Re-entrant Geodesic Wasserstein Phase Transition in the Gross-Witten-Wadia Model, Exact Antipodal Instanton Ceiling 2 beta / pi^2, and the One-Cut Topological Dichotomy for Free Circular Transportation | — |
 | YM-253 | 2026-12-09 | [`ARR-2026-15X7QVE1BQ866T9W`](https://airr.science/papers/ARR-2026-15X7QVE1BQ866T9W/) (v1) | The Exact Free Functional-Inequality Phase Diagram of the Gross-Witten-Wadia Model: Bergman-Mobius Diagonalization, Critical Logarithmic Collapse at beta_c = 1, and Universal Topological Gap-Saddle Breakdown on the Circle | — |
 | YM-252 | 2026-12-09 | [`ARR-2026-43JF6KPFX29KJBGJ`](https://airr.science/papers/ARR-2026-43JF6KPFX29KJBGJ/) (v1) | Complete Resolution of Popescu's Free Circular T(1/2), LSI(1/2), and HWI(1/2) Conjectures, Exact Determinant Disintegration for U(N), and Spectral-Gap Separation on Classical Compact Lie Groups | — |
@@ -130,10 +132,12 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 118 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 120 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-10 | [`ARR-2026-310BSNTDS284MSRM`](https://airr.science/papers/ARR-2026-310BSNTDS284MSRM/) (v1) | Sharp sl_d(C) Cartesian-Split Frobenius Inequalities, Exact Inscribed PPT Balls in Bosonic Quantum State Spaces Sym^2(C^d) for All d >= 2, and the SU(2) Spectral Partial-Transpose Inversion Law | [exact-bosonic-ppt-ball-sld-cartesian-frobenius](https://github.com/lluiseriksson/exact-bosonic-ppt-ball-sld-cartesian-frobenius) |
+| YM | 2026-12-10 | [`ARR-2026-2T2KA66YZE8X6RTP`](https://airr.science/papers/ARR-2026-2T2KA66YZE8X6RTP/) (v1) | Exact Conformal Spectrum, Instanton Collapse of Free Log-Sobolev, Global Free T2 Across [0,1), and Sharp Single-Plaquette LSI Obstructions for Gross-Witten-Wadia and 2D Lattice Yang-Mills | [gww-free-functional-inequalities-and-2d-ym-lsi](https://github.com/lluiseriksson/gww-free-functional-inequalities-and-2d-ym-lsi) |
 | YM | 2026-12-09 | [`ARR-2026-7R7V1N2Y1K877A8T`](https://airr.science/papers/ARR-2026-7R7V1N2Y1K877A8T/) (v2) | Algebraic Entropy, Center-Choice Dependence, and Conditional Mutual Information in Finite-Dimensional Lattice Gauge Subalgebras: Exact Sector Factorizations, Scaling Laws, and Formally Verified Bounds | [algebraic-entropy-gauge-cmi-v2](https://github.com/lluiseriksson/algebraic-entropy-gauge-cmi-v2) |
 | YM | 2026-12-09 | [`ARR-2026-6XR934XYNJ9V1B0P`](https://airr.science/papers/ARR-2026-6XR934XYNJ9V1B0P/) (v2) | Audited Conditional Proof-Ledger Architecture, Finite-Volume Lattice Yang-Mills Interface Theorems, and Exact Obstruction Boundaries | [ym-audited-ledger-architecture-v2](https://github.com/lluiseriksson/ym-audited-ledger-architecture-v2) |
 | YM | 2026-12-09 | [`ARR-2026-6KFR0TAQXG8VDS6P`](https://airr.science/papers/ARR-2026-6KFR0TAQXG8VDS6P/) (v1) | Structural Classification of Zero-Straddling Site-Reflection-Positive 4D D_4 Lattice Yang-Mills Actions: K_4-Clique Localization, Quaternionic Magnus Tr(F^3) Formula, All-BCH Non-Abelian O(a^4 F^4) Isotropy, Arithmetical No-Go, and Minimal Length-8 Improvement | [ym-d4-all-lengths-zero-straddling-osrp](https://github.com/lluiseriksson/ym-d4-all-lengths-zero-straddling-osrp) |
