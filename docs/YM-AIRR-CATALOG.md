@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **319** · **Latest numbered frontier deposit:** **`YM-246`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **320** · **Latest numbered frontier deposit:** **`YM-246`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -232,12 +232,13 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-11-27 | [`ARR-2026-122QQ7Z79D8N7R1E`](https://airr.science/papers/ARR-2026-122QQ7Z79D8N7R1E/) (v1) | Torus-Holonomy Obstructions, Complex-vs-Real Signing Dichotomies, and Clifford-Cube Lifting Beyond Huang | [torus-holonomy-unitary-signings-beyond-huang](https://github.com/lluiseriksson/torus-holonomy-unitary-signings-beyond-huang) |
 | YM | 2026-11-26 | [`ARR-2026-6H3EBH0NN99BJTTE`](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/) (v1) | Exact Dilogarithm Higher-Loop Collapse, All-Moments Gravitational-Clock Tauberian Law, and Matter-Content Sign Barrier in Null-Cone Quantum Gravity | [null-cone-gravity-sharp-resummation-tauberian](https://github.com/lluiseriksson/null-cone-gravity-sharp-resummation-tauberian) |
 
-## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 58 papers)
+## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 59 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | LQCD | 2026-12-08 | [`ARR-2026-5PRNMQJCHV91GVE4`](https://airr.science/papers/ARR-2026-5PRNMQJCHV91GVE4/) (v1) | Ghost-Free O(a^4) Osterwalder-Seiler Reflection Positivity, Exact 5/8 Optical Screening of the Static Quark Potential, Tetrahedral K_4 Mass-Gap Bounds, and SU(3) Rotational Restoration on the 4D D_4 Lattice | [d4-ym-reflection-positivity-static-quark-potential-and-mass-gap](https://github.com/lluiseriksson/d4-ym-reflection-positivity-static-quark-potential-and-mass-gap) |
 | LQCD | 2026-12-08 | [`ARR-2026-3W6P35E7QP93TV2F`](https://airr.science/papers/ARR-2026-3W6P35E7QP93TV2F/) (v1) | Exact O(a^4)-Accurate and O(a^4)-Isotropic Elementary-Plaquette Field-Strength Clover Tensor F_{mu nu}^{D_4,*}, Self-Dual Chiral Algebra, 0-+ Pseudoscalar Glueball, and Non-Abelian BPST Instanton Scaling on Four-Dimensional D_4 | [d4-ym-oa4-isotropic-clover-topology-and-bpst-instanton](https://github.com/lluiseriksson/d4-ym-oa4-isotropic-clover-topology-and-bpst-instanton) |
+| LQCD | 2026-12-08 | [`ARR-2026-2K52VB3D0G89ZRB5`](https://airr.science/papers/ARR-2026-2K52VB3D0G89ZRB5/) (v1) | Exact W(F_4) Universality of the Energy-Momentum Tensor, Elementary-Triangle Shear Construction, O(a^4)-Isotropic K_3 Clover, Small-Flow-Time Suzuki Expansion, and Non-Perturbative 4D SU(3) Renormalization Isotropy on the D_4 Lattice | [d4-ym-emt-wf4-universality-and-suzuki-gradient-flow](https://github.com/lluiseriksson/d4-ym-emt-wf4-universality-and-suzuki-gradient-flow) |
 | LQCD | 2026-12-06 | [`ARR-2026-376DG2KD309J4SMZ`](https://airr.science/papers/ARR-2026-376DG2KD309J4SMZ/) (v1) | Quantum Coleman-Weinberg CP^2 Condensation, Exact Weak/Strong-Coupling Plaquette Dualities, Negative SU(3) K_4 Baryon Sign Flip, and the Finite-Beta SU(3) Quantum Phase Diagram of O(a^2)-Improved D_4 Lattice Yang-Mills | [d4-ym-sun-quantum-phase](https://github.com/lluiseriksson/d4-ym-sun-quantum-phase) |
 | LQCD | 2026-12-01 | [`ARR-2026-77Z7PB3RQK8SNAEV`](https://airr.science/papers/ARR-2026-77Z7PB3RQK8SNAEV/) (v1) | Exact 1D Polyakov-Chiral Anti-Correlation and Non-Perturbative 4D Bakry-Emery Cross-Covariance Bounds in Staggered Lattice QCD | — |
 | LQCD | 2026-12-01 | [`ARR-2026-0QGVEMW0D78A8B2M`](https://airr.science/papers/ARR-2026-0QGVEMW0D78A8B2M/) (v1) | Exact Non-Perturbative Bounds for Finite-Temperature Spatial Screening Correlators and Thermal Screening Masses in Lattice QCD: Non-Vanishing Chiral-Limit Matsubara Floor, Z_N Center-Sector Splitting, and 4 arcsinh(m) Bakry-Emery Concentration | — |
