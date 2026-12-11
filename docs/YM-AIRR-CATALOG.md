@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **349** · **Latest numbered frontier deposit:** **`YM-260`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **350** · **Latest numbered frontier deposit:** **`YM-260`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -136,10 +136,13 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 127 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 130 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-11 | [`ARR-2026-4F24313TF996VSTG`](https://airr.science/papers/ARR-2026-4F24313TF996VSTG/) (v2) | Geodesic Convexity, Exact O'Neill--Bakry--Emery Orbit-Space Geometry, and Structural Limits of Curvature Methods for Lattice Yang--Mills Theory | [geodesic-convexity-ym-curvature-limits-v2](https://github.com/lluiseriksson/geodesic-convexity-ym-curvature-limits-v2) |
+| YM | 2026-12-11 | [`ARR-2026-4BE8FD7SB68DC9Q1`](https://airr.science/papers/ARR-2026-4BE8FD7SB68DC9Q1/) (v1) | Boson-Fermion Supersymmetric (d -> -d) 4F3 Racah Partial-Transpose Duality, Exact Compact su(2) Fermionic Entanglement Geometry on D(Lambda^k(C^d)), Universal PPT Collapse with Cut-Reversal and k - r = 5 Channel Transition, and the Exact (4,2) Four-Metric vs. Water-Filling Dichotomy | [boson-fermion-racah-partial-transpose-duality](https://github.com/lluiseriksson/boson-fermion-racah-partial-transpose-duality) |
+| YM | 2026-12-11 | [`ARR-2026-2KDX6T0J7Y9348TM`](https://airr.science/papers/ARR-2026-2KDX6T0J7Y9348TM/) (v2) | Petz Recoverability Versus Wilson-Loop Diagnostics in (2+1)D Z2 Lattice Gauge Theory: Exact Plaquette Duality, Universal Loop-Algebra Obstructions, and Formally Verified Bounds | [z2-lgt-petz-vs-wilson-v2](https://github.com/lluiseriksson/z2-lgt-petz-vs-wilson-v2) |
 | YM | 2026-12-10 | [`ARR-2026-7QXF52VMVG9TN8XC`](https://airr.science/papers/ARR-2026-7QXF52VMVG9TN8XC/) (v1) | Spectral Reflection-Positivity Trace-Ratio Bounds, Exact Kummer–Turán Decomposition, and Breaking the Theta(N^2) Fröhlich–Simon–Spencer Barrier to Linear O(alpha N) Scaling for Projective Spin Models FP^{N-1} | [projective-spectral-rp-ir-bounds](https://github.com/lluiseriksson/projective-spectral-rp-ir-bounds) |
 | YM | 2026-12-10 | [`ARR-2026-7GMYV3Z39S8FDBFR`](https://airr.science/papers/ARR-2026-7GMYV3Z39S8FDBFR/) (v1) | Unconditional Resolution of the Real Rank-2 Permanent-on-Top Conjecture via SU(2) Clebsch-Gordan Parity-Involution Matrix Sum-of-Squares | — |
 | YM | 2026-12-10 | [`ARR-2026-3XXRNV28659VS9SR`](https://airr.science/papers/ARR-2026-3XXRNV28659VS9SR/) (v1) | Order-8 Refutation of the Real Permanent-on-Top Conjecture via D_4d Square Antiprisms and an Exact All-Even-k Chebyshev-Catalan Bifurcation Law | — |
@@ -334,7 +337,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 40 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 38 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -370,11 +373,9 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-02-12 | [`ARR-2026-09869HXY878C7V5J`](https://airr.science/papers/ARR-2026-09869HXY878C7V5J/) (v1) | Uniform Coercivity, Pointwise Large-Field Suppression, and Conditional Closure of the Lattice Yang-Mills Mass Gap at Weak Coupling in d = 4 | — |
 | Core | 2026-02-09 | [`ARR-2026-3TG8KQ8WTF9M4SP7`](https://airr.science/papers/ARR-2026-3TG8KQ8WTF9M4SP7/) (v1) | Uniform Log-Sobolev Inequality and Mass Gap for Lattice Yang-Mills Theory: A Conditional Reduction | — |
 | Core | 2026-02-08 | [`ARR-2026-6RKVSY9K529RTVRV`](https://airr.science/papers/ARR-2026-6RKVSY9K529RTVRV/) (v1) | Uniform Poincare Inequality for Lattice Yang-Mills Theory Via Multiscale Martingale Decomposition | — |
-| Core | 2026-02-08 | [`ARR-2026-4F24313TF996VSTG`](https://airr.science/papers/ARR-2026-4F24313TF996VSTG/) (v1) | Geodesic Convexity and Structural Limits of Curvature Methods for the Yang-Mills Mass Gap on the Lattice | — |
 | Core | 2026-02-08 | [`ARR-2026-46C3FRWKDN91YBNR`](https://airr.science/papers/ARR-2026-46C3FRWKDN91YBNR/) (v1) | The Yang-Mills Mass Gap on the Lattice: A Conditional Reduction via Witten Laplacian and Constructive Renormalization | — |
 | Core | 2026-02-08 | [`ARR-2026-0G3K2JDS6F93CTZJ`](https://airr.science/papers/ARR-2026-0G3K2JDS6F93CTZJ/) (v1) | The Yang-Mills Mass Gap on the Lattice: A Conditional Synthesis | — |
 | Core | 2026-02-08 | [`ARR-2026-00YSQD5FFQ8Y99ZZ`](https://airr.science/papers/ARR-2026-00YSQD5FFQ8Y99ZZ/) (v1) | Morse-Bott Spectral Reduction and the Yang-Mills Mass Gap on the Lattice | — |
 | Core | 2026-02-07 | [`ARR-2026-7PY68QESR297W938`](https://airr.science/papers/ARR-2026-7PY68QESR297W938/) (v1) | Gradient Flow Monotonicity and the Yang-Mills Mass Gap: A Conditional Reduction via Spectral Methods | — |
 | Core | 2026-02-07 | [`ARR-2026-1FKXRMCZSH9NHSY7`](https://airr.science/papers/ARR-2026-1FKXRMCZSH9NHSY7/) (v1) | Yang-Mills Existence and Mass Gap: A Framework via Anomaly Algebra, Gradient-Flow Spectral Methods, and Quantum Information | — |
 | Core | 2026-01-14 | [`ARR-2026-6XR3EE53GH8E49RH`](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/) (v1) | Cmi-Based Recoverability Versus Wilson-Loop Diagnostics in Z2 Lattice Gauge Theory (2+1D): Exact Diagonalization Benchmark on Small Open Lattices | — |
-| Core | 2026-01-13 | [`ARR-2026-2KDX6T0J7Y9348TM`](https://airr.science/papers/ARR-2026-2KDX6T0J7Y9348TM/) (v1) | Petz Recoverability Versus Wilson-Loop Diagnostics in Z2 Lattice Gauge Theory (2+1D): Exact Diagonalization Benchmark on Small Open Lattices | — |
