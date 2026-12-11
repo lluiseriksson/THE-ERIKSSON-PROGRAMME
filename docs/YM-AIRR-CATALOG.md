@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **350** · **Latest numbered frontier deposit:** **`YM-260`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **351** · **Latest numbered frontier deposit:** **`YM-261`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-260` · 121 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-261` · 122 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-261 | 2026-12-11 | [`ARR-2026-0B3B8JXX3B8EZBY2`](https://airr.science/papers/ARR-2026-0B3B8JXX3B8EZBY2/) (v1) | Fractional Four-Cycle Bochner-Bregman Decomposition, All-Field Near-Dobrushin Entropic Ricci Curvature, and Critical Collapse of Ising and Curie-Weiss Glauber Dynamics | [entropic-ricci-ising-4cycle-dobrushin](https://github.com/lluiseriksson/entropic-ricci-ising-4cycle-dobrushin) |
 | YM-260 | 2026-12-10 | [`ARR-2026-0GP95AWAMR9YP9G4`](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/) (v1) | The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse | — |
 | YM-259 | 2026-12-10 | [`ARR-2026-4NP808DGZP9JFS3C`](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/) (v1) | Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs | — |
 | YM-258 | 2026-12-10 | [`ARR-2026-6JAJ26C2XC8WYRZZ`](https://airr.science/papers/ARR-2026-6JAJ26C2XC8WYRZZ/) (v1) | Exact Entropic Ricci Curvature of Complete Graphs, Weighted Independent-Update Chains, and Potts Semigroups | — |
