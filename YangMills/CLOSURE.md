@@ -1,15 +1,16 @@
 # Yang–Mills Programme — Archival Closure (`v1.0`) & Active December 2026 Continuation
 
-> **ACTIVE FRONTIER CONTINUATION (`2026-12-02`):** The `yang-mills-archive-v1.0` (`2026-11-23`) checkpoint documented below remains frozen and citable as the historical `~0.1%` baseline (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs). On `2026-11-28`, active Yang–Mills research resumed under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme onto the active **`~1%–2%` constructive-RG frontier**: **35 new standalone Lean 4.36.0 frontier repositories** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`) and **359 unique live AIRR.SCIENCE YM/LGT manuscripts** (through **`YM-264`**).
+> **ACTIVE FRONTIER CONTINUATION (`2026-12-12`):** The `yang-mills-archive-v1.0` (`2026-11-23`) checkpoint documented below remains frozen and citable as the historical `~0.1%` baseline (`YangMillsCore`, Lean `v4.29.0-rc6`, 8466 jobs). Since `2026-11-28`, active Yang–Mills research has continued under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme onto the active **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**: **`3243` CI-verified Lean `4.36.0` modules** (`11,961` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`, including `35` standalone YM frontier repos [`416` thms] and `228` AIRR certificates [`2,155` thms], plus `CERT-1..320`) and **`359` unique live AIRR.SCIENCE YM/LGT manuscripts** (`125` YM-numbered through **`YM-264`** + Gen 4 Cycles #32–#34).
 >
 > - **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](../docs/FRONTIER-2026-12.md)
 > - **Complete 359-Paper AIRR Catalog:** [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md)
 > - **Machine-Readable Frontier Manifest:** [`docs/FRONTIER-STATE-2026-12.json`](../docs/FRONTIER-STATE-2026-12.json)
+> - **Interactive Dashboard:** [`https://lluiseriksson.github.io/THE-ERIKSSON-PROGRAMME/dashboard/`](https://lluiseriksson.github.io/THE-ERIKSSON-PROGRAMME/dashboard/)
 > - **Updated Satellite & Frontier Fleet:** [`SATELLITES.md`](../SATELLITES.md)
 >
 > *Epistemic boundary unchanged:* no 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is claimed; M4–M5 remain open mathematics (`0%` proved).
 
-**Archival date:** 2026-11-23 · **Active continuation synchronized:** 2026-12-02  
+**Archival date:** 2026-11-23 · **Active continuation synchronized:** 2026-12-12  
 **Archival release tag:** `yang-mills-archive-v1.0` (frozen Lean core commit `6b54eca695e96b3038ceda18276c4e28fb45983f`)  
 **Archival overview manuscript (PDF + TeX, AIRR v3):** [`papers/yang-mills-archival-overview/yang_mills_archival_overview.pdf`](../papers/yang-mills-archival-overview/yang_mills_archival_overview.pdf) · [`ARR-2026-7DYZAEKGJP8FPTJ1` v3](https://airr.science/notes/ARR-2026-7DYZAEKGJP8FPTJ1/versions/v3/)  
 **Canonical Lean core contract:** [`project-state.json`](../project-state.json)  
