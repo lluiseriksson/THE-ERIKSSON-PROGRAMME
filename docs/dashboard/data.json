@@ -3,17 +3,17 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-12",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6, 2854 oracle readouts) + FrontierLean vendored & CI-verified (Lean v4.36.0: 3,288 modules, 12,218 theorems, 3,020 flagship bridges [9,510 thms] + 35 standalone YM repos [416 thms] + 233 AIRR certificates [2,292 thms], 0 sorry, 0 Classical.choice) + AST-pure zero-float CERT-1..324 (021313cdb2f43b71) + 367 live AIRR.SCIENCE YM/LGT papers (128 YM-numbered through YM-267 + Gen 4 Cycles #32-#39).",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (3,288 Lean 4.36.0 modules, 12,218 theorems, 3,020 bridges, 35 repos, 233 AIRR certs) + AST-pure zero-float Z/Q CERT-1..324",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6, 2854 oracle readouts) + FrontierLean vendored & CI-verified (Lean v4.36.0: 3,310 modules, 12,298 theorems, 3,040 flagship bridges [9,570 thms] + 35 standalone YM repos [416 thms] + 235 AIRR certificates [2,312 thms], 0 sorry, 0 Classical.choice) + AST-pure zero-float CERT-1..326 (9851cb07bf939c3a) + 374 live AIRR.SCIENCE YM/LGT papers (133 YM-numbered through YM-275 + Gen 4 Cycles #32-#41).",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (3,310 Lean 4.36.0 modules, 12,298 theorems, 3,040 bridges, 35 repos, 235 AIRR certs) + AST-pure zero-float Z/Q CERT-1..326",
     "clay_distance": "~2.0% (1.5%-2.5%) constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
     "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
     "frontier": "Intermediate-coupling bridge between 4D D4 Cycle #28 zero-margin direct strictly OS-RP Balaban existence (4-shell 4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5, n=7 sweep) and Color-0 W1-Dobrushin strong/intermediate mass-gap basin (19 consecutive groups SU(2..20) > 1/pi^2 zero-seed, uniform All-N C_0 = 1.883 < 1.90, Dual-Gauge BBG SU(3) Wilson 0.66250), complemented by Gen 4 Cycle #34 linear-exponent all-coupling 2D lattice Yang-Mills dyadic-RG LSI (ARR-2026-4YCG5SA1MT9FF94A, 8.75/10 all-time record); hRpoly remains open in YangMillsCore.",
     "research_updates": [
       {
-        "title": "FrontierLean v4.36.0 Suite Reaches 3,288 Zero-Axiom Modules, 3,020 Flagship Bridges & 12,218 Theorems (CERT-1..324, 367 Live AIRR Papers through YM-267)",
+        "title": "FrontierLean v4.36.0 Suite Reaches 3,310 Zero-Axiom Modules, 3,040 Flagship Bridges & 12,298 Theorems (CERT-1..326, 374 Live AIRR Papers through YM-275)",
         "date": "2026-12-12",
-        "status": "3,288/3,288 Lean 4.36.0 modules (12,218 thms, 0 sorry, 0 Classical.choice: 3,020 bridges [9,510t] + 35 YM repos [416t] + 233 AIRR certs [2,292t]), CERT-1..324 (021313cdb2f43b71), 367 AIRR papers (YM-267).",
-        "note": "Full continuous CI-verified expansion of FrontierLean/ under leanprover/lean4:v4.36.0 (-DwarningAsError=true, 0 sorry, 0 custom axioms, 0 Classical.choice) passing 12,200 zero-axiom theorems (12,218) and 3,020 flagship bridges, paired with AST-pure zero-float Z/Q certificate chain CERT-1..324 (master_sha256_16 = 021313cdb2f43b71) and 367 indexed AIRR.SCIENCE YM/LGT records through YM-267 (newly vendoring 8.75/10 ARR-2026-7YF9V9MV4A87E8ZH [24t], 8.40/10 ARR-2026-2JA945AMT78HD800 [20t], and 8.30/10 ARR-2026-5JYXPHMCR18PXBSA [30t]).",
+        "status": "3,310/3,310 Lean 4.36.0 modules (12,298 thms, 0 sorry, 0 Classical.choice: 3,040 bridges [9,570t] + 35 YM repos [416t] + 235 AIRR certs [2,312t]), CERT-1..326 (9851cb07bf939c3a), 374 AIRR papers (YM-275).",
+        "note": "Full continuous CI-verified expansion of FrontierLean/ under leanprover/lean4:v4.36.0 (-DwarningAsError=true, 0 sorry, 0 custom axioms, 0 Classical.choice) passing 3,300 modules (3,310) and 2,300 AIRR theorems (2,312), paired with AST-pure zero-float Z/Q certificate chain CERT-1..326 (master_sha256_16 = 9851cb07bf939c3a) and 374 indexed AIRR.SCIENCE YM/LGT records through YM-275 (newly vendoring 8.50/10 Cycle #41 ARR-2026-5X2JNZ6J7F9XW9SB [15t] and 8.00/10 YM-275 ARR-2026-1DA6JQKJGW8HJRK4 [5t]).",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/README.md"
       },
       {
