@@ -125,9 +125,9 @@ These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custo
 - [`d4-triality-ym-symanzik-dichotomy`](https://github.com/lluiseriksson/d4-triality-ym-symanzik-dichotomy) (`ARR-2026-8X7V5NFRBHVPWN9V`), [`classical-lie-gauge-matching-chasm`](https://github.com/lluiseriksson/classical-lie-gauge-matching-chasm) (`ARR-2026-2S78A1DPSE8RKAWT`), and [`spatial-z2-gibbs-transfer-bridge-v2`](https://github.com/lluiseriksson/spatial-z2-gibbs-transfer-bridge-v2) (`ARR-2026-2TTA0WSQBT89X964`).
 
 ### Cross-Programme Knowledge & Catalog Hubs
-- [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (208+ verified contributions, including all YM-RG cycles).
+- [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (31,457+ verified frontier contributions alongside 4,000+ Lean bridges in `lefttosolve-knowledge-hub`, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **359 unique YM/LGT records** (through `YM-264` & All-Time Record 8★ `YM-243` `8.40/10`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **359 unique YM/LGT records** (through `YM-264` & All-Time Record **Cycle #34 `ARR-2026-4YCG5SA1MT9FF94A` (`ym2d-dyadic-rg-lsi`, `8.75/10`)** alongside 8★ `YM-243` (`8.40/10`), Cycle #33 (`ym2d-all-coupling-lsi`, `7.30/10`), and Cycle #32 (`rp-bakry-emery-lsi-landau`, `7.00/10`), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 

@@ -19,8 +19,8 @@
 |---|---|
 | **[`FrontierLean/` (`3243` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`11,961` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
 | **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 359 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
-| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active 4D $D_4$ 24-cell OS-RP Yang–Mills, Color-0 $W_1$-Dobrushin breaking $1/\pi^2$, 1-step constructive Balaban RG threshold (`4,524.7`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open walls** |
-| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the 35 standalone Lean 4.36.0 YM frontier repos (`267` theorems) and 246 AIRR.SCIENCE YM/LGT records** |
+| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active 4D $D_4$ Cycles #1–#28 (`SU(2..20) > 1/\pi^2`, zero-margin direct OS-RP `4.22e-9`, `D4_Qsym` `6.38e-5`), Gen 4 Cycles #32–#34 (2D linear-exponent dyadic-RG LSI `8.75/10`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open walls** |
+| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `3243` `FrontierLean/` modules (`11,961` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `359` AIRR.SCIENCE YM/LGT records** |
 | **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 359 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-264`)** |
 | [Hypothesis frontier](../HYPOTHESIS_FRONTIER.md) | Assumptions still carried by the main core |
 | [Canonical proof-state JSON](../project-state.json) | The recorded main proof checkpoint; a documentation date does not replace it |
