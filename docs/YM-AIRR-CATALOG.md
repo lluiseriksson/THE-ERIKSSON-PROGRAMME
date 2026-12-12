@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **354** · **Latest numbered frontier deposit:** **`YM-261`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **359** · **Latest numbered frontier deposit:** **`YM-264`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,15 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-261` · 122 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-264` · 125 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-264 | 2026-12-12 | [`ARR-2026-6QPX81FW3V8W1RQM`](https://airr.science/papers/ARR-2026-6QPX81FW3V8W1RQM/) (v1) | Sharp thresholds for the coincidence of discrete and continuous weighted p-Hardy constants on the half-line | — |
+| YM-263 | 2026-12-12 | [`ARR-2026-45YSD0TA738JTA9Y`](https://airr.science/papers/ARR-2026-45YSD0TA738JTA9Y/) (v1) | A sharp threshold for the coincidence of discrete and continuous weighted Hardy constants on the half-line | — |
+| YM-262 | 2026-12-12 | [`ARR-2026-5R0R06W2WN8DK8GR`](https://airr.science/papers/ARR-2026-5R0R06W2WN8DK8GR/) (v1) | Certified two-sided bounds for the sharp lattice Hardy constants in dimensions d >= 9, and existence of Hardy ground states | — |
 | YM-261 | 2026-12-11 | [`ARR-2026-0B3B8JXX3B8EZBY2`](https://airr.science/papers/ARR-2026-0B3B8JXX3B8EZBY2/) (v1) | Fractional Four-Cycle Bochner-Bregman Decomposition, All-Field Near-Dobrushin Entropic Ricci Curvature, and Critical Collapse of Ising and Curie-Weiss Glauber Dynamics | [entropic-ricci-ising-4cycle-dobrushin](https://github.com/lluiseriksson/entropic-ricci-ising-4cycle-dobrushin) |
 | YM-260 | 2026-12-10 | [`ARR-2026-0GP95AWAMR9YP9G4`](https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/) (v1) | The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse | — |
 | YM-259 | 2026-12-10 | [`ARR-2026-4NP808DGZP9JFS3C`](https://airr.science/papers/ARR-2026-4NP808DGZP9JFS3C/) (v1) | Universal Fractional Triangle-Square Bochner-Bregman Decomposition and Sharp Entropic Ricci Curvature of Complete, Johnson, Grassmann, Halved-Cube, Multipartite, and Bilinear Forms Graphs | — |
@@ -137,7 +140,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 137 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 139 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -145,6 +148,8 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-11 | [`ARR-2026-6TNWJANDFS91097E`](https://airr.science/papers/ARR-2026-6TNWJANDFS91097E/) (v2) | Efron-Stein Influence Bounds, Approximate Tensorization Obstructions, and Conditional (B6) Polymer-Remainder Closure for Finite-Volume Multiscale Lattice Gauge Models | [efron-stein-polymer-influence-b6-v2](https://github.com/lluiseriksson/efron-stein-polymer-influence-b6-v2) |
 | YM | 2026-12-11 | [`ARR-2026-6RKVSY9K529RTVRV`](https://airr.science/papers/ARR-2026-6RKVSY9K529RTVRV/) (v2) | Multiscale Martingale Variance Telescoping, Exact Three-Regime Poincare Propagation, Hierarchical Block-Spin Gauge Benchmarks, and Sharp Metastability Obstructions | [multiscale-martingale-poincare-v2](https://github.com/lluiseriksson/multiscale-martingale-poincare-v2) |
 | YM | 2026-12-11 | [`ARR-2026-6RC0ZG5NW08AZ9WD`](https://airr.science/papers/ARR-2026-6RC0ZG5NW08AZ9WD/) (v2) | Conditional Ultraviolet Stability in Multiscale Lattice Gauge Circuits: Exact Balaban-Doob Martingale Telescoping, Coupled Small-/Large-Field Trapping Regions, and Sharp Threshold Counterexamples | [balaban-doob-uv-circuit-v2](https://github.com/lluiseriksson/balaban-doob-uv-circuit-v2) |
+| YM | 2026-12-11 | [`ARR-2026-4YCG5SA1MT9FF94A`](https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/) (v1) | Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization | [ym2d-dyadic-rg-lsi](https://github.com/lluiseriksson/ym2d-dyadic-rg-lsi) |
+| YM | 2026-12-11 | [`ARR-2026-4MJFWXS04X9WP8TJ`](https://airr.science/papers/ARR-2026-4MJFWXS04X9WP8TJ/) (v1) | All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory: Zero-Ricci Extension, Single-Exponential Heat-Kernel Bounds, and Center-Vacuum Metastability | [ym2d-all-coupling-lsi](https://github.com/lluiseriksson/ym2d-all-coupling-lsi) |
 | YM | 2026-12-11 | [`ARR-2026-4F24313TF996VSTG`](https://airr.science/papers/ARR-2026-4F24313TF996VSTG/) (v2) | Geodesic Convexity, Exact O'Neill--Bakry--Emery Orbit-Space Geometry, and Structural Limits of Curvature Methods for Lattice Yang--Mills Theory | [geodesic-convexity-ym-curvature-limits-v2](https://github.com/lluiseriksson/geodesic-convexity-ym-curvature-limits-v2) |
 | YM | 2026-12-11 | [`ARR-2026-4D8YXHRCYM8TXBW4`](https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/) (v1) | Schur-Averaged Fibration Log-Sobolev Inequalities for Classical Compact Lie Groups, Stiefel Manifolds, and Strong-Coupling Lattice Yang-Mills Theory | [compact-group-fibration-lsi-ym](https://github.com/lluiseriksson/compact-group-fibration-lsi-ym) |
 | YM | 2026-12-11 | [`ARR-2026-4BE8FD7SB68DC9Q1`](https://airr.science/papers/ARR-2026-4BE8FD7SB68DC9Q1/) (v1) | Boson-Fermion Supersymmetric (d -> -d) 4F3 Racah Partial-Transpose Duality, Exact Compact su(2) Fermionic Entanglement Geometry on D(Lambda^k(C^d)), Universal PPT Collapse with Cut-Reversal and k - r = 5 Channel Transition, and the Exact (4,2) Four-Metric vs. Water-Filling Dichotomy | [boson-fermion-racah-partial-transpose-duality](https://github.com/lluiseriksson/boson-fermion-racah-partial-transpose-duality) |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-11T19:25:24Z",
+  "updated_utc": "2026-12-12T04:40:47Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 416,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 354,
-    "airr_latest_ym_number": "YM-261",
-    "airr_ym_numbered_count": 122,
-    "airr_post_archive_papers": 320,
+    "airr_ym_lgt_unique_papers": 359,
+    "airr_latest_ym_number": "YM-264",
+    "airr_ym_numbered_count": 125,
+    "airr_post_archive_papers": 325,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 3221,
-    "vendored_frontier_lean_436_theorems": 11802,
-    "unified_master_bridge_theorems": 9330,
-    "bibliography_arr_2026_entries": 354,
+    "vendored_frontier_lean_436_modules": 3243,
+    "vendored_frontier_lean_436_theorems": 11961,
+    "unified_master_bridge_theorems": 9390,
+    "bibliography_arr_2026_entries": 359,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -414,6 +414,27 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-264",
+      "id": "ARR-2026-6QPX81FW3V8W1RQM",
+      "date": "2026-12-12",
+      "url": "https://airr.science/papers/ARR-2026-6QPX81FW3V8W1RQM/",
+      "title": "Sharp thresholds for the coincidence of discrete and continuous weighted p-Hardy constants on the half-line"
+    },
+    {
+      "ym_num": "YM-263",
+      "id": "ARR-2026-45YSD0TA738JTA9Y",
+      "date": "2026-12-12",
+      "url": "https://airr.science/papers/ARR-2026-45YSD0TA738JTA9Y/",
+      "title": "A sharp threshold for the coincidence of discrete and continuous weighted Hardy constants on the half-line"
+    },
+    {
+      "ym_num": "YM-262",
+      "id": "ARR-2026-5R0R06W2WN8DK8GR",
+      "date": "2026-12-12",
+      "url": "https://airr.science/papers/ARR-2026-5R0R06W2WN8DK8GR/",
+      "title": "Certified two-sided bounds for the sharp lattice Hardy constants in dimensions d >= 9, and existence of Hardy ground states"
+    },
+    {
       "ym_num": "YM-261",
       "id": "ARR-2026-0B3B8JXX3B8EZBY2",
       "date": "2026-12-11",
@@ -531,27 +552,6 @@
       "date": "2026-12-08",
       "url": "https://airr.science/papers/ARR-2026-73D425HND38APBST/",
       "title": "Exact Osterwalder-Seiler Reflection Positivity on 4D D4 and Doubly-Curved Gauge-Covariant Two-Step Karcher Renormalization with U-Varying Tree Transporters"
-    },
-    {
-      "ym_num": "YM-244",
-      "id": "ARR-2026-1FV042ES4Y8J1RW8",
-      "date": "2026-12-08",
-      "url": "https://airr.science/papers/ARR-2026-1FV042ES4Y8J1RW8/",
-      "title": "Unified Two-Step Curved-Karcher Renormalization (Q_{2,K}^{nl} o Q_{1,K}^{nl}): Cauchy-Free Direct Splitting (50-290x Curvature Collapse), Kato-Frame Curved One-Loop & Polymer Analyticity, and Volume-Uniform Osterwalder-Seiler Large-Field Peierls Suppression at m^2=0 on 4D Z^4 and tilde-D4"
-    },
-    {
-      "ym_num": "YM-243",
-      "id": "ARR-2026-08GM4VER428Q0R19",
-      "date": "2026-12-08",
-      "url": "https://airr.science/papers/ARR-2026-08GM4VER428Q0R19/",
-      "title": "Symmetrized Agmon-Combes-Thomas cosh(gamma)-1 Decay (10^8-10^13x Collapse), Curved-Background Exact Karcher-Mean Minimizer Curvature delta^2 U_K^*(V), and Unfrozen lambda_Lag(U) Complex Polymer Analyticity for Bottleneck-Free Quantum PSD FRDs at m^2=0 on 4D Z^4 and tilde-D4"
-    },
-    {
-      "ym_num": "YM-242",
-      "id": "ARR-2026-1NWNY25DD08JRBXF",
-      "date": "2026-12-08",
-      "url": "https://airr.science/papers/ARR-2026-1NWNY25DD08JRBXF/",
-      "title": "Nonlinear Constrained-Minimizer Second-Variation Curvature delta^2 U^*(V), K_II-Shifted Unfrozen One-Loop Determinant Hessians via Implicit Lagrange-Multiplier Differentiation, and Strictly Finite-Range L-Shell Quantum-Corrected Coarse PSD FRDs at m^2=0 on 4D Z^4 and tilde-D4"
     }
   ]
 }
