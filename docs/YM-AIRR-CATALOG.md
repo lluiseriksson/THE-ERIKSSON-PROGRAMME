@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-12` · **Unique live AIRR records:** **359** · **Latest numbered frontier deposit:** **`YM-264`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **361** · **Latest numbered frontier deposit:** **`YM-264`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -140,10 +140,14 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 139 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 143 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-12 | [`ARR-2026-4MFVARBEJT8NZBQY`](https://airr.science/papers/ARR-2026-4MFVARBEJT8NZBQY/) (v1) | All-Rank Antiferromagnetic SO(2k+1) Constant-Scale Mixing, Doob h-Transformed Non-Colliding Walk Monotonicity, and Linear-Exponent Log-Sobolev Inequalities on Open Boxes and Periodic Tori | [ym2d-so-odd-antiferro-lsi](https://github.com/lluiseriksson/ym2d-so-odd-antiferro-lsi) |
+| YM | 2026-12-12 | [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/) (v1) | Universal Linear-Exponent Log-Sobolev Inequalities on Periodic Two-Dimensional Tori for Every Compact Lie Group and Exact Theta(beta) Wilson Topological-Freezing Laws | [ym2d-torus-linear-lsi](https://github.com/lluiseriksson/ym2d-torus-linear-lsi) |
+| YM | 2026-12-12 | [`ARR-2026-15XPZCFB4T847870`](https://airr.science/papers/ARR-2026-15XPZCFB4T847870/) (v2) | Non-Product Doob Exposure-Filtration Influence, Marton-Samson Coupling Matrices, Sharp Exposure-Order Asymmetry, and Conditional Polymer-Remainder Bounds | [doob-gamma-coupling-influence-v2](https://github.com/lluiseriksson/doob-gamma-coupling-influence-v2) |
+| YM | 2026-12-12 | [`ARR-2026-0S1R9TEN1580VT82`](https://airr.science/papers/ARR-2026-0S1R9TEN1580VT82/) (v2) | Finite-Graph DLR Gibbs Specifications, Dobrushin Interdependence Contraction, Conditional Zegarlinski Sweeping, and Sharp Free-vs.-Fixed Boundary Separation Obstructions | [dlr-specification-boundary-uniformity-v2](https://github.com/lluiseriksson/dlr-specification-boundary-uniformity-v2) |
 | YM | 2026-12-11 | [`ARR-2026-7KD2K4ZNQT85E84P`](https://airr.science/papers/ARR-2026-7KD2K4ZNQT85E84P/) (v1) | Uniform-in-Field Riemannian Log-Sobolev Inequalities for von Mises-Fisher Measures and High-Temperature Lattice O(N) Spin Models Beyond N/(2 Delta) | [vmf-on-sharp-lsi](https://github.com/lluiseriksson/vmf-on-sharp-lsi) |
 | YM | 2026-12-11 | [`ARR-2026-6TNWJANDFS91097E`](https://airr.science/papers/ARR-2026-6TNWJANDFS91097E/) (v2) | Efron-Stein Influence Bounds, Approximate Tensorization Obstructions, and Conditional (B6) Polymer-Remainder Closure for Finite-Volume Multiscale Lattice Gauge Models | [efron-stein-polymer-influence-b6-v2](https://github.com/lluiseriksson/efron-stein-polymer-influence-b6-v2) |
 | YM | 2026-12-11 | [`ARR-2026-6RKVSY9K529RTVRV`](https://airr.science/papers/ARR-2026-6RKVSY9K529RTVRV/) (v2) | Multiscale Martingale Variance Telescoping, Exact Three-Regime Poincare Propagation, Hierarchical Block-Spin Gauge Benchmarks, and Sharp Metastability Obstructions | [multiscale-martingale-poincare-v2](https://github.com/lluiseriksson/multiscale-martingale-poincare-v2) |
@@ -350,7 +354,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 34 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 32 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -376,10 +380,8 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-02-17 | [`ARR-2026-5E8SDS6DM8826ABE`](https://airr.science/papers/ARR-2026-5E8SDS6DM8826ABE/) (v1) | Ultraviolet Stability of Wilson-Loop Expectations in 4D Lattice Yang-Mills Theory Via Multiscale Gradient-Flow Smoothing | — |
 | Core | 2026-02-14 | [`ARR-2026-70T922KQ6294MT24`](https://airr.science/papers/ARR-2026-70T922KQ6294MT24/) (v1) | RG-Cauchy Summability for Blocked Observables in 4d Lattice Yang-Mills Theory via Balaban's Renormalization Group — a Conditional Summability Theorem | — |
 | Core | 2026-02-14 | [`ARR-2026-5FCQWZC9RM9TF9DV`](https://airr.science/papers/ARR-2026-5FCQWZC9RM9TF9DV/) (v1) | The Balaban—Dimock Structural Package: Derivation of Polymer Representation, Oscillation Bounds, and Large-Field Suppression for Lattice Yang—Mills Theory from Primary Sources | — |
-| Core | 2026-02-14 | [`ARR-2026-15XPZCFB4T847870`](https://airr.science/papers/ARR-2026-15XPZCFB4T847870/) (v1) | Doob Influence Bounds for Polymer Remainders in 4D Lattice Yang-Mills Renormalization — a Corrected and Conditional Influence Bound | — |
 | Core | 2026-02-12 | [`ARR-2026-62METTRRHF9Q081B`](https://airr.science/papers/ARR-2026-62METTRRHF9Q081B/) (v1) | Integrated Cross-Scale Derivative Bounds for Wilson Lattice Gauge Theory: Closing the Log-Sobolev Gap — a Conditional and Windowed Closure | — |
 | Core | 2026-02-12 | [`ARR-2026-2695DMHYEK9NEBXD`](https://airr.science/papers/ARR-2026-2695DMHYEK9NEBXD/) (v1) | Interface Lemmas for the Multiscale Proof of the Lattice Yang-Mills Mass Gap | — |
-| Core | 2026-02-12 | [`ARR-2026-0S1R9TEN1580VT82`](https://airr.science/papers/ARR-2026-0S1R9TEN1580VT82/) (v1) | DLR-Uniform Log-Sobolev Inequality and Mass Gap for Lattice Yang—Mills at Weak Coupling: a Conditional and Windowed Reduction | — |
 | Core | 2026-02-12 | [`ARR-2026-09869HXY878C7V5J`](https://airr.science/papers/ARR-2026-09869HXY878C7V5J/) (v1) | Uniform Coercivity, Pointwise Large-Field Suppression, and Conditional Closure of the Lattice Yang-Mills Mass Gap at Weak Coupling in d = 4 | — |
 | Core | 2026-02-09 | [`ARR-2026-3TG8KQ8WTF9M4SP7`](https://airr.science/papers/ARR-2026-3TG8KQ8WTF9M4SP7/) (v1) | Uniform Log-Sobolev Inequality and Mass Gap for Lattice Yang-Mills Theory: A Conditional Reduction | — |
 | Core | 2026-02-08 | [`ARR-2026-46C3FRWKDN91YBNR`](https://airr.science/papers/ARR-2026-46C3FRWKDN91YBNR/) (v1) | The Yang-Mills Mass Gap on the Lattice: A Conditional Reduction via Witten Laplacian and Constructive Renormalization | — |

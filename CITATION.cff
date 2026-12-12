@@ -14,23 +14,25 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
-  suite (FrontierLean: 3243 standalone verified modules, 11961
-  theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice; AST-pure
-  zero-float CERT-1..320) and 359 open-access Yang-Mills and lattice
-  gauge theory manuscripts on AIRR.SCIENCE (125 YM-numbered through
-  YM-264, ARR-2026-6QPX81FW3V8W1RQM). Verified results span the Kotecky-Preiss / Mayer
-  cluster-expansion engine, volume-uniform strong-coupling Wilson-loop area laws,
-  4D D4 (24-cell) exact O(a^2) SO(4) isotropy and 24-mirror W(F4) OS reflection
-  positivity, exterior-power V_ext / heat-kernel center eradication and universal
-  Farkas obstructions, Cycles #1-#28 zero-margin direct strictly OS-RP infinite-volume
-  Balaban existence (4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5) and
-  zero-seed Color-0 W1-Dobrushin bounds breaking Douglas-Kazakov 1/pi^2 across
-  19 consecutive groups SU(2..20) (uniform All-N C_0 = 1.883, Dual-Gauge BBG SU(3)
-  Wilson 0.66250), O'Neill-Faddeev-Popov gauge-orbit curvature, Cayley-Sylvester
-  isospectral RG, and Gen 4 Cycles #32-#34 including linear-exponent all-coupling
-  2D lattice Yang-Mills LSI via multiscale dyadic renormalization
-  (ARR-2026-4YCG5SA1MT9FF94A, 8.75/10). No 4D continuum limit (a -> 0),
-  OS/Wightman reconstruction, or Clay Millennium Prize solution is claimed.
+  suite (FrontierLean: 3265 standalone verified modules, 12084
+  theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice) and
+  361 open-access Yang-Mills and lattice gauge theory manuscripts
+  on AIRR.SCIENCE (through YM-264, ARR-2026-6QPX81FW3V8W1RQM). Verified
+  results span the Kotecky-Preiss / Mayer cluster-expansion engine,
+  volume-uniform strong-coupling Wilson-loop area laws, 4D D4 (24-cell)
+  exact O(a^2) SO(4) isotropy and 24-mirror W(F4) OS reflection positivity,
+  exterior-power V_ext / heat-kernel center eradication and universal Farkas
+  obstructions, zero-seed Color-0 W1-Dobrushin bounds breaking
+  Douglas-Kazakov 1/pi^2 across ALL SU(2..7) (including first zero-seed
+  SU(7) HK > 1/pi^2 at 0.104268 and 6-line Barta-SL SU(2) Wilson
+  beta=0.28972 = 98.21% ceiling), 1-step constructive Balaban RG
+  threshold collapse to 4,524.7 + first contractive 2-step composed
+  Balaban parametrix (FineSite-16, 746k DOFs), complete W(F4) 282
+  4-link orbit classification & OS-RP vs. Symanzik No-Go,
+  O'Neill-Faddeev-Popov gauge-orbit curvature, and Cayley-Sylvester
+  isospectral RG. The intermediate-coupling window, multi-scale non-Abelian
+  stability, hRpoly in YangMillsCore, 4D continuum limit (a -> 0), and
+  Osterwalder-Schrader/Wightman reconstruction remain explicitly open.
 keywords:
   - "Yang-Mills"
   - "lattice gauge theory"
@@ -45,7 +47,7 @@ keywords:
   - "AIRR.SCIENCE"
 license: "AGPL-3.0-or-later"
 version: "2.0.0-frontier"
-date-released: "2026-12-12"
+date-released: "2026-12-02"
 references:
   - type: article
     title: "The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0)"
