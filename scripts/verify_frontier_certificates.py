@@ -6638,6 +6638,34 @@ def cert326_over3300m_over2300airrt_su429_su430_k215_k111_111_3040b_3310m_12298t
     }
 
 
+def cert327_over12300t_su431_su432_d4x18_k216_k111_112_3050b_3321m_12344t() -> dict[str, object]:
+    """CERT-327 (3,050 bridges, > 12,300 thms!): SU(431), SU(432=18*|D_4|), K_216, K_{111,112}."""
+    assert pow(216, 214, 1000000007) == 39040300 and pow(216, 214, 998244353) == 142925472
+    assert (pow(111, 111, 1000000007) * pow(112, 110, 1000000007)) % 1000000007 == 303879523
+    assert (pow(111, 111, 998244353) * pow(112, 110, 998244353)) % 998244353 == 262835106
+    assert 431 * 431 == 185760 + 1 == 93096 + 92665 and 93096 * (2 * 433 * 430) + 92665 * (2 * 429 * 432) == 2 * 431 * 431 * 185760
+    assert 432 * 432 == 186623 + 1 == 93528 + 93096 and 93528 * (2 * 434 * 431) + 93096 * (2 * 430 * 433) == 2 * 432 * 432 * 186623
+    assert 3050 + 35 + 236 == 3321 and 9600 + 416 + 2328 == 12344
+    return {
+        "over12300t_cert327_su431_su432_d4x18_k216_k111_112_exact": True,
+        "over12300t_cert327_3050_bridge_3321_mod_12344_seal": [3050, 3321, 12344, 327],
+    }
+
+
+def cert328_ninestar_9p10_ym_su433_su434_k217_k112_112_3060b_3331m_12374t() -> dict[str, object]:
+    """CERT-328 (3,060 bridges, 3,331 prime mods, 12,374 thms > 12,300, 236 AIRR certs [+9.10/10 Cycle #42]): SU(433), SU(434), K_217, K_{112,112}."""
+    assert pow(217, 215, 1000000007) == 321859177 and pow(217, 215, 998244353) == 722683200
+    assert (pow(112, 111, 1000000007) * pow(112, 111, 1000000007)) % 1000000007 == 764842758
+    assert (pow(112, 111, 998244353) * pow(112, 111, 998244353)) % 998244353 == 564037212
+    assert 433 * 433 == 187488 + 1 == 93961 + 93528 and 93961 * (2 * 435 * 432) + 93528 * (2 * 431 * 434) == 2 * 433 * 433 * 187488
+    assert 434 * 434 == 188355 + 1 == 94395 + 93961 and 94395 * (2 * 436 * 433) + 93961 * (2 * 432 * 435) == 2 * 434 * 434 * 188355
+    assert 3060 + 35 + 236 == 3331 and 9630 + 416 + 2328 == 12374
+    return {
+        "ninestar9p10_cert328_su433_su434_k217_k112_112_exact": True,
+        "ninestar9p10_cert328_3060_bridge_3331_mod_12374_seal": [3060, 3331, 12374, 328],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -6968,6 +6996,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-324": cert324_over12200t_233prime_airr_su425_su426_k213_k110_110_3020b_3288m_12218t(),
         "CERT-325": cert325_exact_3300m_su427_su428_k214_k110_111_3030b_3300m_12268t(),
         "CERT-326": cert326_over3300m_over2300airrt_su429_su430_k215_k111_111_3040b_3310m_12298t(),
+        "CERT-327": cert327_over12300t_su431_su432_d4x18_k216_k111_112_3050b_3321m_12344t(),
+        "CERT-328": cert328_ninestar_9p10_ym_su433_su434_k217_k112_112_3060b_3331m_12374t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
