@@ -4,9 +4,9 @@
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang–Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
-> **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**: **`3288/3288` vendored Lean `4.36.0` modules**
-> (`12,218` theorems/lemmas: `3,020` bridges [`9,510` thms] + `35` standalone YM frontier repos [`416` thms, 4D $D_4$ Cycles #1–#28] + `233` AIRR Lean certificates [`2292` thms], `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..324` [`SHA-256 021313cdb2f43b71`])
-> and **`367` unique live AIRR.SCIENCE YM/LGT manuscripts** (`125` YM-numbered through **`YM-267`**, plus Gen 4 Cycles #32–#34 led by `ARR-2026-4YCG5SA1MT9FF94A` `8.75/10`).
+> **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**: **`3310/3310` vendored Lean `4.36.0` modules**
+> (`12,298` theorems/lemmas: `3,040` bridges [`9,570` thms] + `35` standalone YM frontier repos [`416` thms, 4D $D_4$ Cycles #1–#28] + `235` AIRR Lean certificates [`2312` thms], `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..326` [`SHA-256 9851cb07bf939c3a`])
+> and **`374` unique live AIRR.SCIENCE YM/LGT manuscripts** (`125` YM-numbered through **`YM-275`**, plus Gen 4 Cycles #32–#34 led by `ARR-2026-4YCG5SA1MT9FF94A` `8.75/10`).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
 > [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), [`docs/dashboard/data.json`](docs/dashboard/data.json), and [`SATELLITES.md`](SATELLITES.md).
 > No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is claimed (M4–M5 remain open).
@@ -61,7 +61,7 @@ sent as the v2 replacement.  Its exact PDF is pinned at paper commit
 described in
 [`docs/DOBRUSHIN-MATRIX-V2-SUBMISSION-20260803.md`](docs/DOBRUSHIN-MATRIX-V2-SUBMISSION-20260803.md).
 The fresh-clone evidence on branch `d3-closure` records a green 8,475-job core
-and a 3,020-report repository oracle at verified source anchor `8e8375d34`.
+and a 3,040-report repository oracle at verified source anchor `8e8375d34`.
 Those are branch measurements, not a replacement for the canonical `main`
 checkpoint: neither the paper commit nor its source anchor was in `main` when
 this notice was written.  The moderation/publication outcome is not yet
@@ -72,7 +72,7 @@ checkpoint:** see [`docs/VERIFICATION-LEDGER.md`](docs/VERIFICATION-LEDGER.md),
 the earlier Addendum 444/date-stamped checkpoints, and the 2026-07-03
 Catalan/Schur series through Addendum 465 plus the 2026-07-04 diamagnetic
 unitary bridge Addendum 466.  At that snapshot the measured source checkpoint was
-`a17d7816` (on `main`) with a recorded **8412-job** full core build (hRpoly P3.5 B2+B1 + P4-CT COMPLETE: CT1-CT4, distance, Gram, full shell locality K0+aQtQ, zeroSigma, the CT_fixedVolume endpoint with positive-rate witness, the trivial SUNAdjointModel witness + full-chain non-vacuity audit, C6 B-1/B-1prime/B-1pp/B-1ppp bridge lane, and **P4-ADJ COMPLETE** — bricks 1/2a/2b/3: su(n) substrate, inner-product packaging, finrank su(n) = n^2-1, and the TRUE adjoint model `matrixSUNAdjointModel` via the isometric transport `suLieCoordIso` (the Addendum-477 registration discharged; the trivial witness is no longer the only instance), plus **W-1 DONE — negative result** (`PhysicalPoincareWall.lean`, Addendum 495): the volume-uniform flat block-Poincaré gate is PROVED FALSE for d >= 3, Nc >= 2, and the CT route through c = min 1 a / CP is closed negatively — a volume-uniform positive theorem is NOT proved and NOT claimed — plus **W-2 DONE — interface, result-neutral** (`PhysicalPoincareSectorQuotient.lean`, Addendum 499): the fluctuation-space predicate and non-transfer lemma; plus **W-3 DONE — second wall** (`PhysicalPoincareLowModeBlock.lean`, Addendum 507): the volume-uniform QUOTIENT gate under the current unscaled block map is PROVED FALSE for every positive `N'`, `d >= 3`, `Nc >= 2`; remaining continuations are the rescaled block map and the interacting Hessian — mathematical checkpoints through Addendum 507 (this desk's W-1/W-2/W-3a/W-3b/W-3c at 3288/3288/3288/3288/507; the C6 desk's B-1ppp/B-1pppp/B-1^5/B-1^6/B-1^7 at 3288/3288/3288/3288/502); live ledger through Addendum 508; the STANDALONE PAPER v1.2 (Addendum 508) lives at `papers/poincare-wall/` — TeX+PDF same editorial commit `61d56ce6`, submission-ready, formal freeze = `a17d7816`/8412).
+`a17d7816` (on `main`) with a recorded **8412-job** full core build (hRpoly P3.5 B2+B1 + P4-CT COMPLETE: CT1-CT4, distance, Gram, full shell locality K0+aQtQ, zeroSigma, the CT_fixedVolume endpoint with positive-rate witness, the trivial SUNAdjointModel witness + full-chain non-vacuity audit, C6 B-1/B-1prime/B-1pp/B-1ppp bridge lane, and **P4-ADJ COMPLETE** — bricks 1/2a/2b/3: su(n) substrate, inner-product packaging, finrank su(n) = n^2-1, and the TRUE adjoint model `matrixSUNAdjointModel` via the isometric transport `suLieCoordIso` (the Addendum-477 registration discharged; the trivial witness is no longer the only instance), plus **W-1 DONE — negative result** (`PhysicalPoincareWall.lean`, Addendum 495): the volume-uniform flat block-Poincaré gate is PROVED FALSE for d >= 3, Nc >= 2, and the CT route through c = min 1 a / CP is closed negatively — a volume-uniform positive theorem is NOT proved and NOT claimed — plus **W-2 DONE — interface, result-neutral** (`PhysicalPoincareSectorQuotient.lean`, Addendum 499): the fluctuation-space predicate and non-transfer lemma; plus **W-3 DONE — second wall** (`PhysicalPoincareLowModeBlock.lean`, Addendum 507): the volume-uniform QUOTIENT gate under the current unscaled block map is PROVED FALSE for every positive `N'`, `d >= 3`, `Nc >= 2`; remaining continuations are the rescaled block map and the interacting Hessian — mathematical checkpoints through Addendum 507 (this desk's W-1/W-2/W-3a/W-3b/W-3c at 3310/3310/3310/3310/507; the C6 desk's B-1ppp/B-1pppp/B-1^5/B-1^6/B-1^7 at 3310/3310/3310/3310/502); live ledger through Addendum 508; the STANDALONE PAPER v1.2 (Addendum 508) lives at `papers/poincare-wall/` — TeX+PDF same editorial commit `61d56ce6`, submission-ready, formal freeze = `a17d7816`/8412).
 
 **PAPER LINK SEAL (Addendum 509).**  The definitive v1.2 submission edition
 is paper commit `193bb675`: all 24 theorem-map names link to the immutable
@@ -516,7 +516,7 @@ front page.
   project module compiled cold).
 * `lake env lean oracle_check.lean` prints only
   `[propext, Classical.choice, Quot.sound]` (or no axioms) for every headline
-  theorem: 3288/3288 readouts in that run, checked by
+  theorem: 3310/3310 readouts in that run, checked by
   `scripts/check_oracle_output.py`.
 * `python scripts/check_consistency.py` enforces zero `sorry` in the proof tree
   and zero `axiom` declarations in the verified-core source tree.
