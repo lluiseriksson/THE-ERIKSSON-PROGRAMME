@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-12T05:12:43Z",
-  "date": "2026-12-12",
+  "updated_utc": "2026-12-12T07:28:26Z",
+  "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
     "strict_clay_continuum_theorem": {
@@ -12,9 +12,8 @@
     },
     "constructive_rg_programme_frontier": {
       "historical_archive_shorthand_2026_11_25": "~0.1%",
-      "active_frontier_shorthand_2026_12_02": "~2.0% (1.5%-2.5%) constructive-RG frontier",
-      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy (0/4096 residual) + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, Cycles #1-#28 zero-margin direct strictly OS-RP infinite-volume existence (4-shell 4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5, n=7 sweep), zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across 19 consecutive groups SU(2..20) + uniform All-N C_0=1.883<1.90 (N>=50) & Dual-Gauge BBG SU(3) Wilson 0.66250, O'Neill-Faddeev-Popov gauge-orbit curvature, UV-cutoff-free Cayley-Sylvester isospectral RG, and Gen 4 Cycles #32-#34 (Cycle #34 ARR-2026-4YCG5SA1MT9FF94A 8.75/10 linear-exponent all-coupling 2D Wilson lattice YM dyadic-RG LSI; Cycle #33 ARR-2026-4MJFWXS04X9WP8TJ 7.30/10; Cycle #32 ARR-2026-1ZR46F0VRX8WMTBK 7.00/10). Backed by 3243 CI-verified Lean 4.36.0 modules (11,961 zero-Classical.choice theorems), CERT-1..320 (2daf94433fa70728), and 359 live AIRR.SCIENCE records through YM-264.",
-      "active_frontier_shorthand_2026_12_12": "~2.0% (1.5%-2.5%) constructive-RG frontier"
+      "active_frontier_shorthand_2026_12_02": "~1%-2% constructive-RG frontier",
+      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, Cycle #10 Mode-Split + Conditional-Jensen zero-seed Color-0 W1-Dobrushin sweep breaking Douglas-Kazakov 1/pi^2 across ALL SU(2..7) (FIRST zero-seed SU(7) > DK at 0.104268; 6-line Barta-SL SU(2) Wilson beta=0.28972 = 98.21% of single-link ceiling), FIRST 2-step composed gauge-covariant Balaban parametrix (FineSite-16 746k DOFs, contractive cut < 1) & 34.48x 1-step Balaban threshold collapse down to 4,524.7 (403,356x C1^cov crush), complete W(F4) 282 4-link loop classification + OS-RP vs Symanzik No-Go + 4 ghost-free rational Symanzik actions, exact 6-digit 4D D4 2-loop plaquette c_2^{D4}(N) dominating Z^4 for all N>=2, O'Neill-Faddeev-Popov gauge-orbit curvature, and UV-cutoff-free Cayley-Sylvester isospectral RG."
     }
   },
   "metrics": {
@@ -24,22 +23,17 @@
     "standalone_ym_frontier_lean_theorems": 416,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 359,
+    "airr_ym_lgt_unique_papers": 361,
     "airr_latest_ym_number": "YM-264",
     "airr_ym_numbered_count": 125,
-    "airr_post_archive_papers": 325,
+    "airr_post_archive_papers": 329,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 3243,
-    "vendored_frontier_lean_436_theorems": 11961,
-    "unified_master_bridge_theorems": 9390,
-    "bibliography_arr_2026_entries": 359,
+    "vendored_frontier_lean_436_modules": 3265,
+    "vendored_frontier_lean_436_theorems": 12084,
+    "unified_master_bridge_theorems": 9450,
+    "bibliography_arr_2026_entries": 361,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
-    "hygiene_2026_12_02_closed_non_ym_prs": 78,
-    "unified_master_bridge_modules": 2980,
-    "vendored_airr_lean_certificates": 228,
-    "vendored_airr_lean_theorems": 2155,
-    "zero_float_certificate_count": 320,
-    "zero_float_master_sha256_16": "2daf94433fa70728"
+    "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
   "quantitative_frontier_records": {
     "d4_o_a2_so4_isotropy_residual": "0 across all 4^6 = 4096 BCH tensor components (vs Z^4 1/24); Sym-Chair 20.6x equal-R isotropy & Sym-Rhombus 49x O(k^6) crush (Cycle #10)",
@@ -57,18 +51,13 @@
     "d4_2loop_plaquette_c2": "c_2^{D4}(N) = (N^2 - 1)(0.009376560(6) - 121/(8192 N^2)) (first exact 6-digit 4D D4 2-loop plaquette; exact U(1) 121/2048; strictly smaller c_2/c_1^2 than Z^4 for all N>=2)",
     "k4_large_field_suppression_upgrade": "exp(-c/g) on K4 T_path (vs exp(-c/g^(2/3)) on Z^4 B2)",
     "vext_su5_gap_restoration": "5.74e6x over Wilson at beta=1600; Farkas no-go for linear character-positive actions at N>=5 escaped by heat kernel K_t(U) closing SU(5) and SU(6) center-minimum windows",
-    "oneill_faddeev_popov_identity": "Ric_BE^phys = Ric_P + 2||A||^2 + ||T||^2 >= Ric_P with exact center-vortex invariance",
-    "d4_cycle28_zero_margin_osrp_existence": "4-shell 100%-zero-empirical-margin direct strictly OS-RP infinite-volume existence 4.22e-9 (28.8x over Cycle #27), unpinned OS-RP 2.47e-5, L=20 direct D4_Qsym 6.38e-5 (m=2: 3.08e-5), L=12 OS-RP MC & n=7 sweep (Cycle #28, fa61a0ef)",
-    "color0_zero_seed_w1_dobrushin_su2_to_su20_and_allN": "19 consecutive strictly OS-RP gauge groups SU(2..20) > Douglas-Kazakov 1/pi^2 zero-seed, uniform All-N C_0 = 1.883 < 1.90 (N >= 50) & 1.995 < 2.00 (N >= 20), and Dual-Gauge BBG SU(3) Wilson OS-RP beta = 0.66250 (Cycle #28)",
-    "ym2d_dyadic_rg_linear_exponent_lsi_cycle34": "ARR-2026-4YCG5SA1MT9FF94A (ym2d-dyadic-rg-lsi, 8.75/10 all-time dual-provider blind record, 0 UMOs, 47 Lean 4.36.0 thms): collapses 2D Wilson lattice Yang-Mills all-coupling LSI exponent from exp(C_G beta^2 log(2+|beta|)) to linear exp(C_G(1+|beta|)) with explicit rates 217|beta| (U(1)), 2645|beta| (SU(2)), exact Theta(|beta|) law for SU(N>=5) & antiferromagnetic SU(3), and constant-scale antiferromagnetic SO(3)",
-    "ym2d_all_coupling_lsi_cycle33": "ARR-2026-4MJFWXS04X9WP8TJ (ym2d-all-coupling-lsi, 7.30/10, 0 UMOs, 52 Lean 4.36.0 thms): Zero-Ricci extension, single-exponential heat-kernel LSI bounds, and exact SU(N>=5) center-vacuum metastability",
-    "rp_bakry_emery_lsi_landau_cycle32": "ARR-2026-1ZR46F0VRX8WMTBK (rp-bakry-emery-lsi-landau, 7.00/10, 0 UMOs, 44 Lean 4.36.0 thms): universal strict separation Lambda_M < alpha_M < lambda_M, certified 5.71 <= Lambda_3 <= 5.73018 (closing 91.55% of Ji's gap), and 3D Landau Fisher-information threshold > 4.7791"
+    "oneill_faddeev_popov_identity": "Ric_BE^phys = Ric_P + 2||A||^2 + ||T||^2 >= Ric_P with exact center-vortex invariance"
   },
   "open_barriers_remaining": [
-    "Intermediate-coupling window between constructive weak-coupling 4D D4 Balaban existence (Cycle #28 zero-margin direct OS-RP 4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5) and the Color-0 W1-Dobrushin strong/intermediate mass-gap basin (19 consecutive groups SU(2..20) > 1/pi^2, uniform All-N C_0 = 1.883, Dual-Gauge BBG SU(3) Wilson 0.66250).",
-    "Uniform multi-scale iterated non-Abelian small-field/large-field stability across arbitrarily many RG steps K_UV on 4D D4 (Cycles #10-#28 extended finite-scale sweeps through n=7; uniform-in-K_UV closure remains open).",
-    "Lifting Gen 4 Cycle #34 linear-exponent multiscale dyadic-RG LSI (ARR-2026-4YCG5SA1MT9FF94A, proved in 2D) to non-Abelian 4D lattice gauge theories.",
-    "Unifying standalone Lean 4.36.0 frontier theorems (11,961 across 3243 modules in FrontierLean/) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
+    "Intermediate-coupling window between constructive weak-coupling Balaban threshold (1/g_0^2 >= 4,524.7 in Cycle #10; five proven structural obstructions protecting < 1,000 incl. R-invariant Heisenberg IMS-vs-tree-area floor) and Color-0 W1-Dobrushin strong-coupling mass-gap basin (ALL SU(2..7) HK > 1/pi^2 zero-seed; SU(2) Wilson beta = 0.28972 = 98.21% of single-link ceiling).",
+    "Multi-scale (iterated) non-Abelian small-field/large-field stability across arbitrarily many RG steps on 4D D4 (Cycle #10 proved FIRST 2-step composed parametrix FineSite-16 746k DOFs; L>=12 infinite-volume 2-step CT summation active in Cycle #11).",
+    "Single-link W1 ceiling (<cos psi> < 1/12) & 35D uncoupled-Holder obstruction at SU(6) center requiring coupled/block W1-Dobrushin or cluster methods (k=4 & B_16 already smash SU(7) center in Haar-W1).",
+    "Unifying standalone Lean 4.36.0 frontier theorems (416 across 35 repos; FrontierLean/ CI-verified) with the pinned Lean 4.29.0-rc6 YangMillsCore hRpoly interface (PR #29 remains open).",
     "Four-dimensional continuum limit (a -> 0) and Osterwalder-Schrader / Wightman reconstruction (Clay milestones M4-M5)."
   ],
   "standalone_ym_frontier_repos": [
