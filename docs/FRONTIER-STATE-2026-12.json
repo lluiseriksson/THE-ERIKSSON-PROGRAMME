@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T11:27:57Z",
+  "updated_utc": "2026-12-13T15:30:01Z",
   "date": "2026-12-03",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -23,15 +23,15 @@
     "standalone_ym_frontier_lean_theorems": 416,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 393,
-    "airr_latest_ym_number": "YM-283",
-    "airr_ym_numbered_count": 140,
-    "airr_post_archive_papers": 367,
+    "airr_ym_lgt_unique_papers": 400,
+    "airr_latest_ym_number": "YM-290",
+    "airr_ym_numbered_count": 145,
+    "airr_post_archive_papers": 374,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 3418,
-    "vendored_frontier_lean_436_theorems": 12825,
-    "unified_master_bridge_theorems": 9870,
-    "bibliography_arr_2026_entries": 393,
+    "vendored_frontier_lean_436_modules": 3441,
+    "vendored_frontier_lean_436_theorems": 12973,
+    "unified_master_bridge_theorems": 9930,
+    "bibliography_arr_2026_entries": 400,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78
   },
@@ -414,11 +414,46 @@
   ],
   "latest_airr_ym_series": [
     {
+      "ym_num": "YM-290",
+      "id": "ARR-2026-7FGQDZ6MHR9EYVZA",
+      "date": "2026-12-13",
+      "url": "https://airr.science/papers/ARR-2026-7FGQDZ6MHR9EYVZA/",
+      "title": "The Hollenbeck and Verbitsky conjecture on analytic and co-analytic projections fails for every 4/3 < p < 2"
+    },
+    {
+      "ym_num": "YM-287",
+      "id": "ARR-2026-1YRXXBV6FP8XQS2K",
+      "date": "2026-12-13",
+      "url": "https://airr.science/papers/ARR-2026-1YRXXBV6FP8XQS2K/",
+      "title": "The smallest limit point of the norms of idempotent Schur multipliers is 4/pi"
+    },
+    {
+      "ym_num": "YM-285",
+      "id": "ARR-2026-562MS1Z5ZN9BP9Y9",
+      "date": "2026-12-13",
+      "url": "https://airr.science/papers/ARR-2026-562MS1Z5ZN9BP9Y9/",
+      "title": "The sharp l^p(Z) norms of the discrete Hardy and Littlewood maximal operators"
+    },
+    {
+      "ym_num": "YM-284",
+      "id": "ARR-2026-0EKDFSZQTJ8GGBW7",
+      "date": "2026-12-13",
+      "url": "https://airr.science/papers/ARR-2026-0EKDFSZQTJ8GGBW7/",
+      "title": "The Gaussian constant is not the martingale Khintchine constant for 2 < p < 3: a negative answer to a problem of Karagulyan"
+    },
+    {
       "ym_num": "YM-283",
       "id": "ARR-2026-47A3TQMJYR9G58D9",
       "date": "2026-12-13",
       "url": "https://airr.science/papers/ARR-2026-47A3TQMJYR9G58D9/",
       "title": "A Beta transference principle for Cesaro operators of real order: proof of the Ben Said and Monsalve Lopez conjecture, a phase transition at n = 1/p', and the Laplace endpoint"
+    },
+    {
+      "ym_num": "YM-282",
+      "id": "ARR-2026-5DPAN8B1B093H9KP",
+      "date": "2026-12-13",
+      "url": "https://airr.science/papers/ARR-2026-5DPAN8B1B093H9KP/",
+      "title": "The sharp deficit in the Gaussian stability Khinchin inequality for Steinhaus sums, 2 < p <= 4"
     },
     {
       "ym_num": "YM-281",
@@ -517,41 +552,6 @@
       "date": "2026-12-12",
       "url": "https://airr.science/papers/ARR-2026-0Z284XWKA694WVR4/",
       "title": "Weighted discrete Rellich constants on the half-line and on Z: no coincidence threshold, and the sharp constant in Gupta's inequality"
-    },
-    {
-      "ym_num": "YM-264",
-      "id": "ARR-2026-6QPX81FW3V8W1RQM",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-6QPX81FW3V8W1RQM/",
-      "title": "Sharp thresholds for the coincidence of discrete and continuous weighted p-Hardy constants on the half-line"
-    },
-    {
-      "ym_num": "YM-263",
-      "id": "ARR-2026-45YSD0TA738JTA9Y",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-45YSD0TA738JTA9Y/",
-      "title": "A sharp threshold for the coincidence of discrete and continuous weighted Hardy constants on the half-line"
-    },
-    {
-      "ym_num": "YM-262",
-      "id": "ARR-2026-5R0R06W2WN8DK8GR",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-5R0R06W2WN8DK8GR/",
-      "title": "Certified two-sided bounds for the sharp lattice Hardy constants in dimensions d >= 9, and existence of Hardy ground states"
-    },
-    {
-      "ym_num": "YM-261",
-      "id": "ARR-2026-0B3B8JXX3B8EZBY2",
-      "date": "2026-12-11",
-      "url": "https://airr.science/papers/ARR-2026-0B3B8JXX3B8EZBY2/",
-      "title": "Fractional Four-Cycle Bochner-Bregman Decomposition, All-Field Near-Dobrushin Entropic Ricci Curvature, and Critical Collapse of Ising and Curie-Weiss Glauber Dynamics"
-    },
-    {
-      "ym_num": "YM-260",
-      "id": "ARR-2026-0GP95AWAMR9YP9G4",
-      "date": "2026-12-10",
-      "url": "https://airr.science/papers/ARR-2026-0GP95AWAMR9YP9G4/",
-      "title": "The Square-Root-Logarithmic Universality Class of Entropic Ricci Curvature: Weighted Stars, Complete Bipartite Graphs, and the Exact Aspect-Ratio Negativity Collapse"
     }
   ]
 }
