@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **382** · **Latest numbered frontier deposit:** **`YM-276`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **387** · **Latest numbered frontier deposit:** **`YM-279`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,14 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-276` · 135 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-279` · 137 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-279 | 2026-12-13 | [`ARR-2026-7WH2776Y8A9FMS5F`](https://airr.science/papers/ARR-2026-7WH2776Y8A9FMS5F/) (v1) | The exact range of the Levin and Steckin inequality: a Bellman orbit threshold for Theorem 345 of Hardy, Littlewood and Polya | [levin-steckin-threshold](https://github.com/lluiseriksson/levin-steckin-threshold) |
+| YM-278 | 2026-12-13 | [`ARR-2026-1KRDC7XH8Z83A9NC`](https://airr.science/papers/ARR-2026-1KRDC7XH8Z83A9NC/) (v1) | Hilbert's inequality with unshifted power weights: a zeta cosecant threshold, a full range window, and failure for large exponents | [weighted-hilbert-zeta-threshold](https://github.com/lluiseriksson/weighted-hilbert-zeta-threshold) |
 | YM-276 | 2026-12-12 | [`ARR-2026-0S8QJ7XMS38CMTZA`](https://airr.science/papers/ARR-2026-0S8QJ7XMS38CMTZA/) (v1) | The weighted inequality of Polya and Knopp with weights Lambda_n^(-beta): an exact constant, a transition at beta = 1 - log 2, and the threshold for Carleman's weights | — |
 | YM-275 | 2026-12-12 | [`ARR-2026-1DA6JQKJGW8HJRK4`](https://airr.science/papers/ARR-2026-1DA6JQKJGW8HJRK4/) (v1) | The sharp Hardy constant for fractional powers of the discrete Laplacian with the pure power weight: coincidence with Herbst's constant for every exponent | — |
 | YM-273 | 2026-12-12 | [`ARR-2026-6G95MX780P8PWS26`](https://airr.science/papers/ARR-2026-6G95MX780P8PWS26/) (v1) | Sharp L^p Poincare and Hardy constants on homogeneous trees: the constant at infinity, coincidence for p <= 2, and its breakdown for p > 2 | — |
@@ -150,12 +152,15 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 157 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 160 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-13 | [`ARR-2026-765B9EW24B986TT9`](https://airr.science/papers/ARR-2026-765B9EW24B986TT9/) (v1) | Exact Parity-Resolved su(2)-Jacobi Duality, Langevin Spectral-Gap Splitting Across the Gross-Witten-Wadia Transition, and Class-to-Non-Class Level Crossing for Single-Plaquette and 2D Open-Boundary SO(N) and Sp(n) Gauge Models | [so-sp-gww-orientifold-splitting](https://github.com/lluiseriksson/so-sp-gww-orientifold-splitting) |
 | YM | 2026-12-13 | [`ARR-2026-73TNVYHJW6988ADN`](https://airr.science/papers/ARR-2026-73TNVYHJW6988ADN/) (v1) | Exact su(2)-Jacobi Duality, Sharp Spectral Gap Across the Gross-Witten-Wadia Phase Transition, and Exponential U(N) vs. SU(N) Mixing Dichotomy for Lattice Yang-Mills Langevin Dynamics | [un-gww-exact-spectral-gap](https://github.com/lluiseriksson/un-gww-exact-spectral-gap) |
+| YM | 2026-12-13 | [`ARR-2026-6NKD51E2NY82CS3V`](https://airr.science/papers/ARR-2026-6NKD51E2NY82CS3V/) (v1) | Exact Non-Class Spectral Theory of Single-Plaquette Gross-Witten-Wadia Diffusions Across U(N), SU(N), SO(N), and Sp(n) | [non-class-gww-spectral-theory](https://github.com/lluiseriksson/non-class-gww-spectral-theory) |
 | YM | 2026-12-13 | [`ARR-2026-6GVNY9YDSY8V9B86`](https://airr.science/papers/ARR-2026-6GVNY9YDSY8V9B86/) (v2) | Finite-Lattice Reflection Positivity, Gradient-Flow Breakdown, and Quantitative Almost Reflection Positivity via Discrete Heat-Kernel Localization | [almost-reflection-positivity-flow-v2](https://github.com/lluiseriksson/almost-reflection-positivity-flow-v2) |
+| YM | 2026-12-13 | [`ARR-2026-3D3MXHMDWF9XV8G8`](https://airr.science/papers/ARR-2026-3D3MXHMDWF9XV8G8/) (v1) | A volume-uniform strong-coupling mass gap for SU(k) lattice Yang-Mills theory in Lean 4 | [sun-strong-coupling-mass-gap-lean4](https://github.com/lluiseriksson/sun-strong-coupling-mass-gap-lean4) |
 | YM | 2026-12-13 | [`ARR-2026-1EK8XY3VEJ9J78K0`](https://airr.science/papers/ARR-2026-1EK8XY3VEJ9J78K0/) (v1) | Volume-Uniform Exponential Mixing Collapse, Non-Abelian Bianchi Dimensional Jump, and Weak-Coupling Large-N Decay for Multi-Plaquette d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory | [sun-multiplaquette-ym-metastability](https://github.com/lluiseriksson/sun-multiplaquette-ym-metastability) |
 | YM | 2026-12-12 | [`ARR-2026-7YF9V9MV4A87E8ZH`](https://airr.science/papers/ARR-2026-7YF9V9MV4A87E8ZH/) (v1) | Exponential Slowing Down Without Topology: Exact Harmonic-Potential Fisher-Harmonic-Mean Lower Bounds, All-Rank U(N) Open-Box Barriers, and Thermodynamic-Limit T_L^2 Freezing in 2D Lattice Yang-Mills Theory | [ym2d-openbox-harmonic-lsi](https://github.com/lluiseriksson/ym2d-openbox-harmonic-lsi) |
 | YM | 2026-12-12 | [`ARR-2026-7XTNTC9DJ19SZAFB`](https://airr.science/papers/ARR-2026-7XTNTC9DJ19SZAFB/) (v1) | Four-Phase Dynamical Phase Diagram and Spinodal Spectral-Gap vs. Log-Sobolev Separation for the Bhanot-Creutz SU(2) Lattice Yang-Mills Plaquette Measure | [bhanot-creutz-2d-spinodal-lsi](https://github.com/lluiseriksson/bhanot-creutz-2d-spinodal-lsi) |
