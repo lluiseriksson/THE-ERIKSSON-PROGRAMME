@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **375** · **Latest numbered frontier deposit:** **`YM-275`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **378** · **Latest numbered frontier deposit:** **`YM-276`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,12 +8,13 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 1. Latest Numbered Frontier Series (`YM-96` – `YM-275` · 133 papers)
+## 1. Latest Numbered Frontier Series (`YM-96` – `YM-276` · 134 papers)
 
 Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exterior-power $V_{\mathrm{ext}}$ & heat-kernel center eradication, $\chi=3$ Color-0 decimation and zero-seed $W_1$-Wasserstein Dobrushin records breaking the Douglas–Kazakov $1/\pi^2$ threshold, gauge-covariant local-patch Bessel–IMS convexity collapsing the 1-step constructive Balaban RG threshold, and O'Neill–Faddeev–Popov gauge-orbit curvature.
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM-276 | 2026-12-12 | [`ARR-2026-0S8QJ7XMS38CMTZA`](https://airr.science/papers/ARR-2026-0S8QJ7XMS38CMTZA/) (v1) | The weighted inequality of Polya and Knopp with weights Lambda_n^(-beta): an exact constant, a transition at beta = 1 - log 2, and the threshold for Carleman's weights | — |
 | YM-275 | 2026-12-12 | [`ARR-2026-1DA6JQKJGW8HJRK4`](https://airr.science/papers/ARR-2026-1DA6JQKJGW8HJRK4/) (v1) | The sharp Hardy constant for fractional powers of the discrete Laplacian with the pure power weight: coincidence with Herbst's constant for every exponent | — |
 | YM-272 | 2026-12-12 | [`ARR-2026-2DXN7CCK8B9R2AVM`](https://airr.science/papers/ARR-2026-2DXN7CCK8B9R2AVM/) (v1) | The Bennett-Grosse-Erdmann conjecture on tail sums is true, and the reduction proposed for it holds exactly for alpha >= alpha*(p) | — |
 | YM-271 | 2026-12-12 | [`ARR-2026-13ZZTQE2RY8RES0X`](https://airr.science/papers/ARR-2026-13ZZTQE2RY8RES0X/) (v1) | Copson's inequality beyond c = p: Gao's range is optimal, and the sharp constant over all weights | — |
@@ -148,7 +149,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 153 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 154 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -159,6 +160,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-12 | [`ARR-2026-5JYXPHMCR18PXBSA`](https://airr.science/papers/ARR-2026-5JYXPHMCR18PXBSA/) (v1) | Higgs Screening Versus Center-Symmetry Freezing in 2D Lattice Yang-Mills-Higgs Theory: Exact Unitary-Gauge Equivalence, Fradkin-Shenker O(1/kappa) Spectral-Gap Collapse, and Exponential Charge-q / Adjoint-Higgs Slowing Down | [ym2d-higgs-screening-freezing](https://github.com/lluiseriksson/ym2d-higgs-screening-freezing) |
 | YM | 2026-12-12 | [`ARR-2026-5FCQWZC9RM9TF9DV`](https://airr.science/papers/ARR-2026-5FCQWZC9RM9TF9DV/) (v2) | Finite-Lattice Balaban-Dimock Structural Mechanics: Exact Small-/Large-Field Polymer Partitions, Axial-Gauge Spanning-Tree Oscillation Bounds, Discrete Cube Poincare Constants, and Peierls-Entropy Threshold Obstructions | [balaban-dimock-finite-lattice-v2](https://github.com/lluiseriksson/balaban-dimock-finite-lattice-v2) |
 | YM | 2026-12-12 | [`ARR-2026-4MFVARBEJT8NZBQY`](https://airr.science/papers/ARR-2026-4MFVARBEJT8NZBQY/) (v1) | All-Rank Antiferromagnetic SO(2k+1) Constant-Scale Mixing, Doob h-Transformed Non-Colliding Walk Monotonicity, and Linear-Exponent Log-Sobolev Inequalities on Open Boxes and Periodic Tori | [ym2d-so-odd-antiferro-lsi](https://github.com/lluiseriksson/ym2d-so-odd-antiferro-lsi) |
+| YM | 2026-12-12 | [`ARR-2026-4A9TXTTCS18BWV2A`](https://airr.science/papers/ARR-2026-4A9TXTTCS18BWV2A/) (v1) | Sharp Non-Abelian SU(2) Three-Cube Spectral-Curvature Inequality, Abelian Zero-Monopole Dichotomy, Exact d-Dimensional Yang-Mills Equation-of-Motion Deficit, and Critical 4D Non-Perturbative Block-Decimation Monotonicity | [su2-three-cube-spectral-curvature-lean4](https://github.com/lluiseriksson/su2-three-cube-spectral-curvature-lean4) |
 | YM | 2026-12-12 | [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/) (v1) | Universal Linear-Exponent Log-Sobolev Inequalities on Periodic Two-Dimensional Tori for Every Compact Lie Group and Exact Theta(beta) Wilson Topological-Freezing Laws | [ym2d-torus-linear-lsi](https://github.com/lluiseriksson/ym2d-torus-linear-lsi) |
 | YM | 2026-12-12 | [`ARR-2026-2JA945AMT78HD800`](https://airr.science/papers/ARR-2026-2JA945AMT78HD800/) (v1) | An Exponent-Sharp Nonlinear Spectral Obstruction for Periodic SU(2) Connection Laplacians on (Z/L)^2: Exact Deficit Identity, Constant C_D = 32, and Checkerboard Lower Bound 1/8 | [su2-torus-spectral-obstruction](https://github.com/lluiseriksson/su2-torus-spectral-obstruction) |
 | YM | 2026-12-12 | [`ARR-2026-2A2CRNRPDC9WCRDQ`](https://airr.science/papers/ARR-2026-2A2CRNRPDC9WCRDQ/) (v2) | Hypercubic Invariant Theory, Lattice Dispersion Anisotropy, Symanzik Isotropic Stencil Cancellation, and Finite-Lattice Rotational/Wightman Obstructions | [hypercubic-anisotropy-symanzik-v2](https://github.com/lluiseriksson/hypercubic-anisotropy-symanzik-v2) |
@@ -306,10 +308,11 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-11-27 | [`ARR-2026-122QQ7Z79D8N7R1E`](https://airr.science/papers/ARR-2026-122QQ7Z79D8N7R1E/) (v1) | Torus-Holonomy Obstructions, Complex-vs-Real Signing Dichotomies, and Clifford-Cube Lifting Beyond Huang | [torus-holonomy-unitary-signings-beyond-huang](https://github.com/lluiseriksson/torus-holonomy-unitary-signings-beyond-huang) |
 | YM | 2026-11-26 | [`ARR-2026-6H3EBH0NN99BJTTE`](https://airr.science/papers/ARR-2026-6H3EBH0NN99BJTTE/) (v1) | Exact Dilogarithm Higher-Loop Collapse, All-Moments Gravitational-Clock Tauberian Law, and Matter-Content Sign Barrier in Null-Cone Quantum Gravity | [null-cone-gravity-sharp-resummation-tauberian](https://github.com/lluiseriksson/null-cone-gravity-sharp-resummation-tauberian) |
 
-## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 61 papers)
+## 3. Non-Perturbative Lattice QCD, Chiral, Baryon & Finite-Temperature Bounds (post-2026-11-25 · 62 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| LQCD | 2026-12-12 | [`ARR-2026-211HGS5FG89JF8SQ`](https://airr.science/papers/ARR-2026-211HGS5FG89JF8SQ/) (v1) | Exact U(N) and QCD SU(3) Three-Cube Constants, a Universal 8/3 Ratio, and the High-Rank Breakdown of the SU(2) Embedding at SU(6), SU(19) and SU(43) | [sun-qcd-three-cube-constants-lean4](https://github.com/lluiseriksson/sun-qcd-three-cube-constants-lean4) |
 | LQCD | 2026-12-09 | [`ARR-2026-782Y93JYEW83MATC`](https://airr.science/papers/ARR-2026-782Y93JYEW83MATC/) (v1) | Exact W(F_4) Topological Charge Symmetry, Tetrahedral Abelian-Non-Abelian Bifurcation of BPST Instantons, Pointwise O(a^4) Clover Improvement, and 4D SU(3) Flowed Topological Susceptibility on the D_4 Lattice | [d4-ym-topological-charge-bpst-instanton-and-susceptibility](https://github.com/lluiseriksson/d4-ym-topological-charge-bpst-instanton-and-susceptibility) |
 | LQCD | 2026-12-09 | [`ARR-2026-4GZ052DW3V8Y0THZ`](https://airr.science/papers/ARR-2026-4GZ052DW3V8Y0THZ/) (v1) | Exact O_h Complementary Glueball Duality, Strong-Coupling Transfer-Matrix Mass Gaps, O(a^2) Static Quark Potential Isotropy, and 4D SU(3) Spectrum on the D_4 (F_4) Lattice | [d4-ym-fcc-glueball-duality-static-potential-and-transfer-matrix](https://github.com/lluiseriksson/d4-ym-fcc-glueball-duality-static-potential-and-transfer-matrix) |
 | LQCD | 2026-12-08 | [`ARR-2026-5PRNMQJCHV91GVE4`](https://airr.science/papers/ARR-2026-5PRNMQJCHV91GVE4/) (v1) | Ghost-Free O(a^4) Osterwalder-Seiler Reflection Positivity, Exact 5/8 Optical Screening of the Static Quark Potential, Tetrahedral K_4 Mass-Gap Bounds, and SU(3) Rotational Restoration on the 4D D_4 Lattice | [d4-ym-reflection-positivity-static-quark-potential-and-mass-gap](https://github.com/lluiseriksson/d4-ym-reflection-positivity-static-quark-potential-and-mass-gap) |
