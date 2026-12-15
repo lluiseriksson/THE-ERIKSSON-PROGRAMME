@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **409** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **411** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,10 +162,15 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 173 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 178 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-15 | [`ARR-2026-7TJMMEVSNE8VC8N2`](https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/) (v1) | The Exact Hexagonal Joint Moment Body of Four Self-Adjoint Unitary Involutions, the SU(3) Spectral-Deltoid Identity, and Breaking the Two-Invariant 4D Lattice SU(3) Floor Barrier | [hexagonal-moment-body-z2star4-su3-deltoid-sos-lean4](https://github.com/lluiseriksson/hexagonal-moment-body-z2star4-su3-deltoid-sos-lean4) |
+| YM | 2026-12-15 | [`ARR-2026-70T922KQ6294MT24`](https://airr.science/papers/ARR-2026-70T922KQ6294MT24/) (v2) | Coarse-Marginal Calculus for Blocked Observables in Finite Lattice Renormalization: Exact Pushforward Characterization of RG-Cauchy Summability, Sharp Truncation and Transport Bounds, and Obstructions to Blocking-Induced Decay | [blocked-observable-coarse-marginal-rg-cauchy-v2](https://github.com/lluiseriksson/blocked-observable-coarse-marginal-rg-cauchy-v2) |
+| YM | 2026-12-15 | [`ARR-2026-3TG8KQ8WTF9M4SP7`](https://airr.science/papers/ARR-2026-3TG8KQ8WTF9M4SP7/) (v2) | Entropy Tensorization, Herbst Sub-Gaussian Concentration, and Sharp Compact-Rotor and Double-Well Obstructions to Uniform Log-Sobolev Inequalities | [lsi-herbst-obstructions-v2](https://github.com/lluiseriksson/lsi-herbst-obstructions-v2) |
+| YM | 2026-12-15 | [`ARR-2026-2DBXMDRF8B9JHBQY`](https://airr.science/papers/ARR-2026-2DBXMDRF8B9JHBQY/) (v1) | Exact Leading Non-Gaussian Cumulants, Verblunsky Susceptibility Ceilings, and Imaginary-Axis Positivity for Classical-Group Single-Plaquette Wilson Measures | [classical-group-cumulants-positivity](https://github.com/lluiseriksson/classical-group-cumulants-positivity) |
+| YM | 2026-12-15 | [`ARR-2026-09869HXY878C7V5J`](https://airr.science/papers/ARR-2026-09869HXY878C7V5J/) (v2) | Finite-Horizon Running-Coupling Bootstrap, Sharp Small-Field Coercivity Radii, and Fibre-Ratio Conditioning: An Exact Finite-Dimensional Audit of Weak-Coupling Closure Arguments for Lattice Yang-Mills | [coercivity-horizon-fibre-v2](https://github.com/lluiseriksson/coercivity-horizon-fibre-v2) |
 | YM | 2026-12-13 | [`ARR-2026-765B9EW24B986TT9`](https://airr.science/papers/ARR-2026-765B9EW24B986TT9/) (v1) | Exact Parity-Resolved su(2)-Jacobi Duality, Langevin Spectral-Gap Splitting Across the Gross-Witten-Wadia Transition, and Class-to-Non-Class Level Crossing for Single-Plaquette and 2D Open-Boundary SO(N) and Sp(n) Gauge Models | [so-sp-gww-orientifold-splitting](https://github.com/lluiseriksson/so-sp-gww-orientifold-splitting) |
 | YM | 2026-12-13 | [`ARR-2026-73TNVYHJW6988ADN`](https://airr.science/papers/ARR-2026-73TNVYHJW6988ADN/) (v1) | Exact su(2)-Jacobi Duality, Sharp Spectral Gap Across the Gross-Witten-Wadia Phase Transition, and Exponential U(N) vs. SU(N) Mixing Dichotomy for Lattice Yang-Mills Langevin Dynamics | [un-gww-exact-spectral-gap](https://github.com/lluiseriksson/un-gww-exact-spectral-gap) |
 | YM | 2026-12-13 | [`ARR-2026-6NKD51E2NY82CS3V`](https://airr.science/papers/ARR-2026-6NKD51E2NY82CS3V/) (v1) | Exact Non-Class Spectral Theory of Single-Plaquette Gross-Witten-Wadia Diffusions Across U(N), SU(N), SO(N), and Sp(n) | [non-class-gww-spectral-theory](https://github.com/lluiseriksson/non-class-gww-spectral-theory) |
@@ -408,7 +413,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 26 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 23 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -430,10 +435,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-02-18 | [`ARR-2026-4P13YY8RKA84FRBQ`](https://airr.science/papers/ARR-2026-4P13YY8RKA84FRBQ/) (v1) | Exponential Clustering and Mass Gap for Four-Dimensional SU(N) Lattice Yang-Mills Theory via Balaban's Renormalization Group and Multiscale Correlator Decoupling | — |
 | Core | 2026-02-18 | [`ARR-2026-2BNVY391BQ9A5VM6`](https://airr.science/papers/ARR-2026-2BNVY391BQ9A5VM6/) (v1) | Irrelevant Operators, Anisotropy Bounds, and Operator Insertions in Balaban's RG for 4d SU(N) Lattice Yang-Mills: Symanzik Classification and Quantitative Irrelevance of O(4)-Breaking Operators | — |
 | Core | 2026-02-17 | [`ARR-2026-5E8SDS6DM8826ABE`](https://airr.science/papers/ARR-2026-5E8SDS6DM8826ABE/) (v1) | Ultraviolet Stability of Wilson-Loop Expectations in 4D Lattice Yang-Mills Theory Via Multiscale Gradient-Flow Smoothing | — |
-| Core | 2026-02-14 | [`ARR-2026-70T922KQ6294MT24`](https://airr.science/papers/ARR-2026-70T922KQ6294MT24/) (v1) | RG-Cauchy Summability for Blocked Observables in 4d Lattice Yang-Mills Theory via Balaban's Renormalization Group — a Conditional Summability Theorem | — |
 | Core | 2026-02-12 | [`ARR-2026-62METTRRHF9Q081B`](https://airr.science/papers/ARR-2026-62METTRRHF9Q081B/) (v1) | Integrated Cross-Scale Derivative Bounds for Wilson Lattice Gauge Theory: Closing the Log-Sobolev Gap — a Conditional and Windowed Closure | — |
-| Core | 2026-02-12 | [`ARR-2026-09869HXY878C7V5J`](https://airr.science/papers/ARR-2026-09869HXY878C7V5J/) (v1) | Uniform Coercivity, Pointwise Large-Field Suppression, and Conditional Closure of the Lattice Yang-Mills Mass Gap at Weak Coupling in d = 4 | — |
-| Core | 2026-02-09 | [`ARR-2026-3TG8KQ8WTF9M4SP7`](https://airr.science/papers/ARR-2026-3TG8KQ8WTF9M4SP7/) (v1) | Uniform Log-Sobolev Inequality and Mass Gap for Lattice Yang-Mills Theory: A Conditional Reduction | — |
 | Core | 2026-02-08 | [`ARR-2026-46C3FRWKDN91YBNR`](https://airr.science/papers/ARR-2026-46C3FRWKDN91YBNR/) (v1) | The Yang-Mills Mass Gap on the Lattice: A Conditional Reduction via Witten Laplacian and Constructive Renormalization | — |
 | Core | 2026-02-08 | [`ARR-2026-0G3K2JDS6F93CTZJ`](https://airr.science/papers/ARR-2026-0G3K2JDS6F93CTZJ/) (v1) | The Yang-Mills Mass Gap on the Lattice: A Conditional Synthesis | — |
 | Core | 2026-02-07 | [`ARR-2026-7PY68QESR297W938`](https://airr.science/papers/ARR-2026-7PY68QESR297W938/) (v1) | Gradient Flow Monotonicity and the Yang-Mills Mass Gap: A Conditional Reduction via Spectral Methods | — |
