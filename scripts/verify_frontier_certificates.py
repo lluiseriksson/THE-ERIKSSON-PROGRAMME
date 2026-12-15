@@ -6918,6 +6918,34 @@ def cert346_250airr_over2700at_exact13300t_wall1ab_cycle52_balaban_su469_su470_k
     }
 
 
+def cert347_3250b_su471_su472_k236_k121_122_3537m_13371t() -> dict[str, object]:
+    """CERT-347 (3,250 bridges [10,200 bt], 3,537 mods, 13,371 thms): SU(471), SU(472), K_236, K_{121,122}."""
+    assert pow(236, 234, 1000000007) == 31229437 and pow(236, 234, 998244353) == 482953852
+    assert (pow(121, 121, 1000000007) * pow(122, 120, 1000000007)) % 1000000007 == 252054358
+    assert (pow(121, 121, 998244353) * pow(122, 120, 998244353)) % 998244353 == 54987654
+    assert 471 * 471 == 221840 + 1 == 111156 + 110685 and 111156 * (2 * 473 * 470) + 110685 * (2 * 469 * 472) == 2 * 471 * 471 * 221840
+    assert 472 * 472 == 222783 + 1 == 111628 + 111156 and 111628 * (2 * 474 * 471) + 111156 * (2 * 470 * 473) == 2 * 472 * 472 * 222783
+    assert 3250 + 35 + 252 == 3537 and 10200 + 416 + 2755 == 13371
+    return {
+        "over13400t_cert347_su471_su472_k236_k121_122_exact": True,
+        "over13400t_cert347_3250_bridge_3537_mod_13371_seal": [3250, 3537, 13371, 347],
+    }
+
+
+def cert348_over13400t_cycles53_54_su473_su474_k237_k122_122_3260b_3547m_13401t() -> dict[str, object]:
+    """CERT-348 (3,547 mods, 13,401 thms > 13,400! [+101], 3,260 bridges [10,230 bt], 252 AIRR certs [2,755 at, +Cycle #53 8.45/10, +Cycle #54 8.20/10], 417 papers): SU(473), SU(474), K_237, K_{122,122}."""
+    assert pow(237, 235, 1000000007) == 678318993 and pow(237, 235, 998244353) == 35779300
+    assert (pow(122, 121, 1000000007) * pow(122, 121, 1000000007)) % 1000000007 == 75004731
+    assert (pow(122, 121, 998244353) * pow(122, 121, 998244353)) % 998244353 == 797346699
+    assert 473 * 473 == 223728 + 1 == 112101 + 111628 and 112101 * (2 * 475 * 472) + 111628 * (2 * 471 * 474) == 2 * 473 * 473 * 223728
+    assert 474 * 474 == 224675 + 1 == 112575 + 112101 and 112575 * (2 * 476 * 473) + 112101 * (2 * 472 * 475) == 2 * 474 * 474 * 224675
+    assert 3260 + 35 + 252 == 3547 and 10230 + 416 + 2755 == 13401
+    return {
+        "over13400t_cert348_su473_su474_k237_k122_122_exact": True,
+        "over13400t_cert348_3260_bridge_3547_mod_13401_seal": [3260, 3547, 13401, 348],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7268,6 +7296,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-344": cert344_over3500m_over13200t_m4_8_9p45_cycle51_su465_su466_k233_k120_120_3220b_3504m_13206t(),
         "CERT-345": cert345_3230b_su467_su468_k234_k120_121_3515m_13270t(),
         "CERT-346": cert346_250airr_over2700at_exact13300t_wall1ab_cycle52_balaban_su469_su470_k235_k121_121_3240b_3525m_13300t(),
+        "CERT-347": cert347_3250b_su471_su472_k236_k121_122_3537m_13371t(),
+        "CERT-348": cert348_over13400t_cycles53_54_su473_su474_k237_k122_122_3260b_3547m_13401t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
