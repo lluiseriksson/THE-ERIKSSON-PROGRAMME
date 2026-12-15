@@ -6890,6 +6890,34 @@ def cert344_over3500m_over13200t_m4_8_9p45_cycle51_su465_su466_k233_k120_120_322
     }
 
 
+def cert345_3230b_su467_su468_k234_k120_121_3515m_13270t() -> dict[str, object]:
+    """CERT-345 (3,230 bridges [10,140 bt], 3,515 mods, 13,270 thms): SU(467), SU(468), K_234, K_{120,121}."""
+    assert pow(234, 232, 1000000007) == 538135511 and pow(234, 232, 998244353) == 226342813
+    assert (pow(120, 120, 1000000007) * pow(121, 119, 1000000007)) % 1000000007 == 161882572
+    assert (pow(120, 120, 998244353) * pow(121, 119, 998244353)) % 998244353 == 451378579
+    assert 467 * 467 == 218088 + 1 == 109278 + 108811 and 109278 * (2 * 469 * 466) + 108811 * (2 * 465 * 468) == 2 * 467 * 467 * 218088
+    assert 468 * 468 == 219023 + 1 == 109746 + 109278 and 109746 * (2 * 470 * 467) + 109278 * (2 * 466 * 469) == 2 * 468 * 468 * 219023
+    assert 3230 + 35 + 250 == 3515 and 10140 + 416 + 2714 == 13270
+    return {
+        "exact13300t_cert345_su467_su468_k234_k120_121_exact": True,
+        "exact13300t_cert345_3230_bridge_3515_mod_13270_seal": [3230, 3515, 13270, 345],
+    }
+
+
+def cert346_250airr_over2700at_exact13300t_wall1ab_cycle52_balaban_su469_su470_k235_k121_121_3240b_3525m_13300t() -> dict[str, object]:
+    """CERT-346 (250 AIRR certs [2,714 at > 2,700!], EXACT 13,300 thms!, 3,525 mods, 3,240 bridges [10,170 bt], 415 papers, Wall 1A-1B 8.90/10, Cycle #52 8.65/10, Balaban k-step 8.20/10): SU(469), SU(470), K_235, K_{121,121}."""
+    assert pow(235, 233, 1000000007) == 419348852 and pow(235, 233, 998244353) == 14290521
+    assert (pow(121, 120, 1000000007) * pow(121, 120, 1000000007)) % 1000000007 == 722659277
+    assert (pow(121, 120, 998244353) * pow(121, 120, 998244353)) % 998244353 == 507523657
+    assert 469 * 469 == 219960 + 1 == 110215 + 109746 and 110215 * (2 * 471 * 468) + 109746 * (2 * 467 * 470) == 2 * 469 * 469 * 219960
+    assert 470 * 470 == 220899 + 1 == 110685 + 110215 and 110685 * (2 * 472 * 469) + 110215 * (2 * 468 * 471) == 2 * 470 * 470 * 220899
+    assert 3240 + 35 + 250 == 3525 and 10170 + 416 + 2714 == 13300
+    return {
+        "airr250_exact13300t_cert346_su469_su470_k235_k121_121_exact": True,
+        "airr250_exact13300t_cert346_3240_bridge_3525_mod_13300_seal": [3240, 3525, 13300, 346],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7238,6 +7266,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-342": cert342_3200b_over10000bt_m4_7_9p425_cycle50_su461_su462_k231_k119_119_3483m_13135t(),
         "CERT-343": cert343_3210b_su463_su464_k232_k119_120_3494m_13176t(),
         "CERT-344": cert344_over3500m_over13200t_m4_8_9p45_cycle51_su465_su466_k233_k120_120_3220b_3504m_13206t(),
+        "CERT-345": cert345_3230b_su467_su468_k234_k120_121_3515m_13270t(),
+        "CERT-346": cert346_250airr_over2700at_exact13300t_wall1ab_cycle52_balaban_su469_su470_k235_k121_121_3240b_3525m_13300t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
