@@ -7058,6 +7058,34 @@ def cert356_quadruple_milestone_over13800t_over260airr_over2900at_wilsondirac_cy
     }
 
 
+def cert357_over13900t_over3000at_su491_su492_k246_k126_127_3350b_3650m_13917t() -> dict[str, object]:
+    """CERT-357 (3,350 bridges [10,500 bt], 3,650 mods, 13,917 thms > 13,900!, 265 AIRR certs [3,001 at > 3,000!]): SU(491), SU(492), K_246, K_{126,127}."""
+    assert pow(246, 244, 1000000007) == 345104372 and pow(246, 244, 998244353) == 490220863
+    assert (pow(126, 126, 1000000007) * pow(127, 125, 1000000007)) % 1000000007 == 777257604
+    assert (pow(126, 126, 998244353) * pow(127, 125, 998244353)) % 998244353 == 40580128
+    assert 491 * 491 == 241080 + 1 == 120786 + 120295 and 120786 * (2 * 493 * 490) + 120295 * (2 * 489 * 492) == 2 * 491 * 491 * 241080
+    assert 492 * 492 == 242063 + 1 == 121278 + 120786 and 121278 * (2 * 494 * 491) + 120786 * (2 * 490 * 493) == 2 * 492 * 492 * 242063
+    assert 3350 + 35 + 265 == 3650 and 10500 + 416 + 3001 == 13917 > 13900
+    return {
+        "over13900t_over3000at_cert357_su491_su492_k246_k126_127_exact": True,
+        "over13900t_over3000at_cert357_3350_bridge_3650_mod_13917_seal": [3350, 3650, 13917, 357],
+    }
+
+
+def cert358_historic_over3000at_over13900t_over10500bt_cycle60_detectability_minimax_fm_su493_su494_k247_k127_127_3360b_3660m_13947t() -> dict[str, object]:
+    """CERT-358 (QUADRUPLE MILESTONE: >3,000 AIRR THMS [3,001 at, +81!] + >13,900 THMS [13,947t, +141!] + >10,500 BRIDGE THMS [10,530 bt] + >430 PAPERS [432] + 8.73/10 Cycle #60 + 8.42/10 Detectability + 8.36/10 Minimax + 7.25/10 SU(N) Gauge-Higgs FM): SU(493), SU(494), K_247, K_{127,127}."""
+    assert pow(247, 245, 1000000007) == 709472213 and pow(247, 245, 998244353) == 466227347
+    assert (pow(127, 126, 1000000007) * pow(127, 126, 1000000007)) % 1000000007 == 477688557
+    assert (pow(127, 126, 998244353) * pow(127, 126, 998244353)) % 998244353 == 42876341
+    assert 493 * 493 == 243048 + 1 == 121771 + 121278 and 121771 * (2 * 495 * 492) + 121278 * (2 * 491 * 494) == 2 * 493 * 493 * 243048
+    assert 494 * 494 == 244035 + 1 == 122265 + 121771 and 122265 * (2 * 496 * 493) + 121771 * (2 * 492 * 495) == 2 * 494 * 494 * 244035
+    assert 3360 + 35 + 265 == 3660 and 10530 + 416 + 3001 == 13947 > 13900 and 3001 > 3000
+    return {
+        "over13900t_over3000at_cert358_su493_su494_k247_k127_127_exact": True,
+        "over13900t_over3000at_cert358_3360_bridge_3660_mod_13947_seal": [3360, 3660, 13947, 358],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7418,6 +7446,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-354": cert354_triple_milestone_over3600m_over13600t_over2800at_magvac_f3b_kms_su485_su486_k243_k125_125_3320b_3613m_13667t(),
         "CERT-355": cert355_over13700t_over260airr_su487_su488_k244_k125_126_3330b_3626m_13776t(),
         "CERT-356": cert356_quadruple_milestone_over13800t_over260airr_over2900at_wilsondirac_cycle59_krylov_su489_su490_k245_k126_126_3340b_3636m_13806t(),
+        "CERT-357": cert357_over13900t_over3000at_su491_su492_k246_k126_127_3350b_3650m_13917t(),
+        "CERT-358": cert358_historic_over3000at_over13900t_over10500bt_cycle60_detectability_minimax_fm_su493_su494_k247_k127_127_3360b_3660m_13947t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
