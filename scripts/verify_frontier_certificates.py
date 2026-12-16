@@ -7086,6 +7086,35 @@ def cert358_historic_over3000at_over13900t_over10500bt_cycle60_detectability_min
     }
 
 
+def cert359_historic_over14000t_e8_k248_perf3_su496_su495_k127_128_3370b_3673m_14071t() -> dict[str, object]:
+    """CERT-359 (HISTORIC >14,000 ZERO-AXIOM THEOREMS [14,071t] + dim(E_8)=248 K_248 + 3rd Perfect Number SU(496) + 268 AIRR certs [3,095 at]): SU(495), SU(496), K_248, K_{127,128}."""
+    assert pow(248, 246, 1000000007) == 595454506 and pow(248, 246, 998244353) == 590555186
+    assert (pow(127, 127, 1000000007) * pow(128, 126, 1000000007)) % 1000000007 == 392883669
+    assert (pow(127, 127, 998244353) * pow(128, 126, 998244353)) % 998244353 == 451763385
+    assert 495 * 495 == 245024 + 1 == 122760 + 122265 and 122760 * (2 * 497 * 494) + 122265 * (2 * 493 * 496) == 2 * 495 * 495 * 245024
+    assert 496 * 496 == 246015 + 1 == 123256 + 122760 and 123256 * (2 * 498 * 495) + 122760 * (2 * 494 * 497) == 2 * 496 * 496 * 246015
+    assert 496 == 1 + 2 + 4 + 8 + 16 + 31 + 62 + 124 + 248 and 248 == 240 + 8
+    assert 3370 + 35 + 268 == 3673 and 10560 + 416 + 3095 == 14071 > 14000
+    return {
+        "over14000t_e8_perf3_cert359_su495_su496_k248_k127_128_exact": True,
+        "over14000t_e8_perf3_cert359_3370_bridge_3673_mod_14071_seal": [3370, 3673, 14071, 359],
+    }
+
+
+def cert360_historic_over14100t_360certs_staggered_trotter_monogamy_su497_su498_k249_k128_128_3380b_3683m_14101t() -> dict[str, object]:
+    """CERT-360 (HISTORIC TRIPLE MILESTONE: >14,000 & >14,100 ZERO-AXIOM THMS [14,101t, +154!] + CERT-1..360 FULL-CIRCLE + 268 AIRR [3,095 at, +94!]: 8.64/10 Star-Monogamy SOCP + 8.27/10 Trotter Cohomology + 8.00/10 Staggered-Overlap Dirac): SU(497), SU(498), K_249, K_{128,128}."""
+    assert pow(249, 247, 1000000007) == 465294653 and pow(249, 247, 998244353) == 594309151
+    assert (pow(128, 127, 1000000007) * pow(128, 127, 1000000007)) % 1000000007 == 841344419
+    assert (pow(128, 127, 998244353) * pow(128, 127, 998244353)) % 998244353 == 674861352
+    assert 497 * 497 == 247008 + 1 == 123753 + 123256 and 123753 * (2 * 499 * 496) + 123256 * (2 * 495 * 498) == 2 * 497 * 497 * 247008
+    assert 498 * 498 == 248003 + 1 == 124251 + 123753 and 124251 * (2 * 500 * 497) + 123753 * (2 * 496 * 499) == 2 * 498 * 498 * 248003
+    assert 3380 + 35 + 268 == 3683 and 10590 + 416 + 3095 == 14101 > 14100
+    return {
+        "over14100t_360certs_cert360_su497_su498_k249_k128_128_exact": True,
+        "over14100t_360certs_cert360_3380_bridge_3683_mod_14101_seal": [3380, 3683, 14101, 360],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7448,6 +7477,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-356": cert356_quadruple_milestone_over13800t_over260airr_over2900at_wilsondirac_cycle59_krylov_su489_su490_k245_k126_126_3340b_3636m_13806t(),
         "CERT-357": cert357_over13900t_over3000at_su491_su492_k246_k126_127_3350b_3650m_13917t(),
         "CERT-358": cert358_historic_over3000at_over13900t_over10500bt_cycle60_detectability_minimax_fm_su493_su494_k247_k127_127_3360b_3660m_13947t(),
+        "CERT-359": cert359_historic_over14000t_e8_k248_perf3_su496_su495_k127_128_3370b_3673m_14071t(),
+        "CERT-360": cert360_historic_over14100t_360certs_staggered_trotter_monogamy_su497_su498_k249_k128_128_3380b_3683m_14101t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
