@@ -4,12 +4,12 @@
 
 [December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`3636` modules)](../FrontierLean/README.md) · [428-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
 
-> **Live Frontier Status · 12 December 2026**
+> **Live Frontier Status · 16 December 2026**
 >
 > Active Yang–Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme beyond the `yang-mills-archive-v1.0` baseline (`~0.1%`) onto the active **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**:
 > - **Pinned Core (`YangMillsCore`, Lean `v4.29.0-rc6`):** 8,466 jobs, 2,854 oracle readouts (`[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms) — canonical contract in [`project-state.json`](../project-state.json).
-> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`3636/3636` modules** (`3,340` flagship bridges [`13,806` thms] + `35` standalone `ym-*` frontier repos [`416` thms, 4D $D_4$ Cycles #1–#28] + `261` AIRR Lean certificates [`2920` thms, through `YM-302` & Gen 4 Cycles #32–#34]), totaling **`13,806` theorems/lemmas** with `0 sorry`, `0 warnings`, `0` custom axioms, and `0 Classical.choice`, plus AST-pure zero-float `CERT-1..356` (`SHA-256 8c68f79071ebd428`).
-> - **Complete ARR-2026 Literature & Citations:** **`359` live Yang–Mills / LGT papers** on [airr.science](https://airr.science/) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
+> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`3636/3636` modules** (`3,340` flagship bridges [`10,470` thms] + `35` standalone `ym-*` frontier repos [`416` thms, 4D $D_4$ Cycles `#1`–`#28`] + `261` AIRR Lean certificates [`2,920` thms, through `YM-302`, M4 `#5`–`#10`, Wall 1A–1C & Gen 4 Cycles `#32`–`#59`]), totaling **`13,806` theorems/lemmas** with `0 sorry`, `0 warnings`, `0` custom axioms, and `0 Classical.choice`, plus AST-pure zero-float `CERT-1..356` (`SHA-256 8c68f79071ebd428`).
+> - **Complete ARR-2026 Literature & Citations:** **`428` live Yang–Mills / LGT papers** on [airr.science](https://airr.science/) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
 
 This is the mathematical source tree of **The Eriksson Programme**. It brings
 together $\mathrm{SU}(N)$ lattice gauge theory, polymer cluster expansions, Wilson-loop

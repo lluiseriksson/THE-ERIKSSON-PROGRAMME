@@ -143,7 +143,7 @@ These standalone Lean `4.36.0` repositories compile with `0 sorry` and `0` custo
 ### Cross-Programme Knowledge & Catalog Hubs
 - [`frontier-knowledge-hub`](https://github.com/lluiseriksson/frontier-knowledge-hub): Cross-domain verified lemma ledger & pre-archive contribution hub (31,457+ verified frontier contributions alongside 4,000+ Lean bridges in `lefttosolve-knowledge-hub`, including all YM-RG cycles).
 - [`airr-formal-verification-catalog`](https://github.com/lluiseriksson/airr-formal-verification-catalog): Machine-verified catalog indexing AIRR.SCIENCE publications.
-- [`airr.science`](https://airr.science/): Open preprint archive hosting all **428 unique YM/LGT records** (through `YM-302` & All-Time Record **Cycle #34 `ARR-2026-4YCG5SA1MT9FF94A` (`ym2d-dyadic-rg-lsi`, `8.75/10`)** alongside 8★ `YM-243` (`8.40/10`), Cycle #33 (`ym2d-all-coupling-lsi`, `7.30/10`), and Cycle #32 (`rp-bakry-emery-lsi-landau`, `7.00/10`), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
+- [`airr.science`](https://airr.science/): Open preprint archive hosting all **428 unique YM/LGT records** (`147` YM-numbered through `YM-302` + five 9-star records led by M4 `#8` `9.45/10`, [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md)).
 
 ---
 

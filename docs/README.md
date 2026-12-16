@@ -19,7 +19,7 @@
 |---|---|
 | **[`FrontierLean/` (`3636` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`13,806` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
 | **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 428 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
-| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active 4D $D_4$ Cycles #1–#28 (`SU(2..20) > 1/\pi^2`, zero-margin direct OS-RP `4.22e-9`, `D4_Qsym` `6.38e-5`), Gen 4 Cycles #32–#34 (2D linear-exponent dyadic-RG LSI `8.75/10`), $V_{\mathrm{ext}}$/HK center eradication, O'Neill–FP curvature, and remaining open walls** |
+| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active M4 `#5`–`#10` (`9.45/10` record), 4D Wall 1A–1C (`8.90/10`) & $k$-step Balaban RG (`8.20/10`), 4D $D_4$ Cycles `#1`–`#28` (`SU(2..20) > 1/\pi^2`, direct OS-RP `4.22e-9`), Gen 4 Cycles `#32`–`#59` (Magnetic Vacuum `8.80/10`, 2D dyadic-RG LSI `8.75/10`, QNEC `8.55/10`, Dissipative LR `8.54/10`, Wilson–Dirac `8.00/10`), and remaining open walls** |
 | **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `3636` `FrontierLean/` modules (`13,806` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `428` AIRR.SCIENCE YM/LGT records** |
 | **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 428 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-302`)** |
 | [Hypothesis frontier](../HYPOTHESIS_FRONTIER.md) | Assumptions still carried by the main core |

@@ -3,25 +3,32 @@
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
     "updated": "2026-12-16",
-    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6, 2854 oracle readouts) + FrontierLean vendored & CI-verified (Lean v4.36.0: 3,636 modules, 13,806 theorems > 13,800!, 3,340 flagship bridges [10,470 thms] + 35 standalone YM repos [416 thms] + 261 AIRR certificates [2,920 thms > 2,900!], 0 sorry, 0 Classical.choice) + AST-pure zero-float CERT-1..356 (8c68f79071ebd428) + 428 live AIRR.SCIENCE YM/LGT papers (147 YM-numbered through YM-302 + FIVE 9-STAR HEADLINERS + Wall 1A-1B 8.90/10 + Magnetic Catalysis vs ESD 8.80/10 + Discrete QNEC 8.55/10 + Cycle #59 Dissipative LR 8.54/10 + Thermal Krylov 8.45/10 + M4 #10 8.315/10 + Wilson-Dirac & Overlap 8.00/10).",
+    "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6, 2854 oracle readouts) + FrontierLean vendored & CI-verified (Lean v4.36.0: 3,636 modules, 13,806 theorems, 3,340 flagship bridges [10,470 thms] + 35 standalone YM repos [416 thms] + 261 AIRR certificates [2,920 thms], 0 sorry, 0 Classical.choice) + AST-pure zero-float CERT-1..356 (8c68f79071ebd428) + 428 live AIRR.SCIENCE YM/LGT papers (147 YM-numbered through YM-302 + five 9-star records up to 9.45/10, 4D Wall 1A-1C & Cycles #32-#59).",
     "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (3,636 Lean 4.36.0 modules, 13,806 theorems, 3,340 bridges, 35 repos, 261 AIRR certs) + AST-pure zero-float Z/Q CERT-1..356",
-    "clay_distance": "~2.0% (1.5%-2.5%) constructive-RG frontier (M4-M5 continuum Clay theorem: OPEN / 0%)",
-    "estimate_notice": "Milestones use logical proof states, not theorem probabilities or completion percentages. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
-    "frontier": "Intermediate-coupling bridge between 4D D4 Cycle #28 zero-margin direct strictly OS-RP Balaban existence (4-shell 4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5, n=7 sweep) and Color-0 W1-Dobrushin strong/intermediate mass-gap basin (19 consecutive groups SU(2..20) > 1/pi^2 zero-seed, uniform All-N C_0 = 1.883 < 1.90, Dual-Gauge BBG SU(3) Wilson 0.66250), complemented by Gen 4 Cycle #34 linear-exponent all-coupling 2D lattice Yang-Mills dyadic-RG LSI (ARR-2026-4YCG5SA1MT9FF94A, 8.75/10 all-time record); hRpoly remains open in YangMillsCore.",
+    "clay_distance": "Strict constructive-RG baseline: ~1.5%-2.5% (~2.0%) | Informal lattice/RG scaffolding estimate: ~10% | M4-M5 continuum Clay theorem: OPEN (0%)",
+    "estimate_notice": "Milestones use logical proof states, not theorem probabilities. Any informal '~10%' figure estimates lattice/RG scaffolding formalization only; README.md, HYPOTHESIS_FRONTIER.md, and project-state.json keep the stricter ~1.5%-2.5% constructive-frontier baseline as source of truth. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
+    "frontier": "Intermediate-coupling bridge and uniform-in-K_UV non-Abelian RG stability beyond 4D Wall 1A-1B (8.90/10 Bianchi/Combes-Thomas), k-step Balaban axial RG (8.20/10), M4 #5-#10 (led by all-time record M4 #8 9.45/10 & M4 #10 4D RG-to-Wightman 8.315/10), 4D D4 Cycle #28 zero-margin direct OS-RP (4.22e-9, L=20 D4_Qsym 6.38e-5, SU(2..20) > 1/pi^2, All-N C_0 = 1.883), 4D strong-coupling Lean 4 quartet (8.40/10 Area Law), and Gen 4 Cycles #32-#59 (Magnetic Catalysis 8.80/10, 2D dyadic-RG LSI 8.75/10, Discrete QNEC 8.55/10, Cycle #59 Dissipative LR 8.54/10, Wilson-Dirac 8.00/10); hRpoly remains open in YangMillsCore.",
     "research_updates": [
       {
-        "title": "FrontierLean v4.36.0 Quadruple Milestone: >13,800 Thms + >260 AIRR Certs + >2,900 AIRR Thms (3,636 Mods, 13,806 Thms, +139!) + Cycle #59 Dissipative LR (8.54/10) + Thermal Krylov (8.45/10) + Wilson-Dirac (8.00/10) (CERT-1..356)",
+        "title": "FrontierLean v4.36.0 Reaches 3,636 Zero-Axiom Modules & 13,806 Theorems (CERT-1..356, 428 Live AIRR Papers through YM-302)",
         "date": "2026-12-16",
-        "status": "3,636/3,636 Lean 4.36.0 modules (13,806 thms >13,800!, +139, 0 sorry, 0 Classical.choice: 3,340 bridges [10,470t] + 35 YM repos [416t] + 261 AIRR certs [2,920t >2,900!]), CERT-1..356 (8c68f79071ebd428), 428 AIRR papers (147 YM through YM-302 + Wilson-Dirac + Cycle #59 + Krylov).",
-        "note": "Full continuous CI-verified expansion of FrontierLean/ under leanprover/lean4:v4.36.0 (-DwarningAsError=true, 0 sorry, 0 custom axioms, 0 Classical.choice) shattering 13,800 total zero-axiom theorems, 260 AIRR certificates, and 2,900 AIRR theorems in a single PR (3,636 modules, 13,806 theorems [+139] via Wave 741-742 -> 3,340 bridges [10,470 thms], CERT-1..356 [master_sha256_16 = 8c68f79071ebd428]) while vendoring Lattice Wilson-Dirac & Overlap Operators (ARR-2026-14CRXX2K6J98BS78, 8.00/10, DOI 10.5281/zenodo.25286447, FreeStarAlgebra.lean, 37 public thms), Cycle #59 Dissipative Lieb-Robinson Collapse (ARR-2026-1M2GE1S3639GR9A6, 8.54/10, DOI 10.5281/zenodo.25283794, Core.lean, 20 public thms), and Thermal Krylov Operator Complexity (ARR-2026-3BEYQCJMKF84VTKZ, 8.45/10, DOI 10.5281/zenodo.25276846, Core.lean, 22 public thms), plus citing 4 legacy v2 deep YM upgrades in SATELLITES.md, expanding the open-access catalog to 428 live AIRR.SCIENCE YM/LGT records.",
+        "status": "3,636/3,636 Lean 4.36.0 modules (13,806 thms, 0 sorry, 0 Classical.choice: 3,340 bridges [10,470t] + 35 YM repos [416t] + 261 AIRR certs [2,920t]), CERT-1..356 (8c68f79071ebd428), 428 AIRR papers (YM-302).",
+        "note": "Full continuous CI-verified expansion of FrontierLean/ under leanprover/lean4:v4.36.0 (-DwarningAsError=true, 0 sorry, 0 custom axioms, 0 Classical.choice) paired with AST-pure zero-float Z/Q certificate chain CERT-1..356 (master_sha256_16 = 8c68f79071ebd428) and 428 indexed AIRR.SCIENCE YM/LGT records through YM-302, newly vendoring Lattice Wilson-Dirac & Overlap (8.00/10, 37t), Cycle #59 Dissipative Lieb-Robinson (8.54/10, 20t), and Thermal Krylov (8.45/10, 22t).",
         "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/README.md"
       },
       {
-        "title": "Gen 4 Cycles #32-#34 (All-Time Record 8.75/10): Linear-Exponent All-Coupling 2D Lattice Yang-Mills LSI via Multiscale Dyadic RG & Sharp RP^{d-1} Bakry-Emery Bounds",
-        "date": "2026-12-11",
-        "status": "Cycle #34 ARR-2026-4YCG5SA1MT9FF94A (8.75/10, 0 UMOs, 47 Lean thms), Cycle #33 ARR-2026-4MJFWXS04X9WP8TJ (7.30/10, 52 Lean thms), Cycle #32 ARR-2026-1ZR46F0VRX8WMTBK (7.00/10, 44 Lean thms).",
-        "note": "Cycle #34 (ym2d-dyadic-rg-lsi) collapses the 2D Wilson lattice Yang-Mills all-coupling LSI exponent from exp(C_G beta^2 log(2+|beta|)) to linear exp(C_G(1+|beta|)) via multiscale dyadic renormalization with explicit rates 217|beta| (U(1)), 2645|beta| (SU(2)), exact Theta(|beta|) law for SU(N>=5) & antiferromagnetic SU(3), and constant-scale antiferromagnetic SO(3). Complemented by Cycle #33 (zero-Ricci extension, single-exponential heat-kernel bounds & SU(N>=5) center-vacuum metastability) and Cycle #32 (universal Lambda_M < alpha_M < lambda_M separation on RP^{d-1} and 3D Landau threshold > 4.7791).",
-        "url": "https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/"
+        "title": "Five 9-Star Headliners (All-Time Record 9.45/10 M4 #8), 4D Wall 1A-1C (8.90/10), k-Step Balaban Axial RG (8.20/10) & M4 #10 4D RG-to-Wightman (8.315/10)",
+        "date": "2026-12-15",
+        "status": "M4 #8 ARR-2026-7TJMMEVSNE8VC8N2 (9.45/10, 0 UMOs), M4 #7 (9.425/10), M4 #5 (9.30/10), M4 #6 (9.20/10), Cycle #42 (9.10/10), 4D Wall 1A-1B ARR-2026-4QEE10FPWA86Q904 (8.90/10), k-Step Balaban RG (8.20/10), M4 #10 (8.315/10).",
+        "note": "M4 #8 establishes the exact hexagonal joint moment body of four self-adjoint unitary involutions and the SU(3) spectral-deltoid identity breaking the two-invariant 4D lattice SU(3) floor barrier (unanimous 9.45/10 all-time record). Complemented by 4D Wall 1A-1B non-Abelian 3-cell Bianchi defect bounds and volume/rank-uniform Combes-Thomas decay (8.90/10), Wall 1C covariant heat-kernel diamagnetic identities, arbitrary k-step iterated Balaban axial RG (8.20/10), M4 #10 polymer reblocking and 4D RG-to-Wightman obstructions (8.315/10), and the 4D Strong-Coupling Lean 4 Quartet (8.40/10 Area Law, 8.35/10 String Tension, 8.05/10 Chessboard).",
+        "url": "https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/"
+      },
+      {
+        "title": "Gen 4 Cycles #32-#59: Magnetic Catalysis (8.80/10), 2D Dyadic-RG LSI (8.75/10), Discrete QNEC (8.55/10), Dissipative Lieb-Robinson (8.54/10) & Wilson-Dirac (8.00/10)",
+        "date": "2026-12-16",
+        "status": "Magnetic Catalysis ARR-2026-70ZXSDSS0W83XR99 (8.80/10), Cycle #34 2D YM LSI ARR-2026-4YCG5SA1MT9FF94A (8.75/10), Discrete QNEC (8.55/10), Cycle #59 Dissipative LR (8.54/10), Thermal Krylov (8.45/10), Lattice Wilson-Dirac (8.00/10).",
+        "note": "Expands the zero-Classical.choice AIRR Lean 4.36.0 certificate suite across modular quantum field theory, lattice fermions, and multiscale functional inequalities: linear-exponent 2D Wilson YM LSI via dyadic RG, supercritical magnetic catalysis vs. entanglement sudden death, dissipative Lieb-Robinson light-cone collapse, Petz-monotone thermal Krylov bounds, discrete QNEC, chiral-plaquette unitary equivalence for d-dimensional Wilson-Dirac & overlap operators, Reeh-Schlieder, and Type II GSL.",
+        "url": "https://airr.science/papers/ARR-2026-14CRXX2K6J98BS78/"
       },
       {
         "title": "4D D4 Cycles #24-#28: Zero-Margin Direct Strictly OS-RP 4.22e-9, Unpinned 2.47e-5, L=20 Direct D4_Qsym 6.38e-5, 19 Consecutive Groups SU(2..20) > DK & All-N C_0 = 1.883",
@@ -68,15 +75,15 @@
     "dashboard_url": "https://lluiseriksson.github.io/THE-ERIKSSON-PROGRAMME/dashboard/",
     "surface_theorem": "PROVED AND TERMINALLY SEALED (2026-07-28). The global Bessel-series ratio theorem has an exact terminal domain union: finite beta [20,1000/9] and high-beta lambda lanes [0,3/2], [3/2,2], [2,3], [3,infinity), with production/replay checks and explicit seams. Manuscript: papers/surface-complete/surface_theorem_complete.tex and PDF. This is a two-dimensional Wilson-action surface theorem and has no claimed consequence for the open four-dimensional continuum Yang-Mills mass-gap problem.",
     "latest_submission": {
-      "date": "2026-12-11",
-      "status": "Published live on AIRR.SCIENCE (Cycle #34, ARR-2026-4YCG5SA1MT9FF94A v1, 8.75/10 blind dual-provider all-time record, 0 UMOs); 47 zero-Classical.choice Lean 4.36.0 theorems + 2,853/2,853 mpmath.iv/Fraction checks",
-      "title": "Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization",
-      "record": "https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/",
-      "pdf": "https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/ARR-2026-4YCG5SA1MT9FF94A-v1.pdf",
-      "pdf_sha256": "c4351c1032297bdd4170d71056673a9826d1c42b2d64c6658002478f9ed43b97",
-      "source_anchor": "166fa6fe30c765249ffeb2fe8918f91ae035e99f",
-      "paper_commit": "7e8f5ee0949a9acb8ec8bc661d6052518950692e",
-      "integration": "Vendored & CI-verified in FrontierLean/AIRR/ + companion MIT repo https://github.com/lluiseriksson/ym2d-dyadic-rg-lsi (v1.0.0) + BIBLIOGRAPHY.bib + docs/YM-AIRR-CATALOG.md"
+      "date": "2026-12-15",
+      "status": "Published live on AIRR.SCIENCE (M4 #8, ARR-2026-7TJMMEVSNE8VC8N2 v1, 9.45/10 unanimous dual-provider all-time record, 0 UMOs); multi-module Lean 4.36.0 formalization + zero-float exact-Q verification",
+      "title": "The Exact Hexagonal Joint Moment Body of Four Self-Adjoint Unitary Involutions, the SU(3) Spectral-Deltoid Identity, and Breaking the Two-Invariant 4D Lattice SU(3) Floor Barrier",
+      "record": "https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/",
+      "pdf": "https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/ARR-2026-7TJMMEVSNE8VC8N2-v1.pdf",
+      "pdf_sha256": "7848e92a19ff8548cb19376c1d2f23c53a21c871baa5c370df775496d3cd8509",
+      "source_anchor": "1fac762f73f9cd3f78aa5d742385c45c83ed8b4b",
+      "paper_commit": "31791df4a0fb22e6c63cd0e461c3fcbfefe5e7a7",
+      "integration": "Companion MIT repo https://github.com/lluiseriksson/hexagonal-moment-body-z2star4-su3-deltoid-sos-lean4 + SATELLITES.md + BIBLIOGRAPHY.bib + docs/YM-AIRR-CATALOG.md"
     }
   },
   "status_legend": {
