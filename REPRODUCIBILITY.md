@@ -18,11 +18,11 @@ python -W error scripts/verify_frontier_certificates.py
 ```
 
 This compiles all **3636/3636 standalone Lean `4.36.0` modules** under
-`FrontierLean/` (**3,340 unified flagship bridge modules** [`13,806` thms], `Repos/`
-[`35` standalone frontier repos, `416` thms], and `AIRR/` [`261` post-archive ARR-2026
-certificates, `13,806` thms, through `YM-302`]) with `-DwarningAsError=true`,
+`FrontierLean/` (**3,340 unified flagship bridge modules** [`10,470` thms], `Repos/`
+[`35` standalone frontier repos, `416` thms], and `AIRR/` [`261` ARR-2026
+certificates, `2,920` thms, through `YM-302`]) with `-DwarningAsError=true`,
 verifies `0 sorry`, `0` custom axioms, and `0 Classical.choice`, and independently
-cross-checks all `320` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..356`). Enforced on every push and PR in
+cross-checks all `356` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..356`). Enforced on every push and PR in
 [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml).
 
 ## What is pinned (`YangMillsCore`, `v4.29.0-rc6` + Mathlib)

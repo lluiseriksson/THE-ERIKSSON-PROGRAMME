@@ -1,12 +1,12 @@
 # Current State
 
-> **Live Frontier Campaign · 2026-12-12:** Beyond the pinned `YangMillsCore`
+> **Live Frontier Campaign · 2026-12-16:** Beyond the pinned `YangMillsCore`
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang–Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
 > **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**: **`3636/3636` vendored Lean `4.36.0` modules**
-> (`13,806` theorems/lemmas: `3,340` bridges [`13,806` thms] + `35` standalone YM frontier repos [`416` thms, 4D $D_4$ Cycles #1–#28] + `261` AIRR Lean certificates [`2920` thms], `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..356` [`SHA-256 8c68f79071ebd428`])
-> and **`428` unique live AIRR.SCIENCE YM/LGT manuscripts** (`125` YM-numbered through **`YM-302`**, plus Gen 4 Cycles #32–#34 led by `ARR-2026-4YCG5SA1MT9FF94A` `8.75/10`).
+> (`13,806` theorems/lemmas: `3,340` bridges [`10,470` thms] + `35` standalone YM frontier repos [`416` thms, 4D $D_4$ Cycles `#1`–`#28`] + `261` AIRR Lean certificates [`2,920` thms], `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..356` [`SHA-256 8c68f79071ebd428`])
+> and **`428` unique live AIRR.SCIENCE YM/LGT manuscripts** (`147` YM-numbered through **`YM-302`**, plus five 9-star records led by M4 `#8` `ARR-2026-7TJMMEVSNE8VC8N2` `9.45/10`, 4D Wall 1A–1B `8.90/10`, $k$-step Balaban axial RG `8.20/10`, and Gen 4 Cycles `#32`–`#59`).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
 > [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), [`docs/dashboard/data.json`](docs/dashboard/data.json), and [`SATELLITES.md`](SATELLITES.md).
 > No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is claimed (M4–M5 remain open).
