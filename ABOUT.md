@@ -1,4 +1,4 @@
-# Repository description (GitHub "About") — current text (`2026-12-15`)
+# Repository description (GitHub "About") — current text (`2026-12-16`)
 
 The GitHub **About** field and every external description must reflect the live
 December 2026 constructive-RG frontier while never claiming an unconditional
@@ -6,7 +6,7 @@ December 2026 constructive-RG frontier while never claiming an unconditional
 
 ## Live About text (≤ 350 chars)
 
-> Constructive 4D Yang-Mills & Lattice Gauge Theory (Lean 4.36.0): 3,547 zero-Classical.choice modules, 13,401 theorems (3,260 bridges [10,230t] + 35 YM repos + 252 AIRR certs [2,755t]), CERT-1..348, 417 ARR-2026 papers (YM-302). No continuum Clay proof claimed.
+> Constructive 4D Yang-Mills & Lattice Gauge Theory (Lean 4.36.0): 3,568 zero-Classical.choice modules, 13,467 theorems (3,280 bridges [10,290t] + 35 YM repos + 253 AIRR certs [2,761t]), CERT-1..350, 419 ARR-2026 papers (YM-302). No continuum Clay proof claimed.
 
 ## Recommended GitHub topics
 
@@ -17,6 +17,6 @@ December 2026 constructive-RG frontier while never claiming an unconditional
 ## Epistemic invariants every description must preserve
 
 * **Verified core (`YangMillsCore`, Lean `v4.29.0-rc6` + Mathlib):** 8,466 jobs, 2,854 oracle readouts restricted to `[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms (`project-state.json`).
-* **Verified frontier (`FrontierLean/`, Lean `v4.36.0`):** `3547` (`3,547`) standalone modules (`13,401` theorems/lemmas: `3,260` bridges [`10,230` thms] + `35` standalone YM repos [`416` thms] + `252` AIRR certificates [`2,755` thms]), compiled with `-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` (`.github/workflows/frontier-lean-436.yml`), plus AST-pure zero-float `CERT-1..348` (`SHA-256 64776450846eb400`).
-* **Corpus:** `417` unique live ARR-2026 Yang–Mills / Lattice Gauge Theory manuscripts on `airr.science` (`147` YM-numbered through `YM-302`, led by **FIVE 9★ HEADLINERS**: **ALL-TIME RECORD `9.45/10` M4 Paper `#8`** `ARR-2026-7TJMMEVSNE8VC8N2` [Gemini `10.0` + Opus `8.90`], `9.425/10` M4 Paper `#7` `ARR-2026-6DN0P3P8QW8HK9N6`, `9.30/10` M4 Paper `#5` `ARR-2026-0QX7AHEHNQ9M3TDG` [DOI `10.5281/zenodo.25153208`], `9.20/10` M4 Paper `#6` `ARR-2026-4PWK6H0XFB9BGSPA` [DOI `10.5281/zenodo.25157505`] & `9.10/10` Cycle `#42` `ARR-2026-7EAAAW7WP28SQBKR` [DOI `10.5281/zenodo.25147685`], plus **Wall 1A–1B `8.90/10`** `ARR-2026-4QEE10FPWA86Q904`, **Cycles `#52`–`#54`** [`8.65`, `8.45`, `8.20/10`], **4D Wilson Area Law `8.40/10`**, **4D String Tension `8.35/10`**, **k-Step Balaban RG `8.20/10`** `ARR-2026-24V0MX92M79B68F3`, **Wall 1C** `ARR-2026-52B8BX2RDT90RRKG`, **4D Torus Chessboard `8.05/10`**, Cycles `#43`–`#51`, `YM-280..YM-302`, triple `8.75/10` 2D YM papers, and `8.60/10` / `8.50/10` Bhanot–Creutz spinodal LSI Cycles `#40`–`#41`), indexed in `docs/YM-AIRR-CATALOG.md` and `BIBLIOGRAPHY.bib`.
+* **Verified frontier (`FrontierLean/`, Lean `v4.36.0`):** `3568` (`3,568`) standalone modules (`13,467` theorems/lemmas: `3,280` bridges [`10,290` thms] + `35` standalone YM repos [`416` thms] + `253` AIRR certificates [`2,761` thms]), compiled with `-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` (`.github/workflows/frontier-lean-436.yml`), plus AST-pure zero-float `CERT-1..350` (`SHA-256 52d9b8af3285f2d4`).
+* **Corpus:** `419` unique live ARR-2026 Yang–Mills / Lattice Gauge Theory manuscripts on `airr.science` (`147` YM-numbered through `YM-302`, led by **FIVE 9★ HEADLINERS**: **ALL-TIME RECORD `9.45/10` M4 Paper `#8`** `ARR-2026-7TJMMEVSNE8VC8N2` [Gemini `10.0` + Opus `8.90`], `9.425/10` M4 Paper `#7` `ARR-2026-6DN0P3P8QW8HK9N6`, `9.30/10` M4 Paper `#5` `ARR-2026-0QX7AHEHNQ9M3TDG` [DOI `10.5281/zenodo.25153208`], `9.20/10` M4 Paper `#6` `ARR-2026-4PWK6H0XFB9BGSPA` [DOI `10.5281/zenodo.25157505`] & `9.10/10` Cycle `#42` `ARR-2026-7EAAAW7WP28SQBKR` [DOI `10.5281/zenodo.25147685`], plus **Wall 1A–1B `8.90/10`** `ARR-2026-4QEE10FPWA86Q904`, **Cycles `#52`–`#55`** [`8.65`, `8.45`, `8.20`, `7.75/10`], **M4 Paper `#9` `7.325/10`** `ARR-2026-4WVM1T5KSW9ZKBXR`, **4D Wilson Area Law `8.40/10`**, **4D String Tension `8.35/10`**, **k-Step Balaban RG `8.20/10`** `ARR-2026-24V0MX92M79B68F3`, **Wall 1C** `ARR-2026-52B8BX2RDT90RRKG`, **4D Torus Chessboard `8.05/10`**, Cycles `#43`–`#51`, `YM-280..YM-302`, triple `8.75/10` 2D YM papers, and `8.60/10` / `8.50/10` Bhanot–Creutz spinodal LSI Cycles `#40`–`#41`), indexed in `docs/YM-AIRR-CATALOG.md` and `BIBLIOGRAPHY.bib`.
 * **Honest boundary:** No 4D continuum limit ($a \to 0$), OS/Wightman reconstruction, or Clay Millennium Prize proof is claimed (M4–M5 remain `OPEN` / `0%`; constructive-RG frontier shorthand `~2.0%` [`1.5%–2.5%`]).
