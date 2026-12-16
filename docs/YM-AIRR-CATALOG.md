@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **419** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **422** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,10 +162,13 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 186 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 189 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-16 | [`ARR-2026-7FRNZM9HPF8R1R27`](https://airr.science/papers/ARR-2026-7FRNZM9HPF8R1R27/) (v1) | Polymer Reblocking Phase Transitions, Reflection-Positivity Obstructions, Perturbed Spectral Ceilings, and Quantitative OS-to-Wightman Continuation | [balaban-reblocking-rp-os-wightman-lean4](https://github.com/lluiseriksson/balaban-reblocking-rp-os-wightman-lean4) |
+| YM | 2026-12-16 | [`ARR-2026-3A2VCAF4VJ9X99K2`](https://airr.science/papers/ARR-2026-3A2VCAF4VJ9X99K2/) (v1) | Universal Petz-Metric Obstructions, Exact Spectral Duality, and Entanglement Thresholds for the Discrete Quantum Null Energy Condition | [discrete-qnec-petz-horizons-lean4.](https://github.com/lluiseriksson/discrete-qnec-petz-horizons-lean4.) |
+| YM | 2026-12-16 | [`ARR-2026-0N2TAJ6E0X876A57`](https://airr.science/papers/ARR-2026-0N2TAJ6E0X876A57/) (v1) | Exact Non-Asymptotic Entropy Sandwich for Type II_1 Crossed Products, De Sitter Bogomol'nyi Constant, Relativistic Clock Dispersion Bounds, and Page-Wootters Multi-Tick Rigidity | [emergent-time-type-ii1-page-wootters-lean4](https://github.com/lluiseriksson/emergent-time-type-ii1-page-wootters-lean4) |
 | YM | 2026-12-15 | [`ARR-2026-7TJMMEVSNE8VC8N2`](https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/) (v1) | The Exact Hexagonal Joint Moment Body of Four Self-Adjoint Unitary Involutions, the SU(3) Spectral-Deltoid Identity, and Breaking the Two-Invariant 4D Lattice SU(3) Floor Barrier | [hexagonal-moment-body-z2star4-su3-deltoid-sos-lean4](https://github.com/lluiseriksson/hexagonal-moment-body-z2star4-su3-deltoid-sos-lean4) |
 | YM | 2026-12-15 | [`ARR-2026-70T922KQ6294MT24`](https://airr.science/papers/ARR-2026-70T922KQ6294MT24/) (v2) | Coarse-Marginal Calculus for Blocked Observables in Finite Lattice Renormalization: Exact Pushforward Characterization of RG-Cauchy Summability, Sharp Truncation and Transport Bounds, and Obstructions to Blocking-Induced Decay | [blocked-observable-coarse-marginal-rg-cauchy-v2](https://github.com/lluiseriksson/blocked-observable-coarse-marginal-rg-cauchy-v2) |
 | YM | 2026-12-15 | [`ARR-2026-6XT365ZNEX9E9SZ1`](https://airr.science/papers/ARR-2026-6XT365ZNEX9E9SZ1/) (v1) | Variational Optimal Finite-Size Spectral Gap Criteria, a Saint-Venant Torsional Rigidity Barrier, and Sharp Thresholds on Euclidean, Honeycomb, Triangular, and Kagome Lattices | [variational-finite-size-spectral-gaps](https://github.com/lluiseriksson/variational-finite-size-spectral-gaps) |
