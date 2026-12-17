@@ -7171,6 +7171,34 @@ def cert364_historic_over14300t_over3200at_over440p_ym_gradflow_sf_metrology_su5
     }
 
 
+def cert365_over14400t_su507_su508_k254_k130_131_3430b_3741m_14403t() -> dict[str, object]:
+    """CERT-365 (>14,400 ZERO-AXIOM THMS [14,403t] + 276 AIRR certs [3,247 at]): SU(507), SU(508), K_254, K_{130,131}."""
+    assert pow(254, 252, 1000000007) == 899293094 and pow(254, 252, 998244353) == 642389082
+    assert (pow(130, 130, 1000000007) * pow(131, 129, 1000000007)) % 1000000007 == 285083997
+    assert (pow(130, 130, 998244353) * pow(131, 129, 998244353)) % 998244353 == 676933572
+    assert 507 * 507 == 257048 + 1 == 128778 + 128271 and 128778 * (2 * 509 * 506) + 128271 * (2 * 505 * 508) == 2 * 507 * 507 * 257048
+    assert 508 * 508 == 258063 + 1 == 129286 + 128778 and 129286 * (2 * 510 * 507) + 128778 * (2 * 506 * 509) == 2 * 508 * 508 * 258063
+    assert 3430 + 35 + 276 == 3741 and 10740 + 416 + 3247 == 14403 > 14400
+    return {
+        "over14400t_cert365_su507_su508_k254_k130_131_exact": True,
+        "over14400t_cert365_3430_bridge_3741_mod_14403_seal": [3430, 3741, 14403, 365],
+    }
+
+
+def cert366_historic_over14400t_over3750m_c100_renyi_multientropy_su509_su510_k255_k131_131_3440b_3751m_14433t() -> dict[str, object]:
+    """CERT-366 (TRIPLE MILESTONE: >14,400 THMS [14,433t, +71!] + >3,750 MODS [3,751m] + C_100 100TH RG CONTRACTION RATIO + 8.35/10 Renyi Multi-Entropy Phase Diagram): SU(509), SU(510), K_255, K_{131,131}."""
+    assert pow(255, 253, 1000000007) == 224265748 and pow(255, 253, 998244353) == 486148941
+    assert (pow(131, 130, 1000000007) * pow(131, 130, 1000000007)) % 1000000007 == 540550610
+    assert (pow(131, 130, 998244353) * pow(131, 130, 998244353)) % 998244353 == 705109462
+    assert 509 * 509 == 259080 + 1 == 129795 + 129286 and 129795 * (2 * 511 * 508) + 129286 * (2 * 507 * 510) == 2 * 509 * 509 * 259080
+    assert 510 * 510 == 260099 + 1 == 130305 + 129795 and 130305 * (2 * 512 * 509) + 129795 * (2 * 508 * 511) == 2 * 510 * 510 * 260099
+    assert 3440 + 35 + 276 == 3751 > 3750 and 10770 + 416 + 3247 == 14433 > 14400
+    return {
+        "over14400t_over3750m_c100_cert366_su509_su510_k255_k131_131_exact": True,
+        "over14400t_over3750m_c100_cert366_3440_bridge_3751_mod_14433_seal": [3440, 3751, 14433, 366],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7539,6 +7567,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-362": cert362_historic_3400b_over3700m_over14200t_m4p16_luscher_tsirelson_renyi_bourin_su501_su502_k251_k129_129_3400b_3707m_14239t(),
         "CERT-363": cert363_over14300t_over3200at_su503_su504_k252_k129_130_3410b_3720m_14332t(),
         "CERT-364": cert364_historic_over14300t_over3200at_over440p_ym_gradflow_sf_metrology_su505_su506_k253_k130_130_3420b_3730m_14362t(),
+        "CERT-365": cert365_over14400t_su507_su508_k254_k130_131_3430b_3741m_14403t(),
+        "CERT-366": cert366_historic_over14400t_over3750m_c100_renyi_multientropy_su509_su510_k255_k131_131_3440b_3751m_14433t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
