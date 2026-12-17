@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 3751,
-  "bridge_modules": 3440,
+  "total_modules": 3774,
+  "bridge_modules": 3460,
   "repo_modules": 35,
-  "airr_modules": 276,
-  "total_theorems": 14433,
+  "airr_modules": 279,
+  "total_theorems": 14568,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1562,6 +1562,17 @@
       "url": "https://airr.science/papers/ARR-2026-0ZTHF5TW4V8QXTEC/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-10EGR8M6MQ8F48JQ__FactorialBreakdown.lean",
+      "ok": true,
+      "theorem_count": 12,
+      "bytes": 8592,
+      "kind": "airr",
+      "source_id": "ARR-2026-10EGR8M6MQ8F48JQ",
+      "tag": "YM",
+      "date": "2026-12-17",
+      "url": "https://airr.science/papers/ARR-2026-10EGR8M6MQ8F48JQ/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-14CRXX2K6J98BS78__FreeStarAlgebra.lean",
       "ok": true,
       "theorem_count": 37,
@@ -2088,6 +2099,17 @@
       "tag": "YM",
       "date": "2026-11-30",
       "url": "https://airr.science/papers/ARR-2026-357FQBW32E8EWR2G/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-38CFT2ZFBJ8PB80Q__Basic.lean",
+      "ok": true,
+      "theorem_count": 19,
+      "bytes": 7508,
+      "kind": "airr",
+      "source_id": "ARR-2026-38CFT2ZFBJ8PB80Q",
+      "tag": "YM",
+      "date": "2026-12-17",
+      "url": "https://airr.science/papers/ARR-2026-38CFT2ZFBJ8PB80Q/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-391Z8YSV04990R48__OffDiagonalFlavorCerts.lean",
@@ -2902,6 +2924,17 @@
       "tag": "YM",
       "date": "2026-12-16",
       "url": "https://airr.science/papers/ARR-2026-7JJQ5SEZ5G8G0VRM/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-7JR9DY4AYN81RTBP__VirtualConjugation.lean",
+      "ok": true,
+      "theorem_count": 44,
+      "bytes": 11280,
+      "kind": "airr",
+      "source_id": "ARR-2026-7JR9DY4AYN81RTBP",
+      "tag": "YM",
+      "date": "2026-12-17",
+      "url": "https://airr.science/papers/ARR-2026-7JR9DY4AYN81RTBP/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-7K7VSFS8DM8YNV8T__PolyakovSuscCerts.lean",
@@ -4730,6 +4763,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK131131SpanningTreesBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK131132SpanningTreesBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1460,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK131132SpanningTreesBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK1313SpanningTrees542SeptillionBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -4750,6 +4794,17 @@
       "tag": "post-millennium-frontier",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK1314SpanningTrees17OctillionBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK132132SpanningTreesBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1461,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK132132SpanningTreesBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteDiscrete4DBipartiteGraphK1414SpanningTrees629OctillionBridge.lean",
@@ -9405,6 +9460,28 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DCompleteGraphK255SpanningTreesBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteDiscrete4DCompleteGraphK256Pow28SpanningTreesBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1367,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DCompleteGraphK256Pow28SpanningTreesBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DCompleteGraphK257SpanningTreesBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1352,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DCompleteGraphK257SpanningTreesBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDiscrete4DCompleteGraphK25SquareFiveSpanningTrees142NonillionBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -14047,6 +14124,28 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DFrontierWave752Anchor3440BridgesBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteDiscrete4DFrontierWave753Anchor3450BridgesBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 981,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DFrontierWave753Anchor3450BridgesBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DFrontierWave754Anchor3460BridgesBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 981,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DFrontierWave754Anchor3460BridgesBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDiscrete4DGaugeOrbitTransferMatrixTracePositivityBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -16445,6 +16544,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep88W752DecayEnvelopeBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep89W753DecayEnvelopeBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1577,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep89W753DecayEnvelopeBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep8OctDecayEnvelopeBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -16454,6 +16564,17 @@
       "tag": "post-millennium-frontier",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep8OctDecayEnvelopeBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep90W754DecayEnvelopeBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1577,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep90W754DecayEnvelopeBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteDiscrete4DOsterwalderSchraderStep9NonDecayEnvelopeBridge.lean",
@@ -17224,6 +17345,28 @@
       "tag": "post-14k-frontier",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DRGContractionRatioC100W752TelescopingBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DRGContractionRatioC101W753TelescopingBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 986,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DRGContractionRatioC101W753TelescopingBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DRGContractionRatioC102W754TelescopingBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 986,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DRGContractionRatioC102W754TelescopingBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteDiscrete4DRGContractionRatioC38W690TelescopingBridge.lean",
@@ -23936,6 +24079,50 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSU510RepresentationDim260099CasimirDynkinBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteDiscrete4DSU511RepresentationDim261120CasimirDynkinBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1300,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSU511RepresentationDim261120CasimirDynkinBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DSU512Pow29RepresentationDim262143CasimirDynkinBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1358,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSU512Pow29RepresentationDim262143CasimirDynkinBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DSU513RepresentationDim263168CasimirDynkinBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1300,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSU513RepresentationDim263168CasimirDynkinBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DSU514RepresentationDim264195CasimirDynkinBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1300,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSU514RepresentationDim264195CasimirDynkinBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDiscrete4DSU51RepresentationDim2600CasimirDynkinBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -26090,6 +26277,28 @@
       "tag": "post-14k-frontier",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSUNAllNGaugeGroupScaleScale84W752CasimirBoundBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DSUNAllNGaugeGroupScaleScale85W753CasimirBoundBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1149,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSUNAllNGaugeGroupScaleScale85W753CasimirBoundBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DSUNAllNGaugeGroupScaleScale86W754CasimirBoundBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1149,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DSUNAllNGaugeGroupScaleScale86W754CasimirBoundBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteDiscrete4DSUNAllNGaugeGroupScaleSevenFoldCasimirBoundBridge.lean",
@@ -28545,6 +28754,17 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DTorusL88W752LatticeGaugeCombinatoricsBridge.lean"
     },
     {
+      "path": "FrontierLean/D4DiscreteDiscrete4DTorusL89W753LatticeGaugeCombinatoricsBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1163,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DTorusL89W753LatticeGaugeCombinatoricsBridge.lean"
+    },
+    {
       "path": "FrontierLean/D4DiscreteDiscrete4DTorusL8OctLatticeGaugeCombinatoricsBridge.lean",
       "ok": true,
       "theorem_count": 3,
@@ -28554,6 +28774,17 @@
       "tag": "post-millennium-frontier",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DTorusL8OctLatticeGaugeCombinatoricsBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscrete4DTorusL90W754LatticeGaugeCombinatoricsBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1163,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscrete4DTorusL90W754LatticeGaugeCombinatoricsBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteDiscrete4DTorusL9NonLatticeGaugeCombinatoricsBridge.lean",
@@ -36694,6 +36925,28 @@
       "tag": "post-14k-frontier",
       "date": "2026-12-02",
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscretePost14kWave752Cert3663440Bridges3747Mods14359ThmsSealBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscretePost14kWave753Cert3673450Bridges3757Mods14389ThmsSealBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1129,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscretePost14kWave753Cert3673450Bridges3757Mods14389ThmsSealBridge.lean"
+    },
+    {
+      "path": "FrontierLean/D4DiscreteDiscretePost14kWave754Cert3683460Bridges3767Mods14419ThmsSealBridge.lean",
+      "ok": true,
+      "theorem_count": 3,
+      "bytes": 1129,
+      "kind": "bridge",
+      "source_id": "THE-ERIKSSON-PROGRAMME",
+      "tag": "post-14k-frontier",
+      "date": "2026-12-02",
+      "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/D4DiscreteDiscretePost14kWave754Cert3683460Bridges3767Mods14419ThmsSealBridge.lean"
     },
     {
       "path": "FrontierLean/D4DiscreteDiscretePost1500Cycle23YM212Lifts1510Bridges1712Mods6373ThmsCert173SealBridge.lean",
