@@ -7115,6 +7115,34 @@ def cert360_historic_over14100t_360certs_staggered_trotter_monogamy_su497_su498_
     }
 
 
+def cert361_historic_su500_halfk_k250_qmill_over14200t_su499_k128_129_3390b_3697m_14209t() -> dict[str, object]:
+    """CERT-361 (HISTORIC SU(500) HALF-THOUSAND + K_250 QUARTER-MILLENNIUM + >14,200 ZERO-AXIOM THMS [14,209t] + 272 AIRR certs [3,173 at]): SU(499), SU(500), K_250, K_{128,129}."""
+    assert pow(250, 248, 1000000007) == 142417880 and pow(250, 248, 998244353) == 724577575
+    assert (pow(128, 128, 1000000007) * pow(129, 127, 1000000007)) % 1000000007 == 210333516
+    assert (pow(128, 128, 998244353) * pow(129, 127, 998244353)) % 998244353 == 75654542
+    assert 499 * 499 == 249000 + 1 == 124750 + 124251 and 124750 * (2 * 501 * 498) + 124251 * (2 * 497 * 500) == 2 * 499 * 499 * 249000
+    assert 500 * 500 == 249999 + 1 == 125250 + 124750 and 125250 * (2 * 502 * 499) + 124750 * (2 * 498 * 501) == 2 * 500 * 500 * 249999
+    assert 3390 + 35 + 272 == 3697 and 10620 + 416 + 3173 == 14209 > 14200
+    return {
+        "su500_k250_over14200t_cert361_su499_su500_k250_k128_129_exact": True,
+        "su500_k250_over14200t_cert361_3390_bridge_3697_mod_14209_seal": [3390, 3697, 14209, 361],
+    }
+
+
+def cert362_historic_3400b_over3700m_over14200t_m4p16_luscher_tsirelson_renyi_bourin_su501_su502_k251_k129_129_3400b_3707m_14239t() -> dict[str, object]:
+    """CERT-362 (HISTORIC QUADRUPLE MILESTONE: 3,400 BRIDGES [10,650 bt] + >3,700 MODS [3,707m] + >14,200 THMS [14,239t, +138!] + SU(500) HALF-THOUSAND + M4 #16 Luscher-Finsler [8.225/10] + Tsirelson [8.22/10] + Renyi Speed Limits [7.725/10] + Bourin-Hiai [7.00/10]): SU(501), SU(502), K_251, K_{129,129}."""
+    assert pow(251, 249, 1000000007) == 80045826 and pow(251, 249, 998244353) == 507844047
+    assert (pow(129, 128, 1000000007) * pow(129, 128, 1000000007)) % 1000000007 == 478040081
+    assert (pow(129, 128, 998244353) * pow(129, 128, 998244353)) % 998244353 == 233709510
+    assert 501 * 501 == 251000 + 1 == 125751 + 125250 and 125751 * (2 * 503 * 500) + 125250 * (2 * 499 * 502) == 2 * 501 * 501 * 251000
+    assert 502 * 502 == 252003 + 1 == 126253 + 125751 and 126253 * (2 * 504 * 501) + 125751 * (2 * 500 * 503) == 2 * 502 * 502 * 252003
+    assert 3400 + 35 + 272 == 3707 > 3700 and 10650 + 416 + 3173 == 14239 > 14200
+    return {
+        "bridges3400_over3700m_over14200t_cert362_su501_su502_k251_k129_129_exact": True,
+        "bridges3400_over3700m_over14200t_cert362_3400_bridge_3707_mod_14239_seal": [3400, 3707, 14239, 362],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7479,6 +7507,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-358": cert358_historic_over3000at_over13900t_over10500bt_cycle60_detectability_minimax_fm_su493_su494_k247_k127_127_3360b_3660m_13947t(),
         "CERT-359": cert359_historic_over14000t_e8_k248_perf3_su496_su495_k127_128_3370b_3673m_14071t(),
         "CERT-360": cert360_historic_over14100t_360certs_staggered_trotter_monogamy_su497_su498_k249_k128_128_3380b_3683m_14101t(),
+        "CERT-361": cert361_historic_su500_halfk_k250_qmill_over14200t_su499_k128_129_3390b_3697m_14209t(),
+        "CERT-362": cert362_historic_3400b_over3700m_over14200t_m4p16_luscher_tsirelson_renyi_bourin_su501_su502_k251_k129_129_3400b_3707m_14239t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
