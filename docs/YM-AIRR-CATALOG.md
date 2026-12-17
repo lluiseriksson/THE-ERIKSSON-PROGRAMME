@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **442** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **443** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,12 +162,13 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 211 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 212 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM | 2026-12-17 | [`ARR-2026-6X01RG9HCM8SDAQN`](https://airr.science/papers/ARR-2026-6X01RG9HCM8SDAQN/) (v1) | Sharp Collective Enhancement, Universal Single-Copy Bounds, and Exact All-Regime Nagaoka-Hayashi Separation in Quantum Metrology | [sharp-collective-quantum-enhancement-lean4](https://github.com/lluiseriksson/sharp-collective-quantum-enhancement-lean4) |
 | YM | 2026-12-17 | [`ARR-2026-6R2036YXNR8TZBDX`](https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/) (v1) | Exact L^infinity Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows | [gradient-flow-admissibility](https://github.com/lluiseriksson/gradient-flow-admissibility) |
+| YM | 2026-12-17 | [`ARR-2026-1BE1YEH6BD84FS4Q`](https://airr.science/papers/ARR-2026-1BE1YEH6BD84FS4Q/) (v1) | Complete Monotonicity Phase Diagram of Renyi Multi-Entropy: Arbitrary-Party Renyi-2 Positivity, Universal Single-Party Saturation, and Antisymmetric Non-Positivity | [renyi-multientropy-phase-diagram-lean4](https://github.com/lluiseriksson/renyi-multientropy-phase-diagram-lean4) |
 | YM | 2026-12-16 | [`ARR-2026-7TTA2BYK1D8D38HC`](https://airr.science/papers/ARR-2026-7TTA2BYK1D8D38HC/) (v1) | Sharp Spectral Pairing for the Detectability Lemma and Finite-Layer Quantum Union Bounds: Exact K_g Constants, Bipartite Jordan-Bisector Contraction, and Coarse-Graining Gap Amplification | [detectability-spectral-duality-lean4](https://github.com/lluiseriksson/detectability-spectral-duality-lean4) |
 | YM | 2026-12-16 | [`ARR-2026-7JJQ5SEZ5G8G0VRM`](https://airr.science/papers/ARR-2026-7JJQ5SEZ5G8G0VRM/) (v1) | Volume-Rank Thresholds, Z_N Center-Vortex Obstructions, and Linear-in-N Global Uniqueness for the SU(N) Lattice Schrodinger Functional | [sf-global-minimum-thresholds](https://github.com/lluiseriksson/sf-global-minimum-thresholds) |
 | YM | 2026-12-16 | [`ARR-2026-7FRNZM9HPF8R1R27`](https://airr.science/papers/ARR-2026-7FRNZM9HPF8R1R27/) (v1) | Polymer Reblocking Phase Transitions, Reflection-Positivity Obstructions, Perturbed Spectral Ceilings, and Quantitative OS-to-Wightman Continuation | [balaban-reblocking-rp-os-wightman-lean4](https://github.com/lluiseriksson/balaban-reblocking-rp-os-wightman-lean4) |
