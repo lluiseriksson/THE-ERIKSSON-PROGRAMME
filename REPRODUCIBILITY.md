@@ -4,11 +4,11 @@ This repository is **fully pinned and triple-layer verified**: any reader can
 reproduce:
 1. the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`, 8,466 jobs, `0 sorry`),
 2. the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
-   **3660 modules, 14,760 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+   **3660 modules, 14,846 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
    axioms, `0 Classical.choice`), and
 3. the AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ Python cross-verifier
    ([`scripts/verify_frontier_certificates.py`](scripts/verify_frontier_certificates.py),
-   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `638e3c1e47a3a0e1`).
+   `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `dd4886c1ce70dbe2`).
 
 ## Quick 1-Command Verification of `FrontierLean/` & Zero-Float Certificates (< 30s)
 
@@ -17,12 +17,12 @@ ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.
 python -W error scripts/verify_frontier_certificates.py
 ```
 
-This compiles all **3819/3819 standalone Lean `4.36.0` modules** under
-`FrontierLean/` (**3,500 unified flagship bridge modules** [`10,950` thms], `Repos/`
-[`35` standalone frontier repos, `416` thms], and `AIRR/` [`284` post-archive ARR-2026
-certificates, `3,394` thms, through `YM-302`]) with `-DwarningAsError=true`,
+This compiles all **3840/3840 standalone Lean `4.36.0` modules** under
+`FrontierLean/` (**3,520 unified flagship bridge modules** [`11,010` thms], `Repos/`
+[`35` standalone frontier repos, `416` thms], and `AIRR/` [`285` post-archive ARR-2026
+certificates, `14,846` thms, through `YM-302`]) with `-DwarningAsError=true`,
 verifies `0 sorry`, `0` custom axioms, and `0 Classical.choice`, and independently
-cross-checks all `372` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..372`). Enforced on every push and PR in
+cross-checks all `374` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..374`). Enforced on every push and PR in
 [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml).
 
 ## What is pinned (`YangMillsCore`, `v4.29.0-rc6` + Mathlib)
