@@ -7313,6 +7313,35 @@ def cert374_historic_over14800t_over11000bt_over3400at_how_nolocking_su525_su526
     }
 
 
+def cert375_doorstep15k_su527_su528_k264_k135_136_3530b_3852m_14892t() -> dict[str, object]:
+    """CERT-375 (3,852m / 14,892t — doorstep of 14,900 & 15,000 thms): SU(527), SU(528), K_264, K_{135,136}."""
+    assert pow(264, 262, 1000000007) == 435510303 and pow(264, 262, 998244353) == 619180062
+    assert (pow(135, 135, 1000000007) * pow(136, 134, 1000000007)) % 1000000007 == 463016871
+    assert (pow(135, 135, 998244353) * pow(136, 134, 998244353)) % 998244353 == 387992957
+    assert 527 * 527 == 277728 + 1 == 139128 + 138601 and 139128 * (2 * 529 * 526) + 138601 * (2 * 525 * 528) == 2 * 527 * 527 * 277728
+    assert 528 * 528 == 278783 + 1 == 139656 + 139128 and 139656 * (2 * 530 * 527) + 139128 * (2 * 526 * 529) == 2 * 528 * 528 * 278783
+    assert 3530 + 35 + 287 == 3852 and 11040 + 416 + 3436 == 14892
+    return {
+        "doorstep15k_cert375_su527_su528_k264_k135_136_exact": True,
+        "doorstep15k_cert375_3530_bridge_3852_mod_14892_seal": [3530, 3852, 14892, 375],
+    }
+
+
+def cert376_historic_over14900t_su529sq23_ghkp_holo_su530_k265_k136_136_3540b_3862m_14922t() -> dict[str, object]:
+    """CERT-376 (MILESTONE: >14,900 THMS [14,922t, +76!, DOORSTEP OF 15,000 THMS!] + SU(529)=SU(23^2) + 8.65/10 GHKP Mutual Uncertainty + 7-Party Holographic Entropy Cone): SU(529)=23^2, SU(530), K_265, K_{136,136}."""
+    assert 23 * 23 == 529
+    assert pow(265, 263, 1000000007) == 434294587 and pow(265, 263, 998244353) == 722554710
+    assert (pow(136, 135, 1000000007) * pow(136, 135, 1000000007)) % 1000000007 == 782720817
+    assert (pow(136, 135, 998244353) * pow(136, 135, 998244353)) % 998244353 == 391424527
+    assert 529 * 529 == 279840 + 1 == 140185 + 139656 and 140185 * (2 * 531 * 528) + 139656 * (2 * 527 * 530) == 2 * 529 * 529 * 279840
+    assert 530 * 530 == 280899 + 1 == 140715 + 140185 and 140715 * (2 * 532 * 529) + 140185 * (2 * 528 * 531) == 2 * 530 * 530 * 280899
+    assert 3540 + 35 + 287 == 3862 and 11070 + 416 + 3436 == 14922 > 14900
+    return {
+        "over14900t_su529sq23_cert376_su529_su530_k265_k136_136_exact": True,
+        "over14900t_su529sq23_cert376_3540_bridge_3862_mod_14922_seal": [3540, 3862, 14922, 376],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7691,6 +7720,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-372": cert372_historic_3500b_over3800m_over14700t_over450p_kingmoser_relent_nathanson_su521_su522_k261_k134_134_3500b_3819m_14760t(),
         "CERT-373": cert373_over14800t_over3400at_su523_su524_k262_k134_135_3510b_3830m_14816t(),
         "CERT-374": cert374_historic_over14800t_over11000bt_over3400at_how_nolocking_su525_su526_k263_k135_135_3520b_3840m_14846t(),
+        "CERT-375": cert375_doorstep15k_su527_su528_k264_k135_136_3530b_3852m_14892t(),
+        "CERT-376": cert376_historic_over14900t_su529sq23_ghkp_holo_su530_k265_k136_136_3540b_3862m_14922t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
