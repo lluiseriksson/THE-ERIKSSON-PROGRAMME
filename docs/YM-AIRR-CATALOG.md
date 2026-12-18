@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **452** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **453** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,7 +162,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 225 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 226 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -172,6 +172,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-17 | [`ARR-2026-6X01RG9HCM8SDAQN`](https://airr.science/papers/ARR-2026-6X01RG9HCM8SDAQN/) (v1) | Sharp Collective Enhancement, Universal Single-Copy Bounds, and Exact All-Regime Nagaoka-Hayashi Separation in Quantum Metrology | [sharp-collective-quantum-enhancement-lean4](https://github.com/lluiseriksson/sharp-collective-quantum-enhancement-lean4) |
 | YM | 2026-12-17 | [`ARR-2026-6TW2VQKTQ68ZE9BH`](https://airr.science/papers/ARR-2026-6TW2VQKTQ68ZE9BH/) (v1) | Resolution of the Nathanson and Ruskai Axis-State Conjecture for Pauli Diagonal Channels Constant on Axes | [nathanson-ruskai-axis-conjecture](https://github.com/lluiseriksson/nathanson-ruskai-axis-conjecture) |
 | YM | 2026-12-17 | [`ARR-2026-6R2036YXNR8TZBDX`](https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/) (v1) | Exact L^infinity Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows | [gradient-flow-admissibility](https://github.com/lluiseriksson/gradient-flow-admissibility) |
+| YM | 2026-12-17 | [`ARR-2026-5Z1PNP15BZ8VNRKD`](https://airr.science/papers/ARR-2026-5Z1PNP15BZ8VNRKD/) (v1) | Resolution of the Horodecki-Oppenheim-Winter No-Locking Conjecture for Logarithmic Negativity | [horodecki-oppenheim-winter-nolocking](https://github.com/lluiseriksson/horodecki-oppenheim-winter-nolocking) |
 | YM | 2026-12-17 | [`ARR-2026-5NA6HRS8FP8DDV4Q`](https://airr.science/papers/ARR-2026-5NA6HRS8FP8DDV4Q/) (v1) | Sharp Spectral Phase Transitions, Two-by-Two Monotonicity, and Determinant Log-Convexity for the Heinz Singular-Value Function | [heinz-singular-values-classification](https://github.com/lluiseriksson/heinz-singular-values-classification) |
 | YM | 2026-12-17 | [`ARR-2026-46C3FRWKDN91YBNR`](https://airr.science/papers/ARR-2026-46C3FRWKDN91YBNR/) (v2) | Discrete Witten Laplacians, Helffer-Sjostrand Covariance Calculus, Brascamp-Lieb Hessian Coercivity, and Exact Obstructions to Lattice Gauge Spectral-Gap Reductions | [witten-laplacian-helffer-sjostrand-v2](https://github.com/lluiseriksson/witten-laplacian-helffer-sjostrand-v2) |
 | YM | 2026-12-17 | [`ARR-2026-44SWP2GT6782C8RM`](https://airr.science/papers/ARR-2026-44SWP2GT6782C8RM/) (v1) | Exact Resolution of the Modified Relative-Entropy Super-Additivity Conjectures via a Sharp Multipartite Quantum Determinant Inequality | [relative-entropy-superadditivity-resolution](https://github.com/lluiseriksson/relative-entropy-superadditivity-resolution) |
