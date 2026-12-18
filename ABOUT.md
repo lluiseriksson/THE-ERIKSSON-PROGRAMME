@@ -6,7 +6,7 @@ December 2026 constructive-RG frontier while never claiming an unconditional
 
 ## Live About text (≤ 350 chars)
 
-> Constructive 4D Yang-Mills & Lattice Gauge Theory (Lean 4.36.0): 3,906 zero-Classical.choice modules, 15,184 theorems (3,580 bridges + 35 YM repos + 291 AIRR certs [3,578 thms]), CERT-1..380, 460 ARR-2026 papers (YM-302). No continuum Clay proof claimed.
+> Constructive 4D Yang-Mills & Lattice Gauge Theory (Lean 4.36.0): 3,928 zero-Classical.choice modules, 15,281 theorems (3,600 bridges + 35 YM repos + 293 AIRR certs [3,615 thms]), CERT-1..382, 462 ARR-2026 papers (YM-302). No continuum Clay proof claimed.
 
 ## Recommended GitHub topics
 
@@ -17,6 +17,6 @@ December 2026 constructive-RG frontier while never claiming an unconditional
 ## Epistemic invariants every description must preserve
 
 * **Verified core (`YangMillsCore`, Lean `v4.29.0-rc6` + Mathlib):** 8,466 jobs, 2,854 oracle readouts restricted to `[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms (`project-state.json`).
-* **Verified frontier (`FrontierLean/`, Lean `v4.36.0`):** `3906` (`3,906`) standalone modules (`15,184` theorems/lemmas: `3,580` bridges [`11,190` thms] + `35` standalone YM repos [`416` thms] + `291` AIRR certificates [`3,578` thms]), compiled with `-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` (`.github/workflows/frontier-lean-436.yml`), plus AST-pure zero-float `CERT-1..380` (`SHA-256 5b2a5373a367165b`).
-* **Corpus:** `460` unique live ARR-2026 Yang–Mills / Lattice Gauge Theory manuscripts on `airr.science` (`147` YM-numbered through `YM-302` + five 9-star headliners led by M4 `#8` `ARR-2026-7TJMMEVSNE8VC8N2` `9.45/10` and 4D Wall 1A–1B `8.90/10`), indexed in `docs/YM-AIRR-CATALOG.md` and `BIBLIOGRAPHY.bib`.
+* **Verified frontier (`FrontierLean/`, Lean `v4.36.0`):** `3928` (`3,928`) standalone modules (`15,281` theorems/lemmas: `3,600` bridges [`11,250` thms] + `35` standalone YM repos [`416` thms] + `293` AIRR certificates [`3,615` thms]), compiled with `-DwarningAsError=true`, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice` (`.github/workflows/frontier-lean-436.yml`), plus AST-pure zero-float `CERT-1..382` (`SHA-256 9cbc0cb115efc2f0`).
+* **Corpus:** `462` unique live ARR-2026 Yang–Mills / Lattice Gauge Theory manuscripts on `airr.science` (`147` YM-numbered through `YM-302` + five 9-star headliners led by M4 `#8` `ARR-2026-7TJMMEVSNE8VC8N2` `9.45/10` and 4D Wall 1A–1B `8.90/10`), indexed in `docs/YM-AIRR-CATALOG.md` and `BIBLIOGRAPHY.bib`.
 * **Honest boundary:** No 4D continuum limit ($a \to 0$), OS/Wightman reconstruction, or Clay Millennium Prize proof is claimed (M4–M5 remain `OPEN` / `0%`). External descriptions distinguish explicitly between the **informal lattice/RG scaffolding estimate (`~10%`)**, the stricter **constructive-RG frontier baseline (`~1.5%–2.5%` / `~2.0%`)**, and the **open 4D continuum Clay problem (`0%`)**.
