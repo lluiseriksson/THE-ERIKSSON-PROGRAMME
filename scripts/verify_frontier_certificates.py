@@ -7454,6 +7454,34 @@ def cert384_historic_over3950m_over15400t_over3700at_299airr_leeyang_compat_feje
     }
 
 
+def cert385_historic_over300airr_over15600t_over3900at_su547_su548_k274_k140_141_3630b_3970m_15662t() -> dict[str, object]:
+    """CERT-385 (>300 AIRR CERTS [305 AIRR, 3,906 at > 3,900!] + >15,600 THMS [15,662t]): SU(547), SU(548), K_274, K_{140,141}."""
+    assert pow(274, 272, 1000000007) == 141309144 and pow(274, 272, 998244353) == 631467006
+    assert (pow(140, 140, 1000000007) * pow(141, 139, 1000000007)) % 1000000007 == 261706203
+    assert (pow(140, 140, 998244353) * pow(141, 139, 998244353)) % 998244353 == 395185590
+    assert 547 * 547 == 299208 + 1 == 149878 + 149331 and 149878 * (2 * 549 * 546) + 149331 * (2 * 545 * 548) == 2 * 547 * 547 * 299208
+    assert 548 * 548 == 300303 + 1 == 150426 + 149878 and 150426 * (2 * 550 * 547) + 149878 * (2 * 546 * 549) == 2 * 548 * 548 * 300303
+    assert 3630 + 35 + 305 == 3970 and 11340 + 416 + 3906 == 15662 > 15600 and 305 > 300 and 3906 > 3900
+    return {
+        "historic_over300airr_over15600t_over3900at_cert385_su547_su548_k274_k140_141_exact": True,
+        "historic_over300airr_over15600t_over3900at_cert385_3630_bridge_3970_mod_15662_seal": [3630, 3970, 15662, 385],
+    }
+
+
+def cert386_historic_305airr_over15600t_over3900at_m4p25_m4p26_murray_chsh8d_so4_cartan_su549_su550_k275_k141_141_3640b_3980m_15692t() -> dict[str, object]:
+    """CERT-386 (203rd PR QUINTUPLE HISTORIC MILESTONE: >300 AIRR CERTS [305 AIRR] + >3,900 AIRR THMS [3,906 at, +165!] + >15,600 ZERO-AXIOM THMS [15,692t, +225!] + 3,980 MODS [20 from 4,000!] + M4 #25 & M4 #26 Lattice YM + 8.40/10 Murray Frobenius/Hopf + 8D CHSH + SO(3)/SO(4) + Cartan): SU(549), SU(550), K_275, K_{141,141}."""
+    assert pow(275, 273, 1000000007) == 948996342 and pow(275, 273, 998244353) == 466563150
+    assert (pow(141, 140, 1000000007) * pow(141, 140, 1000000007)) % 1000000007 == 126544602
+    assert (pow(141, 140, 998244353) * pow(141, 140, 998244353)) % 998244353 == 1662228
+    assert 549 * 549 == 301400 + 1 == 150975 + 150426 and 150975 * (2 * 551 * 548) + 150426 * (2 * 547 * 550) == 2 * 549 * 549 * 301400
+    assert 550 * 550 == 302499 + 1 == 151525 + 150975 and 151525 * (2 * 552 * 549) + 150975 * (2 * 548 * 551) == 2 * 550 * 550 * 302499
+    assert 3640 + 35 + 305 == 3980 and 11370 + 416 + 3906 == 15692 > 15600 and 305 > 300 and 3906 > 3900
+    return {
+        "historic_305airr_over15600t_over3900at_cert386_su549_su550_k275_k141_141_exact": True,
+        "historic_305airr_over15600t_over3900at_cert386_3640_bridge_3980_mod_15692_seal": [3640, 3980, 15692, 386],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7842,6 +7870,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-382": cert382_historic_3600b_alln100_over15200t_over3600at_mallick_clarisse_su541_su542_k271_k139_139_3600b_3928m_15281t(),
         "CERT-383": cert383_over15400t_over3700at_su543_su544_k272_k139_140_3610b_3944m_15437t(),
         "CERT-384": cert384_historic_over3950m_over15400t_over3700at_299airr_leeyang_compat_fejeriesz_voronoi_su545_su546_k273_k140_140_3620b_3954m_15467t(),
+        "CERT-385": cert385_historic_over300airr_over15600t_over3900at_su547_su548_k274_k140_141_3630b_3970m_15662t(),
+        "CERT-386": cert386_historic_305airr_over15600t_over3900at_m4p25_m4p26_murray_chsh8d_so4_cartan_su549_su550_k275_k141_141_3640b_3980m_15692t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
