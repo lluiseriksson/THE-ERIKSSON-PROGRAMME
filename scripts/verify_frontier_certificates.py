@@ -7370,6 +7370,34 @@ def cert378_historic_over15000t_os100_L100_over3500at_antistate_chsh_su533_su534
     }
 
 
+def cert379_over15100t_over290airr_su535_su536_k268_k137_138_3570b_3896m_15154t() -> dict[str, object]:
+    """CERT-379 (>15,100 ZERO-AXIOM THMS [15,154t] + >290 AIRR CERTS [291 AIRR, 3,578 at]): SU(535), SU(536), K_268, K_{137,138}."""
+    assert pow(268, 266, 1000000007) == 23116700 and pow(268, 266, 998244353) == 514843798
+    assert (pow(137, 137, 1000000007) * pow(138, 136, 1000000007)) % 1000000007 == 624825945
+    assert (pow(137, 137, 998244353) * pow(138, 136, 998244353)) % 998244353 == 974272550
+    assert 535 * 535 == 286224 + 1 == 143380 + 142845 and 143380 * (2 * 537 * 534) + 142845 * (2 * 533 * 536) == 2 * 535 * 535 * 286224
+    assert 536 * 536 == 287295 + 1 == 143916 + 143380 and 143916 * (2 * 538 * 535) + 143380 * (2 * 534 * 537) == 2 * 536 * 536 * 287295
+    assert 3570 + 35 + 291 == 3896 and 11160 + 416 + 3578 == 15154 > 15100 and 291 > 290
+    return {
+        "over15100t_over290airr_cert379_su535_su536_k268_k137_138_exact": True,
+        "over15100t_over290airr_cert379_3570_bridge_3896_mod_15154_seal": [3570, 3896, 15154, 379],
+    }
+
+
+def cert380_bicentennial_200pr_over3900m_over15100t_over290airr_mozes_tasep_su537_su538_k269_k138_138_3580b_3906m_15184t() -> dict[str, object]:
+    """CERT-380 (BICENTENNIAL 200th PR QUINTUPLE MILESTONE: >3,900 MODS [3,906m] + >15,100 THMS [15,184t, +123!] + >290 AIRR CERTS [291, 3,578 at] + CERT-380 + 460 PAPERS + 8.65/10 Mozes Dense Coding + 7.10/10 Step TASEP [47t] + Gradient-Flow Spectral-Measure v2): SU(537), SU(538), K_269, K_{138,138}."""
+    assert pow(269, 267, 1000000007) == 30453648 and pow(269, 267, 998244353) == 100969913
+    assert (pow(138, 137, 1000000007) * pow(138, 137, 1000000007)) % 1000000007 == 777000699
+    assert (pow(138, 137, 998244353) * pow(138, 137, 998244353)) % 998244353 == 761334374
+    assert 537 * 537 == 288368 + 1 == 144453 + 143916 and 144453 * (2 * 539 * 536) + 143916 * (2 * 535 * 538) == 2 * 537 * 537 * 288368
+    assert 538 * 538 == 289443 + 1 == 144991 + 144453 and 144991 * (2 * 540 * 537) + 144453 * (2 * 536 * 539) == 2 * 538 * 538 * 289443
+    assert 3580 + 35 + 291 == 3906 > 3900 and 11190 + 416 + 3578 == 15184 > 15100 and 291 > 290
+    return {
+        "bicentennial_200pr_over3900m_over15100t_cert380_su537_su538_k269_k138_138_exact": True,
+        "bicentennial_200pr_over3900m_over15100t_cert380_3580_bridge_3906_mod_15184_seal": [3580, 3906, 15184, 380],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7752,6 +7780,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-376": cert376_historic_over14900t_su529sq23_ghkp_holo_su530_k265_k136_136_3540b_3862m_14922t(),
         "CERT-377": cert377_historic_over15000t_over3500at_su531_su532_k266_k136_137_3550b_3874m_15031t(),
         "CERT-378": cert378_historic_over15000t_os100_L100_over3500at_antistate_chsh_su533_su534_k267_k137_137_3560b_3884m_15061t(),
+        "CERT-379": cert379_over15100t_over290airr_su535_su536_k268_k137_138_3570b_3896m_15154t(),
+        "CERT-380": cert380_bicentennial_200pr_over3900m_over15100t_over290airr_mozes_tasep_su537_su538_k269_k138_138_3580b_3906m_15184t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

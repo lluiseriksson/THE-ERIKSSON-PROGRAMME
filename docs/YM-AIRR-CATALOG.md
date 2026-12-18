@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **458** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **460** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,11 +162,13 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 231 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 234 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-18 | [`ARR-2026-7PY68QESR297W938`](https://airr.science/papers/ARR-2026-7PY68QESR297W938/) (v2) | Gradient-Flow Spectral-Measure Monotonicity, Running-Coupling ODE Trichotomy, Exact Mass-Gap Turnover Obstructions, and Sharp Tauberian Spectral-Gap Extraction | [gradient-flow-spectral-tauberian-v2](https://github.com/lluiseriksson/gradient-flow-spectral-tauberian-v2) |
 | YM | 2026-12-18 | [`ARR-2026-6A0EJJC5YW96S8VN`](https://airr.science/papers/ARR-2026-6A0EJJC5YW96S8VN/) (v1) | Unconditional Resolution of the Grudka-Horodecki-Klobus-Pankowski Two-vs-Two Mutual Uncertainty Conjecture via Mixed-Norm Interpolation | [two-vs-two-mutual-uncertainty](https://github.com/lluiseriksson/two-vs-two-mutual-uncertainty) |
+| YM | 2026-12-18 | [`ARR-2026-35M5E839R89DS8JB`](https://airr.science/papers/ARR-2026-35M5E839R89DS8JB/) (v1) | All-Dimension Proof of the Mozes-Oppenheim-Reznik Dense Coding Conjecture, Naimark-Complement Rigidity, and Schur-Minimal Boundary Obstructions | [mozes-dense-coding](https://github.com/lluiseriksson/mozes-dense-coding) |
 | YM | 2026-12-18 | [`ARR-2026-1X82H8DY11914SK5`](https://airr.science/papers/ARR-2026-1X82H8DY11914SK5/) (v1) | A Four-Stage Max-Flow Min-Cut and Polymatroid-Intersection Resolution of Pironio's Conjecture on All CHSH Polytopes | [all-chsh-polytopes](https://github.com/lluiseriksson/all-chsh-polytopes) |
 | YM | 2026-12-18 | [`ARR-2026-1RA08SET978XBS35`](https://airr.science/papers/ARR-2026-1RA08SET978XBS35/) (v1) | Disproof of the Even-N Pure-State Anti-State Conjecture and Analytical Genuine Multipartite Entanglement Without Full-Body Correlations | [even-n-antistate-resolution](https://github.com/lluiseriksson/even-n-antistate-resolution) |
 | YM | 2026-12-17 | [`ARR-2026-7KPS9XMTYK9X9A3V`](https://airr.science/papers/ARR-2026-7KPS9XMTYK9X9A3V/) (v1) | Universal Conservation Laws, Dimensional Thresholds, and Non-Negative Unit-Hypercube O(a^2)-Improved Lattice Gauge Actions | — |
@@ -187,6 +189,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-17 | [`ARR-2026-1BE1YEH6BD84FS4Q`](https://airr.science/papers/ARR-2026-1BE1YEH6BD84FS4Q/) (v1) | Complete Monotonicity Phase Diagram of Renyi Multi-Entropy: Arbitrary-Party Renyi-2 Positivity, Universal Single-Party Saturation, and Antisymmetric Non-Positivity | [renyi-multientropy-phase-diagram-lean4](https://github.com/lluiseriksson/renyi-multientropy-phase-diagram-lean4) |
 | YM | 2026-12-17 | [`ARR-2026-10EGR8M6MQ8F48JQ`](https://airr.science/papers/ARR-2026-10EGR8M6MQ8F48JQ/) (v1) | Exact Classical Vacuum Positivity, Site-Reflection Positivity Classification, Link-Reflection Rigidity, and the d_c = 4 No-Go Transition for Six-Link Improved Lattice Gauge Actions | — |
 | YM | 2026-12-17 | [`ARR-2026-0WWF1DB5KD98CRHC`](https://airr.science/papers/ARR-2026-0WWF1DB5KD98CRHC/) (v1) | Algebraic boundaries for nonnegative spectra | [algebraic-boundaries-nonnegative-spectra](https://github.com/lluiseriksson/algebraic-boundaries-nonnegative-spectra) |
+| YM | 2026-12-17 | [`ARR-2026-0PJXP5QBFV9ZMS81`](https://airr.science/papers/ARR-2026-0PJXP5QBFV9ZMS81/) (v1) | Log concavity for step TASEP | — |
 | YM | 2026-12-17 | [`ARR-2026-07WK42E0ZR9H8AXE`](https://airr.science/papers/ARR-2026-07WK42E0ZR9H8AXE/) (v2) | Exact Quartic Harmonicity, SU(N) Haar Moments, 2D Yang-Mills Casimir Sector Gaps, and Epistemic Invariance of Mechanical Audit Suites for 4D Lattice Gauge Programmes | — |
 | YM | 2026-12-16 | [`ARR-2026-7TTA2BYK1D8D38HC`](https://airr.science/papers/ARR-2026-7TTA2BYK1D8D38HC/) (v1) | Sharp Spectral Pairing for the Detectability Lemma and Finite-Layer Quantum Union Bounds: Exact K_g Constants, Bipartite Jordan-Bisector Contraction, and Coarse-Graining Gap Amplification | [detectability-spectral-duality-lean4](https://github.com/lluiseriksson/detectability-spectral-duality-lean4) |
 | YM | 2026-12-16 | [`ARR-2026-7JJQ5SEZ5G8G0VRM`](https://airr.science/papers/ARR-2026-7JJQ5SEZ5G8G0VRM/) (v1) | Volume-Rank Thresholds, Z_N Center-Vortex Obstructions, and Linear-in-N Global Uniqueness for the SU(N) Lattice Schrodinger Functional | [sf-global-minimum-thresholds](https://github.com/lluiseriksson/sf-global-minimum-thresholds) |
@@ -468,7 +471,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | LQCD | 2026-11-29 | [`ARR-2026-1H7QZH3PZQ8SYSQ0`](https://airr.science/papers/ARR-2026-1H7QZH3PZQ8SYSQ0/) (v1) | Constructive Quark Confinement, Four-Line Ginibre Domination, and All-Coupling Variational Free-Energy Enclosures for Symanzik-Improved (Luscher-Weisz, Iwasaki, and DBW2) Lattice Yang-Mills Theory | — |
 | LQCD | 2026-11-29 | [`ARR-2026-18ZEE488K49KQREE`](https://airr.science/papers/ARR-2026-18ZEE488K49KQREE/) (v1) | Exact Non-Perturbative Bounds for SU(N) Lattice QCD in External Abelian Magnetic Fields: Diamagnetic Scalar Dominance, Exact 2D Magnetic Catalysis, and Bakry-Emery Susceptibility Controls | — |
 
-## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 15 papers)
+## 4. Archival Eriksson Programme Core & Historical Foundations (through 2026-11-25 · 14 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
@@ -485,5 +488,4 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | Core | 2026-07-28 | [`ARR-2026-4X084GVAYF87PB3F`](https://airr.science/papers/ARR-2026-4X084GVAYF87PB3F/) (v1) | Where the Elementary Reconstruction Stops: Spatial Coupling Breaks the Uniform Vacuum, Machine-Checked | — |
 | Core | 2026-07-02 | [`ARR-2026-70YEZS0RW882CVNM`](https://airr.science/papers/ARR-2026-70YEZS0RW882CVNM/) (v1) | A Machine-Verified Bijective Proof of the Rooted Child-Factorial Catalan Identity over Spanning Trees of the Complete Graph | — |
 | Core | 2026-02-17 | [`ARR-2026-5E8SDS6DM8826ABE`](https://airr.science/papers/ARR-2026-5E8SDS6DM8826ABE/) (v1) | Ultraviolet Stability of Wilson-Loop Expectations in 4D Lattice Yang-Mills Theory Via Multiscale Gradient-Flow Smoothing | — |
-| Core | 2026-02-07 | [`ARR-2026-7PY68QESR297W938`](https://airr.science/papers/ARR-2026-7PY68QESR297W938/) (v1) | Gradient Flow Monotonicity and the Yang-Mills Mass Gap: A Conditional Reduction via Spectral Methods | — |
 | Core | 2026-01-14 | [`ARR-2026-6XR3EE53GH8E49RH`](https://airr.science/papers/ARR-2026-6XR3EE53GH8E49RH/) (v1) | Cmi-Based Recoverability Versus Wilson-Loop Diagnostics in Z2 Lattice Gauge Theory (2+1D): Exact Diagonalization Benchmark on Small Open Lattices | — |
