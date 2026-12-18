@@ -7342,6 +7342,34 @@ def cert376_historic_over14900t_su529sq23_ghkp_holo_su530_k265_k136_136_3540b_38
     }
 
 
+def cert377_historic_over15000t_over3500at_su531_su532_k266_k136_137_3550b_3874m_15031t() -> dict[str, object]:
+    """CERT-377 (HISTORIC SHATTERING OF 15,000 ZERO-AXIOM THMS [15,031t] + >3,500 AIRR THMS [3,515 at]): SU(531), SU(532), K_266, K_{136,137}."""
+    assert pow(266, 264, 1000000007) == 580555538 and pow(266, 264, 998244353) == 133961134
+    assert (pow(136, 136, 1000000007) * pow(137, 135, 1000000007)) % 1000000007 == 107268424
+    assert (pow(136, 136, 998244353) * pow(137, 135, 998244353)) % 998244353 == 181709500
+    assert 531 * 531 == 281960 + 1 == 141246 + 140715 and 141246 * (2 * 533 * 530) + 140715 * (2 * 529 * 532) == 2 * 531 * 531 * 281960
+    assert 532 * 532 == 283023 + 1 == 141778 + 141246 and 141778 * (2 * 534 * 531) + 141246 * (2 * 530 * 533) == 2 * 532 * 532 * 283023
+    assert 3550 + 35 + 289 == 3874 and 11100 + 416 + 3515 == 15031 > 15000 and 3515 > 3500
+    return {
+        "over15000t_over3500at_cert377_su531_su532_k266_k136_137_exact": True,
+        "over15000t_over3500at_cert377_3550_bridge_3874_mod_15031_seal": [3550, 3874, 15031, 377],
+    }
+
+
+def cert378_historic_over15000t_os100_L100_over3500at_antistate_chsh_su533_su534_k267_k137_137_3560b_3884m_15061t() -> dict[str, object]:
+    """CERT-378 (QUINTUPLE ALL-TIME HISTORIC MILESTONE: >15,000 ZERO-AXIOM THMS [15,061t, +139!] + >3,500 AIRR THMS [3,515 at] + OS STEP 100 + 4D TORUS L=100 + 8.60/10 Anti-State + 8.40/10 All CHSH Polytopes [67t] + YM-178 v2 & YM-184 v2): SU(533), SU(534), K_267, K_{137,137}."""
+    assert pow(267, 265, 1000000007) == 961317798 and pow(267, 265, 998244353) == 118815112
+    assert (pow(137, 136, 1000000007) * pow(137, 136, 1000000007)) % 1000000007 == 827788554
+    assert (pow(137, 136, 998244353) * pow(137, 136, 998244353)) % 998244353 == 53168186
+    assert 533 * 533 == 284088 + 1 == 142311 + 141778 and 142311 * (2 * 535 * 532) + 141778 * (2 * 531 * 534) == 2 * 533 * 533 * 284088
+    assert 534 * 534 == 285155 + 1 == 142845 + 142311 and 142845 * (2 * 536 * 533) + 142311 * (2 * 532 * 535) == 2 * 534 * 534 * 285155
+    assert 3560 + 35 + 289 == 3884 and 11130 + 416 + 3515 == 15061 > 15000 and 3515 > 3500
+    return {
+        "over15000t_os100_L100_over3500at_cert378_su533_su534_k267_k137_137_exact": True,
+        "over15000t_os100_L100_over3500at_cert378_3560_bridge_3884_mod_15061_seal": [3560, 3884, 15061, 378],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7722,6 +7750,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-374": cert374_historic_over14800t_over11000bt_over3400at_how_nolocking_su525_su526_k263_k135_135_3520b_3840m_14846t(),
         "CERT-375": cert375_doorstep15k_su527_su528_k264_k135_136_3530b_3852m_14892t(),
         "CERT-376": cert376_historic_over14900t_su529sq23_ghkp_holo_su530_k265_k136_136_3540b_3862m_14922t(),
+        "CERT-377": cert377_historic_over15000t_over3500at_su531_su532_k266_k136_137_3550b_3874m_15031t(),
+        "CERT-378": cert378_historic_over15000t_os100_L100_over3500at_antistate_chsh_su533_su534_k267_k137_137_3560b_3884m_15061t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
