@@ -4,7 +4,7 @@ This repository is **fully pinned and triple-layer verified**: any reader can
 reproduce:
 1. the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`, 8,466 jobs, `0 sorry`),
 2. the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
-   **3660 modules, 15,692 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+   **3980 modules, 15,692 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
    axioms, `0 Classical.choice`), and
 3. the AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ Python cross-verifier
    ([`scripts/verify_frontier_certificates.py`](scripts/verify_frontier_certificates.py),
@@ -19,10 +19,10 @@ python -W error scripts/verify_frontier_certificates.py
 
 This compiles all **3980/3980 standalone Lean `4.36.0` modules** under
 `FrontierLean/` (**3,640 unified flagship bridge modules** [`11,370` thms], `Repos/`
-[`35` standalone frontier repos, `416` thms], and `AIRR/` [`305` post-archive ARR-2026
-certificates, `15,692` thms, through `YM-302`]) with `-DwarningAsError=true`,
+[`35` standalone frontier repos, `416` thms], and `AIRR/` [`305` ARR-2026
+certificates, `3,906` thms, through `YM-302`]) with `-DwarningAsError=true`,
 verifies `0 sorry`, `0` custom axioms, and `0 Classical.choice`, and independently
-cross-checks all `380` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..386`). Enforced on every push and PR in
+cross-checks all `386` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..386`). Enforced on every push and PR in
 [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml).
 
 ## What is pinned (`YangMillsCore`, `v4.29.0-rc6` + Mathlib)

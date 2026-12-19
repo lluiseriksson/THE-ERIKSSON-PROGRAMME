@@ -1,12 +1,13 @@
 # Current State
 
-> **Live Frontier Campaign · 2026-12-16:** Beyond the pinned `YangMillsCore`
+> **Live Frontier Campaign · 2026-12-19:** Beyond the pinned `YangMillsCore`
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang–Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
 > **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**: **`3980/3980` vendored Lean `4.36.0` modules**
-> (`15,692` theorems/lemmas: `3,640` bridges [`11,370` thms] + `35` standalone YM frontier repos [`416` thms, 4D $D_4$ Cycles `#1`–`#28`] + `305` AIRR Lean certificates [`3906` thms], `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..386` [`SHA-256 ca99ec1b6ed35ee3`])
-> and **`474` unique live AIRR.SCIENCE YM/LGT manuscripts** (`147` YM-numbered through **`YM-302`**, plus five 9-star records led by M4 `#8` `ARR-2026-7TJMMEVSNE8VC8N2` `9.45/10`, 4D Wall 1A–1B `8.90/10`, $k$-step Balaban axial RG `8.20/10`, and Gen 4 Cycles `#32`–`#59`).
+> (`15,692` theorems/lemmas: `3,640` bridges [`11,370` thms] + `35` standalone YM frontier repos [`416` thms, 4D $D_4$ Cycles `#1`–`#28`] + `305` AIRR Lean certificates [`3,906` thms], `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..386` [`SHA-256 ca99ec1b6ed35ee3`])
+> and **`474` unique live AIRR.SCIENCE YM/LGT manuscripts** (`147` YM-numbered through **`YM-302`**, plus M4 `#5`–`#26` led by all-time record M4 `#8` `ARR-2026-7TJMMEVSNE8VC8N2` `9.45/10` and M4 `#25`–`#26` O'Neill curvature & DLR uniqueness beyond $1/(8d)$, 4D Wall 1A–1B `8.90/10`, $k$-step Balaban axial RG `8.20/10`, and Gen 4 Cycles `#32`–`#59`).
+> Informal lattice/RG scaffolding estimate: **`~10%`**; stricter constructive-RG frontier baseline: **`~1.5%–2.5%` (`~2.0%`)** (source of truth in `README.md`, `HYPOTHESIS_FRONTIER.md`, `project-state.json`).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
 > [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), [`docs/dashboard/data.json`](docs/dashboard/data.json), and [`SATELLITES.md`](SATELLITES.md).
 > No 4D continuum limit ($a \to 0$) or OS/Wightman reconstruction is claimed (M4–M5 remain open).
