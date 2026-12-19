@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\title{How task duration changes the gap between human and GPT-4 ratings of occupational AI exposure}
+\author{Lluis Eriksson}
+\date{18 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Does counting hours instead of tasks change the gap between human and GPT-4 ratings of direct AI exposure? We link two public sources covering 17,525 tasks in 876 occupations. Under the published duration estimates, 653 occupations have a shift of at least one percentage point in a fixed direction, allowing every possible rating difference on unmatched tasks. If task durations admit a twofold relative distortion, at least 308 of those occupations lose that guarantee. For software developers the downward shift still exceeds six percentage points. For lawyers the direction can reverse. We derive sharp endpoints for each occupation using one sort of the unmatched task times. Our calculations describe the sensitivity of an exposure measure to its construction. They use model-based hours and historical labels.
+\end{abstract}
+
+\section{What changes when the weights change?}
+A short task and a long task have the same influence on an exposure share constructed by counting tasks. They can have different influences on a share constructed from hours. This distinction also applies to the gap between two evaluators. Suppose a human and a model each label half the tasks directly exposed, but disagree on which half. Counting tasks then gives zero difference. Weighting by hours can give a large signed difference if one evaluator assigns direct exposure to longer tasks.
+
+Eloundou et al.\ \cite{gpts} release human and GPT-4 task ratings under an exposure rubric. Direct exposure (E1) concerns the evaluator's judgment that direct access to an LLM could reduce task time by at least half at comparable quality. The time-estimate study \cite{times} releases task-level daily hours and already studies how weighting affects exposure. We ask how the \emph{difference between the two evaluators' E1 shares} changes under reweighting, and how large that change must be when both task linkage and hours are uncertain. A positive shift means the human-minus-model gap moves upward. Its sign alone does not establish which evaluator has the higher exposure level.
+
+\section{Data and estimand}
+We use the time workbook's occupation--task inventory as the denominator throughout. The time column estimates daily hours by combining estimated duration per task instance with task frequency. Let $w_i\geq0$ be those hours in occupation $o$ with $n$ tasks and positive total time. The labels come from the released fields \texttt{human\_exposure\_agg} and \texttt{gpt4\_exposure}. Set
+\[
+ d_i=\mathbf1\{\text{human E1}\}-\mathbf1\{\text{GPT-4 E1}\}.
+\]
+Thus E0 and E2 both contribute zero to each evaluator's direct-exposure indicator. We link by O*NET occupation code, numeric task identifier and task description after Unicode normalization, case folding and whitespace normalization. Of 17,525 rows, 17,418 match. For 55 the identifier pair is absent from the ratings and for 52 the description differs. Each of these 107 differences may independently take any of $-1,0,1$. This keeps the original time denominator and allows adversarial assignments on uncertain rows.
+
+With one correction $f_i$ per task, define
+\[
+ D(f,d)=\frac{\sum_i w_i f_i d_i}{\sum_i w_i f_i}-\frac1n\sum_i d_i,
+ \qquad 1\leq f_i\leq\Gamma .
+\]
+A common multiplier cancels. At $\Gamma=2$ the largest relative correction can be twice the smallest. A one-point guarantee means either $D\geq0.01$ for \emph{every} admissible choice or $D\leq-0.01$ for every choice. The condition includes equality. All counts below give each occupation one vote.
+
+\section{Attained bounds from sorted times}
+For each $k$ from $0$ to the number $m$ of unmatched tasks, assign $+1$ to the $k$ shortest unmatched tasks and $-1$ to the others. Write $A,B,C$ for the resulting raw hours on labels $+1,0,-1$, and $\mu_k$ for the unweighted label mean. Put $H=A-\Gamma C$ and let $b=\Gamma$ if $H\geq0$, or $b=1$ otherwise. The sharp lower endpoint is
+\[
+ \min_{0\leq k\leq m}\left\{\frac{H}{A+bB+\Gamma C}-\mu_k\right\}.
+\]
+Negating the ratings, taking this minimum and negating the result gives the sharp upper endpoint. Discrete missing ratings can leave gaps between attainable values.
+
+\paragraph{Proof.}
+For fixed corrections the contrast is linear in missing ratings, so a minimum occurs with every missing rating at an extreme. Fix the number $k$ at $+1$, which fixes $\mu_k$. For an arbitrary real test level $t$ of the time-weighted mean, minimizing the numerator minus $t$ times the denominator over corrections gives $\sum_i w_i h(d_i-t)$, where $h(z)=\min(z,\Gamma z)$. Exchanging a positive label on a longer unmatched task with a negative label on a shorter one weakly decreases this sum since $h$ is increasing. Take $t$ equal to the minimum weighted mean for any proposed assignment. Its centered sum attains zero, hence after sorting the minimum centered sum is at most zero. The sorted assignment therefore attains a weighted mean at most $t$. For these sorted labels the minimum uses factor one on positive and $\Gamma$ on negative labels since every mean lies in $[-1,1]$. The numerator is now $H$. Increasing the denominator lowers a nonnegative ratio and raises a negative one, giving the stated choice on the zero labels. Prefix sums evaluate all candidates in $O(n+m\log(m+1))$ arithmetic operations and comparisons. This is a specialization of linear-fractional optimization \cite{cc} and the rearrangement principle.
+
+\section{Results}
+The archived exhaustive analysis evaluates 1,047 missing-label corners across the 876 inventories, optimizing time factors at their endpoints to test a proposed sign. At the original weights 126 occupations have identically zero shifts and 39 have no guaranteed strict direction, including possible ties. Table~\ref{tab:signs} gives the counts with a guaranteed strict direction.
+\begin{table}[htbp]\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Maximum ratio $\Gamma$ & 1 & 1.25 & 1.5 & 2 & 3\\
+\midrule
+Upward shift &418&360&307&210&124\\
+Downward shift &293&230&189&135&82\\
+\bottomrule
+\end{tabular}
+\caption{Occupations for which the signed change remains strictly above or below zero for all admissible missing labels and time corrections.}\label{tab:signs}
+\end{table}
+
+\paragraph{How many one-point guarantees are lost?}
+At $\Gamma=1$, the archived occupation bounds certify an upward change of at least one point for 386 occupations and a downward change of at least one point for 267. A one-point guarantee at $\Gamma=2$ implies the corresponding strict sign at $\Gamma=2$. Enlarging the uncertainty set can only remove a guarantee. Hence at least $386-210=176$ upward and $267-135=132$ downward guarantees are lost. Together these give a lower bound of 308 losses among the original 653. An occupation that loses its guarantee can still exhibit a shift above a point for some admissible corrections. The count of losses can exceed 308 if an occupation retains its sign but its magnitude can fall below one point.
+
+\paragraph{Two occupations.}
+Orient the contrast in the direction of its guaranteed original sign. Write $L>0$ for its smallest original value, and $R$ for the smallest distortion ratio at which zero can be reached. For any compatible completion, let $P$ and $N$ be the sums of positive and absolute negative parts of $w_i(d_i-\mu)$ and let $T=\sum w_i$, where $d_i$ now denotes the oriented difference. The least corrected numerator is $P-\Gamma N$. By the definition of $R$, $N\leq(P-N)/(R-1)$ for finite $R>1$. With $\Gamma<R$, this numerator is positive and the corrected denominator is at most $\Gamma T$. Since $(P-N)/T\geq L$, the oriented contrast is at least
+\[
+ \frac{L}{\Gamma}\frac{R-\Gamma}{R-1}.
+\]
+For software developers (15-1252.00), the archived exact fractions give $L>0.17$ in the negative orientation and $R>4.5$. At $\Gamma=2$, the downward magnitude therefore exceeds $17/280>0.06$. For lawyers (23-1011.00), $R=8767118092508757/8051751534998053$, strictly between one and two. The initial shift is positive. A limiting completion attains zero at $R$ and admits a negative shift at two.
+
+\section{Interpretation and reproduction}
+The factor of two is a sensitivity scenario. Calibrating it to actual time measurement error would require external time observations. Differences in the vintages of the two source files can affect the descriptions that match. The reported counts cover occupations in the workbook. Estimating a worker-population quantity would also require employment weights. The exposure labels describe potential time savings under a particular rubric. Employment changes and realized productivity require outcome data.
+
+The companion repository \cite{audit} gives the pinned upstream revisions and input hashes. \texttt{tasknet\_raters.py} verifies the join and original contrast intervals. \texttt{rater\_sensitivity.py} independently implements the join and enumerates label corners to derive the tabulated radii. The saved \texttt{linkage.json} and \texttt{sensitivity.json} supply every empirical input to this manuscript. \texttt{check\_margins.py} implements the sorted endpoints and an exhaustive equality check on each bound. The full empirical replay of that new implementation is pending. The 308-loss bound follows directly from the archived counts.
+
+\section*{Model assessments and review context}
+Codex assisted in developing the analysis and drafting this manuscript. A numerical assessment of this manuscript's exact PDF is pending. The available empirical evidence comes from the earlier exhaustive Colab run and the linked source records.
+
+\begin{thebibliography}{9}
+\bibitem{gpts} T. Eloundou, S. Manning, P. Mishkin and D. Rock. \emph{GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models}. 2023. \href{https://arxiv.org/abs/2303.10130v5}{arXiv:2303.10130v5}.
+\bibitem{times} S. Hatgis-Kessell, T. Aguirre, A. Wan and R. Bommasani. \emph{Estimating Time Spent on Work Tasks}. \href{https://arxiv.org/abs/2608.05172}{arXiv:2608.05172}. Authors' \href{https://github.com/Stephanehk/Estimating-Time-Spent-On-Work/tree/c71f6e551f3d41ea85bcd06010779308ce1bdece}{workbook, methods and source revision}.
+\bibitem{cc} A. Charnes and W. W. Cooper. Programming with linear fractional functionals. \emph{Naval Research Logistics Quarterly} 9 (1962), 181--186. \href{https://doi.org/10.1002/nav.3800090303}{doi:10.1002/nav.3800090303}.
+\bibitem{audit} L. Eriksson. \href{https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/tree/cab12cf7fb44595322e0e5b29be6b4ab36490020/audits/onet-rater-time-sensitivity}{Programme analyses and archived outputs}, commit \texttt{cab12cf7}.
+\end{thebibliography}
+\end{document}

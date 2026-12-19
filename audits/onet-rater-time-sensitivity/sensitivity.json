@@ -1,0 +1,6251 @@
+{
+  "input_sha256": {
+    "times": "6e754906c5e7657a520645749221c1b7ac62b4d04deee23fda014aaebb8b6fc4",
+    "labels": "094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de"
+  },
+  "occupations": 876,
+  "assignments": 1047,
+  "strict_signs_retained": {
+    "1": {
+      "positive": 418,
+      "negative": 293
+    },
+    "5/4": {
+      "positive": 360,
+      "negative": 230
+    },
+    "3/2": {
+      "positive": 307,
+      "negative": 189
+    },
+    "2": {
+      "positive": 210,
+      "negative": 135
+    },
+    "3": {
+      "positive": 124,
+      "negative": 82
+    }
+  },
+  "details": {
+    "11-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2400268117099694087/1636172364258727792",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-1011.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "866312096502917371/69503227976660908",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-1021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "754087896293559639/179454947160858748",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1301531176861294555/879387529255482336",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-2021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "599314398106909585/30547380785450607",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-2022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "436827599733416997/223793001999373250",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-2033.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3410577480508749532/2587122929936521725",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "27576881961967528/14141039346010823",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3013.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6875311166622297089/1246888333777029000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3013.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "12363697073211921332/4312239766693062591",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "26278554880869904001/24473084576623660600",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "23425616518629384000/2035898967585664211",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3031.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3078383051456733458/2670240674107359535",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3031.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "43893014071782352100/13254173987332528761",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "128009712017196068/21526317707393383",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3051.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "9662853384405680603/5196760261212060560",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3051.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "102965540746220623/96746008054371560",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3051.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "335941621430606574/182758921402114265",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3051.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "238485696917870040/129669083267448541",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3051.06": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1576865110105971463/338780667270889480",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "37863464228452117/13988823136725258",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3071.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1395774756889696894/1356641081897962641",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3071.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "9616580009741128645/5520526152347518194",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3111.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1807692367328567578/1165199021993270719",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3121.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "10698638589068803705/1684140294772670191",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-3131.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1061087002845733000/1624346247173053",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9013.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1467799623156242267/966153420348860520",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6681087450442496003/1674290885176895055",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "558323080835593007/460449987284322685",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9032.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "102642171208735607/82452609597088107",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9033.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5290618464774639540/3840595476096858833",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "22634629236659872695/4337102442745897517",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9041.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "83516342973274161/19918285133629220",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "916588507758190656/610034905810440421",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "234165690326559338/173052664752982005",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9072.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3962685994739391200/569198685296054479",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9081.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "50671832851441915/26738126392477691",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9111.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "325823905976208347/193408752190333760",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9121.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3791653769635892632/828260617401305205",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9121.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "714753885098951763/490389419318969191",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9121.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3791964991708780768/1892932781491413665",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9131.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "883698648421108040/480005542612843007",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9141.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3067332743651294067/1903735927934315860",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9151.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "168666151648677020/147524298713713957",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9161.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "47036485058388186046/32762259605321891523",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9171.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "156633745220498401/125366635710873775",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "11-9179.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1152775958947619/808584698155620",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9179.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "14998180364328808940/9018168099810583249",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9199.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "10736588303496301958/3495804719496290125",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9199.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "584100541157647117/516827746374989680",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9199.08": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "7405848542646275281/1618393727984910708",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9199.09": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "120924252225669896/47622959038682829",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9199.10": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "228294046713459941/43524918710951256",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "11-9199.11": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "28518392399438335909/8731332367324047151",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "201029548553955562/162150816195135405",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "72578652338860450/3277615374796031",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "7572642769086557780/1071376647987826359",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "237074287810614042/179587956071772343",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1783553518506731000/1291372908873864241",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "205498173222427219/167010960665436820",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "42920509212311116/18730787271777763",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "7187365415762670465/4371254519801694386",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "7646029983340212141/1695483967284913840",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.04": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1747072063172288489/35135241932536650",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.06": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "20425917691967784263/19868779858633923430",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.07": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "10308242875147966175/8578290770817158681",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1041.08": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5982372876417727799/1067431639444903720",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1051.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "28804478384575028/2173129692549869",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1579295331816854625/1262610174899065894",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1074.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "13-1075.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "30928403183785997401/18771734269125089100",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1081.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "707221924889201729/678154554894557100",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1081.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "55063635314799702279/46993707665261911520",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1081.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2364761208487971245/1510807695598386451",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1111.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "350882345818138950/314911765418186093",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1121.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "67289490854335282/18482845510903343",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1131.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "88063495219167297000/38919156860048478449",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1141.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "8584701271375955161/5574725769555984652",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "13-1151.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "682158493897535158/407646359758199225",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1161.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "861527516553687075/91541745033893833",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1161.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "92786917269470985924/28820003780757632545",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1199.04": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "901059930389058971/601067642218822510",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1199.05": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "26276273640045761429/2649034458721099515",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1199.06": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1570352863060439570/1191065286841807113",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-1199.07": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "25418259195642607580/13244537907992496951",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6836923053157519998/6131069493475637435",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "14698760165622338300/6491247227557545219",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "29091702159584283923/28675716921829499675",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "812112620250828111/792957932497239550",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "8821371298697519900/4055981917749295501",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2052.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "625305282658926041/121378915679245146",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2053.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "13-2061.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "290805690599336932/221548172218821865",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "492514032803767871/310227007065675911",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2072.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "598462315746553199/443059099216263656",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2081.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3256609245962423716/1682085970179914609",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2082.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5759432370217963/2588910617283951",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "223910107709659139/146729134902796510",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "13-2099.04": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "152001142067358786271/48330011823381698550",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1211.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "2966062299635253930/1241200665741932587",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "15-1211.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1229020455368033526/729625206162890611",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1212.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1805315500277750427/785825332592665360",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1221.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5443284489697589470/937948756649915557",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1231.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "14901939280608332951/12893734967490125100",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1232.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "148892249036567808/26856965614397365",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1241.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1075948380944054616/480301099164149249",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1241.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "350721026326758185/162242723294016482",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1242.00": {
+      "sign": "negative",
+      "corners": 4,
+      "critical_ratio": "2830288531592605525/1276800016490347171",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1,
+        -1
+      ]
+    },
+    "15-1243.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "7949812277933228051/5142945794496249555",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "15-1243.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2351876685698614269/1232408580143156495",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1244.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "334620286353608647/125064811796945469",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1251.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "851912085037852090/676986439944657709",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1252.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2683031682091410240/573464249185877579",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1253.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "13883566358901836735/10393091669754794987",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1254.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "4855694951859464672/930381310175668945",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1255.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1695849581750885510/590571461868686089",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1299.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "928194307974232702/811890737810990091",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1299.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "14225398269611613251/3801412045267544000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1299.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3520740452463624391/2761024567919780840",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1299.05": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "49811624975101570/23454117500088923",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1299.08": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3222298844886003247/1638295501453745821",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-1299.09": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1905412396491373512/1643984450065015955",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-2011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1856866493448789999/1604792090720968000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-2021.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "139254953419960441/97673591130242373",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "15-2031.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "48657925568956782/18719024944699711",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "15-2041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6890451365500212760/2750066916880920113",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-2041.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "79410881949041742205/66583910180580823134",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-2051.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2148056458394208215/1754984286016116471",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-2051.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5370864912287105060/2725537870065319597",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "15-2099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1841413007904657687/1453985546772602890",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5164690063200914759/1805450462875422990",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-1012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "696927230378317367/55309853190287988",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-1021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "690068836588558105/129105124348744648",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-1022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "120818483549615463965/46449839085795127147",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-1022.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1851857786201453/1085466892035529",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3111734480298432137/2329593118209406680",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "223953554034193717/121937130888815060",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "63245059018691685733/6237134580438423226",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2041.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "17-2051.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "549818198108719996/502727028369199125",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2051.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6567914958332289847/3730495389026635625",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2051.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1115244983733806417/879418710043688321",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2061.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "161515575617781510/18456192146284769",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2071.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "17-2072.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "125390608899992377/104805492804532639",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2072.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "89546464134180865/71893434599576207",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2081.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "17016930634439797316/7275314796766566651",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "17-2111.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "162971404043005806/152260592749324681",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2111.02": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "17-2112.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "248775489847806174/119523857021785507",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2112.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "329928277260390677/310877836482600098",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2112.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5484124289682161625/4460177491738752496",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2112.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6657113622864450052/1748127993983039877",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2121.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "951663971432980315/662477800865672568",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2131.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3481596708111014/1666377955902859",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2141.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "117602701649541337/61794592552458316",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2141.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3794087953359057283/3146426475883407960",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2141.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4231326264958205815/2571234835847282428",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2151.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "838372787382553208/183532788033541387",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2161.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "12818592025695565/3037670648937114",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2171.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2670241799491609371/2482868660855938154",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6692095319842185983/3886646748956371740",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.05": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "163193686960959551/42502726940545746",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.06": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2295952761751889100/1039242360879560347",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.07": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "54045657078644748227/1414846370719220366",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.08": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "232640250507720784/231437238845954747",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.09": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1088247989807791109/304452415446956505",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.10": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "7414666498199257981/864011904648834690",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-2199.11": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "8214616794650057825/2006433310063625629",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3084679478488862887/1827564952919777840",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "26990332803602790375/8300111600789457496",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "381605298759479/255453920830409",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5658979717585366/1743536157479675",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "383686655273538076/150296769565655679",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2426762675710392409/1178979762041098469",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3024.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "494484597202911544/343906801033973165",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3024.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1849926340901271244/1662628903422776709",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3025.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "54812241418409035/42956194479146042",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3026.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "17-3026.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6710022973063389373/3334735809771043750",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3027.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "374202588228684220/293597014996537071",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3027.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2034500036097080490/974028404010091837",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3029.01": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "17-3029.08": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1578854120983136/915783786628181",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "17-3031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "965739496848818981/557269032052296468",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1134495108369906378/331881114537617225",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3224932697426760710/1132520190771971793",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4679111207798636781/1856711033761090168",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "676151645850340062/262331895646258493",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "19-1023.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "19-1029.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1686451594671030516/556638349276242571",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1029.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "146294055374762038/42821896506945973",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1029.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2041295019819791209/1697170037054115668",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1029.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "9590897223737497300/5501098969954300059",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1112913544927725598/789487751448754325",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1031.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "552231205692177079/443306382923468052",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1031.03": {
+      "sign": "negative",
+      "corners": 4,
+      "critical_ratio": "4009881853859514393/2290517863107076721",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1,
+        -1
+      ]
+    },
+    "19-1032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2426443891365864880/1961169570329210577",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-1041.00": {
+      "sign": "positive",
+      "corners": 4,
+      "critical_ratio": "29687369211565128990/25909823946560457029",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1,
+        1
+      ]
+    },
+    "19-1042.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "292037386505729505/212529582812324866",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "19130815202686974619/6509565578311868339",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "78221976347900439/9137770206421999",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3663786774650473458/1089048252999711521",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "66800250900196754/15998745499016197",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2741244352469354735/1669262424567420078",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2400184441724950278/1499846298562540105",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2041.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1019163771958081505/730836228041918466",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2041.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "7324947416283311828/5843441161233874893",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2041.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "76866420110905434214/65439432889931472585",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2042.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "55448523381556665243/13091538724995873500",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2043.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "251959344997449803/186478483952753616",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-2099.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "323420958286223999/132895208568879615",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3011.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "2905306074126273756/719274403263181045",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "19-3011.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "319334685219995888950/95331794711329163493",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "613216663374608403/86783336625391693",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "9678570515655043797/2601193367092362782",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3033.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "19-3034.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "18471844218282788125/12474533437715637123",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3039.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "651814705882352911/289111764705882360",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3039.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "619071364592172673/404643177039135995",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3041.00": {
+      "sign": "negative",
+      "corners": 4,
+      "critical_ratio": "1104526062970692649/1057212041487224314",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1,
+        -1
+      ]
+    },
+    "19-3051.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6873547128693016050/5254068039659555417",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "26785165619186455909/16347993072421508239",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3092.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "80849248045963199/62650068359457902",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3093.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6591371679835177869/1736670360700498090",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3094.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "20253156918816727624/3843977857210668067",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-3099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3938573096654847340/3773035088754432207",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "22636417251311983/12146776768039950",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4012.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2215827718462928329/1727966169793296395",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4013.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1022888069248390100/876075456160025167",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "221814384022620788/86392119830344225",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "635961749951874980/448267750336874741",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4042.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "626101160244550839/283557213270083536",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4043.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "46372399887924711421/2206714718593265430",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2716638239317744/656723421769855",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4051.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1745058635010238937/630129659909899500",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4061.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1724872042722329613/936693701250798194",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4071.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "4803966449949739405/4487242910208319771",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4092.00": {
+      "sign": "unresolved",
+      "corners": 16,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "19-4099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3640822827153324175/1257393968433827342",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-4099.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1320163891179893910/305534098058829131",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "19-5011.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "32455151955752924352/12827653617871648873",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "19-5012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "88801427500222465253/12962285268650324747",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "608377367428834714/130541398787158149",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1012.00": {
+      "sign": "unresolved",
+      "corners": 8,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "21-1013.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "11341234847323148773/3908687963809541120",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1014.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1639292943469604663/165847466189917954",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1015.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3761735833428771335/1069608502116915362",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "131468366001778930/44490825355627737",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "958560364178742268/368364903679935885",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1023.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1357223170104633460/235272564424515871",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1091.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "118471751965382849/70090116927183790",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1092.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "145564289890087031/91127070995902212",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1093.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "11724799971222578740/1663516950088025241",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-1094.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "12120733203046192023/10648843079213396068",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-2011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "10514267954166734/4128055151004649",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "21-2021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2103858228178472187/579724290214089520",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "23-1011.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "8767118092508757/8051751534998053",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "23-1012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6041788483154298800/5791642303369139699",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "23-1021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "227989931356903837/69464225693583500",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "23-1022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2386454712666187/1914627442252885",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "23-1023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1394157891605687500/805292105419715623",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "23-2011.00": {
+      "sign": "unresolved",
+      "corners": 32,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "23-2093.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "475408002530030172/274153925742564325",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "21243533679918086958/3238237424119310527",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "53849257341394502650/13357606885968798097",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "14447414876629715929/3334099550510281672",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1004219299964541825/106344928747279693",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1032.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "27770099957897923582/4892884119861936959",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1105633706948341425/319267076658014887",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1042.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "17663086028671585375/7299813372131558227",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1043.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "13302144924611460784/2853712347234731277",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1236672134418444729/106870675257983675",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1052.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "31697831444486195651/5506812478575435147",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1053.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "46552501845207114733/4141140880709261520",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1054.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "30046486954868056299/4916163808871906003",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1061.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "2999124224879871391/999296500858178432",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "25-1062.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4826472530945961302/861921521057308825",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1063.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "342640820387757400/47899500508003541",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1064.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "18363193170400113615/7375410724727400442",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1065.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "67377767016341787936/6020170061431538903",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1066.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "70497504026146906/13519797305247787",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1067.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5262837175380534420/629974722640331743",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "7872288605812169070/7668037054035781477",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1072.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "64252528197722012/6223055312075629",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1081.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "27296626537230934520/1774046514644233737",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1082.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "29020845767961850872/7089134693534394263",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1111.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "27339014447078550040/10798968354067738659",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1112.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1793938885590876166/522217909283878297",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1113.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "9365665888294460/3475743421173413",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1121.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "579671270337977293/525716192908752870",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1122.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1566428260384712673/1540243310018777105",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1123.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "46287553425482331070/27214583626717512221",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1124.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1141954233972323462/172146300036591305",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1125.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "8190903141906319443/1727713220634605525",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1126.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2265165613911798300/354181513112027789",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1192.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "762538623331315347/472412112853550231",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1193.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "8781353527007005200/4387775129863107571",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-1194.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "12660428198804532090/5154601555223321483",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-2011.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "241752712817904065/144437088369460018",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "25-2012.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "1723977742677050222/833450384960956945",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "25-2021.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-2022.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-2023.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-2031.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "1290050513715610953/927768423385997992",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "25-2032.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "29039533189099521/17057350565558095",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "25-2051.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "164406650659380383/155997528162438138",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "25-2056.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-2057.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "2178309205024038034/969840372666666779",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "25-2058.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-2059.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "9850909192316877775/1725063075207036333",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-3011.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "28810088209371060346/17837906877121944315",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "25-3021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "12958997450933625032/10479580153254001183",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-3031.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-3041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "81035177874454360/18553042831427467",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-4011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "452734219471947256/76628459570957107",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-4012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2916353933410737713/483836809528410793",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-4013.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "8368137486405983590/2963288949398352069",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-4022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "229210591836031216/202251709275121915",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-4031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "934316947856718859/478870539321562848",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-9021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "436804284845696999/132315568885529114",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-9031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3651499637811867329/2309521653745638660",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-9042.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "76304461117522109719/44104976637088923600",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "25-9043.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "25-9044.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "48145867943333229060/18418126493056395887",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "384884171203540/40976112343727",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1012.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-1013.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "648094564971009826/1446745782734635",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1014.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-1021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3412494591124792/954963132935739",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2769586302546405703/1611249476021222613",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1023.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "732732086626313645/290057555134452924",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1024.00": {
+      "sign": "unresolved",
+      "corners": 8,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-1025.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "814878861830006497/325872936194306325",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "27-1026.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "901500669167164045/571214190118976563",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-1027.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "13159430311591583954/4833275708348378545",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "9766897562783395/848052765069391",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3805698717353893750/1926752439413977829",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2012.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "622736492144305942/510368311437795527",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2012.04": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-2012.05": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "19121855685913658/4516242619431025",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-2022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "261399662094779/221942531212248",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "48131105411567728/13082262119025895",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-2032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "365641441164653351/290282240736249160",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2041.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3541357059610435083/1761027222645843446",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-2042.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "10243366848807794108/6283567363820406103",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "11658637031300945/2541606358826333",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3023.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "266587176700625945/250581069139265397",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1426166666643908041/259066666684873422",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3041.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "247171045715406283/139523055709523242",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3042.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1464393377832123698/780656156939151727",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3043.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2536330493765648717/161129912144451985",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3043.05": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "34686557260845407400/1358251869669913907",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "423691156801501639/259741043661444636",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-3092.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "653053043503606189/172138840486777340",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-4011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1689124382335176467/619202263151458952",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-4012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "40375263984252602438/11857784288611638725",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-4014.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "687858527663465929/157839140374942780",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-4021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "11036343750000000/1831989801861197",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "27-4031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "27-4032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "35613526641438565/28030856863156848",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "21971251902273163/17816548742836125",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "131365689198571681/77708797212854844",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1023.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1024.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "76973853897180804575/55904745820333270801",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "809200676401077195/703546046798507659",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1071.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1071.01": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1081.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "41255325347222216/24351035937500001",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1122.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1122.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "13731444547040343209/3648223947695045264",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1123.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "4834364134036612874/309914747115894623",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1124.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "44515282730428520/9479477011191323",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1125.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "8900253324889171/1736016078141434",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1126.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5446515339888999/4637469041906050",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1127.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "3508147567219575500/1867816473487672677",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "29-1128.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5363626339599302885/2506223261179168164",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1129.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3952004123105634000/2170381566125578061",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1129.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "25863999236040129035/18341385679047194017",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1131.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "161183726550806867/56312728519815560",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1141.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3854782613741820337/2957300429439032396",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1141.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "132742701873382511/45200385012939922",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1141.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4874399009396542279/3440157129208794700",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1141.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "174209504641779176/117015341701418001",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1141.04": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "889585825014343096/403244733792312095",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "29-1151.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1161.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3455058562500000475/1456216027264890433",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1181.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "14436251601452148903/9109618230414662000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1211.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "37733867254443077/19635367785578855",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1213.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "8356238997554445/4885471678894438",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1215.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6115716665851165871/2652850002446501010",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1216.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1464824056955812375/798492640523724818",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1217.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "257462923405111759/147055294746422700",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1218.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "159083340234097921/63666639063608232",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1221.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "361199477580059468/126101697864806651",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1222.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-1223.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "303796457641458200/289240708471708427",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1224.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "920355716011919625/591146281571393036",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1229.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "65177538715352344/36629012141299005",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1229.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "411654573975587695/106686456146473689",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1229.03": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "612930682784477418/153347790468460367",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1229.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "654764700000000067/633294200000000000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1229.05": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "992446217054263300/279110984496124019",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1229.06": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1444131298699541801/360218749611344337",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1241.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "8291222110670522071/5991915840455428410",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1292.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "123998271503025900000/26733448566464934967",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1299.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "8696620308545566650/5193708854606047717",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-1299.02": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "6592425568889435000/5251795066212107577",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "29-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "634069593856104945/329269047954797851",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2011.01": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-2011.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "646663283281860632/293351941949766381",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2011.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "66534870778114024/51976938328289685",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2012.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-2012.01": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-2031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "118779605263157875/81561019736842108",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2033.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "189152412861428159/176144492417517870",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2036.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "10008055364693446620/7849754040903378463",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2051.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "109372371796390575/88230587318000269",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2053.00": {
+      "sign": "positive",
+      "corners": 4,
+      "critical_ratio": "1326473543990752415/797036553298717643",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1,
+        -1
+      ]
+    },
+    "29-2055.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "228157937402165327/77630938967520400",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2056.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1108394582679159/897782982796768",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2057.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "620000000000000000/4348392905187049",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4293278656367736979/2372875824236628900",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2081.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "4328421467601037/3514320000000000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1604701276751357575/581194892994570488",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2092.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-2099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "737005851301470/681431699971517",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-2099.08": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "110716465667102553/52729393895127100",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-9091.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2024862320780406964/585572884269094345",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-9092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2711553998809588114/2559832812716143519",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "29-9093.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "29-9099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6660455266260104269/4417639321707722245",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-1121.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "31-1122.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "8876208118905232/8235311742097093",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-1131.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "906071111247657280/890655457911506311",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-1132.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "31-1133.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "31-2011.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "31-2012.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "28710322529190356/17296613044726521",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "31-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3179472241962970043/3045013701351785095",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-2022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "334946368819750009/270965361244498740",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1377700817762189/1355419444182480",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "307820937499999969/295253437500000000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9092.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "111526257136088580/96985562466180443",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9093.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "670302510122022989/415764858291678420",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9094.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "476786204952680773/446427590094638420",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9095.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "20141614451895591/11702969231938402",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9096.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "823092849759152565/738516456896030393",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9097.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "321342450562842871/300904269090149970",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9099.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "350262033520476893/302751034829272170",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "31-9099.02": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "230048920958244285/36128536125979231",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "23812635493850676/8625356715693413",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-1012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1286107751969211653/744879983857368463",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-1021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2020094970494838532/1234833114552402771",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-1091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "26594568075982589/3120834047396211",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-2011.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "33-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "12309573233339745390/8500396235168199263",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-2022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "430034595773085509/212110100841472890",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-3011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6924266478156913/1308531624370365",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-3012.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "887075193989877481/842124669222166980",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "33-3021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "33546681547934044297/19061517414842285490",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-3021.02": {
+      "sign": "negative",
+      "corners": 4,
+      "critical_ratio": "30848414662688376110/4451674684339086227",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1,
+        -1
+      ]
+    },
+    "33-3021.06": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "40338126798165628000/11343660792566105379",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "33-3031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6963933328980016933/829533433459579330",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-3041.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "475107232984460050/369147423363051531",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-3051.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "33-3051.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1921054876069393207/539672624935215975",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-3052.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "316838739532471391/99483781402585833",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-9011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5766696385562569019/3699910843312293360",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-9021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "646156585806664637/323060485160012520",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-9031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "53652050310546677/49043849068359960",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-9032.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "33-9091.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3901544437729889500/345314142024555521",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-9092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "30534870397320160/2210736665207073",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "33-9099.02": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "70980148038779459/39852172946011275",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "294914290754093891/255623728494623675",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-1012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "138729603564947448/48821518347994303",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-2012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2306671655690059/1790490974448032",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-2013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "10963131720430110/6797117211721171",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-2014.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "73442231993458275/18692905881405898",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-2015.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "35-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "230287869726645197/91363908200642910",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-3011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6960468652177800/1582377266662093",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-3023.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "35-3023.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "68940539023265413/19070297581222548",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-3041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "67461535520894142/33000038228376089",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "35-9021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "35-9031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "62210034926637413/44143135415721366",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "37-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "378150903257290440/167250923820552721",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "37-1012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "855856769021751113/324066381524193971",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "37-2011.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "37-2012.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "37-2021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "188095249551793560/177013861563367591",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "37-3011.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "37-3012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "346844990626516420/28395084361352481",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "37-3013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "694281261865989823/131530977082234301",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-1013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "877201527714258083/776326241135050056",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-1022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "114549416569205219/49977931292169456",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-2011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "174257193087918944/10399296769134413",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4843758444688569/2281746208328137",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-3012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "16364771487853420/12723299792513037",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-3021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "130253861046589995/122632818527121326",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-3031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "5783260423492378811/1190372663778348160",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-3091.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "243651791843646859/124953707884713885",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-3092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1354325569907060122/433907085882927093",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-3093.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "39-4011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3439870983471074063/1503225413223141250",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-4021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1602079310744182/1201643312607921",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-4031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "21982562728990039/13507706043432910",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-5011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1381312690119076240/527335913735115547",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-5012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3343042976546906023/3296097492514970850",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-5091.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "39-5093.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "135498537857353985/13504386427938006",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-5094.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "38548395160483960/5639004388415561",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-6011.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "1593653122565751574/988653547247651235",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "39-6012.00": {
+      "sign": "positive",
+      "corners": 4,
+      "critical_ratio": "11148934680908815425/7061554673301432188",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1,
+        1
+      ]
+    },
+    "39-7011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "376848233929250777/319020130025934650",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-7012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5534422672541625375/4025799778522841993",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-9011.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "39-9011.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2059544927781319329/1936512355700367040",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-9031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3183619355585632832/1792823651681413255",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-9032.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "885512253770292807/250482377088090584",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "39-9041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1680553145680965990/1007140767158868751",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1437373578050801325/798473539180284559",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-1012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "103613813012095088/69212090344325375",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "9595992666679201/5758980487782906",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-2012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "123746424656389775/67876072603083072",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-2021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "236754175028139975/120807481604758729",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-2022.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "207635338964885455/165526457036232714",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-2031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "54869614830725459/48670283292365160",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-3011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "290397367573123175/178807897280630517",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-3021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "70158513702511282/35600319231283533",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-3031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "270861828156425297/139812347536218936",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-3041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4429564948645498/3336512959472137",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-4011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "676703970965400066/477866123341897201",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-4011.07": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1407978639694938125/547234176488099172",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-4012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "263797377437318494/147325199926640451",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-9011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "83729340177603106/58337780704716333",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-9012.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "280432338387961753/278270646448153012",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "41-9021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1469997077370820875/504000389683890697",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-9022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1971572436913359424/1360660336157490615",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-9031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1016277364759606495/385170438615016059",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-9041.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "341094735989994710/291944629954077723",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "41-9091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "330518991481268090/184740504259365907",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1319353734679736940/552323327770471223",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-2011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1027287281426545655/575088182595187094",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-2021.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "23236125197772336/11472628971133781",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "43-3011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "474241046175923410/202827836603740029",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-3021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "160685713677053285/94441905553164052",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-3031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "345682290167701964/270956703966597607",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-3041.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "120554363771196715/95924052195331188",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-3051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4384886099430976625/1687513384393405206",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-3061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2135278816468971/666229865733833",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-3071.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1452771789258946455/1185121839648774611",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "64747120194449678/18813219951387579",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "385856002358621886/323777139487683025",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2183476011547838537/2053074673520771319",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "44190350707885468/15332921165868501",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "301502685737670403/186410039550910244",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1330682213666060131/839342265554878239",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4071.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2138071317290629950/1441638649026129353",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4081.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3458206550806043/3261580674374500",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4111.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2073926644809583850/2048654126743138579",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4121.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5343486457193217319/1512534324698303460",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4131.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "704595139493982983/609898435970884710",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4141.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "4813077839911339600/2307841562517282979",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4151.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "29301331575282142/13730848051878733",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4161.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1139891536485973272/1073667161927096467",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4171.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "486046640503426794/359280526897036661",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-4181.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "698592345372574387/673390035298784864",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "54039633264276844/34769056643328159",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5011.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "90171809802973781/77292616783928800",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "625593506144488524/204617858102656625",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "12522706279679343/10520482260187085",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "16815767663660267/14198852329246445",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "316771675780779541/99684972657661185",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "3709092962674506/1419468253401239",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5052.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2098647573587908/937971209048627",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5053.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "339703505678891824/133854426174406535",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "61851303813240194/15922745931708591",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "140791549815843981/21875903001344285",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-5111.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "195032503891005671/126647498778726943",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-6011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1067492640735218840/517307757346359713",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-6012.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "223777921664366859/89817319831776730",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-6013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "87904422105892502/82969280810779965",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-6014.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2204807009101760416/1068720747758379443",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "162061690440797592/147422886949003015",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "716305367349465329/515022703068836150",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "613701316463350161/224376577195289623",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "10828249392850435/6324292648849334",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "449754763275739517/258431584379870046",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9061.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "661765088381518420/347602673447554693",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "578516186970218069/315857913877433096",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9081.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "167153574126151940/112317409702693011",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "43-9111.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "750424426631191836/116100072088100213",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1331936567119249432/391364739064315743",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "786427190223286354/610946569112221035",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "951369057884658269/591606011463222000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-2041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "34007415102279331/3970339590882684",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-2091.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "45-2092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "172248548459311495/33017418488262261",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-2093.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "45-3031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "45-4011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "690948878347023359/144817946447626240",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-4021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "112628861141359760/102588059023996691",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-4022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1359201156162982040/142795953429563413",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "45-4023.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "347115966825873839/40376464437766093",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-1011.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "278583403297438680/213434518812087691",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2011.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2042.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2043.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2044.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "116356855024331545/7435479416042376",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2051.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2053.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2061.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2071.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2072.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2073.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "34370769649580841/15730758760479125",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2081.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2082.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2111.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6993283320211980581/134333595760394560",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2121.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2131.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "67459320535463807/22866115180825719",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2132.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2141.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "696969659659487423/48485445448198896",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2142.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2151.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2152.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1381105674169213721/547935449092797364",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2152.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "145313350689370000/24552514283713317",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2161.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "61944023843638879/23692757098146640",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-2171.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2181.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2211.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2221.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-2231.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-3011.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-3012.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-3013.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-3014.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-3015.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-3016.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-4011.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-4011.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "563514726679237601/118911639924574335",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-4021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2477310692586840618/836906075341238555",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-4031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "690852388617055249/173804616275951105",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-4041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6187448591958221/1251028160835585",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-4051.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-4061.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-4071.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1814747199232057/1148892677127445",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-4091.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-4099.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "54905978534646529/30846193188181185",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-5011.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6691036933868411349/5870298256500211900",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-5013.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1653290514515275589/1257223311301417200",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-5032.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "171413359629619298/35866403703806755",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-5041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5043.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5044.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "68202717689036021/43134775463135472",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "47-5051.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5071.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "47-5081.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-1011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "470962402993503124/71123359872347419",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "577486240004915891/490055039980336124",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-2022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "389531424341660746/60782824069918555",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2091.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "3733847490823113/1438846042431407",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "977670895394744745/675071642982380644",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2093.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "691390326687294859/55962876532583475",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2094.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "250066949202259/107822241714395",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2095.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "296169475515216715/215322097939133146",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2096.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "65880437374392892/20597813128035615",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2097.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5370296702300025/833664839649889",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-2098.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1137676086485022/396705814532039",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "487059570178470553/346749410890073142",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "691900385251226905/194390753970552168",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-3023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2365204682350267/1564501334457087",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-3041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "7691893401049910/4094522953131089",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3042.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-3043.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-3051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "22655221339947589/8137343920628904",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3052.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-3053.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "343964034485724884/78467551685576885",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1229292971137521290/605439002220190777",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3092.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "4870296796828680/1752990844920653",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-3093.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "574271042729399833/217494974494406400",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "692019809929263443/247385892192833174",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2473014007248506/1745438095238095",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "338554284729139111/80120006896026160",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9043.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9044.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9045.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9051.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9052.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "76283808885388327/26891440063010020",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "695381360666239757/64660950672645740",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9062.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9063.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9064.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "49359020146931807/26146418487939855",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "173403386048076446/41511962750012287",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9081.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "114558955689893745/16861687814183348",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9092.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9094.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9095.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1168208850782119/237737005209642",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9096.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9097.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "342052628764411797/87421083591470860",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "49-9098.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "49-9099.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "650210956227128951/248945218864355135",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-1011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "327234772837312603/129002953921895227",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-2011.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-2021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "6724543158366952/2897450524190817",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-2022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "340923012702733801/136154809458993600",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-2023.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-2031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-2041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-2051.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "227037800394309147/94432994085362600",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-2061.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-2092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "66554710047933883/15503804784297540",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-3011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "336339953798125259/232220785431869560",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-3021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "69250857434105143/7491425658948596",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-3022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-3023.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-3091.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "79545217780087938/65580821234439553",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-3093.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "43253700625052582/25597245312105615",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "34338793003280272/9918104950795935",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4023.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "65233381698439590/40516255563263417",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4031.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4032.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4033.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "342329532570432137/130397946302653620",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4034.00": {
+      "sign": "unresolved",
+      "corners": 4,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4035.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "62345350528827785/30618597884688868",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "423064830415766704/272511476568124725",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "32890752023279079/29529471674092936",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4052.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4061.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "12131484466106763100/5266930790556177149",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4062.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "376565092590431030/292066908832241391",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4071.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4072.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "98596240031126345/39305279128462644",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4081.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "6892097193018538/1127294616724153",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4111.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "60945212712207350/25207304971705691",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4121.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "943809993491017365/630088148630295097",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4122.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "44350873093628689/31263213236012694",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4191.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "323575505148947075/281878841021274237",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-4192.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-4194.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-5111.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "28708115968448817/24173332963455760",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-5112.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "615926569680124937/302664349151550720",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-5113.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "227962167904854761/128907970283484880",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "68471990894163823/33616200328395762",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "683754586031148847/406135349221278500",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-6042.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "7439428617970796/6764856747248231",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "51-6051.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-6052.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "172961660059515160/42805138750181703",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6061.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "297911502102197189/181465285192016665",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        1
+      ]
+    },
+    "51-6062.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "208449237183367720/148943845352079001",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6063.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "980407055332476867/371162371560123040",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6064.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "664550623520096581/372218453038985490",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "21300529806476004/9191523096383945",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "93770871856912601/43603897001611750",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-6093.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "394965010097622253/252835287862570965",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-7011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "7452086944722103/2931217497501078",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-7021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-7031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "345461045617098395/59006406977721112",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-7032.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "692005244707458277/151900350558292395",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-7041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-7042.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "93045283635095680/54456446515204351",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "19190128217370215067/9652649507358860800",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8012.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-8013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "337567050567650931/124329494323490285",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8013.03": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "22885024161957545/7621255913388379",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8013.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "28374306544635159/19574522608574750",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8021.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "2502061057120461364/1758809855847209823",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "32699568421536229/16103021049246425",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8091.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "102493681676113000/65012977280619987",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8092.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "2383341644560079/849850397918580",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8093.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "692743536798281051/166898653639537966",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-8099.01": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9011.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1645543893465478820/1199083972698297361",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "316286412001206512/303422291989141545",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "676625414054729279/222058566480070795",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "682089810866978373/286563026128346560",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9023.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9032.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "712526392299642720/670311400320848209",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9041.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "268615894583621400/202030170967590829",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "22139203615140789/8955972886444085",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "154347547555106844/152339763974933375",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9071.00": {
+      "sign": "unresolved",
+      "corners": 8,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9071.06": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9081.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9082.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9083.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9111.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9123.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9124.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "31018707645599679/17588431796807120",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9141.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "629196210048311750/588965374697356783",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9151.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "330773942090130989/240325723873362750",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9161.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "118252582300417072/76115961948540255",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9162.00": {
+      "sign": "negative",
+      "corners": 2,
+      "critical_ratio": "585530254886302882/343409235341091459",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "51-9191.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "670525333417061771/442119998744072250",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9192.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "680300361447704797/196996385522952800",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9193.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "33571626575500453/24282348216492299",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9194.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9195.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9195.03": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9195.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "56186289783948517/32205653240772150",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "51-9195.05": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9196.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9197.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "51-9198.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "673560045572872923/370159361979779540",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-1041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "68070759010941118/9646204945294385",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-1042.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "498963262318466750/246411282497187387",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-1042.01": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "88733916183358145/51564816981432676",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-1043.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "86988730854325810/71439765857821811",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-2011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "336077056507212227/153152378420665580",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-2012.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1166356966660424339/585501233377030025",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-2022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1310660533209401092/513701934045942617",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-2031.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "282330423040709555/255837369877928118",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "53-3011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "573258511055673699/100748222776597000",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-3031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "128752250969545318/50614870637046051",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-3032.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-3033.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "38216494522194831/12611684926017208",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-3051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1588178847733022975/388370765440744434",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-3052.00": {
+      "sign": "positive",
+      "corners": 2,
+      "critical_ratio": "138441128326405581/91397179183986025",
+      "unbounded": false,
+      "limiting_unknown_assignment": [
+        -1
+      ]
+    },
+    "53-3053.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "92264050453950026/64862917708307675",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-4011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "640091458819409671/359451247083542040",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-4013.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "304210510426312315/164842162465275828",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-4022.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "650814707237928677/565630866763819835",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-4031.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "323784542085737535/314023939768251367",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-4041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "581517491235730697/177723763146403830",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-5011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "99715956172868075/7669183332561867",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-5021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "13397028239522687926/3768573502983191275",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-5022.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-5031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "639206862492621367/455948531305339425",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1214433793926568120/649481721257011783",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6021.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-6031.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "654569035432201468/166580203415260987",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6041.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "1485443868330523471/882396862006569966",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6051.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "181342294603970321/124333442538443655",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6051.01": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "1489614203892596227/383541599588401080",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6051.07": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "182751233713657923/99912143049921158",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-6061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "312170758741242213/189146206293788825",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7011.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "135084971849491633/93385534859658840",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7021.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "655182283238381617/448177167616184300",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7031.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-7041.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-7051.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-7061.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "346952761386209305/57897533662023243",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7062.00": {
+      "sign": "unresolved",
+      "corners": 2,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-7062.04": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "22896237146230244/5682250432340183",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7063.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "66718266608909761/39380800693082868",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7064.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "32999142455194329/22009432992862414",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7065.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "37620304696456865/23492264235269351",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7071.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "95225250959009513/71471385692190500",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7072.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "32089428975888479/17463426144669111",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7073.00": {
+      "sign": "zero",
+      "corners": 1,
+      "critical_ratio": null,
+      "unbounded": false,
+      "limiting_unknown_assignment": null
+    },
+    "53-7081.00": {
+      "sign": "negative",
+      "corners": 1,
+      "critical_ratio": "12165800263093533/11796438308995490",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    },
+    "53-7121.00": {
+      "sign": "positive",
+      "corners": 1,
+      "critical_ratio": "5641408182587677/3454652713421817",
+      "unbounded": false,
+      "limiting_unknown_assignment": []
+    }
+  }
+}
