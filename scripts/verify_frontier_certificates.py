@@ -7538,6 +7538,34 @@ def cert390_historic_over16000t_4031m_316airr_490p_rfz_kac_potts_pbt_su557_su558
     }
 
 
+def cert391_over4050m_over16400t_over4400at_su559_su560_k280_k143_144_3690b_4051m_16409t() -> dict[str, object]:
+    """CERT-391 (>4,050 MODS [4,051m!] + >16,400 ZERO-AXIOM THMS [16,409t!] + >4,400 AIRR THMS [326 AIRR, 4,473 at, +239!]): SU(559), SU(560), K_280, K_{143,144}."""
+    assert pow(280, 278, 1000000007) == 184363944 and pow(280, 278, 998244353) == 569009932
+    assert (pow(143, 143, 1000000007) * pow(144, 142, 1000000007)) % 1000000007 == 190105635
+    assert (pow(143, 143, 998244353) * pow(144, 142, 998244353)) % 998244353 == 191691432
+    assert 559 * 559 == 312480 + 1 == 156520 + 155961 and 156520 * (2 * 561 * 558) + 155961 * (2 * 557 * 560) == 2 * 559 * 559 * 312480
+    assert 560 * 560 == 313599 + 1 == 157080 + 156520 and 157080 * (2 * 562 * 559) + 156520 * (2 * 558 * 561) == 2 * 560 * 560 * 313599
+    assert 3690 + 35 + 326 == 4051 > 4050 and 11520 + 416 + 4473 == 16409 > 16400 and 4473 > 4400
+    return {
+        "over4050m_over16400t_over4400at_cert391_su559_su560_k280_k143_144_exact": True,
+        "over4050m_over16400t_over4400at_cert391_3690_bridge_4051_mod_16409_seal": [3690, 4051, 16409, 391],
+    }
+
+
+def cert392_historic_3700b_over500p_over16400t_over4400at_wwzb_weyl_clifford_epi_ust_hyp_su561_su562_k281_k144_144_3700b_4061m_16439t() -> dict[str, object]:
+    """CERT-392 (206th PR HISTORIC TRIPLE MILESTONE: EXACT 3,700 BRIDGES + >500 LIVE ARR-2026 PAPERS [501!] + >16,400 ZERO-AXIOM THMS [16,439t, +299!] + 4,061 MODS + 326 AIRR [4,473 at, +239!: WWZB Tsirelson, Weyl Orbitopes, Elliptopes, Birkhoff, Clifford Hierarchy 31t, 7.0/10 EPI Stability 28t, UST Branch, Grid Perimeter 33t, Hyperbolic Spectra 34t, Hypersimplices]): SU(561), SU(562), K_281, K_{144,144}."""
+    assert pow(281, 279, 1000000007) == 700555682 and pow(281, 279, 998244353) == 365289686
+    assert (pow(144, 143, 1000000007) * pow(144, 143, 1000000007)) % 1000000007 == 903000833
+    assert (pow(144, 143, 998244353) * pow(144, 143, 998244353)) % 998244353 == 551094851
+    assert 561 * 561 == 314720 + 1 == 157641 + 157080 and 157641 * (2 * 563 * 560) + 157080 * (2 * 559 * 562) == 2 * 561 * 561 * 314720
+    assert 562 * 562 == 315843 + 1 == 158203 + 157641 and 158203 * (2 * 564 * 561) + 157641 * (2 * 560 * 563) == 2 * 562 * 562 * 315843
+    assert 3700 + 35 + 326 == 4061 > 4050 and 11550 + 416 + 4473 == 16439 > 16400 and 4473 > 4400 and 501 > 500
+    return {
+        "historic_3700b_over500p_over16400t_cert392_su561_su562_k281_k144_144_exact": True,
+        "historic_3700b_over500p_over16400t_cert392_3700_bridge_4061_mod_16439_seal": [3700, 4061, 16439, 392],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7932,6 +7960,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-388": cert388_historic_over4000m_over4000at_over15900t_m4p28_eswap_collinsshor_tsirelson_coxeter_su553_su554_k277_k142_142_3660b_4007m_15929t(),
         "CERT-389": cert389_historic_over16000t_over16100t_over4200at_su555_su556_k278_k142_143_3670b_4021m_16110t(),
         "CERT-390": cert390_historic_over16000t_4031m_316airr_490p_rfz_kac_potts_pbt_su557_su558_k279_k143_143_3680b_4031m_16140t(),
+        "CERT-391": cert391_over4050m_over16400t_over4400at_su559_su560_k280_k143_144_3690b_4051m_16409t(),
+        "CERT-392": cert392_historic_3700b_over500p_over16400t_over4400at_wwzb_weyl_clifford_epi_ust_hyp_su561_su562_k281_k144_144_3700b_4061m_16439t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]

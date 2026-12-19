@@ -6,7 +6,7 @@
 
 | Your goal | Suggested path |
 |---|---|
-| **Catch up on the live December 2026 frontier** | **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** → **[490-Paper AIRR Catalog](YM-AIRR-CATALOG.md)** → **[Satellite Fleet](../SATELLITES.md)** |
+| **Catch up on the live December 2026 frontier** | **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** → **[501-Paper AIRR Catalog](YM-AIRR-CATALOG.md)** → **[Satellite Fleet](../SATELLITES.md)** |
 | Catch up on core & branch history | [Research news](../NEWS.md) → [hRpoly status](HRPOLY-STATUS.md) |
 | Understand the mathematics already in the core | [Headline results](../README.md#headline-results-all-oracle-clean-all-in-the-core) → [foundations](../FOUNDATIONS.md) → [verification ledger](VERIFICATION-LEDGER.md) |
 | Work on hRpoly | [Current status](HRPOLY-STATUS.md) → [pinned completion checklist and vertical slice](HRPOLY-STATUS.md#source-snapshot) → [source database](source-db/README.md) |
@@ -17,11 +17,11 @@
 
 | Resource | Purpose |
 |---|---|
-| **[`FrontierLean/` (`4031` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`16,140` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
-| **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 490 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
+| **[`FrontierLean/` (`4061` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`16,439` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
+| **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 501 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
 | **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active M4 `#5`–`#26` (`9.45/10` record + O'Neill/DLR $>1/(8d)$), 4D Wall 1A–1C (`8.90/10`) & $k$-step Balaban RG (`8.20/10`), 4D $D_4$ Cycles `#1`–`#28` (`SU(2..20) > 1/\pi^2`), Gen 4 Cycles `#32`–`#59`, LGT admissibility & staggered/Wilson–Dirac fermions, and remaining open walls** |
-| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `4031` `FrontierLean/` modules (`16,140` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `490` AIRR.SCIENCE YM/LGT records** |
-| **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 490 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-302`)** |
+| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `4061` `FrontierLean/` modules (`16,439` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `501` AIRR.SCIENCE YM/LGT records** |
+| **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 501 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-302`)** |
 | [Hypothesis frontier](../HYPOTHESIS_FRONTIER.md) | Assumptions still carried by the main core |
 | [Canonical proof-state JSON](../project-state.json) | The recorded main proof checkpoint; a documentation date does not replace it |
 | [M3 dependency map](M3-FRONTIER-DEPENDENCIES.md) | The consumer and hypothesis structure |
@@ -48,5 +48,5 @@ record. **Diagnostic PASS** is limited to the diagnostic actually run.
 **PRE-VALIDATION** and **open** are not proof claims.
 
 For the live constructive-RG campaign, start with the [December 2026 Frontier Dossier](FRONTIER-2026-12.md)
-and [490-Paper AIRR Catalog](YM-AIRR-CATALOG.md). For `YangMillsCore` `hRpoly`, use the [September snapshot](HRPOLY-STATUS.md) before older campaign plans.
+and [501-Paper AIRR Catalog](YM-AIRR-CATALOG.md). For `YangMillsCore` `hRpoly`, use the [September snapshot](HRPOLY-STATUS.md) before older campaign plans.
 No 4D continuum construction or Clay Millennium solution is claimed (`0%` of M4–M5 proved); the active constructive-RG frontier shorthand has advanced from the frozen archival baseline (**~0.1%**) onto **~1%–2%**.
