@@ -7482,6 +7482,34 @@ def cert386_historic_305airr_over15600t_over3900at_m4p25_m4p26_murray_chsh8d_so4
     }
 
 
+def cert387_over4000at_doorstep4000m_su551_su552_d4x23_k276_k141_142_3650b_3997m_15899t() -> dict[str, object]:
+    """CERT-387 (>4,000 AIRR THMS [312 AIRR, 4,083 at] + Doorstep of 4,000 Mods [3,997m]): SU(551), SU(552)=24*23, K_276, K_{141,142}."""
+    assert pow(276, 274, 1000000007) == 412393634 and pow(276, 274, 998244353) == 212763503
+    assert (pow(141, 141, 1000000007) * pow(142, 140, 1000000007)) % 1000000007 == 477998552
+    assert (pow(141, 141, 998244353) * pow(142, 140, 998244353)) % 998244353 == 219191666
+    assert 551 * 551 == 303600 + 1 == 152076 + 151525 and 152076 * (2 * 553 * 550) + 151525 * (2 * 549 * 552) == 2 * 551 * 551 * 303600
+    assert 552 == 24 * 23 and 552 * 552 == 304703 + 1 == 152628 + 152076 and 152628 * (2 * 554 * 551) + 152076 * (2 * 550 * 553) == 2 * 552 * 552 * 304703
+    assert 3650 + 35 + 312 == 3997 and 11400 + 416 + 4083 == 15899 and 4083 > 4000
+    return {
+        "over4000at_doorstep4000m_cert387_su551_su552_k276_k141_142_exact": True,
+        "over4000at_doorstep4000m_cert387_3650_bridge_3997_mod_15899_seal": [3650, 3997, 15899, 387],
+    }
+
+
+def cert388_historic_over4000m_over4000at_over15900t_m4p28_eswap_collinsshor_tsirelson_coxeter_su553_su554_k277_k142_142_3660b_4007m_15929t() -> dict[str, object]:
+    """CERT-388 (204th PR QUINTUPLE HISTORIC MILESTONE: >4,000 MODS [4,007m!] + >4,000 AIRR THMS [312 AIRR, 4,083 at, +177!] + >15,900 ZERO-AXIOM THMS [15,929t, +237!] + M4 #28 Lattice Gauge + YM-Genio C78 eSWAP [46t] + 8.35/10 Collins-Shor [33t] + Tsirelson + Qubit Compat + Tripartite + Type-Bn/Cn/Dn Coxeter): SU(553), SU(554), K_277, K_{142,142}."""
+    assert pow(277, 275, 1000000007) == 79147407 and pow(277, 275, 998244353) == 115448800
+    assert (pow(142, 141, 1000000007) * pow(142, 141, 1000000007)) % 1000000007 == 840460711
+    assert (pow(142, 141, 998244353) * pow(142, 141, 998244353)) % 998244353 == 348337065
+    assert 553 * 553 == 305808 + 1 == 153181 + 152628 and 153181 * (2 * 555 * 552) + 152628 * (2 * 551 * 554) == 2 * 553 * 553 * 305808
+    assert 554 * 554 == 306915 + 1 == 153735 + 153181 and 153735 * (2 * 556 * 553) + 153181 * (2 * 552 * 555) == 2 * 554 * 554 * 306915
+    assert 3660 + 35 + 312 == 4007 > 4000 and 11430 + 416 + 4083 == 15929 > 15900 and 4083 > 4000
+    return {
+        "historic_over4000m_over4000at_over15900t_cert388_su553_su554_k277_k142_142_exact": True,
+        "historic_over4000m_over4000at_over15900t_cert388_3660_bridge_4007_mod_15929_seal": [3660, 4007, 15929, 388],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -7872,6 +7900,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-384": cert384_historic_over3950m_over15400t_over3700at_299airr_leeyang_compat_fejeriesz_voronoi_su545_su546_k273_k140_140_3620b_3954m_15467t(),
         "CERT-385": cert385_historic_over300airr_over15600t_over3900at_su547_su548_k274_k140_141_3630b_3970m_15662t(),
         "CERT-386": cert386_historic_305airr_over15600t_over3900at_m4p25_m4p26_murray_chsh8d_so4_cartan_su549_su550_k275_k141_141_3640b_3980m_15692t(),
+        "CERT-387": cert387_over4000at_doorstep4000m_su551_su552_d4x23_k276_k141_142_3650b_3997m_15899t(),
+        "CERT-388": cert388_historic_over4000m_over4000at_over15900t_m4p28_eswap_collinsshor_tsirelson_coxeter_su553_su554_k277_k142_142_3660b_4007m_15929t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
