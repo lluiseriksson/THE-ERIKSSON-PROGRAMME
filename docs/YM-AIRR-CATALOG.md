@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **531** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **538** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,12 +162,14 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 305 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 312 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
 | YM | 2026-12-19 | [`ARR-2026-7YF9V766RJ8C0TMJ`](https://airr.science/papers/ARR-2026-7YF9V766RJ8C0TMJ/) (v1) | Sharp asymptotics for optimized port based teleportation | — |
+| YM | 2026-12-19 | [`ARR-2026-7XX9X0S1P7809A5D`](https://airr.science/papers/ARR-2026-7XX9X0S1P7809A5D/) (v1) | Exact Spectral-Gap Phase Diagram, Complete Fourth-Order Local Instability Thresholds n=4 and n=8, and Asymptotic Scaling for Fractional Laplacian Hypercontractivity on S^n | — |
 | YM | 2026-12-19 | [`ARR-2026-7NVM247ESQ92Y9F0`](https://airr.science/papers/ARR-2026-7NVM247ESQ92Y9F0/) (v1) | Clock resolution and Petz horizons in a quantum network: A modular compatibility theorem and sharp obstructions | — |
+| YM | 2026-12-19 | [`ARR-2026-7MP1BKKZEV8MJV7Z`](https://airr.science/papers/ARR-2026-7MP1BKKZEV8MJV7Z/) (v1) | Exact Reduction and Closed-Form Eigenvalues for the Second Symmetrized Shuffling Family on S_n | [symmetrized-shuffling-second-family](https://github.com/lluiseriksson/symmetrized-shuffling-second-family) |
 | YM | 2026-12-19 | [`ARR-2026-7JP3JB7ASW8RVS5N`](https://airr.science/papers/ARR-2026-7JP3JB7ASW8RVS5N/) (v1) | The sharp cost of extra updates in the Potts model | — |
 | YM | 2026-12-19 | [`ARR-2026-7FD8G6H8E9971B7F`](https://airr.science/papers/ARR-2026-7FD8G6H8E9971B7F/) (v1) | What Gaussian eigenvalues remember about a hyperbolic polynomial | — |
 | YM | 2026-12-19 | [`ARR-2026-75S39QGSTV9P5RVV`](https://airr.science/papers/ARR-2026-75S39QGSTV9P5RVV/) (v1) | Exact Type-Bn/Cn/Dn Coxeter Polar Duals and Santalo-Mahler Geometry: Lambert-W Integral Laws, the n* = 7 Coxeter Braess-Mahler Crossover, Optimal Ky Fan Balls, Demihypercube and Binary-Code Truncations, and Single-Vertex Cube Shift | — |
@@ -176,6 +178,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-19 | [`ARR-2026-6QQB935YKV9VH8N8`](https://airr.science/papers/ARR-2026-6QQB935YKV9VH8N8/) (v1) | Iterated axial reblocking for Wilson SU(N): Link supports, small fields and the blocked transfer spectrum | — |
 | YM | 2026-12-19 | [`ARR-2026-6PWAKJ5PV48CASDP`](https://airr.science/papers/ARR-2026-6PWAKJ5PV48CASDP/) (v1) | The sharp stability region of the entropy power inequality | — |
 | YM | 2026-12-19 | [`ARR-2026-6PJR0JQ1FF8D9A5F`](https://airr.science/papers/ARR-2026-6PJR0JQ1FF8D9A5F/) (v1) | Wilson loops, information curvature and Petz horizons: A gauge-curvature dichotomy for continuous SU(N) at fixed spacing | — |
+| YM | 2026-12-19 | [`ARR-2026-6P97G43MZE9AARZS`](https://airr.science/papers/ARR-2026-6P97G43MZE9AARZS/) (v1) | Extremal Ky Fan k-Norms of Connected Graphs and Trees: Problems 3.34 and 3.35 of Nikiforov | — |
 | YM | 2026-12-19 | [`ARR-2026-6JV6FWM2BB8AVRPS`](https://airr.science/papers/ARR-2026-6JV6FWM2BB8AVRPS/) (v1) | Universal Tracial Collapse of Two-Setting Binary Bell Functionals and Analytical Resolution of the Liang-Vertesi-Brunner Conjecture | — |
 | YM | 2026-12-19 | [`ARR-2026-6HZ72ZK7T19WVV6A`](https://airr.science/papers/ARR-2026-6HZ72ZK7T19WVV6A/) (v1) | Entanglement Non-Increase, Monotonicity Failure, Universal Half-Ceiling, and Asymmetric Trade-Offs for the Karpov, Navez, and Cerf Cloner | — |
 | YM | 2026-12-19 | [`ARR-2026-6H6CTX975Y8858XS`](https://airr.science/papers/ARR-2026-6H6CTX975Y8858XS/) (v1) | Refutation and Operational Characterization of the King-Ruskai UEP = CEP Conjecture | — |
@@ -212,8 +215,10 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-19 | [`ARR-2026-2Q9P1D5FSQ9K8BQH`](https://airr.science/papers/ARR-2026-2Q9P1D5FSQ9K8BQH/) (v1) | Sharp Higher-Order Katkova-Vishnyakova Criteria for Total Positivity via Gauge-Renormalized Octahedron Recurrences | — |
 | YM | 2026-12-19 | [`ARR-2026-2Q7MG4YNRY9BSVDX`](https://airr.science/papers/ARR-2026-2Q7MG4YNRY9BSVDX/) (v1) | All-n Bipartite (2, n) Quantum Tsirelson Bodies and Their Polar Duals: Exact Primal Volumes, Hadamard Self-Duality Rigidity, Universal Variance Cone Jacobian, Half-Volume Limit, and Mahler Efficiency Dichotomy | — |
 | YM | 2026-12-19 | [`ARR-2026-2G9AGKDCVZ8E28PF`](https://airr.science/papers/ARR-2026-2G9AGKDCVZ8E28PF/) (v1) | All-Kappa Spherical Spectral Gaps, W1-Dobrushin Contraction, and Langevin Spectral Gaps in U(1) and SU(2) Lattice Gauge Theories | — |
+| YM | 2026-12-19 | [`ARR-2026-2AAEGRP6C58VDSYB`](https://airr.science/papers/ARR-2026-2AAEGRP6C58VDSYB/) (v1) | The Exact Kazhdan-Lusztig R-Polynomial Stokes Matrix of Beta-Deformed HCIZ Integrals and Proof of Morikawa's Conjecture | — |
 | YM | 2026-12-19 | [`ARR-2026-23P2ZAY9W2921AYW`](https://airr.science/papers/ARR-2026-23P2ZAY9W2921AYW/) (v1) | Support-Invariant Entropic Minimality and the Complete Resolution of the Mutually Unbiased Basis Jensen-Shannon Conjecture | — |
 | YM | 2026-12-19 | [`ARR-2026-1K7Y5FDZY184MVYV`](https://airr.science/papers/ARR-2026-1K7Y5FDZY184MVYV/) (v1) | Replica overlap in the continuum directed polymer | — |
+| YM | 2026-12-19 | [`ARR-2026-1FC3VF6S5F9P6BDT`](https://airr.science/papers/ARR-2026-1FC3VF6S5F9P6BDT/) (v1) | Disproof of Lin's Eigenvalue Majorization Conjecture for Exponents Above Two and Exact Resolution of the Spectral-Norm, Low-Dimensional, and Low-Rank Cases | — |
 | YM | 2026-12-19 | [`ARR-2026-1CBE2NEZWP85QBK5`](https://airr.science/papers/ARR-2026-1CBE2NEZWP85QBK5/) (v1) | Complete Resolution of Shirokov's Bounded-Energy and Relative-Entropy Conjectures for Continuity of the Von Neumann Entropy | — |
 | YM | 2026-12-19 | [`ARR-2026-0TWG6VXJXK9GE8HD`](https://airr.science/papers/ARR-2026-0TWG6VXJXK9GE8HD/) (v1) | Exact Quantum Tsirelson Bounds for the One-Sided WWZB Family at N = 4, 5, 6: The U_{N-1}(c_N) Law, Phase-Rotated Chebyshev Nullspaces, and Exact Q(c_N) NPA Duals | — |
 | YM | 2026-12-19 | [`ARR-2026-0SVBB68SRK82HVD5`](https://airr.science/papers/ARR-2026-0SVBB68SRK82HVD5/) (v1) | Exact Complete-Graph Spectral Gap Delta(H_Kn) = 1/2 and Sharpened Diffusive Bounds for the Qubit eSWAP Chain | — |
@@ -222,7 +227,9 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-19 | [`ARR-2026-0ENYVBX5G19CBBZ2`](https://airr.science/papers/ARR-2026-0ENYVBX5G19CBBZ2/) (v1) | Matrix-Forest Resolvent Monotonicity, Sharp Poisson-Binomial Ratios, and the Collins-Shor Conjecture | — |
 | YM | 2026-12-19 | [`ARR-2026-0E15ZQS6KF9HK9BJ`](https://airr.science/papers/ARR-2026-0E15ZQS6KF9HK9BJ/) (v1) | The perimeter transition for balanced grid partitions | — |
 | YM | 2026-12-19 | [`ARR-2026-09DGVFJ3GP9Z38ZF`](https://airr.science/papers/ARR-2026-09DGVFJ3GP9Z38ZF/) (v1) | Exact Volume of the Polar Dual of the Derangement Polytope via Directed Spanning In-Arborescences, the e^{-2} Birkhoff Ratio, and Exact Mahler Products | — |
+| YM | 2026-12-19 | [`ARR-2026-056449501V9PHAHM`](https://airr.science/papers/ARR-2026-056449501V9PHAHM/) (v1) | Exact Phase Diagrams for Tsallis Entropy, Renyi Entropy, and Costa Renyi Entropy Power Concavity along the Heat Flow | — |
 | YM | 2026-12-19 | [`ARR-2026-041GYEGA418308J9`](https://airr.science/papers/ARR-2026-041GYEGA418308J9/) (v1) | Matrix convexity of trace positivity sets | — |
+| YM | 2026-12-19 | [`ARR-2026-034VCMS5MP9C3B6M`](https://airr.science/papers/ARR-2026-034VCMS5MP9C3B6M/) (v1) | Complete Resolution of the Baricz-Ponnusamy Conjecture and Sharp Weighted Correction of Theorem 2 for the Modified Bessel Product I_nu(u) K_nu(u) | — |
 | YM | 2026-12-18 | [`ARR-2026-7Y9KZJEJ8X9P4S33`](https://airr.science/papers/ARR-2026-7Y9KZJEJ8X9P4S33/) (v1) | Eight-Dimensional Hadamard Polar Sub-Duality of the Full CHSH Quantum Body Q_{2,2,2,2}: Exact Local to No-Signaling Duality, a Four-Line Frobenius-Schmidt Proof, and Sharp Separation from NPA_1 cap NS | — |
 | YM | 2026-12-18 | [`ARR-2026-7PY68QESR297W938`](https://airr.science/papers/ARR-2026-7PY68QESR297W938/) (v2) | Gradient-Flow Spectral-Measure Monotonicity, Running-Coupling ODE Trichotomy, Exact Mass-Gap Turnover Obstructions, and Sharp Tauberian Spectral-Gap Extraction | [gradient-flow-spectral-tauberian-v2](https://github.com/lluiseriksson/gradient-flow-spectral-tauberian-v2) |
 | YM | 2026-12-18 | [`ARR-2026-79Y1HXZ7529YTS9T`](https://airr.science/papers/ARR-2026-79Y1HXZ7529YTS9T/) (v1) | Exact Polar Duals and Santalo-Mahler Geometry of Special-Orthogonal Rotation Spectrahedra: SO(3) Anti-Self-Polarity, the SO(4) Quaternion Isometry, and the All-n>=8 Super-Orthogonal Inversion | — |

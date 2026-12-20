@@ -1,15 +1,15 @@
 # Yang–Mills in Lean 4
 
-**From pinned `YangMillsCore` (`v4.29.0-rc6` + Mathlib, 8,466 jobs) to the live 4D $D_4$ Constructive-RG Frontier (`FrontierLean/` `v4.36.0`: `4124/4124` modules, `17,117` theorems, `0 sorry`, `0 Classical.choice`).**
+**From pinned `YangMillsCore` (`v4.29.0-rc6` + Mathlib, 8,466 jobs) to the live 4D $D_4$ Constructive-RG Frontier (`FrontierLean/` `v4.36.0`: `4149/4149` modules, `17,302` theorems, `0 sorry`, `0 Classical.choice`).**
 
-[December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`4124` modules)](../FrontierLean/README.md) · [531-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
+[December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`4149` modules)](../FrontierLean/README.md) · [538-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
 
 > **Live Frontier Status · 19 December 2026**
 >
 > Active Yang–Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline, advancing the programme beyond the `yang-mills-archive-v1.0` baseline (`~0.1%`) onto the active **`~2.0%` (`1.5%–2.5%`) constructive-RG frontier**:
 > - **Pinned Core (`YangMillsCore`, Lean `v4.29.0-rc6`):** 8,466 jobs, 2,854 oracle readouts (`[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms) — canonical contract in [`project-state.json`](../project-state.json).
-> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`4124/4124` modules** (`3,740` flagship bridges [`11,670` thms] + `35` standalone `ym-*` frontier repos [`416` thms, 4D $D_4$ Cycles `#1`–`#28`] + `349` AIRR Lean certificates [`5031` thms, through `YM-302`, M4 `#5`–`#26`, Wall 1A–1C & Gen 4 Cycles `#32`–`#59`]), totaling **`17,117` theorems/lemmas** with `0 sorry`, `0 warnings`, `0` custom axioms, and `0 Classical.choice`, plus AST-pure zero-float `CERT-1..396` (`SHA-256 5f28c7f251891aa6`).
-> - **Complete ARR-2026 Literature & Citations:** **`531` live Yang–Mills / LGT papers** on [airr.science](https://airr.science/) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
+> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`4149/4149` modules** (`3,760` flagship bridges [`11,730` thms] + `35` standalone `ym-*` frontier repos [`416` thms, 4D $D_4$ Cycles `#1`–`#28`] + `354` AIRR Lean certificates [`5156` thms, through `YM-302`, M4 `#5`–`#26`, Wall 1A–1C & Gen 4 Cycles `#32`–`#59`]), totaling **`17,302` theorems/lemmas** with `0 sorry`, `0 warnings`, `0` custom axioms, and `0 Classical.choice`, plus AST-pure zero-float `CERT-1..398` (`SHA-256 f23511430298f381`).
+> - **Complete ARR-2026 Literature & Citations:** **`538` live Yang–Mills / LGT papers** on [airr.science](https://airr.science/) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
 
 This is the mathematical source tree of **The Eriksson Programme**. It brings
 together $\mathrm{SU}(N)$ lattice gauge theory, polymer cluster expansions, Wilson-loop
@@ -51,8 +51,8 @@ verification record.
 
 The 20/41 count measures one `YangMillsCore` construction checklist, not a
 fraction of the Clay Millennium Problem solved. Across the combined
-`YangMillsCore` + `FrontierLean` (`4124` Lean 4.36.0 modules, `17,117` theorems)
-+ 531-paper AIRR.SCIENCE programme, the constructive-RG frontier shorthand has
+`YangMillsCore` + `FrontierLean` (`4149` Lean 4.36.0 modules, `17,302` theorems)
++ 538-paper AIRR.SCIENCE programme, the constructive-RG frontier shorthand has
 advanced from the historical archival baseline (**~0.1%**) onto the active
 **~1%–2% constructive-RG frontier**; the final 4D continuum limit ($a \to 0$)
 and OS/Wightman reconstruction (M4–M5) remain strictly **open (`0%` proved)**.
