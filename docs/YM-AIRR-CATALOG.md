@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **538** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-03` · **Unique live AIRR records:** **539** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -162,10 +162,12 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM-101 | 2026-12-01 | [`ARR-2026-0TAMSHHBGD9Z1B4R`](https://airr.science/papers/ARR-2026-0TAMSHHBGD9Z1B4R/) (v1) | Exact Non-Perturbative Bounds for the Fourth-Order Baryon-Number Kurtosis Ratio kappa*sigma^2 = chi_4^B/chi_2^B in Lattice QCD: Canonical Skellam Envelopes, All-SU(N) Toeplitz-Chebyshev Chiral Trichotomy, and 4D Bakry-Emery Ceilings | — |
 | YM-96 | 2026-12-01 | [`ARR-2026-3XZF496SM08S6VSW`](https://airr.science/papers/ARR-2026-3XZF496SM08S6VSW/) (v1) | Exact Non-Perturbative Bounds for the Axial U(1)_A Anomaly Susceptibility in Lattice QCD: Matsubara Chiral Restoration, 81x SU(3) Center-Sector Suppression, Exact 1D Rational Slopes, and O(m^{-12}) 4D Bakry-Emery Concentration | — |
 
-## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 312 papers)
+## 2. Active Lattice Yang–Mills, Mass-Gap, Gradient-Flow & Confinement Corpus (post-2026-11-25 · 313 papers)
 
 | Series | Date | AIRR Record | Title | Companion Repo |
 |---|---|---|---|---|
+| YM | 2026-12-20 | [`ARR-2026-6P36EAR07A9ENVV2`](https://airr.science/papers/ARR-2026-6P36EAR07A9ENVV2/) (v1) | Antiblocking polar duals and Mahler products of symmetric slices of the bipartite subgraph polytope | — |
+| YM | 2026-12-20 | [`ARR-2026-36A2BQXSN78289DT`](https://airr.science/papers/ARR-2026-36A2BQXSN78289DT/) (v2) | Schur-Weyl Frobenius Collapse, SU(r)-Twirl Beta-Moment Bounds, and Complete Rank-Two Rectangular Resolution of the Quadratic Permanental Dominance Conjecture | — |
 | YM | 2026-12-19 | [`ARR-2026-7YF9V766RJ8C0TMJ`](https://airr.science/papers/ARR-2026-7YF9V766RJ8C0TMJ/) (v1) | Sharp asymptotics for optimized port based teleportation | — |
 | YM | 2026-12-19 | [`ARR-2026-7XX9X0S1P7809A5D`](https://airr.science/papers/ARR-2026-7XX9X0S1P7809A5D/) (v1) | Exact Spectral-Gap Phase Diagram, Complete Fourth-Order Local Instability Thresholds n=4 and n=8, and Asymptotic Scaling for Fractional Laplacian Hypercontractivity on S^n | — |
 | YM | 2026-12-19 | [`ARR-2026-7NVM247ESQ92Y9F0`](https://airr.science/papers/ARR-2026-7NVM247ESQ92Y9F0/) (v1) | Clock resolution and Petz horizons in a quantum network: A modular compatibility theorem and sharp obstructions | — |
@@ -205,7 +207,6 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-19 | [`ARR-2026-3HQ0QT1F6Q9W3BGF`](https://airr.science/papers/ARR-2026-3HQ0QT1F6Q9W3BGF/) (v1) | Refutation of Both Extreme-Point Conjectures of Hiai, Kosaki, Petz, and Ruskai for Completely Positive Monotone-Metric Maps and All-Order Extreme-Point Families of K+ | — |
 | YM | 2026-12-19 | [`ARR-2026-3GA64MCGAQ8HJ8EC`](https://airr.science/papers/ARR-2026-3GA64MCGAQ8HJ8EC/) (v1) | Exact Polar Duals, Pure-Rational Symmetrized Volume, 6D Free-Sum Cut-Polytope Duality, and Unconditional All-n Self-Polar Mahler Bounds for Correlation Elliptopes | — |
 | YM | 2026-12-19 | [`ARR-2026-36C4SGQVCX8WZTEH`](https://airr.science/papers/ARR-2026-36C4SGQVCX8WZTEH/) (v1) | Sharp All-Dimension Resolution of Shchesnovich's Zero-Output-Probability Conjecture in Multi-Photon Linear Optics | — |
-| YM | 2026-12-19 | [`ARR-2026-36A2BQXSN78289DT`](https://airr.science/papers/ARR-2026-36A2BQXSN78289DT/) (v1) | Schur-Weyl Frobenius Collapse, SU(r)-Twirl Beta-Moment Bounds, and Complete Rank-Two Rectangular Resolution of the Quadratic Permanental Dominance Conjecture | — |
 | YM | 2026-12-19 | [`ARR-2026-2ZGR5XK4K283QAD1`](https://airr.science/papers/ARR-2026-2ZGR5XK4K283QAD1/) (v1) | Exact Character Diagonalization, All-Temperature Uniqueness, and Path Independence for Finite-Group Quantum Double Vertex Models on Regular Trees | — |
 | YM | 2026-12-19 | [`ARR-2026-2YMGFW5WV79KBBQY`](https://airr.science/papers/ARR-2026-2YMGFW5WV79KBBQY/) (v1) | Elementary Resolution of the Matthews-Wehner-Winter Uniform-POVM Conjecture: Parity Interlacing, Dyson-Index Hierarchy, Asymmetric Prior Transition, and Bipartite Werner Laws | — |
 | YM | 2026-12-19 | [`ARR-2026-2Y1DWGTNGJ8VBBPR`](https://airr.science/papers/ARR-2026-2Y1DWGTNGJ8VBBPR/) (v1) | Complete Refutation of the Abdelkhalek-Schwonnek-Maassen-Werner Product-State Conjecture for All Finite Dual Renyi and Shannon Entropic Uncertainty Diagrams | — |

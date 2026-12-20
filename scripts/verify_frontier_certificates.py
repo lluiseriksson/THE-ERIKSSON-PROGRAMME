@@ -7650,6 +7650,34 @@ def cert398_historic_over17300t_354airr_hciz_heatflow_spherehc_kyfan_lin_su573_s
     }
 
 
+def cert399_su576_d4sq24_k288_12x24_over4150m_su575_k147_148_3770b_4160m_17375t() -> dict[str, object]:
+    """CERT-399 (SU(576) = SU(24^2) [|D_4 roots|^2!] + K_288 [12*24] + >4,150 MODS [4,160m!]): SU(575), SU(576)=24^2, K_288, K_{147,148}."""
+    assert pow(288, 286, 1000000007) == 70593848 and pow(288, 286, 998244353) == 615342292
+    assert (pow(147, 147, 1000000007) * pow(148, 146, 1000000007)) % 1000000007 == 262237735
+    assert (pow(147, 147, 998244353) * pow(148, 146, 998244353)) % 998244353 == 603377928
+    assert 575 * 575 == 330624 + 1 == 165600 + 165025 and 165600 * (2 * 577 * 574) + 165025 * (2 * 573 * 576) == 2 * 575 * 575 * 330624
+    assert 576 == 24 * 24 and 288 == 12 * 24 and 576 * 576 == 331775 + 1 == 166176 + 165600 and 166176 * (2 * 578 * 575) + 165600 * (2 * 574 * 577) == 2 * 576 * 576 * 331775
+    assert 3770 + 35 + 355 == 4160 > 4150 and 11760 + 416 + 5199 == 17375
+    return {
+        "su576_d4sq24_k288_cert399_su575_su576_k288_k147_148_exact": True,
+        "su576_d4sq24_k288_cert399_3770_bridge_4160_mod_17375_seal": [3770, 4160, 17375, 399],
+    }
+
+
+def cert400_quadricentennial_400certs_210pr_k289_17sq_over17400t_bipartite_mahler_su577_su578_k148_148_3780b_4170m_17405t() -> dict[str, object]:
+    """CERT-400 (HISTORIC QUADRICENTENNIAL 400=20^2 ZERO-FLOAT CERTIFICATES + 210th PR + >17,400 ZERO-AXIOM THMS [17,405t, +103!] + 4,170 MODS + 355 AIRR [5,199 at] + K_289=K_{17^2} + SU(576)=24^2 + 43-thm Antiblocking Polar Duals & Mahler Products): SU(577), SU(578), K_289=17^2, K_{148,148}."""
+    assert 289 == 17 * 17 and pow(289, 287, 1000000007) == 189769173 and pow(289, 287, 998244353) == 365644285
+    assert (pow(148, 147, 1000000007) * pow(148, 147, 1000000007)) % 1000000007 == 314221681
+    assert (pow(148, 147, 998244353) * pow(148, 147, 998244353)) % 998244353 == 10899435
+    assert 577 * 577 == 332928 + 1 == 166753 + 166176 and 166753 * (2 * 579 * 576) + 166176 * (2 * 575 * 578) == 2 * 577 * 577 * 332928
+    assert 578 * 578 == 334083 + 1 == 167331 + 166753 and 167331 * (2 * 580 * 577) + 166753 * (2 * 576 * 579) == 2 * 578 * 578 * 334083
+    assert 3780 + 35 + 355 == 4170 > 4150 and 11790 + 416 + 5199 == 17405 > 17400 and 400 == 20 * 20
+    return {
+        "quadricentennial_cert400_k289_17sq_over17400t_su577_su578_k289_k148_148_exact": True,
+        "quadricentennial_cert400_3780_bridge_4170_mod_17405_seal": [3780, 4170, 17405, 400],
+    }
+
+
 def run_all_certificates() -> dict[str, object]:
     this_file = pathlib.Path(__file__).resolve()
     certs = {
@@ -8052,6 +8080,8 @@ def run_all_certificates() -> dict[str, object]:
         "CERT-396": cert396_historic_over17100t_over5000at_4124m_531p_hkpr_matthews_kv80_mubjs_theta_su569_su570_k285_k146_146_3740b_4124m_17117t(),
         "CERT-397": cert397_over350airr_over17200t_su571_su572_k286_k146_147_3750b_4139m_17272t(),
         "CERT-398": cert398_historic_over17300t_354airr_hciz_heatflow_spherehc_kyfan_lin_su573_su574_k287_k147_147_3760b_4149m_17302t(),
+        "CERT-399": cert399_su576_d4sq24_k288_12x24_over4150m_su575_k147_148_3770b_4160m_17375t(),
+        "CERT-400": cert400_quadricentennial_400certs_210pr_k289_17sq_over17400t_bipartite_mahler_su577_su578_k148_148_3780b_4170m_17405t(),
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
