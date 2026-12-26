@@ -16,7 +16,7 @@ abstract: >-
   standard Lean axioms only) with a live Lean 4.36.0 constructive-RG frontier
   suite (FrontierLean: 4170 standalone verified modules, 17405
   theorems/lemmas with 0 sorry, 0 warnings, and 0 Classical.choice; AST-pure
-  zero-float CERT-1..400) and 539 open-access Yang-Mills and lattice
+  zero-float CERT-1..400) and 566 open-access Yang-Mills and lattice
   gauge theory manuscripts on AIRR.SCIENCE (147 YM-numbered through
   YM-302, ARR-2026-3AJVNN15NJ9EKRH7). Verified results span the Kotecky-Preiss / Mayer
   cluster-expansion engine, volume-uniform 4D strong-coupling Wilson-loop area
@@ -24,14 +24,14 @@ abstract: >-
   24-mirror W(F4) OS reflection positivity, Cycles #1-#28 zero-margin direct OS-RP
   Balaban existence (4.22e-9, L=20 D4_Qsym 6.38e-5) and zero-seed Color-0
   W1-Dobrushin bounds breaking 1/pi^2 across SU(2..20) (All-N C_0 = 1.883),
-  M4 #5-#28 non-Abelian NC-SOS envelope rigidity, 4D RG-to-Wightman,
-  gauge-orbit O'Neill curvature / all-BC DLR uniqueness beyond 1/(8d), and
-  U(1)/SU(2) W1-Dobrushin Langevin spectral gaps (led by all-time record
-  M4 #8 ARR-2026-7TJMMEVSNE8VC8N2, 9.45/10, and M4 #25-#28),
-  4D Wall 1A-1C Bianchi/Combes-Thomas bounds (8.90/10), k-step Balaban axial RG
-  (8.20/10), SU(N) SF global uniqueness (8.15/10), unit-hypercube O(a^2)-improved
-  LGT & staggered/Wilson-Dirac spectral bounds (8.00/10), and Gen 4 Cycles #32-#59.
-  Informal lattice/RG scaffolding estimate ~10%; stricter constructive-RG baseline
+  M4 #5-#69 including all-time record M4 #8 (ARR-2026-7TJMMEVSNE8VC8N2, 9.45/10),
+  Dec 20-25 STAPLE-POP (M4 #69, 1.85x-4x 4D SU(N) mass-gap expansion + Sp(n)/SO(N)),
+  dimension-free SDCT W1 contraction (M4 #50-#62 across SU(N)/SO(N)/Sp(n)/G2),
+  4D Balaban small/large-field & arbitrary-period Peierls/axial-reblocking quartet
+  (Wall 1W-1Y & M3A Balaban, 373 Lean 4.36.0 files on AIRR.SCIENCE), 4D Wall 1A-1C
+  Bianchi/Combes-Thomas bounds (8.90/10), k-step Balaban axial RG (8.20/10),
+  lattice fermion RP (M4 #31v2-#32v2), and Gen 4 Cycles #32-#59.
+  Informal lattice/RG scaffolding estimate ~10%-12%; stricter constructive-RG baseline
   ~1.5%-2.5%; no 4D continuum limit (a -> 0), OS/Wightman reconstruction, or Clay
   Millennium Prize solution is claimed.
 keywords:
@@ -48,7 +48,7 @@ keywords:
   - "AIRR.SCIENCE"
 license: "AGPL-3.0-or-later"
 version: "2.0.0-frontier"
-date-released: "2026-12-20"
+date-released: "2026-12-26"
 references:
   - type: article
     title: "The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0)"
