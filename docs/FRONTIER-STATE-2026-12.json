@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-20T08:25:26Z",
-  "date": "2026-12-20",
+  "updated_utc": "2026-12-26T06:53:03Z",
+  "date": "2026-12-26",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
     "strict_clay_continuum_theorem": {
@@ -13,9 +13,9 @@
     "constructive_rg_programme_frontier": {
       "historical_archive_shorthand_2026_11_25": "~0.1%",
       "active_frontier_shorthand_2026_12_02": "~2.0% (1.5%-2.5%) constructive-RG frontier",
-      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy (0/4096 residual) + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, Cycles #1-#28 zero-margin direct strictly OS-RP infinite-volume existence (4-shell 4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5, n=7 sweep), zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across 19 consecutive groups SU(2..20) + uniform All-N C_0=1.883<1.90 & Dual-Gauge BBG SU(3) Wilson 0.66250, M4 #5-#28 non-Abelian envelope NC-SOS rigidity, 4D RG-to-Wightman, gauge-orbit O'Neill curvature, DLR uniqueness beyond 1/(8d) & W1-Dobrushin Langevin spectral gaps (led by all-time record M4 #8 ARR-2026-7TJMMEVSNE8VC8N2 9.45/10, M4 #7 9.425/10, and M4 #25-#28), 4D Wall 1A-1B (8.90/10), Wall 1C, arbitrary k-step Balaban axial RG (8.20/10), 4D strong-coupling Lean 4 quartet (8.40/10 Area Law), SU(N) SF global uniqueness (8.15/10), unit-hypercube O(a^2)-improved LGT & staggered/Wilson-Dirac spectral bounds (8.00/10), and Gen 4 Cycles #32-#59 (Magnetic Catalysis 8.80/10, 2D dyadic-RG LSI 8.75/10, Pythagorean Clustering 8.73/10, Discrete QNEC 8.55/10, Dissipative LR 8.54/10). Backed by 4170 CI-verified Lean 4.36.0 modules (17,405 zero-Classical.choice theorems), CERT-1..400 (c195dfb71533aa62), and 539 live AIRR.SCIENCE records through YM-302.",
+      "basis": "Machine-checked 4D D4 24-cell exact O(a^2) SO(4) isotropy (0/4096 residual) + 24-mirror W(F4) OS reflection positivity, V_ext/heat-kernel center eradication + universal Farkas no-go, Cycles #1-#28 zero-margin direct strictly OS-RP infinite-volume existence (4-shell 4.22e-9, unpinned 2.47e-5, L=20 direct D4_Qsym 6.38e-5, n=7 sweep), zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across 19 consecutive groups SU(2..20) + uniform All-N C_0=1.883<1.90 & Dual-Gauge BBG SU(3) Wilson 0.66250, Dec 20-25 4D Balaban small/large-field & arbitrary-period Peierls/axial-reblocking quartet (Wall 1W-1Y, M3A Balaban, 4D straight Wilson decimation capacity 16g~4.0437), STAPLE-POP M4 #69 (1.85x-4x 4D SU(N) mass-gap range expansion + Sp(n)/SO(N)) & dimension-free SDCT M4 #50-#62 across SU(N)/SO(N)/Sp(n)/G2, M4 #5-#48 non-Abelian envelope NC-SOS rigidity, sharp 4D SU(3) ten-link floor, 4D RG-to-Wightman, gauge-orbit O'Neill curvature & DLR uniqueness beyond 1/(8d) (led by all-time record M4 #8 ARR-2026-7TJMMEVSNE8VC8N2 9.45/10), 4D Wall 1A-1B (8.90/10), k-step Balaban axial RG (8.20/10), lattice fermion RP (M4 #31v2-#32v2), and Gen 4 Cycles #32-#59 (Magnetic Catalysis 8.80/10, 2D dyadic-RG LSI 8.75/10, M4 #34 zero-curvature single-exp 2D LSI). Backed by 4170 CI-verified Lean 4.36.0 modules (17,405 zero-Classical.choice theorems), CERT-1..400 (c195dfb71533aa62), and 566 live AIRR.SCIENCE records through YM-302.",
       "active_frontier_shorthand_current": "~2.0% (1.5%-2.5%) strict constructive-RG frontier baseline",
-      "informal_lattice_rg_scaffolding_estimate": "~10% informal author estimate of formalizing the lattice/RG scaffolding (distinct from the stricter ~1.5%-2.5% constructive-frontier baseline and 0% / OPEN M4-M5 Clay continuum theorem)"
+      "informal_lattice_rg_scaffolding_estimate": "~10%-12% informal author estimate of formalizing the lattice/RG scaffolding (including the Dec 20-25 4D Balaban small/large-field & Peierls quartet and STAPLE-POP/SDCT 4D mass-gap series; distinct from the stricter ~1.5%-2.5% constructive-frontier baseline and 0% / OPEN M4-M5 Clay continuum theorem)"
     }
   },
   "metrics": {
@@ -25,15 +25,15 @@
     "standalone_ym_frontier_lean_theorems": 416,
     "standalone_ym_frontier_lean_toolchain": "leanprover/lean4:v4.36.0",
     "standalone_ym_frontier_axioms": "0 sorry, 0 warnings, 0 Classical.choice",
-    "airr_ym_lgt_unique_papers": 539,
+    "airr_ym_lgt_unique_papers": 566,
     "airr_latest_ym_number": "YM-302",
     "airr_ym_numbered_count": 147,
-    "airr_post_archive_papers": 525,
+    "airr_post_archive_papers": 552,
     "legacy_lean_satellites": 8,
     "vendored_frontier_lean_436_modules": 4170,
     "vendored_frontier_lean_436_theorems": 17405,
     "unified_master_bridge_theorems": 11790,
-    "bibliography_arr_2026_entries": 539,
+    "bibliography_arr_2026_entries": 566,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78,
     "unified_master_bridge_modules": 3780,
@@ -66,7 +66,8 @@
     "gen4_cycles49_to_59_qft_modular_wilson_dirac": "Magnetic Catalysis vs ESD ARR-2026-70ZXSDSS0W83XR99 (8.80/10), Cycle #52 (8.65/10), Discrete QNEC ARR-2026-3A2VCAF4VJ9X99K2 (8.55/10), Cycle #59 Dissipative Lieb-Robinson ARR-2026-1M2GE1S3639GR9A6 (8.54/10, DOI 10.5281/zenodo.25283794), Thermal Krylov ARR-2026-3BEYQCJMKF84VTKZ (8.45/10), Lattice Wilson-Dirac & Overlap ARR-2026-14CRXX2K6J98BS78 (8.00/10, DOI 10.5281/zenodo.25286447), Cycle #55 Reeh-Schlieder (7.75/10), Type II GSL (7.70/10), KMS-BW (7.225/10)",
     "d4_cycle28_zero_margin_osrp_existence": "4-shell 100%-zero-empirical-margin direct strictly OS-RP infinite-volume existence 4.22e-9 (28.8x over Cycle #27), unpinned OS-RP 2.47e-5, L=20 direct D4_Qsym 6.38e-5 (m=2: 3.08e-5), L=12 OS-RP MC & n=7 sweep (Cycle #28, fa61a0ef)",
     "color0_zero_seed_w1_dobrushin_su2_to_su20_and_allN": "19 consecutive strictly OS-RP gauge groups SU(2..20) > Douglas-Kazakov 1/pi^2 zero-seed, uniform All-N C_0 = 1.883 < 1.90 (N >= 50) & 1.995 < 2.00 (N >= 20), and Dual-Gauge BBG SU(3) Wilson OS-RP beta = 0.66250 (Cycle #28)",
-    "ym2d_dyadic_rg_linear_exponent_lsi_cycle34": "ARR-2026-4YCG5SA1MT9FF94A (ym2d-dyadic-rg-lsi, 8.75/10, 0 UMOs, 47 Lean 4.36.0 thms): collapses 2D Wilson lattice Yang-Mills all-coupling LSI exponent from exp(C_G beta^2 log(2+|beta|)) to linear exp(C_G(1+|beta|))"
+    "ym2d_dyadic_rg_linear_exponent_lsi_cycle34": "ARR-2026-4YCG5SA1MT9FF94A (ym2d-dyadic-rg-lsi, 8.75/10, 0 UMOs, 47 Lean 4.36.0 thms): collapses 2D Wilson lattice Yang-Mills all-coupling LSI exponent from exp(C_G beta^2 log(2+|beta|)) to linear exp(C_G(1+|beta|))",
+    "dec20_25_balaban_4d_small_large_field_and_staple_pop_sdct": "27 new dual-audited 0-UMO ARR-2026 YM/LGT/Balaban records (427 Lean 4.36.0 source files on airr.science): 4D Balaban M3A small/large fields ARR-2026-0VNWT0K8P484RB3D (148 Lean files), Wall 1Y gauge-invariant Peierls & arbitrary-period pressure for all beta>0 ARR-2026-5PEVFZZK799D3REQ (78 files), Wall 1X iterated axial reblocking with sources at every scale ARR-2026-1N7XHKF39K82NRHS (77 files), Wall 1W exact axial reblocking ARR-2026-2GCJFSBJ5W9GXV2Y (70 files), 4D straight Wilson decimation capacity ARR-2026-6Z1TSA8QG39P9R9W (16g in (4.04369, 4.04370) uniformly in N); STAPLE-POP M4 #69 ARR-2026-2QZ5CJKG668HA8X2 (u*Gamma_1 < (sqrt(37)-5)/12: 1.85x-4x 4D SU(N) mass-gap expansion + Sp(n)/SO(N)), dimension-free SDCT M4 #50-#51 ARR-2026-2S9QXQ9W1499JS8D & ARR-2026-0F4CS7BXKB8FA9Q7 (SU(N)/SO(N)/Sp(n)/G2 with 0 Weyl moments & 0 exp(N^2) factors), M4 #57/#58/#62 Schatten-1/trace-reflection/Householder ladders, sharp 4D SU(3) ten-link floor ARR-2026-3JJHXZCB4A9PT89F, M4 #44 D>=4 non-Abelian gap, M4 #31v2-#32v2 fermion RP (rooted staggered/Wilson/twisted-mass/5D domain-wall), M4 #29 bipartite string tensions, and M4 #34 zero-curvature single-exp 2D YM LSI"
   },
   "open_barriers_remaining": [
     "Intermediate-coupling window between constructive weak-coupling 4D Balaban stability (Wall 1A-1C 8.90/10, k-step axial RG 8.20/10, M4 #10 8.315/10, Cycle #28 zero-margin direct OS-RP 4.22e-9 & L=20 D4_Qsym 6.38e-5) and the Color-0 W1-Dobrushin / 4D strong-coupling mass-gap basin (19 consecutive groups SU(2..20) > 1/pi^2, All-N C_0 = 1.883, BBG SU(3) 0.66250, 4D Wilson Area Law 8.40/10).",

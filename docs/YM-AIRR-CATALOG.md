@@ -1,10 +1,46 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-20` · **Unique live AIRR records:** **539** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-26` · **Unique live AIRR records:** **566** · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
 This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormalization-group, reflection-positivity, cluster-expansion, and lattice-QCD non-perturbative-bound manuscript published under The Eriksson Programme on [airr.science](https://airr.science/).
+
+---
+
+## 0. Latest Dec 20–25 4D Balaban RG, STAPLE-POP & SDCT Mass-Gap Series (27 papers)
+
+Dual-provider audited (`0` UMO) Yang–Mills, 4D Balaban small/large-field & Peierls RG, STAPLE-POP / SDCT volume- and rank-uniform mass-gap thresholds, sharp 4D $\mathrm{SU}(3)$ lattice floor, and lattice fermion reflection-positivity manuscripts published `2026-12-20`–`2026-12-25` on [airr.science](https://airr.science/).
+
+| Series | Date | AIRR Record | Title | Companion Repo |
+|---|---|---|---|---|
+| M4 #69 | 2026-12-25 | [`ARR-2026-2QZ5CJKG668HA8X2`](https://airr.science/papers/ARR-2026-2QZ5CJKG668HA8X2/) (v1) | Staple-Pure Positivity (STAPLE-POP) and Mass-Gap Thresholds for 4D Lattice Yang-Mills Theory | — |
+| M4 #58 | 2026-12-25 | [`ARR-2026-16ZASR7DY8872821`](https://airr.science/papers/ARR-2026-16ZASR7DY8872821/) (v1) | Where a Trace Reflection Helps: Dyson-Schwinger Bounds and Explicit Mass-Gap Thresholds for 4D Lattice Yang-Mills Theory | — |
+| M4 #50 | 2026-12-25 | [`ARR-2026-2S9QXQ9W1499JS8D`](https://airr.science/papers/ARR-2026-2S9QXQ9W1499JS8D/) (v1) | Dimension-Free Schwinger-Dyson-Casimir-Talagrand W1 Contraction on SU(N) and SO(N), Self-Contained Star and Forest Mass Gaps, and Improved All-N 't Hooft Thresholds | — |
+| M4 #57 | 2026-12-25 | [`ARR-2026-5C3PXJYRBV8P8TJM`](https://airr.science/papers/ARR-2026-5C3PXJYRBV8P8TJM/) (v1) | Schatten-1 Expectation Ladders, Distance-Indexed Gradient Bounds, and Gradient-Poincare Closure for Compact-Group Lattice Yang-Mills Mass Gaps | — |
+| M4 #51 | 2026-12-25 | [`ARR-2026-0F4CS7BXKB8FA9Q7`](https://airr.science/papers/ARR-2026-0F4CS7BXKB8FA9Q7/) (v1) | Sharp Commutator-Free Gradient Bounds, Dimension-Free Sp(n) and Centerless G2 SDCT W1 Contraction, and Universal Compact-Group Lattice Yang-Mills Mass Gaps | — |
+| M4 #33v2 | 2026-12-25 | [`ARR-2026-2VJFPWV34X97TB30`](https://airr.science/papers/ARR-2026-2VJFPWV34X97TB30/) (v1) | Half-Integer Spin Content, Exact 6j Torus Covariances, and Explicit Failures of Character Griffiths Inequalities in Two-Dimensional Lattice Gauge Theory | — |
+| M4 #48 | 2026-12-25 | [`ARR-2026-3ATZA0XDE59TVTWE`](https://airr.science/papers/ARR-2026-3ATZA0XDE59TVTWE/) (v1) | Unconditional Chordal W1 Contraction on Higher Spheres S^{n-1}: Zero-Box Proof for S^3 = SU(2), Certified Contraction for S^2 and S^4 to S^7, Unconditional O(n) Uniqueness, and Unconditional SU(2) Mass Gaps | — |
+| Wall 1Y | 2026-12-25 | [`ARR-2026-5PEVFZZK799D3REQ`](https://airr.science/papers/ARR-2026-5PEVFZZK799D3REQ/) (v1) | Exterior plaquettes in four-dimensional Wilson theory: A gauge-invariant Peierls estimate and a pressure bound for arbitrary periods | — |
+| Wall 1X | 2026-12-25 | [`ARR-2026-1N7XHKF39K82NRHS`](https://airr.science/papers/ARR-2026-1N7XHKF39K82NRHS/) (v1) | Iterated axial reblocking for Wilson SU(N). Sources at every scale and comparison of spectral measures | — |
+| M4 #32v2 | 2026-12-25 | [`ARR-2026-4RHY9VTZNV93XRHT`](https://airr.science/papers/ARR-2026-4RHY9VTZNV93XRHT/) (v1) | The Accretivity Dichotomy for Reflection Positivity of Projector-Type Lattice Fermions: Wilson, Twisted-Mass, and 5D Domain-Wall Actions | — |
+| M3A Balaban | 2026-12-25 | [`ARR-2026-0VNWT0K8P484RB3D`](https://airr.science/papers/ARR-2026-0VNWT0K8P484RB3D/) (v1) | Small and large fields on the four dimensional SU(N) lattice | — |
+| SU(3) 4D | 2026-12-25 | [`ARR-2026-3JJHXZCB4A9PT89F`](https://airr.science/papers/ARR-2026-3JJHXZCB4A9PT89F/) (v1) | A ten-link inequality and the sharp SU(3) lattice floor in four dimensions | — |
+| M4 #31v2 | 2026-12-24 | [`ARR-2026-6JVM3Q2C639RXT7R`](https://airr.science/papers/ARR-2026-6JVM3Q2C639RXT7R/) (v1) | Reflection Positivity of Rooted Staggered Fermions: Pseudoreal Half-Integer Sufficiency and Failure of Non-Integer Powers at Strong Coupling | — |
+| U5 v2 | 2026-12-24 | [`ARR-2026-6W1BH2WYNV8TQAFA`](https://airr.science/papers/ARR-2026-6W1BH2WYNV8TQAFA/) (v1) | Wilson loops, information curvature and Petz thresholds: A solvable four-slab family and its dependence on metric, branch number and matrix size | — |
+| M4 #21v2 | 2026-12-24 | [`ARR-2026-4T5158YS5P8DCBRM`](https://airr.science/papers/ARR-2026-4T5158YS5P8DCBRM/) (v1) | Exact Pair-Triple Locality, the Universal c_0 <= 2/3 Plaquette Ceiling, and All-Dimension Non-Negative O(a^2)-Improved Unit-Hypercube Lattice Gauge Actions | — |
+| M4 #44 | 2026-12-24 | [`ARR-2026-603GCT5HZK9NNRTM`](https://airr.science/papers/ARR-2026-603GCT5HZK9NNRTM/) (v1) | Universal Non-Abelian Gap Above the Spectral-Envelope Floor in D >= 4, Equator-Maximised Yang-Mills Crystals, and the Three-Dimensional Parity-Rank Dichotomy | — |
+| Wall 1W | 2026-12-24 | [`ARR-2026-2GCJFSBJ5W9GXV2Y`](https://airr.science/papers/ARR-2026-2GCJFSBJ5W9GXV2Y/) (v1) | Explicit strong-coupling constants and exact axial reblocking for four-dimensional Wilson SU(N) | — |
+| M4 #26v2 | 2026-12-23 | [`ARR-2026-1SYDXDNDV18H1V1G`](https://airr.science/papers/ARR-2026-1SYDXDNDV18H1V1G/) (v1) | Pinned Gauge-Orbit O'Neill Curvature and All-Boundary-Condition Functional Inequalities Beyond 1/(8d) for Lattice Yang-Mills and Yang-Mills-Higgs Theories | — |
+| M4 #62 | 2026-12-23 | [`ARR-2026-3CQ0010JFF9TDAWF`](https://airr.science/papers/ARR-2026-3CQ0010JFF9TDAWF/) (v1) | Two-Tier Staple-Pure and Generic Cubic-SVD Householder Ladders (SDCT-HH-Tri-r3) for 4D Lattice Yang-Mills Mass Gaps | — |
+| M4 #36v2 | 2026-12-23 | [`ARR-2026-6HWQXGG5TA8JDSEV`](https://airr.science/papers/ARR-2026-6HWQXGG5TA8JDSEV/) (v1) | Universal Adjoint Torus Covariance, Exact Rank-Two SU(3) Formula, and the Cartan-Killing Global-Cover Sign Dichotomy in Two-Dimensional Yang-Mills Theory | — |
+| M4 #24v2 | 2026-12-23 | [`ARR-2026-7F5YX9R4VP83TV4Q`](https://airr.science/papers/ARR-2026-7F5YX9R4VP83TV4Q/) (v1) | Exact Circulant Diagonalization of Wilson Loop Hessians, the L = 3 Spectral Trichotomy, and Sharp 4d Bakry-Emery Bounds for Lattice Yang-Mills Theory | — |
+| Balaban D4 | 2026-12-21 | [`ARR-2026-6Z1TSA8QG39P9R9W`](https://airr.science/papers/ARR-2026-6Z1TSA8QG39P9R9W/) (v1) | The capacity of straight Wilson decimation in four dimensions | — |
+| M4 #39 | 2026-12-20 | [`ARR-2026-4GXV8JD75W9AWA2Z`](https://airr.science/papers/ARR-2026-4GXV8JD75W9AWA2Z/) (v1) | Sharp Local, Spectral, and Phase Structure of Lee-Yang Covering Inequalities | — |
+| M4 #29 | 2026-12-20 | [`ARR-2026-2HNVQEFKMQ8HCRHM`](https://airr.science/papers/ARR-2026-2HNVQEFKMQ8HCRHM/) (v1) | Uniform-in-N String Tensions, Slab-Channel Trace Factorization, and Expanded 't Hooft Area-Law Regimes via Bipartite Decimation in Lattice Yang-Mills Theory | — |
+| M4 #34 | 2026-12-20 | [`ARR-2026-4TVMKQM7XC9Y69XK`](https://airr.science/papers/ARR-2026-4TVMKQM7XC9Y69XK/) (v1) | Zero-Curvature Log-Sobolev Inequalities, Single-Exponential Coupling Bounds, and Quantized-Flux Blow-Up in Two-Dimensional Lattice Yang-Mills Theory | — |
+| M4 #27 | 2026-12-20 | [`ARR-2026-0P15Q53N6D98SA2Y`](https://airr.science/papers/ARR-2026-0P15Q53N6D98SA2Y/) (v1) | Explicit Quotient Bakry-Emery No-Go Ceilings, Unimprovable Link-Space Horizontal Barriers, and Anisotropic Osterwalder-Schrader Mass Gaps for Lattice Yang-Mills Theory | — |
+| M4 #40 | 2026-12-20 | [`ARR-2026-49WTDXHCWX8VZAF8`](https://airr.science/papers/ARR-2026-49WTDXHCWX8VZAF8/) (v1) | Proof of the Finite-N SU(N) Derangement Conjectures and Exact Filtration Structure in Multi-Matrix Permutation Centraliser Algebras | — |
 
 ---
 

@@ -19,8 +19,8 @@
 |---|---|
 | **[`FrontierLean/` (`4170` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`17,405` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
 | **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 539 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
-| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active M4 `#5`–`#28` (`9.45/10` record + O'Neill/DLR $>1/(8d)$ + Langevin gaps), 4D Wall 1A–1C (`8.90/10`) & $k$-step Balaban RG (`8.20/10`), 4D $D_4$ Cycles `#1`–`#28` (`SU(2..20) > 1/\pi^2`), Gen 4 Cycles `#32`–`#59`, LGT admissibility & staggered/Wilson–Dirac fermions, and remaining open walls** |
-| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `4170` `FrontierLean/` modules (`17,405` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `539` AIRR.SCIENCE YM/LGT records** |
+| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active STAPLE-POP/SDCT M4 `#50`–`#69`, 4D Balaban `Wall 1A–1Y`/`M3A`, M4 `#5`–`#48` (`9.45/10` record + O'Neill/DLR $>1/(8d)$), 4D $D_4$ Cycles `#1`–`#28` (`SU(2..20) > 1/\pi^2`), Gen 4 Cycles `#32`–`#59`, lattice fermion RP, and remaining open walls** |
+| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `4170` `FrontierLean/` modules (`17,405` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `566` AIRR.SCIENCE YM/LGT records** |
 | **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 539 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-302`)** |
 | [Hypothesis frontier](../HYPOTHESIS_FRONTIER.md) | Assumptions still carried by the main core |
 | [Canonical proof-state JSON](../project-state.json) | The recorded main proof checkpoint; a documentation date does not replace it |
