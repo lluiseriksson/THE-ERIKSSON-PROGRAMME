@@ -4,10 +4,10 @@
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang-Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
-> **`~2.0%` (`1.5%-2.5%`) constructive-RG frontier**: **`4170/4170` vendored Lean `4.36.0` modules**
-> (`17,405` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`];
-> honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 355 audited AIRR certs (5,199 thms: 233 active YM, 10 P0-quarantined YM, 22 borderline, 80 legacy non-YM, 10 withdrawn))
-> and **`583` bibliography entries on AIRR.SCIENCE** (`566` active + `17` withdrawn retained for provenance, `116` upgraded `v2+`, `48` active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers; legacy numbered tags through **`YM-302`** include non-YM records flagged in the `2026-12-28` audit). Automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`) are not peer review.
+> **`~2.0%` (`1.5%-2.5%`) constructive-RG frontier**: **`4185/4185` vendored Lean `4.36.0` modules**
+> (`17,843` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`];
+> honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 370 audited AIRR certs (5,637 thms: 257 active YM, 1 P0-quarantined YM, 22 borderline, 80 legacy non-YM, 10 withdrawn))
+> and **`583` bibliography entries on AIRR.SCIENCE** (`566` active + `17` withdrawn retained for provenance, `124` upgraded `v2+`, `54` active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers; legacy numbered tags through **`YM-302`** include non-YM records flagged in the `2026-12-28` audit). Automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`) are not peer review.
 > Informal lattice/RG scaffolding estimate: **`~10%-12%`**; stricter constructive-RG frontier baseline: **`~1.5%-2.5%` (`~2.0%`)** (source of truth in `README.md`, `HYPOTHESIS_FRONTIER.md`, `project-state.json`).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
 > [`docs/FRONTIER-STATE-2026-12.json`](docs/FRONTIER-STATE-2026-12.json), [`docs/dashboard/data.json`](docs/dashboard/data.json), and [`SATELLITES.md`](SATELLITES.md).

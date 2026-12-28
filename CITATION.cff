@@ -14,18 +14,18 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a standalone Lean 4.36.0 frontier suite
-  (FrontierLean: 4170 modules, 17405 theorems/lemmas with
+  (FrontierLean: 4185 modules, 17843 theorems/lemmas with
   0 sorry, 0 warnings, and 0 Classical.choice; AST-pure zero-float
   CERT-1..400). Honest 2026-12-28 breakdown of FrontierLean:
   3780 bridges (3462 legacy D4DiscreteDiscrete finite arithmetic
   parameter bridges, 191 other D4Discrete bridges, 127 structural D4
   bridges), 35 standalone YM frontier repos (416 theorems),
-  and 355 audited AIRR certificates (233 active genuine
-  YM/LGT, 10 P0-quarantined YM, 22 borderline math-physics,
+  and 370 audited AIRR certificates (257 active genuine
+  YM/LGT, 1 P0-quarantined YM, 22 borderline math-physics,
   80 legacy non-YM contamination, 10 withdrawn in the AIRR
   registry). BIBLIOGRAPHY.bib indexes 583 entries (566
   active, 17 withdrawn retained for provenance with
-  superseding links, 116 upgraded v2+), including 48
+  superseding links, 124 upgraded v2+), including 54
   active Dec 20-28 YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers;
   legacy numbered tags through YM-302 (ARR-2026-3AJVNN15NJ9EKRH7) include non-YM
   pure-math records flagged in the 2026-12-28 audit. Automated multi-model
