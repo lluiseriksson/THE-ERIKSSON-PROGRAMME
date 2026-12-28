@@ -1,25 +1,20 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-1AWYFXM9XJ9PR91K/
-  Paper: Killing-Cartan Classification of Character Sub-Gaussianity, Polyakov-Loop Deconfinement, Multicritical Sp(n) Exponents, and the Painleve II SO(N) Scaling Law
-  Source: papers/2026/12/1A/ARR-2026-1AWYFXM9XJ9PR91K/src/lean/PolyakovRigidity.lean (2026-12-13)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
+-- Upgraded to immutable v2 (TEP-BUILDER v2 Sprint 5) from ARR-2026-1AWYFXM9XJ9PR91K (papers/2026/12/1A/ARR-2026-1AWYFXM9XJ9PR91K/versions/v2/src/lean/PolyakovRigidity.lean).
 
 /-
-  PolyakovRigidity.lean — Pure Init-only Lean 4.36.0 formalization
-  of the structural core for Cycle #48:
+  PolyakovRigidity.lean - Pure Init-only Lean 4.36.0 arithmetic checks
+  supporting selected inequalities for Cycle #48:
     Complete Killing-Cartan Classification of Strict Character Sub-Gaussianity,
     Exact Mean-Field and Z^d Polyakov-Loop Deconfinement Phase Transitions,
     Multicritical Sp(n) Exponents, and the Painleve II SO(N) Scaling Law.
 
-  Zero external dependencies (Init-only), zero sorry, zero warnings,
+  Zero external dependencies (Init-only), no proof placeholders, zero warnings,
   axioms strictly within {propext, Quot.sound} (zero Classical.choice).
 -/
 
 namespace PolyakovRigidity
 
 -- ============================================================================
--- Section 1: Exact Frobenius-Schur Tensor-Square Rigidity (All Simple Groups)
+-- Section 1: Arithmetic under tensor multiplicity hypotheses
 -- ============================================================================
 
 /-- Sum of squares of a list of natural numbers (representing irrep multiplicities). -/
@@ -120,7 +115,7 @@ theorem pseudoreal_alt2_traceless_pos (n : Nat) (hn : n >= 2) : n * (2 * n - 1) 
   have h1 : 2 * 3 <= n * (2 * n - 1) := Nat.mul_le_mul hn (by omega)
   omega
 
-/-- Adjoint representation Tier I & II dimension inequality:
+/-- Adjoint representation (Tier I) with a strict exterior-square complement:
     for any compact simple Lie group with dim g > 3, dim Lambda^2(g) = D*(D-1)/2 > D. -/
 theorem adjoint_alt2_strict_complement (D : Nat) (hD : D >= 4) : D * (D - 1) / 2 > D := by
   have hmul : D * (D - 1) >= D * 3 := Nat.mul_le_mul_left D (by omega)
@@ -139,6 +134,8 @@ theorem codim_Spin7_8 : 21 < 8 * 7 / 2 := by decide
 theorem codim_Spin9_16 : 36 < 16 * 15 / 2 := by decide
 theorem codim_Spin10_16 : 45 < 16 * 16 - 1 := by decide
 theorem codim_SU2_spin3half : 3 < 4 * 5 / 2 := by decide
+/-- Codimension for the real Sp(3) primitive exterior square.
+    This dimension check alone gives no information about cubic invariants. -/
 theorem codim_Sp3_14 : 21 < 14 * 13 / 2 := by decide
 
 -- ============================================================================
@@ -153,7 +150,7 @@ def fact : Nat -> Nat
   | n + 1 => (n + 1) * fact n
 
 /-- Scaled numerator of the certified Taylor upper bound for exp(p/q) at order N:
-    expUpperNum p q N / (q^N * fact N) >= exp(p/q) for 0 <= p <= q. -/
+    expUpperNum p q N / (q^N * fact N) >= exp(p/q) for 0 <= p <= q, q > 0 and N >= 1. -/
 def expUpperNum (p q N : Nat) : Nat :=
   let rec go (k : Nat) (acc : Nat) : Nat :=
     match k with
@@ -199,7 +196,7 @@ theorem so_odd_L2_excess_cert :
 
 /-- Exact algebraic identity behind kappa_{N+2}(SO(N)) = -(N+1):
     2 * C(N+1, 2) + 2 * (N + 1) = (N + 2) * (N + 1),
-    i.e. N*(N+1)/((N+2)!) - 1/(2*N!) = -(N+1)/((N+2)!). -/
+    i.e. N*(N+1)/(2*(N+2)!) - 1/(2*N!) = -(N+1)/((N+2)!). -/
 theorem so_det_anomaly_next_cumulant (N : Nat) :
     N * (N + 1) + 2 * (N + 1) = (N + 2) * (N + 1) := by
   have h : (N + 2) * (N + 1) = N * (N + 1) + 2 * (N + 1) := Nat.add_mul N 2 (N + 1)
@@ -270,23 +267,19 @@ theorem widom_multicritical_all_r (r : Nat) :
   omega
 
 -- ============================================================================
--- Section 6: Exact Z^d Convexity-Infrared Deconfinement Bridge
+-- Section 6: Natural-number analogues of two real inequalities
 -- ============================================================================
 
-/-- Exact algebraic step of the Z^d convexity-infrared bridge:
-    If kappa > 0, kappa * fPrime >= fMF, and 2 * fMF > D_theta,
-    then 2 * kappa * fPrime > D_theta (equivalently 2 * fPrime - D_theta / kappa > 0,
-    establishing strict spontaneous deconfinement M_d(kappa)^2 > 0 on Z^d). -/
+/-- Given the two numerical hypotheses in Nat, doubling the first bound
+    and applying the second proves the strict inequality in Nat. -/
 theorem zd_convexity_infrared_bridge (kappa fPrime fMF D_theta : Nat)
     (hconv : kappa * fPrime >= fMF)
     (hthresh : 2 * fMF > D_theta) :
     2 * (kappa * fPrime) > D_theta := by
   omega
 
-/-- Variational dichotomy (rationalized):
-    If L > var_half (i.e. R = L / var_half > 1), then there exists an intermediate
-    coupling kappa = (p/q) < 1 (specifically with p/q = (L + var_half)/(2*L) < 1)
-    such that L > var_half / kappa, i.e. p * L > q * var_half. -/
+/-- Natural-number witnesses for a cross-multiplied strict inequality.
+    The proof takes p = L + var_half and q = 2 * L. -/
 theorem variational_strict_first_order (L var_half : Nat) (hvar : var_half > 0) (hR : L > var_half) :
     exists p q : Nat, p < q /\ q > 0 /\ p * L > q * var_half := by
   refine ⟨L + var_half, 2 * L, ?_, ?_, ?_⟩
@@ -299,5 +292,28 @@ theorem variational_strict_first_order (L var_half : Nat) (hvar : var_half > 0) 
     have hcomm : var_half * L = L * var_half := Nat.mul_comm var_half L
     have hgt : L * L > L * var_half := Nat.mul_lt_mul_of_pos_left hR (by omega)
     omega
+
+-- Degree ten truncated moments at h=2 are supplied by C18.
+-- These inequalities only compare rational numbers. The exponential
+-- remainder and the character interpretation are analytic inputs.
+def gapAtTwo (a b p q : Nat) : Bool :=
+  decide (a * (q ^ 10 * fact 10) ^ 8 > b * (expUpperNum p q 10) ^ 8)
+
+theorem tenth_G2_7 : gapAtTwo 330767 14175 1574 4000 = true := by decide
+theorem tenth_G2_14 : gapAtTwo 1659499 14175 2381 4000 = true := by decide
+theorem tenth_F4_26 : gapAtTwo 207367 2835 2146 4000 = true := by decide
+theorem tenth_E6_27 : gapAtTwo 10997923 1814400 1801 8000 = true := by decide
+theorem tenth_E7_56 : gapAtTwo 75811 4725 1387 4000 = true := by decide
+theorem tenth_E8_248 : gapAtTwo 1672243 14175 2385 4000 = true := by decide
+
+-- At the edge h=N/2, 2 N^2 / h^2 = 8.
+theorem edge_factor (h : Nat) : 2 * ((2*h)*(2*h)) = 8 * (h*h) := by
+  simp only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm]
+
+-- Cleared sufficient 3D thresholds using theta < 661336/10^6 and
+-- the C18 log lower bounds 1.801 (D=2) and 2.774 (D=1).
+theorem exceptional_ssb_arithmetic :
+    878 * (3602000 - 2*661336) > 1000 * 2000000 ∧
+    819 * (5548000 - 661336) > 1000 * 4000000 := by decide
 
 end PolyakovRigidity

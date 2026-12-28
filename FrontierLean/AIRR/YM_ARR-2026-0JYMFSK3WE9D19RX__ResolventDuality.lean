@@ -1,9 +1,4 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-0JYMFSK3WE9D19RX/
-  Paper: Quantitative Reeh-Schlieder Theory in General von Neumann Algebras: Commutant-Resolvent Duality, Gauge-Center Obstructions, Transfer-Matrix Mass-Gap Barriers, and Vacuum Entanglement Bounds
-  Source: papers/2026/12/0J/ARR-2026-0JYMFSK3WE9D19RX/src/lean/QuantitativeReehSchlieder/ResolventDuality.lean (2026-12-15)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
+-- Upgraded to immutable v2 (TEP-BUILDER v2 Sprint 5) from ARR-2026-0JYMFSK3WE9D19RX (papers/2026/12/0J/ARR-2026-0JYMFSK3WE9D19RX/versions/v2/src/lean/QuantitativeReehSchlieder/ResolventDuality.lean).
 
 /-
   ResolventDuality.lean
@@ -68,12 +63,34 @@ theorem hockey_stick_scalar_attainment (a b : Int) :
   rw [hz] at h
   omega
 
+/-- Scalar truncation step in the commuting case of Theorem 1.1(c) (integer-cleared square roots
+    a = sqrt r_k, b = R sqrt s_k): t = min a b is feasible (t^2 <= b^2) and leaves exactly the
+    residual (a - t)^2 = ((a - b)_+)^2. -/
+theorem commuting_min_truncation (a b : Int) (ha : 0 ≤ a) (hb : 0 ≤ b) :
+    min a b * min a b ≤ b * b ∧
+      (a - min a b) * (a - min a b) = max (a - b) 0 * max (a - b) 0 := by
+  have hm0 : 0 ≤ min a b := by omega
+  have hmb : min a b ≤ b := by omega
+  have hres : a - min a b = max (a - b) 0 := by omega
+  exact ⟨Int.mul_le_mul hmb hmb hm0 hb, by rw [hres]⟩
+
 /-- Universal completing-the-square identity for Theorem 1.2(a) (Stieltjes-Legendre trust region):
     (s^2 + m)((s w - v)^2 + m w^2) = ((s^2 + m) w - s v)^2 + m v^2. -/
 theorem rank1_completing_square_universal (s m w v : Int) :
     (s * s + m) * ((s * w - v) * (s * w - v) + m * (w * w)) =
       ((s * s + m) * w - s * v) * ((s * s + m) * w - s * v) + m * (v * v) := by
   simp only [Int.mul_add, Int.mul_sub, Int.mul_left_comm, Int.mul_comm]
+  omega
+
+/-- One active projection. a = sqrt rho(P), b = R sqrt sigma(P), a R <= b L.
+    This is the cleared sharp Hockey-Stick coefficient under domination. -/
+theorem dominated_hockey_stick (a b R L : Int) (hab : b ≤ a) (hdom : R*a ≤ L*b) :
+    (L+R)*((a-b)*(a-b)) ≤ (L-R)*(a*a-b*b) := by
+  have h := Int.mul_nonneg (show 0 ≤ a-b by omega) (show 0 ≤ L*b-R*a by omega)
+  have he : (L-R)*(a*a-b*b) - (L+R)*((a-b)*(a-b)) =
+      (a-b)*(L*b-R*a) + (a-b)*(L*b-R*a) := by
+    simp only [Int.mul_add, Int.mul_sub, Int.mul_left_comm, Int.mul_comm]
+    omega
   omega
 
 end QuantitativeReehSchlieder
