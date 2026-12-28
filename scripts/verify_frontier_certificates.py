@@ -8087,7 +8087,8 @@ def run_all_certificates() -> dict[str, object]:
     digest = hashlib.sha256(payload).hexdigest()[:16]
     integrity = verify_builder_v2_integrity()
     s2_pins = verify_sprint2_p0_v2_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins}
+    s3_pins = verify_sprint3_constructive_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins}
 
 
 
@@ -8164,6 +8165,23 @@ def verify_sprint2_p0_v2_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"v2 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_v2_upgrades": len(pinned), "all_sha256_match": True}
+
+
+
+
+def verify_sprint3_constructive_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 3 constructive 0-Classical.choice flagship modules."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-16ZASR7DY8872821__Evaluate58.lean": "85e9b67c08da63b99e833235ac134a80edf3b12ae4edca37b9e87890e71aa339",
+        "FrontierLean/AIRR/YM_ARR-2026-2S9QXQ9W1499JS8D__StarSDCT50.lean": "334b471febcf23b2971c0a0a5fe01a2c49f828ae4ee9a7790262b8b55b3795a8",
+        "FrontierLean/AIRR/YM_ARR-2026-4283ZV4YM08GERT5__SUT0M1P66.lean": "d49d683e003c54287612df0b3de3b74d608f732b45afc4cc2c32ef7e02f9f695",
+        "FrontierLean/AIRR/YM_ARR-2026-4T5158YS5P8DCBRM__AntipodalDefect21.lean": "8c15efbed955331bb022b4717cd02b6bd8b9e6e24de89c2dc8c278ccf14dc113"
+}
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 3 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint3_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
