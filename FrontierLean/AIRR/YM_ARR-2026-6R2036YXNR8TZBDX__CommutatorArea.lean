@@ -1,10 +1,3 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/
-  Paper: Exact L^infinity Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows
-  Source: papers/2026/12/6R/ARR-2026-6R2036YXNR8TZBDX/lean/GradientFlow/CommutatorArea.lean (2026-12-17)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
-
 /-
   Universal Non-Abelian Lie-Algebra 4-Term Commutator Factorization,
   2-Element Quadratic Product Identity, 3-Exponential Split Identity, and Exact Damping Completion-of-Squares

@@ -1,14 +1,14 @@
 # Yang–Mills in Lean 4
 
-**From pinned `YangMillsCore` (`v4.29.0-rc6` + Mathlib, 8,466 jobs) to the live 4D $D_4$ Constructive-RG Frontier (`FrontierLean/` `v4.36.0`: `4181/4181` modules, `17,702` theorems, `0 sorry`, `0 Classical.choice`).**
+**From pinned `YangMillsCore` (`v4.29.0-rc6` + Mathlib, 8,466 jobs) to the live 4D $D_4$ Constructive-RG Frontier (`FrontierLean/` `v4.36.0`: `4185/4185` modules, `17,843` theorems, `0 sorry`, `0 Classical.choice`).**
 
-[December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`4181` modules)](../FrontierLean/README.md) · [539-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
+[December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`4185` modules)](../FrontierLean/README.md) · [539-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
 
 > **Live Frontier Status · 28 December 2026**
 >
 > Active Yang-Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline, advancing beyond the `yang-mills-archive-v1.0` baseline (`~0.1%`) onto the active **`~2.0%` (`1.5%-2.5%`) constructive-RG frontier**:
 > - **Pinned Core (`YangMillsCore`, Lean `v4.29.0-rc6`):** 8,466 jobs, 2,854 oracle readouts (`[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms): canonical contract in [`project-state.json`](../project-state.json).
-> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`4181/4181` modules** (`17,702` theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`, plus AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`]). Honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 366 audited AIRR certs (5,496 thms: 244 active YM, 10 P0-quarantined YM, 22 borderline, 80 legacy non-YM, 10 withdrawn).
+> - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`4185/4185` modules** (`17,843` theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`, plus AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`]). Honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 370 audited AIRR certs (5,637 thms: 257 active YM, 1 P0-quarantined YM, 22 borderline, 80 legacy non-YM, 10 withdrawn).
 > - **AIRR Literature & Citations:** **`583` bibliography entries** on [airr.science](https://airr.science/) (`566` active + `17` withdrawn retained for provenance; legacy tags through `YM-302` flagged where non-YM) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
 
 This is the mathematical source tree of **The Eriksson Programme**. It brings
@@ -51,7 +51,7 @@ verification record.
 
 The 20/41 count measures one `YangMillsCore` construction checklist, not a
 fraction of the Clay Millennium Problem solved. Across the combined
-`YangMillsCore` + `FrontierLean` (`4181` Lean 4.36.0 modules, `17,702` theorems)
+`YangMillsCore` + `FrontierLean` (`4185` Lean 4.36.0 modules, `17,843` theorems)
 + 539-paper AIRR.SCIENCE programme, the constructive-RG frontier shorthand has
 advanced from the historical archival baseline (**~0.1%**) onto the active
 **~1%–2% constructive-RG frontier**; the final 4D continuum limit ($a \to 0$)

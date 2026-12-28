@@ -1,25 +1,21 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/
-  Paper: Exact theta-Vacuum Free-Energy Enclosures, Topological Susceptibility, Dilute-Instanton-to-Witten-Veneziano Kurtosis Crossover, Lee-Yang Zero-Free Strips, and Constructive theta = pi Spontaneous CP-Breaking in 2D U(N) Lattice Yang-Mills Theory
-  Source: papers/2026/11/4A/ARR-2026-4A6QBNRQKM8SHBBM/src/lean/ThetaVacuumCerts.lean (2026-11-29)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
+-- Standalone (no explicit imports; Init prelude only), zero-axiom Lean 4.36.0 kernel for
+-- ARR-2026-4A6QBNRQKM8SHBBM v2: Exact theta-Vacuum Free-Energy Enclosures,
+-- Topological Susceptibility chi_t, DIGA-to-Witten-Veneziano Kurtosis Crossover,
+-- Nearest Lee-Yang Zeros, and theta = pi Branch Selection in 2D U(N) Wilson LGT.
+--
+-- SCOPE NOTE: This file checks pure constructive Nat arithmetic predicates on
+-- supplied integer inputs exported by the independent pure-int/Fraction verifier
+-- verify_theta_v2.py (it does not re-derive modified Bessel determinants from Haar
+-- integrals). Zero imports, zero sorry, zero axioms.
 
--- Standalone zero-import, zero-axiom Lean 4.36.0 verification kernel for Paper YM-10:
--- Exact theta-Vacuum Free-Energy Enclosures, Topological Susceptibility chi_t,
--- DIGA-to-Witten-Veneziano Kurtosis Crossover b_2(N, s), Lee-Yang Zero-Free
--- theta-Strips, and Constructive theta = pi Spontaneous CP-Breaking in 2D U(N)
--- Wilson Lattice Yang-Mills Theory.
--- Pure constructive Nat arithmetic: 0 imports, 0 sorry, 0 axioms.
-
-namespace YMThetaVacuum
+namespace YMThetaVacuumV2
 
 -- ============================================================================
--- 1. Semiclassical Global Maximum Dominance & Kurtosis Bracket Identities (0 axioms)
+-- 1. Exact Algebraic & Analytic Prerequisite Inequalities (0 axioms)
 -- ============================================================================
 
-/-- For every N >= 3, 10 < 4 * N (hence pi^2 / (2N) < 10 / (2N) < 2,
-    proving N * cos(pi / N) >= N - pi^2 / (2N) > N - 2 for all N >= 3). -/
+/-- For every N >= 3, 10 < 4 * N (so pi^2 / (2N) < 10 / (2N) < 2, giving
+    N * cos(pi / N) >= N - pi^2 / (2N) > N - 2 for all N >= 3). -/
 theorem semiclassical_gap_all_n_ge_3 (N : Nat) (hN : 3 <= N) :
     10 < 4 * N := by
   have h12 : 12 <= 4 * N := Nat.mul_le_mul_left 4 hN
@@ -36,80 +32,131 @@ theorem kurtosis_endpoint_separation (N : Nat) (hN : 2 <= N) :
 /-- Exact rational identity for the DIGA kurtosis limit: 12 * 1 = 12. -/
 theorem diga_kurtosis_identity : 12 * 1 = 12 := rfl
 
+/-- Exact rank-2 crossover endpoints for -48 * b_2 = 1 + 3 * W(t):
+    W -> 1 gives -48 * b_2 -> 4 (b_2 -> -1/12);
+    W -> 0 gives -48 * b_2 -> 1 (b_2 -> -1/48). -/
+theorem rank2_crossover_endpoints : (1 + 3 * 1 = 4) ∧ (1 + 3 * 0 = 1) := by
+  exact ⟨rfl, rfl⟩
+
+/-- Certifies that the v1 binary64 singleton 0.21656371336115587 at (N=2, lam=4)
+    lies strictly below the exact 10^24-scaled lower bound of I_2(2)/(2*I_1(2)). -/
+theorem u2_lam4_not_v1_singleton :
+    216563713361155870000000 < 216563713361155879158591 := by decide
+
 -- ============================================================================
--- 2. Exact Integer Verification of All 21 Certified theta-Vacuum Enclosures (Scale 10^6)
---    Strictly outward-rounded directly from 120-digit mpmath.iv arithmetic.
---    Verifies chi_t > 0, Vafa-Witten barrier dE_pi > 0, and exact kurtosis bracket
---    1/(12 N^2) < -b_2(N, lambda) < 1/12 across all 21 (N, lambda) benchmarks.
+-- 2. Exact Integer Predicates on All 21 Supplied Enclosures
+--    Scales: chi_t, -b2, dE_pi at 10^24; H at 10^8; eq8Lo at 10^6.
 -- ============================================================================
 
+def scaleObs : Nat := 1000000000000000000000000
+
 structure ThetaCert where
-  name     : String
-  N        : Nat
-  chiLo    : Nat
-  chiHi    : Nat
-  negB2Lo  : Nat   -- floor((-b_2) * 10^6)
-  negB2Hi  : Nat   -- ceil((-b_2) * 10^6)
-  dEpiLo   : Nat
-  dEpiHi   : Nat
-  thetaILo : Nat   -- floor(theta_I^* * 10^6)
+  name    : String
+  N       : Nat
+  lamNum  : Nat
+  lamDen  : Nat
+  sNum    : Nat
+  sDen    : Nat
+  chiLo   : Nat
+  chiHi   : Nat
+  negB2Lo : Nat
+  negB2Hi : Nat
+  dEpiLo  : Nat
+  dEpiHi  : Nat
+  hLo     : Nat
+  hHi     : Nat
+  zLoPos  : Bool
+  zHiPos  : Bool
+  cntLo   : Nat
+  cntHi   : Nat
+  eq8Cut  : Nat
+  eq8Lo   : Nat
   deriving Repr
 
 def certValid (c : ThetaCert) : Bool :=
   (c.N >= 2) &&
-  (0 < c.chiLo) && (c.chiLo <= c.chiHi) &&
-  (0 < c.dEpiLo) && (c.dEpiLo <= c.dEpiHi) &&
-  (0 < c.negB2Lo) && (c.negB2Lo <= c.negB2Hi) &&
-  -- Exact cross-multiplied kurtosis bracket: 1/(12 N^2) < -b_2 < 1/12:
-  (1000000 < 12 * (c.N * c.N) * c.negB2Lo) &&
-  (12 * c.negB2Hi < 1000000)
+  (0 < c.lamNum) && (0 < c.lamDen) && (0 < c.sNum) && (0 < c.sDen) &&
+  -- Exact parameter identity s = 2 * N / lambda:
+  (c.sNum * c.lamNum == 2 * c.N * c.sDen * c.lamDen) &&
+  -- Strict open enclosures at scale 10^24:
+  (0 < c.chiLo) && (c.chiLo < c.chiHi) &&
+  (0 < c.dEpiLo) && (c.dEpiLo < c.dEpiHi) &&
+  (0 < c.negB2Lo) && (c.negB2Lo < c.negB2Hi) &&
+  -- Exact cross-multiplied kurtosis bracket 1/(12 N^2) < -b_2 < 1/12:
+  (scaleObs < 12 * (c.N * c.N) * c.negB2Lo) &&
+  (12 * c.negB2Hi < scaleObs) &&
+  -- Strict susceptibility bound chi_t < s / N:
+  (c.chiHi * c.N * c.sDen < c.sNum * scaleObs) &&
+  -- Nearest Lee-Yang zero bracket width 10^-8, opposite signs, annular count 0 -> 1:
+  (0 < c.hLo) && (c.hLo + 1 == c.hHi) &&
+  c.zLoPos && (!c.zHiPos) &&
+  (c.cntLo == 0) && (c.cntHi == 1) &&
+  -- Cross-table consistency: Eq. (8) strip lower bound (scale 10^6) < H_lo (scale 10^8):
+  (c.eq8Lo * 100 < c.hLo) &&
+  (c.eq8Cut >= c.N)
 
 def allCerts : List ThetaCert := [
-  { name := "u2_lam0p5", N := 2, chiLo := 3631259, chiHi := 3631260, negB2Lo := 27064, negB2Hi := 27065, dEpiLo := 11591111, dEpiHi := 11591112, thetaILo := 0 },
-  { name := "u2_lam1p0", N := 2, chiLo := 1638498, chiHi := 1638499, negB2Lo := 34023, negB2Hi := 34024, dEpiLo := 4604852, dEpiHi := 4604853, thetaILo := 0 },
-  { name := "u2_lam2p0", N := 2, chiLo := 658047, chiHi := 658048, negB2Lo := 48733, negB2Hi := 48734, dEpiLo := 1585090, dEpiHi := 1585091, thetaILo := 516118 },
-  { name := "u2_lam3p0", N := 2, chiLo := 352545, chiHi := 352546, negB2Lo := 60365, negB2Hi := 60366, dEpiLo := 786165, dEpiHi := 786166, thetaILo := 1337444 },
-  { name := "u2_lam4p0", N := 2, chiLo := 216563, chiHi := 216564, negB2Lo := 67791, negB2Hi := 67792, dEpiLo := 464134, dEpiHi := 464135, thetaILo := 1882561 },
-  { name := "u3_lam0p5", N := 3, chiLo := 3548501, chiHi := 3548502, negB2Lo := 13112, negB2Hi := 13113, dEpiLo := 14146321, dEpiHi := 14146322, thetaILo := 0 },
-  { name := "u3_lam1p0", N := 3, chiLo := 1542128, chiHi := 1542129, negB2Lo := 19046, negB2Hi := 19047, dEpiLo := 5159461, dEpiHi := 5159462, thetaILo := 0 },
-  { name := "u3_lam2p0", N := 3, chiLo := 538880, chiHi := 538881, negB2Lo := 39150, negB2Hi := 39151, dEpiLo := 1376467, dEpiHi := 1376468, thetaILo := 768974 },
-  { name := "u3_lam3p0", N := 3, chiLo := 233973, chiHi := 233974, negB2Lo := 59018, negB2Hi := 59019, dEpiLo := 523606, dEpiHi := 523607, thetaILo := 1809943 },
-  { name := "u3_lam4p0", N := 3, chiLo := 115619, chiHi := 115620, negB2Lo := 70208, negB2Hi := 70209, dEpiLo := 244650, dEpiHi := 244651, thetaILo := 2582777 },
-  { name := "u4_lam0p5", N := 4, chiLo := 3517630, chiHi := 3517631, negB2Lo := 7656, negB2Hi := 7657, dEpiLo := 15243916, dEpiHi := 15243917, thetaILo := 0 },
-  { name := "u4_lam1p0", N := 4, chiLo := 1502368, chiHi := 1502369, negB2Lo := 12150, negB2Hi := 12151, dEpiLo := 5577556, dEpiHi := 5577557, thetaILo := 0 },
-  { name := "u4_lam2p0", N := 4, chiLo := 474966, chiHi := 474967, negB2Lo := 34995, negB2Hi := 34996, dEpiLo := 1243408, dEpiHi := 1243409, thetaILo := 924566 },
-  { name := "u4_lam3p0", N := 4, chiLo := 166951, chiHi := 166952, negB2Lo := 61637, negB2Hi := 61638, dEpiLo := 368033, dEpiHi := 368034, thetaILo := 2200295 },
-  { name := "u4_lam4p0", N := 4, chiLo := 65503, chiHi := 65504, negB2Lo := 74152, negB2Hi := 74153, dEpiLo := 136135, dEpiHi := 136136, thetaILo := 3204980 },
-  { name := "u6_lam1p0", N := 6, chiLo := 1470767, chiHi := 1470768, negB2Lo := 6098, negB2Hi := 6099, dEpiLo := 6036797, dEpiHi := 6036798, thetaILo := 0 },
-  { name := "u6_lam2p0", N := 6, chiLo := 404427, chiHi := 404428, negB2Lo := 31683, negB2Hi := 31684, dEpiLo := 1076298, dEpiHi := 1076299, thetaILo := 1125642 },
-  { name := "u6_lam3p0", N := 6, chiLo := 92318, chiHi := 92319, negB2Lo := 68349, negB2Hi := 68350, dEpiLo := 196881, dEpiHi := 196882, thetaILo := 2870051 },
-  { name := "u6_lam4p0", N := 6, chiLo := 22437, chiHi := 22438, negB2Lo := 79490, negB2Hi := 79491, dEpiLo := 45582, dEpiHi := 45583, thetaILo := 4342276 },
-  { name := "u8_lam3p0", N := 8, chiLo := 53448, chiHi := 53449, negB2Lo := 73647, negB2Hi := 73648, dEpiLo := 111300, dEpiHi := 111301, thetaILo := 3466551 },
-  { name := "u8_lam4p0", N := 8, chiLo := 8008, chiHi := 8009, negB2Lo := 81823, negB2Hi := 81824, dEpiLo := 16114, dEpiHi := 16115, thetaILo := 5407619 }
+  { name := "u2_lam1o2", N := 2, lamNum := 1, lamDen := 2, sNum := 8, sDen := 1, chiLo := 3631259383523002070466621, chiHi := 3631259383523002070466622, negB2Lo := 27064694300315745376135, negB2Hi := 27064694300315745376136, dEpiLo := 11591111953844533787541507, dEpiHi := 11591111953844533787541508, hLo := 47449931, hHi := 47449932, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 26, eq8Lo := 0 },
+  { name := "u2_lam1", N := 2, lamNum := 1, lamDen := 1, sNum := 4, sDen := 1, chiLo := 1638498820711241085166599, chiHi := 1638498820711241085166600, negB2Lo := 34023379292126916360247, negB2Hi := 34023379292126916360248, dEpiLo := 4604852977639242546152572, dEpiHi := 4604852977639242546152573, hLo := 92463454, hHi := 92463455, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 21, eq8Lo := 0 },
+  { name := "u2_lam2", N := 2, lamNum := 2, lamDen := 1, sNum := 2, sDen := 1, chiLo := 658047267359359585562831, chiHi := 658047267359359585562832, negB2Lo := 48733435288036519987772, negB2Hi := 48733435288036519987773, dEpiLo := 1585090418538126782974827, dEpiHi := 1585090418538126782974828, hLo := 170261608, hHi := 170261609, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 19, eq8Lo := 516118 },
+  { name := "u2_lam3", N := 2, lamNum := 3, lamDen := 1, sNum := 4, sDen := 3, chiLo := 352545143454203378328860, chiHi := 352545143454203378328861, negB2Lo := 60365510783317715447994, negB2Hi := 60365510783317715447995, dEpiLo := 786165934692958449874334, dEpiHi := 786165934692958449874335, hLo := 231847665, hHi := 231847666, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 18, eq8Lo := 1337444 },
+  { name := "u2_lam4", N := 2, lamNum := 4, lamDen := 1, sNum := 1, sDen := 1, chiLo := 216563713361155879158591, chiHi := 216563713361155879158592, negB2Lo := 67791076626324372103018, negB2Hi := 67791076626324372103019, dEpiLo := 464134473546159744255863, dEpiHi := 464134473546159744255864, hLo := 281071561, hHi := 281071562, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 18, eq8Lo := 1882561 },
+  { name := "u3_lam1o2", N := 3, lamNum := 1, lamDen := 2, sNum := 12, sDen := 1, chiLo := 3548501521940063713831712, chiHi := 3548501521940063713831713, negB2Lo := 13112300553575326726059, negB2Hi := 13112300553575326726060, dEpiLo := 14146321868473134012558244, dEpiHi := 14146321868473134012558245, hLo := 22225565, hHi := 22225566, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 32, eq8Lo := 0 },
+  { name := "u3_lam1", N := 3, lamNum := 1, lamDen := 1, sNum := 6, sDen := 1, chiLo := 1542128989737429402771425, chiHi := 1542128989737429402771426, negB2Lo := 19046582400752079774326, negB2Hi := 19046582400752079774327, dEpiLo := 5159461696556516259535180, dEpiHi := 5159461696556516259535181, hLo := 63676608, hHi := 63676609, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 25, eq8Lo := 0 },
+  { name := "u3_lam2", N := 3, lamNum := 2, lamDen := 1, sNum := 3, sDen := 1, chiLo := 538880022543896448236255, chiHi := 538880022543896448236256, negB2Lo := 39150635537869633508653, negB2Hi := 39150635537869633508654, dEpiLo := 1376467765724183541607948, dEpiHi := 1376467765724183541607949, hLo := 160238679, hHi := 160238680, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 21, eq8Lo := 768974 },
+  { name := "u3_lam3", N := 3, lamNum := 3, lamDen := 1, sNum := 2, sDen := 1, chiLo := 233973868053498193113736, chiHi := 233973868053498193113737, negB2Lo := 59018645092554982062034, negB2Hi := 59018645092554982062035, dEpiLo := 523606156293463518415562, dEpiHi := 523606156293463518415563, hLo := 247998919, hHi := 247998920, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 20, eq8Lo := 1809943 },
+  { name := "u3_lam4", N := 3, lamNum := 4, lamDen := 1, sNum := 3, sDen := 2, chiLo := 115619708118561608768725, chiHi := 115619708118561608768726, negB2Lo := 70208095875712281456575, negB2Hi := 70208095875712281456576, dEpiLo := 244650821015913987927229, dEpiHi := 244650821015913987927230, hLo := 321007705, hHi := 321007706, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 19, eq8Lo := 2582777 },
+  { name := "u4_lam1o2", N := 4, lamNum := 1, lamDen := 2, sNum := 16, sDen := 1, chiLo := 3517630656340119292542351, chiHi := 3517630656340119292542352, negB2Lo := 7656095156826794956385, negB2Hi := 7656095156826794956386, dEpiLo := 15243916095782244426799007, dEpiHi := 15243916095782244426799008, hLo := 17256898, hHi := 17256899, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 38, eq8Lo := 0 },
+  { name := "u4_lam1", N := 4, lamNum := 1, lamDen := 1, sNum := 8, sDen := 1, chiLo := 1502368332290641530775866, chiHi := 1502368332290641530775867, negB2Lo := 12150488416257908167165, negB2Hi := 12150488416257908167166, dEpiLo := 5577556731949967685801419, dEpiHi := 5577556731949967685801420, hLo := 50607430, hHi := 50607431, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 28, eq8Lo := 0 },
+  { name := "u4_lam2", N := 4, lamNum := 2, lamDen := 1, sNum := 4, sDen := 1, chiLo := 474966169264500373796193, chiHi := 474966169264500373796194, negB2Lo := 34995181365619875035759, negB2Hi := 34995181365619875035760, dEpiLo := 1243408497521551932596927, dEpiHi := 1243408497521551932596928, hLo := 158956322, hHi := 158956323, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 23, eq8Lo := 924566 },
+  { name := "u4_lam3", N := 4, lamNum := 3, lamDen := 1, sNum := 8, sDen := 3, chiLo := 166951825330930201602267, chiHi := 166951825330930201602268, negB2Lo := 61637792283624230414378, negB2Hi := 61637792283624230414379, dEpiLo := 368033352187806711178024, dEpiHi := 368033352187806711178025, hLo := 271778475, hHi := 271778476, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 22, eq8Lo := 2200295 },
+  { name := "u4_lam4", N := 4, lamNum := 4, lamDen := 1, sNum := 2, sDen := 1, chiLo := 65503899349258622671267, chiHi := 65503899349258622671268, negB2Lo := 74152162125035985728791, negB2Hi := 74152162125035985728792, dEpiLo := 136135012545767671283688, dEpiHi := 136135012545767671283689, hLo := 368547952, hHi := 368547953, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 21, eq8Lo := 3204980 },
+  { name := "u6_lam1", N := 6, lamNum := 1, lamDen := 1, sNum := 12, sDen := 1, chiLo := 1470767480561955946935857, chiHi := 1470767480561955946935858, negB2Lo := 6098045718032272249765, negB2Hi := 6098045718032272249766, dEpiLo := 6036797004175151430335700, dEpiHi := 6036797004175151430335701, hLo := 40475821, hHi := 40475822, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 35, eq8Lo := 0 },
+  { name := "u6_lam2", N := 6, lamNum := 2, lamDen := 1, sNum := 6, sDen := 1, chiLo := 404427243764480429242190, chiHi := 404427243764480429242191, negB2Lo := 31683303208230391078912, negB2Hi := 31683303208230391078913, dEpiLo := 1076298341021662409350749, dEpiHi := 1076298341021662409350750, hLo := 161870903, hHi := 161870904, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 28, eq8Lo := 1125642 },
+  { name := "u6_lam3", N := 6, lamNum := 3, lamDen := 1, sNum := 4, sDen := 1, chiLo := 92318536394671431301191, chiHi := 92318536394671431301192, negB2Lo := 68349511250316109992563, negB2Hi := 68349511250316109992564, dEpiLo := 196881297424728030454869, dEpiHi := 196881297424728030454870, hLo := 323143863, hHi := 323143864, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 25, eq8Lo := 2870051 },
+  { name := "u6_lam4", N := 6, lamNum := 4, lamDen := 1, sNum := 3, sDen := 1, chiLo := 22437703069576086215970, chiHi := 22437703069576086215971, negB2Lo := 79490590956246608735936, negB2Hi := 79490590956246608735937, dEpiLo := 45582136091102994642809, dEpiHi := 45582136091102994642810, hLo := 467381195, hHi := 467381196, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 24, eq8Lo := 4342276 },
+  { name := "u8_lam3", N := 8, lamNum := 3, lamDen := 1, sNum := 16, sDen := 3, chiLo := 53448657724396543926926, chiHi := 53448657724396543926927, negB2Lo := 73647623905062453045435, negB2Hi := 73647623905062453045436, dEpiLo := 111300975857071859060464, dEpiHi := 111300975857071859060465, hLo := 374659491, hHi := 374659492, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 29, eq8Lo := 3466551 },
+  { name := "u8_lam4", N := 8, lamNum := 4, lamDen := 1, sNum := 4, sDen := 1, chiLo := 8008673787105640283084, chiHi := 8008673787105640283085, negB2Lo := 81823442464448769570722, negB2Hi := 81823442464448769570723, dEpiLo := 16114972428714906808598, dEpiHi := 16114972428714906808599, hLo := 566235207, hHi := 566235208, zLoPos := true, zHiPos := false, cntLo := 0, cntHi := 1, eq8Cut := 27, eq8Lo := 5407619 }
 ]
 
 theorem all_21_certs_count : allCerts.length = 21 := rfl
 
-theorem all_21_certs_valid : allCerts.all certValid = true := by
-  decide
+theorem all_21_certs_valid : allCerts.all certValid = true := by decide
 
--- Verify Lee-Yang strip half-width grows strictly with N at lambda = 4.0 (GWW strong phase):
-def lam4Strips : List Nat :=
-  [1882561, 2582777, 3204980, 4342276, 5407619]
+-- Derive lambda = 4 strip lower bounds and zero heights DIRECTLY from allCerts rows
+-- (fixing the v1 decoupled literal-list defect):
+def lam4Certs : List ThetaCert :=
+  allCerts.filter (fun c => c.lamNum == 4 && c.lamDen == 1)
+
+def lam4Strips : List Nat := lam4Certs.map (fun c => c.eq8Lo)
+def lam4HeightsLo : List Nat := lam4Certs.map (fun c => c.hLo)
 
 def isStrictlyIncreasing : List Nat -> Bool
   | []           => true
   | [_]          => true
   | x :: y :: zs => (x < y) && isStrictlyIncreasing (y :: zs)
 
-theorem lam4_leeyang_strip_strictly_increasing : isStrictlyIncreasing lam4Strips = true := by
-  decide
+theorem lam4_count : lam4Certs.length = 5 := rfl
 
-end YMThetaVacuum
+theorem lam4_leeyang_strip_strictly_increasing :
+    isStrictlyIncreasing lam4Strips = true := by decide
 
-#print axioms YMThetaVacuum.semiclassical_gap_all_n_ge_3
-#print axioms YMThetaVacuum.kurtosis_endpoint_separation
-#print axioms YMThetaVacuum.diga_kurtosis_identity
-#print axioms YMThetaVacuum.all_21_certs_count
-#print axioms YMThetaVacuum.all_21_certs_valid
-#print axioms YMThetaVacuum.lam4_leeyang_strip_strictly_increasing
+theorem lam4_zero_height_strictly_increasing :
+    isStrictlyIncreasing lam4HeightsLo = true := by decide
+
+theorem lam4_strips_all_positive :
+    lam4Strips.all (fun x => 0 < x) = true := by decide
+
+end YMThetaVacuumV2
+
+#print axioms YMThetaVacuumV2.semiclassical_gap_all_n_ge_3
+#print axioms YMThetaVacuumV2.kurtosis_endpoint_separation
+#print axioms YMThetaVacuumV2.diga_kurtosis_identity
+#print axioms YMThetaVacuumV2.rank2_crossover_endpoints
+#print axioms YMThetaVacuumV2.u2_lam4_not_v1_singleton
+#print axioms YMThetaVacuumV2.all_21_certs_count
+#print axioms YMThetaVacuumV2.all_21_certs_valid
+#print axioms YMThetaVacuumV2.lam4_count
+#print axioms YMThetaVacuumV2.lam4_leeyang_strip_strictly_increasing
+#print axioms YMThetaVacuumV2.lam4_zero_height_strictly_increasing
+#print axioms YMThetaVacuumV2.lam4_strips_all_positive

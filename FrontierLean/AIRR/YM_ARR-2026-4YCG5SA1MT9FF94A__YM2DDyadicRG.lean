@@ -1,11 +1,4 @@
 /-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/
-  Paper: Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization
-  Source: papers/2026/12/4Y/ARR-2026-4YCG5SA1MT9FF94A/src/lean/YM2DDyadicRG.lean (2026-12-11)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
-
-/-!
   YM2DDyadicRG.lean
   Pure-`Init` Lean 4.36.0 Formalization (0 external imports, 0 sorryAx, 0 Classical.choice,
   0 Lean.ofReduceBool) of the exact `Nat` combinatorial, telescoping, and cleared-denominator
