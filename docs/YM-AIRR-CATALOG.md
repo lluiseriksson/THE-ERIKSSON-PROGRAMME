@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-28` · **Total bibliography entries:** **583** (`566` active + `17` withdrawn retained for provenance; `116` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-28` · **Total bibliography entries:** **583** (`566` active + `17` withdrawn retained for provenance; `123` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -8,14 +8,19 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ---
 
-## 0. Active Dec 20-28 4D Balaban RG, STAPLE-POP/SDCT, Luscher Admissibility & Ginzburg-Landau Series (48 active working papers)
+## 0. Active Dec 20-28 4D Balaban RG, STAPLE-POP/SDCT, Luscher Admissibility & Ginzburg-Landau Series (53 active working papers)
 
-Dynamically scanned from the sovereign AIRR registry (`2026-12-28`, `568` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
+Dynamically scanned from the sovereign AIRR registry (`2026-12-28`, `600` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
 
 | Series | Date | AIRR Record | Lean Files | Title |
 |---|---|---|---:|---|
+| YM/LGT | 2026-12-28 | [`ARR-2026-7Q0QKC6WC58YMAN6`](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/) (v2) | 2 | Exact Four-Plaquette Tube Floor, Reflection-Positive Variational Upper Bounds, and Certified Two-Sided Enclosures for the Glueball Mass Gap, String Tension, and Mass-to-Tension Ratio m_G / sigma_fund in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
+| YM/LGT | 2026-12-28 | [`ARR-2026-5NV93DX2G88CMRGR`](https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/) (v2) | 2 | Exact Finite-N Borodin-Okounkov Discrete Bessel Enclosures, Global Strict Tension Ordering, Unconditional Critical Bounds, and Winding-Sector SU(N)-U(N) Splitting for the Gross-Witten-Wadia Transition in 2D Lattice Yang-Mills Theory |
 | YM/LGT | 2026-12-28 | [`ARR-2026-4A6QBNRQKM8SHBBM`](https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/) (v2) | 2 | Exact theta-Vacuum Free-Energy Enclosures, Topological Susceptibility, All-Coupling Rank-2 Kurtosis Crossover, Nearest Lee-Yang Zeros, and theta = pi Branch Selection in 2D U(N) Lattice Yang-Mills Theory |
 | M4 #66v2 | 2026-12-28 | [`ARR-2026-4283ZV4YM08GERT5`](https://airr.science/papers/ARR-2026-4283ZV4YM08GERT5/) (v1) | 2 | Exact T_0 Orthogonality, Staple-Pure Trace-Class Ladders, and Level-2 Fusion (SU-T0-M1P) for 4D Lattice Yang-Mills Mass Gaps |
+| YM/LGT | 2026-12-28 | [`ARR-2026-2EV2GBS5C88TBS0C`](https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/) (v2) | 2 | Exact k-String Tension Enclosures, Z_N-Graded Homological Weight Floors, Antisymmetric-Symmetric Binding Dichotomy, and Constructive Strong-Coupling Exclusion of Casimir and Sine-Law Scaling in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
+| YM/LGT | 2026-12-28 | [`ARR-2026-16A2T750539E8SKH`](https://airr.science/papers/ARR-2026-16A2T750539E8SKH/) (v2) | 2 | Exact Finite-Temperature Spatial String Tension Lower Bounds, All-beta_tau Z_N Column-Center Reduction, Non-Backtracking arcosh Bounds, and 4D Qiu-Aizenman Thermal Extension |
+| YM/LGT | 2026-12-28 | [`ARR-2026-0S6S760J5H85380B`](https://airr.science/papers/ARR-2026-0S6S760J5H85380B/) (v2) | 24 | String tension and the plaquette spectrum at strong coupling in four dimensions |
 | YM/LGT | 2026-12-27 | [`ARR-2026-7YF9V9MV4A87E8ZH`](https://airr.science/papers/ARR-2026-7YF9V9MV4A87E8ZH/) (v2) | 6 | Exponential Slowing Down Without Topology: Sharp Fixed-Rank Exponential Rates, Harmonic-Potential Bounds, and Thermodynamic-Limit T_L^2 Freezing in 2D Lattice Yang-Mills Theory |
 | YM/LGT | 2026-12-27 | [`ARR-2026-7XTNTC9DJ19SZAFB`](https://airr.science/papers/ARR-2026-7XTNTC9DJ19SZAFB/) (v2) | 6 | Four-Phase Dynamical Phase Diagram and Spinodal Spectral-Gap vs. Log-Sobolev Separation for the Bhanot-Creutz SU(2) Lattice Yang-Mills Plaquette Measure |
 | YM/LGT | 2026-12-27 | [`ARR-2026-7EAAAW7WP28SQBKR`](https://airr.science/papers/ARR-2026-7EAAAW7WP28SQBKR/) (v2) | 6 | Exact Arrhenius Depth, Permanent Center-Vortex Metastability, and Monotonicity Transition for SU(4) and General SU(N) (N >= 4) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures |
@@ -69,7 +74,7 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-28`, `568` Lean `
 - [`ARR-2026-0F4CS7BXKB8FA9Q7`](https://airr.science/papers/ARR-2026-0F4CS7BXKB8FA9Q7/) (2026-12-25, M4 #51) -> superseded by [`ARR-2026-3X2SC68X4W9FGSSK`](https://airr.science/papers/ARR-2026-3X2SC68X4W9FGSSK/): Sharp Commutator-Free Gradient Bounds, Dimension-Free Sp(n) and Centerless G2 SDCT W1 Contraction, and Universal Compact-Group Lattice Yang-Mills Mass Gaps
 
 **P0-quarantined genuine YM certs in `FrontierLean/AIRR/` (`10` modules, `209` thms, pending v2 repair or local refresh):**
-- [`ARR-2026-16A2T750539E8SKH`](https://airr.science/papers/ARR-2026-16A2T750539E8SKH/): P0 ERROR_FOUND (#26828): data/spatial_string_certs.json L16 eta_or_u_hi=0.46211715726000974 < tanh(1/2) (gap 1.85e-17), 5 repairs for v2
+- [`ARR-2026-16A2T750539E8SKH`](https://airr.science/papers/ARR-2026-16A2T750539E8SKH/) [registry now `v2` 2026-12-28]: P0 ERROR_FOUND (#26828): data/spatial_string_certs.json L16 eta_or_u_hi=0.46211715726000974 < tanh(1/2) (gap 1.85e-17), 5 repairs for v2
 - [`ARR-2026-2JA945AMT78HD800`](https://airr.science/papers/ARR-2026-2JA945AMT78HD800/) [registry now `v2` 2026-12-27]: P0 V2 (#26100): SU(2) Torus Obstruction 5 bugs fixed in v2; local vendored file does not match v2 SHA
 - [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/): P0 V2 (#26044, #26137): Wilson 2D Tori 5 cert endpoints fixed in staged v2
 - [`ARR-2026-4A6QBNRQKM8SHBBM`](https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/) [registry now `v2` 2026-12-28]: URGENT P0 V2 (#26724): Theta-Vacuum 62/63 JSON certs + Leutwyler-Smilga repair
@@ -77,7 +82,7 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-28`, `568` Lean `
 - [`ARR-2026-5X2JNZ6J7F9XW9SB`](https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/) [registry now `v2` 2026-12-27]: P0 V2 (#26040): SU(N) Spinodal 5 bugs fixed in v2; local vendored file does not match v2 SHA
 - [`ARR-2026-6R2036YXNR8TZBDX`](https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/) [registry now `v2` 2026-12-27]: URGENT P0 V2 (#26096): Gradient Flow FATAL (49) transport 11/3 vs 2/3 + K_4=22/9; v2 exists in arr-research.git
 - [`ARR-2026-7EAAAW7WP28SQBKR`](https://airr.science/papers/ARR-2026-7EAAAW7WP28SQBKR/) [registry now `v2` 2026-12-27]: P0 V2 (#26038): SU(N) Center Vortex 1/sqrt(2) cert bug fixed in v2; local vendored file does not match v2 SHA
-- [`ARR-2026-7Q0QKC6WC58YMAN6`](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/): P0 ERROR_FOUND (#26785): binary64 rounding bug in 105/220 tokens (incl d4_su2_b1e-5 kappa_hi off by 41-42e-24); v2 staged/in progress by cdf55614
+- [`ARR-2026-7Q0QKC6WC58YMAN6`](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/) [registry now `v2` 2026-12-28]: P0 ERROR_FOUND (#26785): binary64 rounding bug in 105/220 tokens (incl d4_su2_b1e-5 kappa_hi off by 41-42e-24); v2 staged/in progress by cdf55614
 - [`ARR-2026-7YF9V9MV4A87E8ZH`](https://airr.science/papers/ARR-2026-7YF9V9MV4A87E8ZH/) [registry now `v2` 2026-12-27]: P0 V2 (#26037): YM2D OpenBox 5 bugs + Gupta prior art in v2; local vendored file does not match v2 SHA
 
 **Legacy tag notice:** Historical numbered tags `YM-255..YM-302` in Section 1 below include pure-math non-YM records flagged during the `2026-12-28` honesty audit (`80` non-YM + `10` withdrawn certs inside `FrontierLean/AIRR/`).
