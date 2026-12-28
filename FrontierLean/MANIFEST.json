@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4195,
+  "total_modules": 4198,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 380,
-  "total_theorems": 18220,
+  "airr_modules": 383,
+  "total_theorems": 18279,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1529,15 +1529,52 @@
       "url": "https://airr.science/papers/ARR-2026-0JJ3E3245V8PBRTD/"
     },
     {
-      "path": "FrontierLean/AIRR/YM_ARR-2026-0JYMFSK3WE9D19RX__ResolventDuality.lean",
+      "path": "FrontierLean/AIRR/YM_ARR-2026-0JYMFSK3WE9D19RX__GaugeCenter.lean",
       "ok": true,
-      "theorem_count": 6,
-      "bytes": 3784,
+      "theorem_count": 5,
+      "bytes": 7104,
       "kind": "airr",
       "source_id": "ARR-2026-0JYMFSK3WE9D19RX",
-      "tag": "YM",
+      "tag": "ReehSchlieder-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-0JYMFSK3WE9D19RX/",
+      "version": "v2"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-0JYMFSK3WE9D19RX__KleinGordonNegativity.lean",
+      "ok": true,
+      "theorem_count": 5,
+      "bytes": 10274,
+      "kind": "airr",
+      "source_id": "ARR-2026-0JYMFSK3WE9D19RX",
+      "tag": "ReehSchlieder-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-0JYMFSK3WE9D19RX/",
+      "version": "v2"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-0JYMFSK3WE9D19RX__ResolventDuality.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 4638,
+      "kind": "airr",
+      "source_id": "ARR-2026-0JYMFSK3WE9D19RX",
+      "tag": "ReehSchlieder-v2",
       "date": "2026-12-15",
-      "url": "https://airr.science/papers/ARR-2026-0JYMFSK3WE9D19RX/"
+      "url": "https://airr.science/papers/ARR-2026-0JYMFSK3WE9D19RX/",
+      "version": "v2"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-0JYMFSK3WE9D19RX__TransferBarrier.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 4328,
+      "kind": "airr",
+      "source_id": "ARR-2026-0JYMFSK3WE9D19RX",
+      "tag": "ReehSchlieder-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-0JYMFSK3WE9D19RX/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-0N2TAJ6E0X876A57__PageWoottersEntanglement.lean",
@@ -1775,13 +1812,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-1AWYFXM9XJ9PR91K__PolyakovRigidity.lean",
       "ok": true,
-      "theorem_count": 34,
-      "bytes": 13889,
+      "theorem_count": 42,
+      "bytes": 14678,
       "kind": "airr",
       "source_id": "ARR-2026-1AWYFXM9XJ9PR91K",
-      "tag": "YM",
+      "tag": "PolyakovRigidity-v2",
       "date": "2026-12-13",
-      "url": "https://airr.science/papers/ARR-2026-1AWYFXM9XJ9PR91K/"
+      "url": "https://airr.science/papers/ARR-2026-1AWYFXM9XJ9PR91K/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-1BE1YEH6BD84FS4Q__Basic.lean",
@@ -3406,13 +3444,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-641N51J0VR9NGAYK__ForestMassGapCerts.lean",
       "ok": true,
-      "theorem_count": 32,
-      "bytes": 16678,
+      "theorem_count": 64,
+      "bytes": 26490,
       "kind": "airr",
       "source_id": "ARR-2026-641N51J0VR9NGAYK",
-      "tag": "YM",
+      "tag": "ForestMassGap-v2",
       "date": "2026-11-29",
-      "url": "https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/"
+      "url": "https://airr.science/papers/ARR-2026-641N51J0VR9NGAYK/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-642JHZBR179V38RP__QuantumCompatDuals.lean",
@@ -3741,13 +3780,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6TP1Y9GH0F9FKVQ7__M4Paper25.lean",
       "ok": true,
-      "theorem_count": 20,
-      "bytes": 46604,
+      "theorem_count": 21,
+      "bytes": 50589,
       "kind": "airr",
       "source_id": "ARR-2026-6TP1Y9GH0F9FKVQ7",
-      "tag": "YM",
+      "tag": "M4-25-v2",
       "date": "2026-12-18",
-      "url": "https://airr.science/papers/ARR-2026-6TP1Y9GH0F9FKVQ7/"
+      "url": "https://airr.science/papers/ARR-2026-6TP1Y9GH0F9FKVQ7/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6TW2VQKTQ68ZE9BH__NathansonRuskaiAxis.lean",
@@ -46181,5 +46221,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6014
+  "airr_theorems": 6073
 }

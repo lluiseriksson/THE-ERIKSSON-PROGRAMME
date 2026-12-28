@@ -1,20 +1,13 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-6TP1Y9GH0F9FKVQ7/
-  Paper: Gauge-Invariant O'Neill Curvature, Covariant Green's Function Bounds, and Non-Abelian Bakry-Emery Thresholds Beyond 1/(8d) for Lattice Yang-Mills Theory
-  Source: papers/2026/12/6T/ARR-2026-6TP1Y9GH0F9FKVQ7/src/lean/M4Paper25.lean (2026-12-18)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
+-- Upgraded to immutable v2 (TEP-BUILDER v2 Sprint 5) from ARR-2026-6TP1Y9GH0F9FKVQ7 (papers/2026/12/6T/ARR-2026-6TP1Y9GH0F9FKVQ7/versions/v2/src/lean/M4Paper25.lean).
 
 /-
   M4 Paper #25: Pure-Init Lean 4.36.0 Formalization
   "Gauge-Invariant O'Neill Curvature, Covariant Green's Function Bounds, and
    Non-Abelian Bakry-Emery Thresholds Beyond 1/(8d) for Lattice Yang-Mills Theory"
 
-  Strictly pure `Init`:
-    - Zero Mathlib imports
-    - Zero `sorry`, zero `grind`, zero `Classical.choice`
-    - Zero `native_decide`, zero `Lean.ofReduceBool`, zero `Lean.trustCompiler`
-    - Verified with `lake build --wfail` and `lake env leanchecker --fresh M4Paper25`
+  Pure Init certificates for the integer identities, inequalities and finite
+  matrices listed in AuditAxioms.lean. For the Wilson witness this file proves
+  the pair sum. Appendix A gives the link geometry and the two Hessian signs.
 -/
 
 namespace M4Paper25
@@ -185,7 +178,7 @@ private theorem sq_nonneg_int (z : Int) : 0 ≤ z * z := by
     exact Int.mul_nonneg (Int.natCast_nonneg _) (Int.natCast_nonneg _)
 
 -- =============================================================================
--- Part 1: Theorem 2 — Universal Variational Complete-the-Square Optimality,
+-- Part 1: Theorem 2 - Universal Variational Complete-the-Square Optimality,
 --         Strict Green's Function Hierarchy, O(d^{-4}) Sandwich & Kernel Loss
 -- =============================================================================
 
@@ -376,11 +369,13 @@ theorem one_step_torus_L4_symmetric_complete_square (d a S : Int) (hd : 2 ≤ d)
   rw [← hq, ← hcomb] at hnn
   exact Int.le_of_sub_nonneg hnn
 
-/-- Theorem 2 (Universal 4-Step Strict Rational Sub-Hierarchy, all d >= 2):
+/-- Theorem 2(c) and Proposition 4.1 (all d >= 2).
     2/(2d-1) < (2d+1)/(d(2d-1)) < c1*(d) = 4d(2d+1)/(8d^3 - 4d^2 - 1)
              < (2d+1)/(d(2d-1)) + 2/(d(2d-1)^3) < 1/(d-1).
     (The transcendental Harper-Hofstadter constant g_pi(d) lies strictly between
-    the last two rational terms, proved analytically in Theorem 2(c).) -/
+    the last two rational terms, proved analytically in Theorem 2(c).)
+    The last two conjuncts insert the straight two-step bound C_2 strictly
+    between c1* and the n=1 truncation, after clearing denominators. -/
 theorem midpoint_green_hierarchy_all_d (d : Int) (hd : 2 ≤ d) :
     -- 1. 0-step < symmetric 1-step: 2d < 2d + 1
     (2 * d < 2 * d + 1) ∧
@@ -391,7 +386,12 @@ theorem midpoint_green_hierarchy_all_d (d : Int) (hd : 2 ≤ d) :
       ((2 * d + 1) * (2 * d - 1) * (2 * d - 1) + 2) * (8 * d * d * d - 4 * d * d - 1)) ∧
     -- 4. n=1 Harper-Hofstadter truncation < Bethe lattice 1/(d-1)
     ((d - 1) * ((2 * d + 1) * (2 * d - 1) * (2 * d - 1) + 2) <
-      d * (2 * d - 1) * (2 * d - 1) * (2 * d - 1)) := by
+      d * (2 * d - 1) * (2 * d - 1) * (2 * d - 1)) ∧
+    -- c1* < C_2 < truncation
+    ((4*d*(2*d+1))*(16*d*d*d*d*d-12*d*d*d+d-1) <
+      (4*d*(d+1)*(2*d-1)*(2*d+1))*(8*d*d*d-4*d*d-1)) ∧
+    ((4*d*(d+1)*(2*d-1)*(2*d+1))*(d*(2*d-1)*(2*d-1)*(2*d-1)) <
+      ((2*d+1)*(2*d-1)*(2*d-1)+2)*(16*d*d*d*d*d-12*d*d*d+d-1)) := by
   have hd2 : 0 ≤ d - 2 := by omega
   have hp2 : 4 * d * d * (2 * d - 1) * (2 * d + 1) - (2 * d + 1) * (8 * d * d * d - 4 * d * d - 1) =
       2 * d + 1 := by
@@ -444,7 +444,45 @@ theorem midpoint_green_hierarchy_all_d (d : Int) (hd : 2 ≤ d) :
     have a2 : 0 ≤ 4 * ((d - 2) * (d - 2)) := Int.mul_nonneg (by omega) hu2
     have a4 : 4 * (d - 2) * (d - 2) = 4 * ((d - 2) * (d - 2)) := by ac_rfl
     omega
-  refine ⟨by omega, by omega, by omega, by omega⟩
+  have gain : (4*d*(d+1)*(2*d-1)*(2*d+1))*(8*d*d*d-4*d*d-1) -
+      (4*d*(2*d+1))*(16*d*d*d*d*d-12*d*d*d+d-1) = 8*d*(2*d+1)*(d*(d-1)+1) := by
+    have h := pexpr_eq_of_norm d
+      (.sub (.mul (.mul (.mul (.mul (.mul (.const 4) .var) (.add .var (.const 1))) (.sub (.mul (.const 2)
+        .var) (.const 1))) (.add (.mul (.const 2) .var) (.const 1))) (.sub (.sub (.mul (.mul (.mul
+        (.const 8) .var) .var) .var) (.mul (.mul (.const 4) .var) .var)) (.const 1))) (.mul (.mul (.mul
+        (.const 4) .var) (.add (.mul (.const 2) .var) (.const 1))) (.sub (.add (.sub (.mul (.mul (.mul
+        (.mul (.mul (.const 16) .var) .var) .var) .var) .var) (.mul (.mul (.mul (.const 12) .var) .var)
+        .var)) .var) (.const 1))))
+      (.mul (.mul (.mul (.const 8) .var) (.add (.mul (.const 2) .var) (.const 1))) (.add (.mul .var (.sub
+        .var (.const 1))) (.const 1))) rfl
+    simpa [PExpr.eval] using h
+  have gap : ((2*d+1)*(2*d-1)*(2*d-1)+2)*(16*d*d*d*d*d-12*d*d*d+d-1) -
+      (4*d*(d+1)*(2*d-1)*(2*d+1))*(d*(2*d-1)*(2*d-1)*(2*d-1)) =
+      (((24*(d-2)+164)*(d-2)+406)*(d-2)+429)*(d-2)+159 := by
+    have h := pexpr_eq_of_norm d
+      (.sub (.mul (.add (.mul (.mul (.add (.mul (.const 2) .var) (.const 1)) (.sub (.mul (.const 2) .var)
+        (.const 1))) (.sub (.mul (.const 2) .var) (.const 1))) (.const 2)) (.sub (.add (.sub (.mul (.mul
+        (.mul (.mul (.mul (.const 16) .var) .var) .var) .var) .var) (.mul (.mul (.mul (.const 12) .var)
+        .var) .var)) .var) (.const 1))) (.mul (.mul (.mul (.mul (.mul (.const 4) .var) (.add .var (.const
+        1))) (.sub (.mul (.const 2) .var) (.const 1))) (.add (.mul (.const 2) .var) (.const 1))) (.mul
+        (.mul (.mul .var (.sub (.mul (.const 2) .var) (.const 1))) (.sub (.mul (.const 2) .var) (.const
+        1))) (.sub (.mul (.const 2) .var) (.const 1)))))
+      (.add (.mul (.add (.mul (.add (.mul (.add (.mul (.const 24) (.sub .var (.const 2))) (.const 164))
+        (.sub .var (.const 2))) (.const 406)) (.sub .var (.const 2))) (.const 429)) (.sub .var (.const
+        2))) (.const 159)) rfl
+    simpa [PExpr.eval] using h
+  have gainPos : 0 < 8*d*(2*d+1)*(d*(d-1)+1) := by
+    have h := Int.mul_pos (show 0 < d by omega) (show 0 < d-1 by omega)
+    exact Int.mul_pos (Int.mul_pos (by omega) (by omega)) (by omega)
+  have horner (a b : Int) (ha : 0 < a) (hb : 0 < b) : 0 < a*(d-2)+b := by
+    have h := Int.mul_nonneg (Int.le_of_lt ha) hd2
+    omega
+  have gapPos : 0 < (((24*(d-2)+164)*(d-2)+406)*(d-2)+429)*(d-2)+159 := by
+    apply horner _ _ _ (by omega)
+    apply horner _ _ _ (by omega)
+    apply horner _ _ _ (by omega)
+    exact horner _ _ (by omega) (by omega)
+  refine ⟨by omega, by omega, by omega, by omega, by omega, by omega⟩
 
 /-- Theorem 2(b) & 3 (Exact Kernel-Projection Constant S_d and Strict Positivity for All Tori N >= 4):
     Proves S_d = 2 + 1/d + 4(d-1)/(2d+1) = (8d^2 + 1)/(d(2d+1)) and 8d^2 + 1 < d(2d+1)*4^d for all d >= 2. -/
@@ -535,7 +573,7 @@ theorem gauge_inv_exceeds_link_space_and_szz23_ratio_all_d (d : Int) (hd : 2 ≤
   exact ⟨h1, hden_pos, hnum_pos, h4⟩
 
 -- =============================================================================
--- Part 2: Theorem 4(a) — Exact Algebraic Single-Loop Cotangent Identities
+-- Part 2: Theorem 4(a) - Exact Algebraic Single-Loop Cotangent Identities
 --         K_VV^(L)(alpha) = L*cot^2(alpha) + (L-1) for L = 4 (Q_2) and L = 3
 -- =============================================================================
 
@@ -750,7 +788,7 @@ theorem t2_L4_free_first_principles_exact :
   exact ⟨rfl, rfl, rfl, rfl, rfl⟩
 
 -- =============================================================================
--- Part 4: Theorem 4(b) — 4D Pure-Gauge O(a^2)-Improved Actions vs Direct Baseline
+-- Part 4: Lemma 2.2 and Theorem 4(b) - Wilson and improved actions
 --         (Derived Directly from Symbolic M_naive & M_imp Definitions)
 -- =============================================================================
 
@@ -768,6 +806,35 @@ def mImp (d ac0 ac1 : Int) : Int :=
 /-- Exact 4D O'Neill boost factor 1 + c1*(4) = 197 / 149. -/
 def boost4Num : Int := 8 * 4 * 4 * 4 + 4 * 4 * 4 + 4 * 4 - 1
 def boost4Den : Int := 8 * 4 * 4 * 4 - 4 * 4 * 4 - 1
+
+/-- Sum over unordered pairs of directions, with one term per plaquette orientation. -/
+def pairEnergy : List Int → Int
+  | [] => 0
+  | a :: cs => (cs.map fun b => (a - b) * (a - b)).sum + pairEnergy cs
+
+private theorem pairEnergy_row (a : Int) (cs : List Int) :
+    (cs.map fun b => (a - b) * (a - b)).sum =
+    (cs.length : Int) * (a * a) + (cs.map fun b => b * b).sum - 2 * a * cs.sum := by
+  induction cs with
+  | nil => simp
+  | cons b cs ih =>
+    simp only [List.map_cons, List.sum_cons, List.length_cons, Int.natCast_add,
+      Int.natCast_one, ih]
+    simp only [Int.add_mul, Int.one_mul, Int.mul_add, Int.sub_mul,
+      Int.mul_sub, Int.mul_comm b a, Int.mul_assoc 2]
+    omega
+
+/-- Appendix A, Step 4(a). The coefficient identity for the horizontal
+    checkerboard, before imposing zero sum. This is integer algebra only. -/
+theorem wilson_checkerboard_pair_identity (cs : List Int) :
+    pairEnergy cs = (cs.length : Int) * (cs.map fun a => a * a).sum - cs.sum * cs.sum := by
+  induction cs with
+  | nil => simp [pairEnergy]
+  | cons a cs ih =>
+    simp only [pairEnergy, pairEnergy_row, ih, List.map_cons, List.sum_cons,
+      List.length_cons, Int.natCast_add, Int.natCast_one, Int.add_mul, Int.one_mul,
+      Int.mul_add, Int.mul_comm cs.sum a, Int.mul_assoc 2]
+    omega
 
 /-- Lemma 2.2 / Appendix A (Exact L = 6 Rectangle Circulant Polynomial Identity, all x in Z):
     With x = sin^2(alpha) and y = 1 - x = cos^2(alpha), the Chebyshev inequality
