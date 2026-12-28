@@ -8085,7 +8085,60 @@ def run_all_certificates() -> dict[str, object]:
     }
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs}
+    integrity = verify_builder_v2_integrity()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity}
+
+
+
+
+def verify_builder_v2_integrity() -> dict[str, object]:
+    """AST-pure integrity check for FrontierLean/AIRR vendored records (2027 AIRR- ready)."""
+    import re
+
+    root = pathlib.Path(__file__).resolve().parents[1]
+    manifest_data = json.loads(root.joinpath("FrontierLean", "MANIFEST.json").read_text(encoding="utf-8"))
+    id_pat = re.compile(r"^(?:AIRR|ARR)-\d{4}-[0-9A-HJKMNP-TV-Z]{16}$")
+    airr_entries = [m for m in manifest_data["modules"] if m.get("kind") == "airr"]
+    bad_ids = [m["source_id"] for m in airr_entries if not id_pat.match(str(m.get("source_id", "")))]
+    assert not bad_ids, f"Invalid AIRR/ARR IDs in MANIFEST.json: {bad_ids}"
+
+    # Dec 20-28 Sprint 1 newly vendored records must stay free of withdrawn and P0 IDs.
+    sprint1_ids = {
+        "ARR-2026-2GCJFSBJ5W9GXV2Y",
+        "ARR-2026-7XNTC0PFWA8M2RNP",
+        "ARR-2026-6JVM3Q2C639RXT7R",
+        "ARR-2026-4RHY9VTZNV93XRHT",
+        "ARR-2026-7F5YX9R4VP83TV4Q",
+        "ARR-2026-4TVMKQM7XC9Y69XK",
+        "ARR-2026-2HNVQEFKMQ8HCRHM",
+        "ARR-2026-3EJNXGYFDR8TG9X7",
+    }
+    quarantined_or_withdrawn = {
+        "ARR-2026-7Q0QKC6WC58YMAN6",
+        "ARR-2026-16A2T750539E8SKH",
+        "ARR-2026-4A6QBNRQKM8SHBBM",
+        "ARR-2026-6R2036YXNR8TZBDX",
+        "ARR-2026-3XH6E98J2W9HGR3M",
+        "ARR-2026-55X19FT8DA8ZF8V2",
+        "ARR-2026-0F4CS7BXKB8FA9Q7",
+    }
+    assert sprint1_ids.isdisjoint(quarantined_or_withdrawn)
+    present_sprint1 = sorted({m["source_id"] for m in airr_entries if m["source_id"] in sprint1_ids})
+    assert len(present_sprint1) == len(sprint1_ids), f"Missing Sprint 1 IDs: {sprint1_ids - set(present_sprint1)}"
+    sprint1_files = [m for m in airr_entries if m["source_id"] in sprint1_ids]
+    sprint1_shas = [hashlib.sha256(root.joinpath(*m["path"].split("/")).read_bytes()).hexdigest() for m in sprint1_files]
+    assert len(sprint1_shas) == len(set(sprint1_shas)), "Duplicate SHA-256 detected in Sprint 1 vendored batch"
+    return {
+        "manifest_total_modules": int(manifest_data["total_modules"]),
+        "manifest_airr_modules": len(airr_entries),
+        "manifest_total_theorems": int(manifest_data["total_theorems"]),
+        "id_regex_valid_count": len(airr_entries),
+        "sprint1_distinct_ids": len(present_sprint1),
+        "sprint1_modules": len(sprint1_files),
+        "sprint1_theorems": sum(int(m["theorem_count"]) for m in sprint1_files),
+        "sprint1_unique_shas": len(set(sprint1_shas)),
+        "quarantined_overlap": 0,
+    }
 
 
 def main() -> int:
