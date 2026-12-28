@@ -2,82 +2,40 @@
   "meta": {
     "title": "Distance to the Mass Gap",
     "subtitle": "Recorded verification dashboard for THE ERIKSSON PROGRAMME",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "checkpoint": "Core unchanged at 8466 jobs (02fae0ad, Lean v4.29.0-rc6, 2854 oracle readouts) + FrontierLean vendored & CI-verified (Lean v4.36.0: 4,170 modules, 17,405 theorems, 3,780 flagship bridges [11,790 thms] + 35 standalone YM repos [416 thms] + 355 AIRR certificates [5,199 thms], 0 sorry, 0 Classical.choice) + AST-pure zero-float CERT-1..400 (c195dfb71533aa62) + 566 live AIRR.SCIENCE YM/LGT papers (147 YM-numbered through YM-302 + M4 #5-#69 up to 9.45/10, 4D Balaban Wall 1A-1Y/M3A & Cycles #32-#59).",
-    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (4,170 Lean 4.36.0 modules, 17,405 theorems, 3,780 bridges, 35 repos, 355 AIRR certs) + AST-pure zero-float Z/Q CERT-1..400",
+    "axioms": "[propext, Classical.choice, Quot.sound] in YangMillsCore; 0 sorry, 0 warnings, 0 custom axioms, 0 Classical.choice in FrontierLean (4,170 Lean 4.36.0 modules, 17,405 theorems: 3,462 legacy D4DiscreteDiscrete bridges, 318 other bridges, 35 YM repos, 355 audited AIRR certs [233 active YM, 10 P0-quarantined, 22 borderline, 80 non-YM, 10 withdrawn]) + AST-pure zero-float Z/Q CERT-1..400",
     "clay_distance": "Strict constructive-RG baseline: ~1.5%-2.5% (~2.0%) | Informal lattice/RG scaffolding estimate: ~10%-12% | M4-M5 continuum Clay theorem: OPEN (0%)",
-    "estimate_notice": "Milestones use logical proof states, not theorem probabilities. Any informal '~10%-12%' figure estimates lattice/RG scaffolding formalization only; README.md, HYPOTHESIS_FRONTIER.md, and project-state.json keep the stricter ~1.5%-2.5% constructive-frontier baseline as source of truth. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
-    "frontier": "Intermediate-coupling bridge and uniform-in-K_UV non-Abelian RG stability beyond 4D Balaban Wall 1A-1Y/M3A (small/large fields, arbitrary-period Peierls, Bianchi/Combes-Thomas 8.90/10), k-step Balaban axial RG (8.20/10), STAPLE-POP M4 #69 (1.85x-4x 4D SU(N) mass-gap expansion) & dimension-free SDCT M4 #50-#62 (SU(N)/SO(N)/Sp(n)/G2), M4 #5-#48 (all-time record M4 #8 9.45/10, sharp 4D SU(3) ten-link floor, M4 #10 4D RG-to-Wightman 8.315/10, O'Neill/DLR beyond 1/(8d)), 4D D4 Cycle #28 zero-margin direct OS-RP (4.22e-9, L=20 D4_Qsym 6.38e-5, SU(2..20) > 1/pi^2, All-N C_0 = 1.883), lattice fermion RP (M4 #31v2-#32v2), and Gen 4 Cycles #32-#59; hRpoly remains open in YangMillsCore.",
+    "estimate_notice": "Milestones use logical proof states, not theorem probabilities. Any informal '~10%-12%' figure estimates lattice/RG scaffolding formalization only; README.md, HYPOTHESIS_FRONTIER.md, and project-state.json keep the stricter ~1.5%-2.5% constructive-frontier baseline as source of truth. Automated multi-model screening scores (ARR-ASSESS-2.0 / ARR-SCREEN-1.0) are not peer review. No 4D continuum limit or OS/Wightman reconstruction is claimed.",
+    "frontier": "Honest 2026-12-28 sync: 4,170 FrontierLean modules (17,405 thms), 583 bib entries (566 active, 17 withdrawn), 48 active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers, 10 P0-quarantined YM certs pending v2 repair. Intermediate-coupling bridge and uniform-in-K_UV non-Abelian RG stability remain open; hRpoly remains open in YangMillsCore; M4-M5 remain strictly OPEN (0%).",
     "research_updates": [
       {
-        "title": "Dec 20-25 4D Balaban Small/Large-Field Quartet (Wall 1W-1Y, M3A) & STAPLE-POP / Dimension-Free SDCT 4D Mass-Gap Series (M4 #50-#69)",
+        "title": "2026-12-28 Honest FrontierLean Audit + Dynamic Dec 20-28 Corpus Sync (48 Active YM/LGT/GL Papers, 583 Bib Entries)",
+        "date": "2026-12-28",
+        "status": "4,170 modules / 17,405 thms: 3,462 legacy D4 bridges + 318 other bridges + 35 YM repos + 355 audited AIRR certs (233 active YM, 10 P0-quarantined, 22 borderline, 80 legacy non-YM, 10 withdrawn).",
+        "note": "Replaced hardcoded Dec 20-25 batch list with dynamic arr-research scanning. Added Dec 26-28 genuine YM/LGT/Ginzburg-Landau papers (SU-T0-M1P M4 #66v2, GL vortex Morse index, Coupled Covariance Ladders M4 #61v2, Link RP Obstructions M4 #22v2, Luscher admissibility M4 #16v2, Gradient-Flow M4 #18v2 replacing P0-quarantined 6R2036, SDCT M4 #51v2 replacing withdrawn 0F4CS7). Annotated 17 withdrawn bibliography entries with superseding links. Automated multi-model scores are not peer review; M4-M5 remain OPEN (0%).",
+        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/YM-AIRR-CATALOG.md"
+      },
+      {
+        "title": "Dec 20-25 4D Balaban Small/Large-Field Quartet & STAPLE-POP/SDCT Mass-Gap Series (M3A, Wall 1W-1Y, M4 #50-#69, CERT-1..400)",
         "date": "2026-12-25",
-        "status": "27 new dual-audited 0-UMO ARR-2026 YM/LGT/Balaban records indexed (566 total in BIBLIOGRAPHY.bib & catalog), backed by 427 Lean 4.36.0 source files on AIRR.SCIENCE.",
-        "note": "STAPLE-POP M4 #69 (ARR-2026-2QZ5CJKG668HA8X2) proves hypothesis-free volume- and rank-uniform 4D Osterwalder-Seiler mass-gap thresholds u*Gamma_1 < (sqrt(37)-5)/12 for SU(N), Sp(n), and SO(N) (1.85x to ~4x improvement over prior SU(N) ranges); SDCT M4 #50-#51 prove dimension-free W1 contraction across SU(N), SO(N), Sp(n), and centerless G2 with zero Weyl moments and zero exp(N^2) factors; paired with the 4D Balaban M3A small/large-field & Wall 1W-1Y arbitrary-period Peierls / iterated axial reblocking quartet (373 Lean files), 4D straight Wilson decimation capacity (16g in (4.04369, 4.04370)), sharp 4D SU(3) ten-link floor, and rooted staggered/Wilson/domain-wall fermion RP.",
-        "url": "https://airr.science/papers/ARR-2026-2QZ5CJKG668HA8X2/"
+        "status": "4D Balaban M3A (148 Lean files), Wall 1Y Peierls (78 files), Wall 1X-1W axial reblocking (147 files), STAPLE-POP M4 #69, SDCT M4 #50 (M4 #51 withdrawn -> 3X2SC6 v2), SU(3) ten-link floor, and AST-pure zero-float CERT-1..400 (c195dfb71533aa62).",
+        "note": "All Dec 20-25 working papers carry automated multi-model screening only (not peer review). Finite/combinatorial lattice bounds do not constitute a 4D continuum limit.",
+        "url": "https://airr.science/papers/ARR-2026-0VNWT0K8P484RB3D/"
       },
       {
-        "title": "FrontierLean v4.36.0 Reaches 4,170 Zero-Axiom Modules & 17,405 Theorems (355 AIRR Certs, CERT-1..400, 566 Live AIRR Papers)",
-        "date": "2026-12-26",
-        "status": "4,170/4,170 Lean 4.36.0 modules (17,405 thms, 0 sorry, 0 Classical.choice: 3,780 bridges [11,790t] + 35 YM repos [416t] + 355 AIRR certs [5,199t]), CERT-1..400 (c195dfb71533aa62), 566 AIRR papers (YM-302).",
-        "note": "Full continuous CI-verified expansion of FrontierLean/ under leanprover/lean4:v4.36.0 (-DwarningAsError=true, 0 sorry, 0 custom axioms, 0 Classical.choice) surpassing 4,170 modules, 17,400+ zero-axiom theorems, 355 AIRR certificates (5,199 theorems), and Quadricentennial AST-pure zero-float Z/Q certificate chain CERT-1..400 (master_sha256_16 = c195dfb71533aa62) with 566 indexed AIRR.SCIENCE records through YM-302, newly vendoring M4 #25-#28 Lattice Yang-Mills (O'Neill curvature, all-BC DLR uniqueness beyond 1/(8d) & W1-Dobrushin Langevin spectral gaps), continuous SU(N) Wilson loops & Petz horizons, and beta-deformed HCIZ Stokes matrices.",
-        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/README.md"
-      },
-      {
-        "title": "M4 #25-#28 Lattice Yang-Mills (O'Neill Curvature, DLR Uniqueness Beyond 1/(8d) & Langevin Spectral Gaps) & LGT Admissibility / Continuous SU(N) Wilson Loop Wave (Dec 16-20)",
+        "title": "M4 #5-#28, 4D Wall 1A-1C & k-Step Balaban Axial RG (2026-12-13 to 2026-12-20)",
         "date": "2026-12-20",
-        "status": "M4 #25 ARR-2026-6TP1Y9GH0F9FKVQ7 (20 thms), M4 #26 ARR-2026-2X94HAVXE689PA0K (19 thms), M4 #28 ARR-2026-2G9AGKDCVZ8E28PF (19 thms), Continuous SU(N) Wilson/Petz (21 thms), HCIZ Stokes (20 thms), SU(N) SF Uniqueness (8.15/10), Staggered Overlap (8.00/10), Unit-Hypercube O(a^2) LGT (8.00/10).",
-        "note": "Vendors M4 #25 (gauge-invariant O'Neill curvature, covariant Green's function bounds & non-Abelian Bakry-Emery thresholds beyond 1/(8d)), M4 #26 (pinned gauge-orbit O'Neill curvature, all-BC DLR uniqueness beyond 1/(8d) & Yang-Mills-Higgs phases), M4 #28 (all-kappa spherical spectral gaps, W1-Dobrushin contraction & Langevin spectral gaps + HS curvature no-go ceilings in U(1)/SU(2) LGT), continuous SU(N) Wilson loops & Petz horizons, and beta-deformed HCIZ Stokes matrices, alongside SU(N) lattice Schrodinger functional uniqueness (8.15/10), staggered overlap Dirac spectral bounds (8.00/10), unit-hypercube O(a^2)-improved LGT (8.00/10), Fredenhagen-Marcu gauge-Higgs (7.25/10), and Luscher Finsler / gradient-flow admissibility.",
-        "url": "https://airr.science/papers/ARR-2026-2X94HAVXE689PA0K/"
-      },
-      {
-        "title": "Five 9-Star Headliners (All-Time Record 9.45/10 M4 #8), 4D Wall 1A-1C (8.90/10), k-Step Balaban Axial RG (8.20/10) & M4 #10 4D RG-to-Wightman (8.315/10)",
-        "date": "2026-12-15",
-        "status": "M4 #8 ARR-2026-7TJMMEVSNE8VC8N2 (9.45/10, 0 UMOs), M4 #7 (9.425/10), M4 #5 (9.30/10), M4 #6 (9.20/10), Cycle #42 (9.10/10), 4D Wall 1A-1B ARR-2026-4QEE10FPWA86Q904 (8.90/10), k-Step Balaban RG (8.20/10), M4 #10 (8.315/10).",
-        "note": "M4 #8 establishes the exact hexagonal joint moment body of four self-adjoint unitary involutions and the SU(3) spectral-deltoid identity breaking the two-invariant 4D lattice SU(3) floor barrier (unanimous 9.45/10 all-time record). Complemented by 4D Wall 1A-1B non-Abelian 3-cell Bianchi defect bounds and volume/rank-uniform Combes-Thomas decay (8.90/10), Wall 1C covariant heat-kernel diamagnetic identities, arbitrary k-step iterated Balaban axial RG (8.20/10), M4 #10 polymer reblocking and 4D RG-to-Wightman obstructions (8.315/10), and the 4D Strong-Coupling Lean 4 Quartet (8.40/10 Area Law, 8.35/10 String Tension, 8.05/10 Chessboard).",
+        "status": "M4 #8 ARR-2026-7TJMMEVSNE8VC8N2 (automated multi-model score 9.45/10, not peer review), 4D Wall 1A-1B, k-step Balaban axial RG, M4 #10 4D RG-to-Wightman, M4 #25-#28.",
+        "note": "M4 #8 establishes the hexagonal joint moment body of four self-adjoint unitary involutions and the SU(3) spectral-deltoid identity. P0-quarantined certs pending v2 repair include Glueball Ratio (7Q0QKC), Spatial String Tension (16A2T7), Theta-Vacuum (4A6QBN), 2D YM Dyadic RG (4YCG5S), and Center Vortex Arrhenius (7EAAAW).",
         "url": "https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/"
       },
       {
-        "title": "Gen 4 Cycles #32-#59: Magnetic Catalysis (8.80/10), 2D Dyadic-RG LSI (8.75/10), Discrete QNEC (8.55/10), Dissipative Lieb-Robinson (8.54/10) & Wilson-Dirac (8.00/10)",
-        "date": "2026-12-16",
-        "status": "Magnetic Catalysis ARR-2026-70ZXSDSS0W83XR99 (8.80/10), Cycle #34 2D YM LSI ARR-2026-4YCG5SA1MT9FF94A (8.75/10), Discrete QNEC (8.55/10), Cycle #59 Dissipative LR (8.54/10), Thermal Krylov (8.45/10), Lattice Wilson-Dirac (8.00/10).",
-        "note": "Expands the zero-Classical.choice AIRR Lean 4.36.0 certificate suite across modular quantum field theory, lattice fermions, and multiscale functional inequalities: linear-exponent 2D Wilson YM LSI via dyadic RG, supercritical magnetic catalysis vs. entanglement sudden death, dissipative Lieb-Robinson light-cone collapse, Petz-monotone thermal Krylov bounds, discrete QNEC, chiral-plaquette unitary equivalence for d-dimensional Wilson-Dirac & overlap operators, Reeh-Schlieder, and Type II GSL.",
-        "url": "https://airr.science/papers/ARR-2026-14CRXX2K6J98BS78/"
-      },
-      {
-        "title": "4D D4 Cycles #24-#28: Zero-Margin Direct Strictly OS-RP 4.22e-9, Unpinned 2.47e-5, L=20 Direct D4_Qsym 6.38e-5, 19 Consecutive Groups SU(2..20) > DK & All-N C_0 = 1.883",
+        "title": "4D D4 Cycles #1-#28: Zero-Margin Direct Strictly OS-RP 4.22e-9, L=20 Direct D4_Qsym 6.38e-5 & SU(2..20) > 1/pi^2",
         "date": "2026-12-08",
-        "status": "35 vendored standalone Lean 4.36.0 YM frontier repos (416 theorems, 0 sorry, 0 Classical.choice) through Cycle #28 (ym-d4-osrp-4p22e9-unpin-2p47e5-qsym-6p38e5-su20dk-allN-c01883-bbg06625-n7 @ fa61a0ef).",
-        "note": "Cycle #28 achieves 100%-zero-empirical-margin 4-shell strictly OS-RP infinite-volume existence 4.22e-9 (28.8x over Cycle #27), unpinned OS-RP 2.47e-5, L=20 direct D4_Qsym 6.38e-5 (m=2: 3.08e-5), zero-seed Color-0 W1-Dobrushin breaking Douglas-Kazakov 1/pi^2 across 19 consecutive groups SU(2..20), uniform All-N C_0 = 1.883 < 1.90 (N >= 50) and 1.995 < 2.00 (N >= 20), Dual-Gauge BBG SU(3) Wilson OS-RP beta = 0.66250, and L=12 OS-RP MC + n=7 sweep.",
+        "status": "35 vendored standalone Lean 4.36.0 YM frontier repos (416 theorems, 0 sorry, 0 Classical.choice) through Cycle #28 (fa61a0ef).",
+        "note": "Finite-lattice constructive existence and Dobrushin uniqueness thresholds at fixed lattice spacing; M4-M5 continuum limit and OS/Wightman reconstruction remain OPEN (0%).",
         "url": "https://github.com/lluiseriksson/ym-d4-osrp-4p22e9-unpin-2p47e5-qsym-6p38e5-su20dk-allN-c01883-bbg06625-n7"
-      },
-      {
-        "title": "Physical Wilson cylinder: geometry and measure verified",
-        "date": "2026-09-06",
-        "status": "R2 focal build: 8171 jobs and 39/39 headline oracles. Unchanged core: 8466 jobs. All 2854 global reports validated from saved logs; no terminal or core-integration claim.",
-        "note": "The global Lean process exited 0; its wrapper missed four primed names. That FAIL is preserved. Separate log validation passed in normal and optimized modes, rejecting 13 mutations each. Positivity, a positive centered norm and reconstruction remain open.",
-        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/PHYSICAL-REFLECTION-PLAN.md"
-      },
-      {
-        "title": "Prior work: exact 2D SU(2) disk model",
-        "date": "2026-09-06",
-        "status": "Reuse audit of the manuscript and its cited public source; no new satellite rebuild claimed.",
-        "note": "The paper's 177-entry companion audit differs from the 167-entry public snapshot. Its physical original-edge results inform this campaign; they do not establish 4D Wilson reflection or a continuum mass gap.",
-        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/PHYSICAL-REFLECTION-REUSE-AUDIT-20260906.md"
-      },
-      {
-        "title": "hRpoly: source estimates and terminal requirements",
-        "date": "2026-09-06",
-        "status": "20/41 terminal producers; TermSource = 0; physical window 15 not attained at the inspected snapshot.",
-        "note": "PR #29 snapshot 9bb9577, checklist reread during R2 publication on 6 September: scoped records through Addendum 1124 still leave regional inverse/reflection identification and derivative bounds open. Follow the current PR for later evidence.",
-        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/9bb957757b6454871eaea6e26aed8c95dc576b3c/docs/HRPOLY-END-TO-END-DOD-CHECKLIST.md"
-      },
-      {
-        "title": "General CI: pre-existing provenance failures",
-        "date": "2026-09-06",
-        "status": "9 failures / 695 passes, matching the pre-existing main run. General CI is not green.",
-        "note": "The failures concern Surface script/transcript digests and their consumers. Documentation, dashboard, source-honesty and manifest-structure checks passed. No acceptance hashes were changed.",
-        "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/docs/PHYSICAL-REFLECTION-CI-BASELINE-20260906.md"
       }
     ],
     "repo": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME",
@@ -89,15 +47,15 @@
     "dashboard_url": "https://lluiseriksson.github.io/THE-ERIKSSON-PROGRAMME/dashboard/",
     "surface_theorem": "PROVED AND TERMINALLY SEALED (2026-07-28). The global Bessel-series ratio theorem has an exact terminal domain union: finite beta [20,1000/9] and high-beta lambda lanes [0,3/2], [3/2,2], [2,3], [3,infinity), with production/replay checks and explicit seams. Manuscript: papers/surface-complete/surface_theorem_complete.tex and PDF. This is a two-dimensional Wilson-action surface theorem and has no claimed consequence for the open four-dimensional continuum Yang-Mills mass-gap problem.",
     "latest_submission": {
-      "date": "2026-12-15",
-      "status": "Published live on AIRR.SCIENCE (M4 #8, ARR-2026-7TJMMEVSNE8VC8N2 v1, 9.45/10 unanimous dual-provider all-time record, 0 UMOs); multi-module Lean 4.36.0 formalization + zero-float exact-Q verification",
-      "title": "The Exact Hexagonal Joint Moment Body of Four Self-Adjoint Unitary Involutions, the SU(3) Spectral-Deltoid Identity, and Breaking the Two-Invariant 4D Lattice SU(3) Floor Barrier",
-      "record": "https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/",
-      "pdf": "https://airr.science/papers/ARR-2026-7TJMMEVSNE8VC8N2/ARR-2026-7TJMMEVSNE8VC8N2-v1.pdf",
-      "pdf_sha256": "7848e92a19ff8548cb19376c1d2f23c53a21c871baa5c370df775496d3cd8509",
-      "source_anchor": "1fac762f73f9cd3f78aa5d742385c45c83ed8b4b",
-      "paper_commit": "31791df4a0fb22e6c63cd0e461c3fcbfefe5e7a7",
-      "integration": "Companion MIT repo https://github.com/lluiseriksson/hexagonal-moment-body-z2star4-su3-deltoid-sos-lean4 + SATELLITES.md + BIBLIOGRAPHY.bib + docs/YM-AIRR-CATALOG.md"
+      "date": "2026-12-28",
+      "status": "Working paper deposit on AIRR.SCIENCE (ARR-2026-4283ZV4YM08GERT5 v1, M4 #66v2; automated multi-model screening ARR-SCREEN-1.0 pass, 0 unresolved objections; not peer reviewed)",
+      "title": "Exact T_0 Orthogonality, Staple-Pure Trace-Class Ladders, and Level-2 Fusion (SU-T0-M1P) for 4D Lattice Yang-Mills Mass Gaps",
+      "record": "https://airr.science/papers/ARR-2026-4283ZV4YM08GERT5/",
+      "pdf": "https://airr.science/papers/ARR-2026-4283ZV4YM08GERT5/paper.pdf",
+      "pdf_sha256": "9c5e3f9ac17cd3c012e7c84f3c1bc05412e4e8577402a74fcbe35e04d660d56a",
+      "source_anchor": "ff044083464050839752ce8b6d142dfd63bac6c8",
+      "paper_commit": "9d577951201bda1c7d0e46e1ca73b1cbf7ebf44d",
+      "integration": "Indexed dynamically in BIBLIOGRAPHY.bib + docs/YM-AIRR-CATALOG.md + docs/FRONTIER-STATE-2026-12.json"
     }
   },
   "status_legend": {
