@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4181,
+  "total_modules": 4185,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 366,
-  "total_theorems": 17702,
+  "airr_modules": 370,
+  "total_theorems": 17843,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1718,13 +1718,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-16A2T750539E8SKH__SpatialStringTensionCerts.lean",
       "ok": true,
-      "theorem_count": 6,
-      "bytes": 6285,
+      "theorem_count": 8,
+      "bytes": 8902,
       "kind": "airr",
       "source_id": "ARR-2026-16A2T750539E8SKH",
       "tag": "YM",
-      "date": "2026-11-29",
-      "url": "https://airr.science/papers/ARR-2026-16A2T750539E8SKH/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-16A2T750539E8SKH/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-17MXMXEDK194N8QB__BaryonCorrelatorCerts.lean",
@@ -2147,13 +2148,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-2EV2GBS5C88TBS0C__KStringTensionCerts.lean",
       "ok": true,
-      "theorem_count": 7,
-      "bytes": 11931,
+      "theorem_count": 12,
+      "bytes": 14069,
       "kind": "airr",
       "source_id": "ARR-2026-2EV2GBS5C88TBS0C",
       "tag": "YM",
-      "date": "2026-11-29",
-      "url": "https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-2EV2GBS5C88TBS0C/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-2G9AGKDCVZ8E28PF__M4Paper28.lean",
@@ -2192,12 +2194,13 @@
       "path": "FrontierLean/AIRR/YM_ARR-2026-2JA945AMT78HD800__SU2TorusSpectralObstruction.lean",
       "ok": true,
       "theorem_count": 20,
-      "bytes": 16238,
+      "bytes": 15741,
       "kind": "airr",
       "source_id": "ARR-2026-2JA945AMT78HD800",
       "tag": "YM",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-2JA945AMT78HD800/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-2JA945AMT78HD800/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-2JQ1YSQGSX8QK972__BaryonStrangenessCbsCerts.lean",
@@ -2730,13 +2733,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-4A6QBNRQKM8SHBBM__ThetaVacuumCerts.lean",
       "ok": true,
-      "theorem_count": 6,
-      "bytes": 7523,
+      "theorem_count": 11,
+      "bytes": 14418,
       "kind": "airr",
       "source_id": "ARR-2026-4A6QBNRQKM8SHBBM",
       "tag": "YM",
-      "date": "2026-11-29",
-      "url": "https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-4A6QBNRQKM8SHBBM/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-4BE8FD7SB68DC9Q1__BosonFermionRacahPT.lean",
@@ -2929,12 +2933,13 @@
       "path": "FrontierLean/AIRR/YM_ARR-2026-4YCG5SA1MT9FF94A__YM2DDyadicRG.lean",
       "ok": true,
       "theorem_count": 47,
-      "bytes": 36372,
+      "bytes": 35930,
       "kind": "airr",
       "source_id": "ARR-2026-4YCG5SA1MT9FF94A",
       "tag": "YM",
-      "date": "2026-12-11",
-      "url": "https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-50TWRE67AJ9H78SM__ThooftVorticesCerts.lean",
@@ -3115,13 +3120,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-5NV93DX2G88CMRGR__GWWPhaseCerts.lean",
       "ok": true,
-      "theorem_count": 33,
-      "bytes": 7030,
+      "theorem_count": 56,
+      "bytes": 10241,
       "kind": "airr",
       "source_id": "ARR-2026-5NV93DX2G88CMRGR",
       "tag": "YM",
-      "date": "2026-11-29",
-      "url": "https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-5NV93DX2G88CMRGR/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-5PAKWHSRQA8NDR57__MagneticPolarizabilityCerts.lean",
@@ -3182,12 +3188,13 @@
       "path": "FrontierLean/AIRR/YM_ARR-2026-5X2JNZ6J7F9XW9SB__SUNBhanotCreutzSpinodalLSI.lean",
       "ok": true,
       "theorem_count": 15,
-      "bytes": 31965,
+      "bytes": 31477,
       "kind": "airr",
       "source_id": "ARR-2026-5X2JNZ6J7F9XW9SB",
       "tag": "YM",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-5X5WNY29FY9HD9T9__PotentialScreeningCerts.lean",
@@ -3199,6 +3206,18 @@
       "tag": "YM",
       "date": "2026-11-29",
       "url": "https://airr.science/papers/ARR-2026-5X5WNY29FY9HD9T9/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-5XR1QK1BH28BPV1E__BgwRigidityV2.lean",
+      "ok": true,
+      "theorem_count": 58,
+      "bytes": 55996,
+      "kind": "airr",
+      "source_id": "ARR-2026-5XR1QK1BH28BPV1E",
+      "tag": "BGW-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-5XR1QK1BH28BPV1E/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-5XWN679QGQ8M6BWN__IsospinQcdCerts.lean",
@@ -3553,15 +3572,52 @@
       "url": "https://airr.science/papers/ARR-2026-6PWAKJ5PV48CASDP/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-6R2036YXNR8TZBDX__AbelianCubicV2.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 16177,
+      "kind": "airr",
+      "source_id": "ARR-2026-6R2036YXNR8TZBDX",
+      "tag": "GradFlow-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/",
+      "version": "v2"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6R2036YXNR8TZBDX__CommutatorArea.lean",
       "ok": true,
       "theorem_count": 14,
-      "bytes": 21172,
+      "bytes": 20719,
       "kind": "airr",
       "source_id": "ARR-2026-6R2036YXNR8TZBDX",
       "tag": "YM",
-      "date": "2026-12-17",
-      "url": "https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/",
+      "version": "v2"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-6R2036YXNR8TZBDX__CubeBianchiV2.lean",
+      "ok": true,
+      "theorem_count": 11,
+      "bytes": 5161,
+      "kind": "airr",
+      "source_id": "ARR-2026-6R2036YXNR8TZBDX",
+      "tag": "GradFlow-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/",
+      "version": "v2"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-6R2036YXNR8TZBDX__SymanzikStencilV2.lean",
+      "ok": true,
+      "theorem_count": 10,
+      "bytes": 15684,
+      "kind": "airr",
+      "source_id": "ARR-2026-6R2036YXNR8TZBDX",
+      "tag": "GradFlow-v2",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6RC0CFANHA965B02__Contraction.lean",
@@ -3732,12 +3788,13 @@
       "path": "FrontierLean/AIRR/YM_ARR-2026-7EAAAW7WP28SQBKR__SUNCenterVortexArrhenius.lean",
       "ok": true,
       "theorem_count": 16,
-      "bytes": 27237,
+      "bytes": 26742,
       "kind": "airr",
       "source_id": "ARR-2026-7EAAAW7WP28SQBKR",
       "tag": "YM",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-7EAAAW7WP28SQBKR/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-7EAAAW7WP28SQBKR/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-7F4AQ1WAN58NQBDM__WilsonLoopCerts.lean",
@@ -3896,13 +3953,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-7Q0QKC6WC58YMAN6__GlueballRatioCerts.lean",
       "ok": true,
-      "theorem_count": 30,
-      "bytes": 7365,
+      "theorem_count": 53,
+      "bytes": 12323,
       "kind": "airr",
       "source_id": "ARR-2026-7Q0QKC6WC58YMAN6",
       "tag": "YM",
-      "date": "2026-11-29",
-      "url": "https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-7QJ1HPN56J8JN92P__GlueballPlaqCerts.lean",
@@ -3996,12 +4054,13 @@
       "path": "FrontierLean/AIRR/YM_ARR-2026-7YF9V9MV4A87E8ZH__YM2DOpenBoxHarmonicLSI.lean",
       "ok": true,
       "theorem_count": 24,
-      "bytes": 14039,
+      "bytes": 13518,
       "kind": "airr",
       "source_id": "ARR-2026-7YF9V9MV4A87E8ZH",
       "tag": "YM",
-      "date": "2026-12-12",
-      "url": "https://airr.science/papers/ARR-2026-7YF9V9MV4A87E8ZH/"
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-7YF9V9MV4A87E8ZH/",
+      "version": "v2"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-7YZ5JKPDJ895XVC1__GradientFlowCerts.lean",
@@ -46002,5 +46061,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 5496
+  "airr_theorems": 5637
 }

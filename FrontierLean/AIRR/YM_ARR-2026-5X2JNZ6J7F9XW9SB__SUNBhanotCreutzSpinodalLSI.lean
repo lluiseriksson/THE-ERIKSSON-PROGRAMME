@@ -1,10 +1,3 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/
-  Paper: Spinodal Universality Dichotomy and Sharp 8-Dimensional Spectral-Gap vs. Log-Sobolev Separation for Higher-Rank SU(N) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures
-  Source: papers/2026/12/5X/ARR-2026-5X2JNZ6J7F9XW9SB/src/lean/SUNBhanotCreutzSpinodalLSI.lean (2026-12-12)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
-
 /-
   SUNBhanotCreutzSpinodalLSI.lean
   Standalone constructive pure-Init Lean 4.36.0 formalization of all universal

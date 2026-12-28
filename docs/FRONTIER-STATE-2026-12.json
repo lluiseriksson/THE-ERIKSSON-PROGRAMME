@@ -30,15 +30,15 @@
     "airr_ym_numbered_count": 147,
     "airr_post_archive_papers": 569,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 4181,
-    "vendored_frontier_lean_436_theorems": 17702,
+    "vendored_frontier_lean_436_modules": 4185,
+    "vendored_frontier_lean_436_theorems": 17843,
     "unified_master_bridge_theorems": 11790,
     "bibliography_arr_2026_entries": 583,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78,
     "unified_master_bridge_modules": 3780,
-    "vendored_airr_lean_certificates": 366,
-    "vendored_airr_lean_theorems": 5496,
+    "vendored_airr_lean_certificates": 370,
+    "vendored_airr_lean_theorems": 5637,
     "zero_float_certificate_count": 400,
     "zero_float_master_sha256_16": "c195dfb71533aa62",
     "legacy_d4_discrete_discrete_modules": 3462,
@@ -47,10 +47,10 @@
     "other_d4_discrete_theorems": 721,
     "structural_d4_bridge_modules": 127,
     "structural_d4_bridge_theorems": 661,
-    "airr_certs_genuine_ym_active": 244,
-    "airr_certs_genuine_ym_active_theorems": 2392,
-    "airr_certs_genuine_ym_p0_quarantine": 10,
-    "airr_certs_genuine_ym_p0_quarantine_theorems": 209,
+    "airr_certs_genuine_ym_active": 257,
+    "airr_certs_genuine_ym_active_theorems": 2711,
+    "airr_certs_genuine_ym_p0_quarantine": 1,
+    "airr_certs_genuine_ym_p0_quarantine_theorems": 31,
     "airr_certs_borderline_math_physics": 22,
     "airr_certs_borderline_math_physics_theorems": 533,
     "airr_certs_legacy_non_ym_contamination": 80,
@@ -663,5 +663,18 @@
     "zero_classical_choice_verified": true,
     "audit_note": "All 11 added Dec 20-26 pure-Init YM/LGT/Balaban/fermion modules passed Lean 4.36.0 -DwarningAsError=true and #print axioms (0 sorry, 0 custom axioms, 0 Classical.choice). Legacy 355 files retained unchanged pending owner-coordinated cleanup.",
     "pending_declassic_sprint2_count": 19
+  },
+  "builder_v2_sprint2": {
+    "date_utc": "2026-12-28",
+    "upgraded_v1_to_v2_count": 11,
+    "p0_quarantine_cleared_count": 9,
+    "p0_quarantine_remaining_ids": [
+      "ARR-2026-2N1M46ZTAB8CP9D1"
+    ],
+    "added_modules": 4,
+    "added_theorems": 83,
+    "net_theorem_delta": 141,
+    "zero_classical_choice_verified": true,
+    "note": "9/10 P0-quarantined YM certificates upgraded to verified v2 (0 Classical.choice, 0 sorry). ARR-2026-7Q0QKC6WC58YMAN6 v2 replaces Init.Rat cube_dim_cancellation_rat with constructive cross-multiplied cube_dim_cancellation_q (0 axioms) because Init.Rat.mul_inv_cancel pulls Classical.choice in Lean 4.36.0. Also upgraded KStringTensionCerts v2 and GWWPhaseCerts v2, and added BgwRigidityV2 + 3 GradFlow v2 siblings."
   }
 }

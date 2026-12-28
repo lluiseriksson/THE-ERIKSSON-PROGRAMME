@@ -8086,7 +8086,8 @@ def run_all_certificates() -> dict[str, object]:
     payload = json.dumps(certs, sort_keys=True, separators=(",", ":")).encode("utf-8")
     digest = hashlib.sha256(payload).hexdigest()[:16]
     integrity = verify_builder_v2_integrity()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity}
+    s2_pins = verify_sprint2_p0_v2_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins}
 
 
 
@@ -8139,6 +8140,30 @@ def verify_builder_v2_integrity() -> dict[str, object]:
         "sprint1_unique_shas": len(set(sprint1_shas)),
         "quarantined_overlap": 0,
     }
+
+
+
+
+def verify_sprint2_p0_v2_pins() -> dict[str, object]:
+    """AST-pure SHA-256 regression pins ensuring promoted v2 YM fixes never revert to buggy v1."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-16A2T750539E8SKH__SpatialStringTensionCerts.lean": "15162b37b2d26c70e934b40590297bc89e99b83ea3f6f4eaf007f87c37a34ef1",
+        "FrontierLean/AIRR/YM_ARR-2026-2EV2GBS5C88TBS0C__KStringTensionCerts.lean": "3cbb01b7ba2ae5d6fdbf6477948b5b353bdc1c6ee23e8e721333d1fb77135dcb",
+        "FrontierLean/AIRR/YM_ARR-2026-2JA945AMT78HD800__SU2TorusSpectralObstruction.lean": "fd2d9ce66bd6552dee4667525f83c4c362fa0287f07d9ac90f209d75006c3930",
+        "FrontierLean/AIRR/YM_ARR-2026-4A6QBNRQKM8SHBBM__ThetaVacuumCerts.lean": "68e13da6af873feb31cfa45869816aa7632fd1cce2d6c2d8b643c13442787f60",
+        "FrontierLean/AIRR/YM_ARR-2026-4YCG5SA1MT9FF94A__YM2DDyadicRG.lean": "7fe87188b3083e73102557b5cf33cde7807cd81a657a5dddd1d2efa1de3dbdff",
+        "FrontierLean/AIRR/YM_ARR-2026-5NV93DX2G88CMRGR__GWWPhaseCerts.lean": "e767e336e0de47a829ff01d9e72ba7bffbed06c9f25e07fffecdde8eb996731a",
+        "FrontierLean/AIRR/YM_ARR-2026-5X2JNZ6J7F9XW9SB__SUNBhanotCreutzSpinodalLSI.lean": "1f0960d5a4a3296ce186bf4f3595976a06f34761a9f902e7d7e263b6427eefd5",
+        "FrontierLean/AIRR/YM_ARR-2026-6R2036YXNR8TZBDX__CommutatorArea.lean": "39a10916f1b7e207caedbf949b852baf41c0e57df3beb241fab8ba94a3791fd3",
+        "FrontierLean/AIRR/YM_ARR-2026-7EAAAW7WP28SQBKR__SUNCenterVortexArrhenius.lean": "84195802b08883f286bcc1b14968cd9519704839ea87e1f88273a6918c582045",
+        "FrontierLean/AIRR/YM_ARR-2026-7Q0QKC6WC58YMAN6__GlueballRatioCerts.lean": "ddb119f6f13e436b5a6027f5075d869c4cffba3b36e15f6fc9859a0361bf3aa4",
+        "FrontierLean/AIRR/YM_ARR-2026-7YF9V9MV4A87E8ZH__YM2DOpenBoxHarmonicLSI.lean": "d4714f50eb2021d9a8e859549ee0c9ca97669c33cfdcd3646e7a96bc7b0ddedc"
+}
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"v2 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_v2_upgrades": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:

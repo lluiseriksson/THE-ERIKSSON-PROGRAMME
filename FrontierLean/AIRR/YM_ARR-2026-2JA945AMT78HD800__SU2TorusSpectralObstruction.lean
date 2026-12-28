@@ -1,11 +1,4 @@
 /-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-2JA945AMT78HD800/
-  Paper: An Exponent-Sharp Nonlinear Spectral Obstruction for Periodic SU(2) Connection Laplacians on (Z/L)^2: Exact Deficit Identity, Constant C_D = 32, and Checkerboard Lower Bound 1/8
-  Source: papers/2026/12/2J/ARR-2026-2JA945AMT78HD800/src/lean/SU2TorusSpectralObstruction.lean (2026-12-12)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
-
-/-!
 # SU2TorusSpectralObstruction
 
 Standalone pure-`Init` Lean 4.36.0 formalization (0 Mathlib, 0 `sorryAx`,

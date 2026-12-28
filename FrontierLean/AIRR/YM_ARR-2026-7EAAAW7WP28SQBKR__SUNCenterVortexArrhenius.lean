@@ -1,10 +1,3 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-7EAAAW7WP28SQBKR/
-  Paper: Exact Arrhenius Depth, Permanent Center-Vortex Metastability, and Monotonicity Transition for SU(4) and General SU(N) (N >= 4) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures
-  Source: papers/2026/12/7E/ARR-2026-7EAAAW7WP28SQBKR/src/lean/SUNCenterVortexArrhenius.lean (2026-12-12)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
-
 /-
   SUNCenterVortexArrhenius.lean
   Standalone constructive pure-Init Lean 4.36.0 formalization of the exact

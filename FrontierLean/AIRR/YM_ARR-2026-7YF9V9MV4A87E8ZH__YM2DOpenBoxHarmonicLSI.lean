@@ -1,10 +1,3 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-7YF9V9MV4A87E8ZH/
-  Paper: Exponential Slowing Down Without Topology: Exact Harmonic-Potential Fisher-Harmonic-Mean Lower Bounds, All-Rank U(N) Open-Box Barriers, and Thermodynamic-Limit T_L^2 Freezing in 2D Lattice Yang-Mills Theory
-  Source: papers/2026/12/7Y/ARR-2026-7YF9V9MV4A87E8ZH/src/lean/YM2DOpenBoxHarmonicLSI.lean (2026-12-12)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
-
 /-
   YM2DOpenBoxHarmonicLSI.lean
   Standalone pure-Init Lean 4.36.0 formalization (0 external imports, 0 sorry, 0 Classical.choice)
