@@ -30,15 +30,15 @@
     "airr_ym_numbered_count": 147,
     "airr_post_archive_papers": 569,
     "legacy_lean_satellites": 8,
-    "vendored_frontier_lean_436_modules": 4189,
-    "vendored_frontier_lean_436_theorems": 18163,
+    "vendored_frontier_lean_436_modules": 4195,
+    "vendored_frontier_lean_436_theorems": 18220,
     "unified_master_bridge_theorems": 11790,
     "bibliography_arr_2026_entries": 583,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78,
     "unified_master_bridge_modules": 3780,
-    "vendored_airr_lean_certificates": 374,
-    "vendored_airr_lean_theorems": 5957,
+    "vendored_airr_lean_certificates": 380,
+    "vendored_airr_lean_theorems": 6014,
     "zero_float_certificate_count": 400,
     "zero_float_master_sha256_16": "c195dfb71533aa62",
     "legacy_d4_discrete_discrete_modules": 3462,
@@ -47,8 +47,8 @@
     "other_d4_discrete_theorems": 721,
     "structural_d4_bridge_modules": 127,
     "structural_d4_bridge_theorems": 661,
-    "airr_certs_genuine_ym_active": 261,
-    "airr_certs_genuine_ym_active_theorems": 3031,
+    "airr_certs_genuine_ym_active": 267,
+    "airr_certs_genuine_ym_active_theorems": 3088,
     "airr_certs_genuine_ym_p0_quarantine": 1,
     "airr_certs_genuine_ym_p0_quarantine_theorems": 31,
     "airr_certs_borderline_math_physics": 22,
@@ -692,5 +692,21 @@
     ],
     "zero_classical_choice_verified": true,
     "note": "Constructive 0-Classical.choice Lean 4.36.0 ports (tactic-only; all theorem statements preserved verbatim) for SU-T0-M1P (ARR-2026-4283ZV4YM08GERT5, 286t), SDCT #50 (ARR-2026-2S9QXQ9W1499JS8D, 18t), M4 #21v2 (ARR-2026-4T5158YS5P8DCBRM, 10t), and M4 #58 Evaluate58 (ARR-2026-16ZASR7DY8872821, 6t). Passes 18,000+ total theorems and 3,000+ active genuine YM/LGT theorems."
+  },
+  "builder_v2_sprint4": {
+    "date_utc": "2026-12-28",
+    "base_commit": "efc6498a5dd954bb73a2845b5773f0eb06715b42",
+    "added_modules": 6,
+    "added_theorems": 57,
+    "added_distinct_ids": [
+      "ARR-2026-22W59MYHPA8PKTY5",
+      "ARR-2026-2N7NYBSWYX9FB9CR",
+      "ARR-2026-2QZ5CJKG668HA8X2",
+      "ARR-2026-2XHHYXW6PV82M86Y",
+      "ARR-2026-6P3ND99XHZ8X7VZB",
+      "ARR-2026-75PRN1ZXW49NYSV9"
+    ],
+    "zero_classical_choice_verified": true,
+    "note": "Constructive 0-Classical.choice Lean 4.36.0 ports (tactic-only via pure-Init IntPoly reflection; all theorem statements preserved verbatim) for M4-63 (ARR-2026-2XHHYXW6PV82M86Y, 2t), M4-64 (ARR-2026-2N7NYBSWYX9FB9CR, 2t), GL-Vortex-Morse (ARR-2026-75PRN1ZXW49NYSV9, 9t), GL-TypeI-v2 (ARR-2026-6P3ND99XHZ8X7VZB v2, 18t), M4-69 STAPLE-POP (ARR-2026-2QZ5CJKG668HA8X2, 10t), and M4-70 CurvatureWall (ARR-2026-22W59MYHPA8PKTY5, 16t)."
   }
 }
