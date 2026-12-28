@@ -8088,7 +8088,8 @@ def run_all_certificates() -> dict[str, object]:
     integrity = verify_builder_v2_integrity()
     s2_pins = verify_sprint2_p0_v2_pins()
     s3_pins = verify_sprint3_constructive_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins}
+    s4_pins = verify_sprint4_constructive_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins}
 
 
 
@@ -8182,6 +8183,25 @@ def verify_sprint3_constructive_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 3 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint3_modules": len(pinned), "all_sha256_match": True}
+
+
+
+
+def verify_sprint4_constructive_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 4 constructive 0-Classical.choice modules (pure-Init IntPoly reflection)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-22W59MYHPA8PKTY5__CurvatureWall70.lean": "e2f6e7f69a297a4aa5f7e4872d13035b74e6a5a32c36e6b260b4c529351a33bb",
+        "FrontierLean/AIRR/YM_ARR-2026-2N7NYBSWYX9FB9CR__PoincareVarLadder64.lean": "fdc908235e4c1b60a3ede471edfdd66984f270c5c28a72a8178d285c99b8ebc1",
+        "FrontierLean/AIRR/YM_ARR-2026-2QZ5CJKG668HA8X2__STAPLEPOP69.lean": "125049f2dc63f34cf3d6d81c12a41866bbbceb70243a121a697c89ce27892ca9",
+        "FrontierLean/AIRR/YM_ARR-2026-2XHHYXW6PV82M86Y__ZeroUdagL2Fusion63.lean": "5f9c79328fbf383474fe2c5afbd16729ef16996191d5110713384509d3e39877",
+        "FrontierLean/AIRR/YM_ARR-2026-6P3ND99XHZ8X7VZB__GLTypeIVortexV2.lean": "ac6bde5cca0d8f8ec12cde766af41da56033b6c7b56c4ddbb22b759fc3d3b740",
+        "FrontierLean/AIRR/YM_ARR-2026-75PRN1ZXW49NYSV9__GLVortexMorse.lean": "255b7d3f550e51e3b389d77c20c626446c960fc13a71ac6b00792e76682ea595"
+}
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 4 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint4_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
