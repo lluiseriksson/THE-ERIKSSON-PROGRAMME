@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4214,
+  "total_modules": 4215,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 399,
-  "total_theorems": 18966,
+  "airr_modules": 400,
+  "total_theorems": 19009,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -2805,6 +2805,17 @@
       "tag": "YM",
       "date": "2026-11-29",
       "url": "https://airr.science/papers/ARR-2026-3K6Y8KM77J95Q92G/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-3KR3HH5HFS904BYJ__LsiRigidityLieGroups.lean",
+      "ok": true,
+      "theorem_count": 43,
+      "bytes": 26830,
+      "kind": "airr",
+      "source_id": "ARR-2026-3KR3HH5HFS904BYJ",
+      "tag": "CompactLie-LSI-Rigidity",
+      "date": "2026-12-09",
+      "url": "https://airr.science/papers/ARR-2026-3KR3HH5HFS904BYJ/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-3N42NANM3K86HTDN__FluxTubeCerts.lean",
@@ -46412,5 +46423,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6760
+  "airr_theorems": 6803
 }
