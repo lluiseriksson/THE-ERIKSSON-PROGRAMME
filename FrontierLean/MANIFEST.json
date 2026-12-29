@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4206,
+  "total_modules": 4211,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 391,
-  "total_theorems": 18794,
+  "airr_modules": 396,
+  "total_theorems": 18902,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1434,6 +1434,28 @@
       "tag": "YM",
       "date": "2026-12-09",
       "url": "https://airr.science/papers/ARR-2026-02YRWX53DG9M3R0R/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-04870B94PV9WNR2F__AbrikosovLandau.lean",
+      "ok": true,
+      "theorem_count": 32,
+      "bytes": 34198,
+      "kind": "airr",
+      "source_id": "ARR-2026-04870B94PV9WNR2F",
+      "tag": "Abrikosov-Landau-GL",
+      "date": "2026-12-29",
+      "url": "https://airr.science/papers/ARR-2026-04870B94PV9WNR2F/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-04AQ8AQ16G9KWR1W__Vortex.lean",
+      "ok": true,
+      "theorem_count": 6,
+      "bytes": 9257,
+      "kind": "airr",
+      "source_id": "ARR-2026-04AQ8AQ16G9KWR1W",
+      "tag": "Abrikosov-Excited-LL",
+      "date": "2026-12-22",
+      "url": "https://airr.science/papers/ARR-2026-04AQ8AQ16G9KWR1W/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-056449501V9PHAHM__RenyiTsallisHeat.lean",
@@ -3065,6 +3087,17 @@
       "url": "https://airr.science/papers/ARR-2026-4MJFWXS04X9WP8TJ/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-4QXBFER5338X7V5N__D4TrialityDualityAndSymanzikDichotomy.lean",
+      "ok": true,
+      "theorem_count": 15,
+      "bytes": 22876,
+      "kind": "airr",
+      "source_id": "ARR-2026-4QXBFER5338X7V5N",
+      "tag": "D4-Triality-Symanzik",
+      "date": "2026-12-05",
+      "url": "https://airr.science/papers/ARR-2026-4QXBFER5338X7V5N/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-4RHY9VTZNV93XRHT__ProjFermRPInt32.lean",
       "ok": true,
       "theorem_count": 39,
@@ -3232,6 +3265,17 @@
       "url": "https://airr.science/papers/ARR-2026-56MCBVP95J84WR14/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-5CPD22QD1F8HD8TH__Abrikosov.lean",
+      "ok": true,
+      "theorem_count": 25,
+      "bytes": 13480,
+      "kind": "airr",
+      "source_id": "ARR-2026-5CPD22QD1F8HD8TH",
+      "tag": "Abrikosov-Multicomp-GL",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-5CPD22QD1F8HD8TH/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-5DT5G81ESE9VZS88__Basic.lean",
       "ok": true,
       "theorem_count": 22,
@@ -3307,6 +3351,17 @@
       "tag": "YM",
       "date": "2026-11-29",
       "url": "https://airr.science/papers/ARR-2026-5K1DT0HY6G8CEVAH/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-5KKFCKWG2S8CA9SB__SphereAtiyahBottFreezing.lean",
+      "ok": true,
+      "theorem_count": 30,
+      "bytes": 18677,
+      "kind": "airr",
+      "source_id": "ARR-2026-5KKFCKWG2S8CA9SB",
+      "tag": "AtiyahBott-Sphere-Freezing",
+      "date": "2026-12-13",
+      "url": "https://airr.science/papers/ARR-2026-5KKFCKWG2S8CA9SB/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-5N8W3MJBV6944965__QcdQedMCerts.lean",
@@ -46324,5 +46379,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6588
+  "airr_theorems": 6696
 }
