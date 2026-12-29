@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4199,
+  "total_modules": 4206,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 384,
-  "total_theorems": 18596,
+  "airr_modules": 391,
+  "total_theorems": 18794,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1524,6 +1524,18 @@
       "url": "https://airr.science/papers/ARR-2026-0HA9ZD2SWC9X2B63/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-0JC6S3X42S873R91__LuscherGroupBianchi.lean",
+      "ok": true,
+      "theorem_count": 19,
+      "bytes": 22502,
+      "kind": "airr",
+      "source_id": "ARR-2026-0JC6S3X42S873R91",
+      "tag": "Luscher-Admissibility",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-0JC6S3X42S873R91/",
+      "version": "v1"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-0JJ3E3245V8PBRTD__Basic.lean",
       "ok": true,
       "theorem_count": 14,
@@ -1592,6 +1604,18 @@
       "tag": "YM",
       "date": "2026-12-16",
       "url": "https://airr.science/papers/ARR-2026-0N2TAJ6E0X876A57/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-0P15Q53N6D98SA2Y__M4Paper27.lean",
+      "ok": true,
+      "theorem_count": 19,
+      "bytes": 30315,
+      "kind": "airr",
+      "source_id": "ARR-2026-0P15Q53N6D98SA2Y",
+      "tag": "M4-27",
+      "date": "2026-12-20",
+      "url": "https://airr.science/papers/ARR-2026-0P15Q53N6D98SA2Y/",
+      "version": "v1"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-0P7ATP57G18YN90M__CylinderReflectionCerts.lean",
@@ -1892,6 +1916,18 @@
       "tag": "YM",
       "date": "2026-12-16",
       "url": "https://airr.science/papers/ARR-2026-1ES13G55009BAS40/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-1F8QB3DZFZ8HEVF9__NonAbelianGriffiths3D4D.lean",
+      "ok": true,
+      "theorem_count": 27,
+      "bytes": 22818,
+      "kind": "airr",
+      "source_id": "ARR-2026-1F8QB3DZFZ8HEVF9",
+      "tag": "Griffiths-3D4D-Mobius",
+      "date": "2026-12-09",
+      "url": "https://airr.science/papers/ARR-2026-1F8QB3DZFZ8HEVF9/",
+      "version": "v1"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-1FC3VF6S5F9P6BDT__LinConj43.lean",
@@ -2450,6 +2486,18 @@
       "url": "https://airr.science/papers/ARR-2026-2TKA2BWQYZ928B6F/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-2VJFPWV34X97TB30__NonAbelianGriffiths.lean",
+      "ok": true,
+      "theorem_count": 49,
+      "bytes": 31951,
+      "kind": "airr",
+      "source_id": "ARR-2026-2VJFPWV34X97TB30",
+      "tag": "NonAbelian-Griffiths",
+      "date": "2026-12-25",
+      "url": "https://airr.science/papers/ARR-2026-2VJFPWV34X97TB30/",
+      "version": "v1"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-2WJ945W8EQ96X8F8__Basic.lean",
       "ok": true,
       "theorem_count": 7,
@@ -2737,6 +2785,18 @@
       "url": "https://airr.science/papers/ARR-2026-3P4VDX734691NRJ4/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-3SGM2WTF428FR9F1__AntiAdjointAreaLaw.lean",
+      "ok": true,
+      "theorem_count": 21,
+      "bytes": 28766,
+      "kind": "airr",
+      "source_id": "ARR-2026-3SGM2WTF428FR9F1",
+      "tag": "AntiAdjoint-AreaLaw",
+      "date": "2026-12-09",
+      "url": "https://airr.science/papers/ARR-2026-3SGM2WTF428FR9F1/",
+      "version": "v1"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-3X2SC68X4W9FGSSK__StarSDCT51.lean",
       "ok": true,
       "theorem_count": 45,
@@ -2892,6 +2952,18 @@
       "tag": "YM",
       "date": "2026-12-11",
       "url": "https://airr.science/papers/ARR-2026-4BE8FD7SB68DC9Q1/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-4D8YXHRCYM8TXBW4__CompactGroupLSITelescoping.lean",
+      "ok": true,
+      "theorem_count": 27,
+      "bytes": 19534,
+      "kind": "airr",
+      "source_id": "ARR-2026-4D8YXHRCYM8TXBW4",
+      "tag": "CompactGroup-LSI",
+      "date": "2026-12-11",
+      "url": "https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/",
+      "version": "v1"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-4F74WJEB7M925R6W__QuantumCompatDuals.lean",
@@ -3658,6 +3730,18 @@
       "tag": "M4-31v2",
       "date": "2026-12-24",
       "url": "https://airr.science/papers/ARR-2026-6JVM3Q2C639RXT7R/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-6KFR0TAQXG8VDS6P__D4ZeroStraddlingClassification.lean",
+      "ok": true,
+      "theorem_count": 36,
+      "bytes": 79449,
+      "kind": "airr",
+      "source_id": "ARR-2026-6KFR0TAQXG8VDS6P",
+      "tag": "D4-ZeroStraddling",
+      "date": "2026-12-09",
+      "url": "https://airr.science/papers/ARR-2026-6KFR0TAQXG8VDS6P/",
+      "version": "v1"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6P36EAR07A9ENVV2__EqPuzzleBipartite.lean",
@@ -46240,5 +46324,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6390
+  "airr_theorems": 6588
 }
