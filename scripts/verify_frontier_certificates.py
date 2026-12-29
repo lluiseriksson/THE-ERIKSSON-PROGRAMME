@@ -8094,7 +8094,8 @@ def run_all_certificates() -> dict[str, object]:
     s7_pins = verify_sprint7_v2_corrected_pins()
     s8_pins = verify_sprint8_ym_gems_pins()
     s9_pins = verify_sprint9_ym_gems_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins}
+    s10_pins = verify_sprint10_ym_gems_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins}
 
 
 
@@ -8297,6 +8298,20 @@ def verify_sprint9_ym_gems_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 9 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint9_modules": len(pinned), "all_sha256_match": True}
+
+
+def verify_sprint10_ym_gems_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 10 pure-Init 0-Classical.choice Polyakov/Bhanot-Creutz/D4-Petrie modules (+64t)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-2P46T4Y8ZN8D1892__PolyakovRigidity.lean": "424d99108cc9e2fe106dda2f1e003bb92331f3785831a37cdbfe822ad0ba97d0",
+        "FrontierLean/AIRR/YM_ARR-2026-3CCKMJ43D99DATBP__BhanotCreutzAdjointRigidity.lean": "2bd72f4650b69edd0666fd5440365b002a4f709d6cda9aa7b665ef93513bda14",
+        "FrontierLean/AIRR/YM_ARR-2026-4E0Z96CF2294DSQJ__D4PetrieVacuumObstructionAndRigidity.lean": "2d0f2d72e6f8308943cdff08023d8be4ee1d66f49b49a3f4b7662625251cfed9"
+    }
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 10 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint10_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:

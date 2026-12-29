@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4211,
+  "total_modules": 4214,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 396,
-  "total_theorems": 18902,
+  "airr_modules": 399,
+  "total_theorems": 18966,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -2407,6 +2407,17 @@
       "url": "https://airr.science/papers/ARR-2026-2NKZCPW2AB8N5VMB/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-2P46T4Y8ZN8D1892__PolyakovRigidity.lean",
+      "ok": true,
+      "theorem_count": 42,
+      "bytes": 14808,
+      "kind": "airr",
+      "source_id": "ARR-2026-2P46T4Y8ZN8D1892",
+      "tag": "Polyakov-KillingCartan-Rigidity",
+      "date": "2026-12-28",
+      "url": "https://airr.science/papers/ARR-2026-2P46T4Y8ZN8D1892/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-2PP2F51Q8488RAMM__YmSzzBreakthrough.lean",
       "ok": true,
       "theorem_count": 58,
@@ -2730,6 +2741,17 @@
       "url": "https://airr.science/papers/ARR-2026-3BEYQCJMKF84VTKZ/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-3CCKMJ43D99DATBP__BhanotCreutzAdjointRigidity.lean",
+      "ok": true,
+      "theorem_count": 12,
+      "bytes": 22386,
+      "kind": "airr",
+      "source_id": "ARR-2026-3CCKMJ43D99DATBP",
+      "tag": "BhanotCreutz-Adjoint-RP",
+      "date": "2026-12-08",
+      "url": "https://airr.science/papers/ARR-2026-3CCKMJ43D99DATBP/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-3EJNXGYFDR8TG9X7__M4Paper30.lean",
       "ok": true,
       "theorem_count": 41,
@@ -2986,6 +3008,17 @@
       "date": "2026-12-11",
       "url": "https://airr.science/papers/ARR-2026-4D8YXHRCYM8TXBW4/",
       "version": "v1"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-4E0Z96CF2294DSQJ__D4PetrieVacuumObstructionAndRigidity.lean",
+      "ok": true,
+      "theorem_count": 10,
+      "bytes": 17828,
+      "kind": "airr",
+      "source_id": "ARR-2026-4E0Z96CF2294DSQJ",
+      "tag": "D4-Petrie-Vacuum-CW",
+      "date": "2026-12-06",
+      "url": "https://airr.science/papers/ARR-2026-4E0Z96CF2294DSQJ/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-4F74WJEB7M925R6W__QuantumCompatDuals.lean",
@@ -46379,5 +46412,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6696
+  "airr_theorems": 6760
 }
