@@ -31,14 +31,14 @@
     "airr_post_archive_papers": 571,
     "legacy_lean_satellites": 8,
     "vendored_frontier_lean_436_modules": 4199,
-    "vendored_frontier_lean_436_theorems": 18324,
+    "vendored_frontier_lean_436_theorems": 18596,
     "unified_master_bridge_theorems": 11790,
     "bibliography_arr_2026_entries": 585,
     "hygiene_2026_12_02_removed_non_ym_dirs": 8,
     "hygiene_2026_12_02_closed_non_ym_prs": 78,
     "unified_master_bridge_modules": 3780,
     "vendored_airr_lean_certificates": 384,
-    "vendored_airr_lean_theorems": 6118,
+    "vendored_airr_lean_theorems": 6390,
     "zero_float_certificate_count": 400,
     "zero_float_master_sha256_16": "c195dfb71533aa62",
     "legacy_d4_discrete_discrete_modules": 3462,
@@ -48,7 +48,7 @@
     "structural_d4_bridge_modules": 127,
     "structural_d4_bridge_theorems": 661,
     "airr_certs_genuine_ym_active": 268,
-    "airr_certs_genuine_ym_active_theorems": 3174,
+    "airr_certs_genuine_ym_active_theorems": 3446,
     "airr_certs_genuine_ym_p0_quarantine": 1,
     "airr_certs_genuine_ym_p0_quarantine_theorems": 31,
     "airr_certs_borderline_math_physics": 25,
@@ -736,6 +736,22 @@
     "added_theorems": 45,
     "added_distinct_ids": [
       "ARR-2026-3X2SC68X4W9FGSSK"
+    ],
+    "zero_classical_choice_verified": true
+  },
+  "builder_v2_sprint7": {
+    "date_utc": "2026-12-29",
+    "base_commit": "b4d4235",
+    "upgraded_modules": 7,
+    "net_added_theorems": 272,
+    "distinct_ids": [
+      "ARR-2026-2PZ036B89H8FHBW1",
+      "ARR-2026-5TJCG3TPCX8D7S03",
+      "ARR-2026-5Y6VS2AD8T924BYJ",
+      "ARR-2026-6MD4VY7H669NKAS6",
+      "ARR-2026-6YX4SVNST39FWRP4",
+      "ARR-2026-7174GCEW2D8S4TWA",
+      "ARR-2026-73D425HND38APBST"
     ],
     "zero_classical_choice_verified": true
   }

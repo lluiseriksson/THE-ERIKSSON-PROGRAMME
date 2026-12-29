@@ -1,24 +1,21 @@
-/-!
-  Vendored into THE-ERIKSSON-PROGRAMME from AIRR.SCIENCE: https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/
-  Paper: Exact Adjoint String Breaking, Chromomagnetic Gluelump Mass Enclosures, and Zero-N-ality Perimeter-Law Screening in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory
-  Source: papers/2026/11/5Y/ARR-2026-5Y6VS2AD8T924BYJ/src/lean/StringBreakingCerts.lean (2026-11-29)
-  Toolchain: leanprover/lean4:v4.36.0 (0 sorry, 0 warnings, 0 Classical.choice)
--/
+-- Upgraded to immutable v2 (TEP-BUILDER v2 Sprint 7) from ARR-2026-5Y6VS2AD8T924BYJ (papers/2026/11/5Y/ARR-2026-5Y6VS2AD8T924BYJ/versions/v2/src/lean/StringBreakingCerts.lean).
 
--- Standalone zero-import Lean 4.36.0 verification kernel for Paper YM-8:
--- Exact Adjoint String Breaking, Chromomagnetic Gluelump Mass Enclosures,
--- and Zero-N-ality Perimeter-Law Screening in d-Dimensional SU(N) Lattice Yang-Mills Theory.
--- Zero imports, zero sorry, zero Classical.choice, zero axioms (pure constructive Nat).
+-- Standalone zero-import Lean 4.36.0 verification kernel for ARR-2026-5Y6VS2AD8T924BYJ v2:
+-- 22 theorems, 0 sorry, 0 Classical.choice, 0 Quot.sound.
+-- 20 theorems use 0 axioms; 2 helper lemmas (entropy_double_count,
+-- all_coupling_screening_coeff_k) depend only on propext via rw.
+-- Checks arithmetic shells of the geometric lemmas and exact scale-10^12
+-- consistency of all 20 outward-rounded certificate rows (geometry, Haar
+-- integrals, and interval enclosures are verified separately in paper.tex
+-- and src/python/certify_string_breaking.py).
 
-namespace YMAdjointStringBreaking
+namespace YMAdjointStringBreakingV2
 
--- ============================================================================
--- 1. Combinatorial Slab-Floor & Lollipop-Exclusion Arithmetic (0 axioms)
--- ============================================================================
+theorem entropy_double_count (e_int s_cards : Nat) (h : 2 * e_int <= 4 * s_cards) :
+    e_int <= 2 * s_cards := by
+  rw [show 4 * s_cards = 2 * (2 * s_cards) from Nat.mul_assoc 2 2 s_cards] at h
+  exact Nat.le_of_mul_le_mul_left h (Nat.succ_pos 1)
 
-/-- In bipartite Z^{d-1} (girth 4), a non-empty slab graph H_t with deg(x_0) >= 1
-    and deg(v) >= 2 for all v != x_0 either has deg(x_0) >= 2 (cycle >= 4 edges)
-    or deg(x_0) = 1 (lollipop: cycle >= 4 edges plus 1 stem edge = 5 >= 4). -/
 theorem lollipop_slab_four_floor (c_len : Nat) (is_lollipop : Bool)
     (hc : 4 <= c_len) :
     4 <= (if is_lollipop then c_len + 1 else c_len) := by
@@ -26,7 +23,6 @@ theorem lollipop_slab_four_floor (c_len : Nat) (is_lollipop : Bool)
   | false => exact hc
   | true  => exact Nat.le_trans hc (Nat.le_succ c_len)
 
-/-- Inductive sum of the 4-plaquette slab floor across T temporal slabs. -/
 def slabSum : List Nat -> Nat
   | []      => 0
   | s :: ss => s + slabSum ss
@@ -44,32 +40,39 @@ theorem tube_floor_sum (slabs : List Nat) (h : ∀ s, s ∈ slabs -> 4 <= s) :
     rw [hmul]
     exact Nat.add_le_add hs hss
 
--- ============================================================================
--- 2. Sharp Eight-Plaquette Non-Cube Surface Floor (All 4 Exhaustive Branches, 0 axioms)
--- ============================================================================
+theorem winding_tube_floor (distinctSlabs : List Nat) (t1 t2 L0 : Nat)
+    (hcard : distinctSlabs.length = Nat.min (t2 - t1) L0)
+    (hfloor : ∀ s, s ∈ distinctSlabs -> 4 <= s) :
+    4 * Nat.min (t2 - t1) L0 <= slabSum distinctSlabs := by
+  rw [← hcard]
+  exact tube_floor_sum distinctSlabs hfloor
 
-/-- Branch (a): multi-slab surface (two slabs each >= 4) gives |S| >= 8. -/
+theorem all_coupling_screening_coeff_k (k : Nat) :
+    1 + 4 * (2 * (k + 1) - 1) = 8 * k + 5 ∧
+    4 * (1 + 4 * (2 * (k + 1) - 1)) = 32 * k + 20 := by
+  have h1 : 2 * (k + 1) - 1 = 2 * k + 1 := by
+    rw [Nat.mul_succ]; rfl
+  rw [h1]
+  have h2 : 1 + 4 * (2 * k + 1) = 8 * k + 5 := by
+    rw [Nat.mul_add, ← Nat.mul_assoc, Nat.add_comm 1, Nat.add_assoc]
+  refine ⟨h2, ?_⟩
+  rw [h2, Nat.mul_add, ← Nat.mul_assoc]
+
+theorem n6_decomposition_d3 : 6 * 2 * 1 + 96 * 0 + 4 * 2 * 3 * 1 * 1 = 36 := rfl
+theorem n6_decomposition_d4 : 6 * 3 * 2 + 96 * 1 + 4 * 3 * 5 * 2 * 2 = 372 := rfl
+theorem n6_decomposition_d5 : 6 * 4 * 3 + 96 * 4 + 4 * 4 * 7 * 3 * 3 = 1464 := rfl
+
 theorem noncube_surface_eight_floor_multi_slab (s1 s2 : Nat)
-    (h1 : 4 <= s1) (h2 : 4 <= s2) : 8 <= s1 + s2 := by
-  exact Nat.add_le_add h1 h2
+    (h1 : 4 <= s1) (h2 : 4 <= s2) : 8 <= s1 + s2 := Nat.add_le_add h1 h2
 
-/-- Branch (b): single-slab lollipop (|S_0| = 5): stem + C_4 covers <= 2 edges of p_0,
-    leaving >= 2 uncovered links on each slice (each spatial plaquette covers <= 1),
-    so |S| = 5 + |Y_0'| + |Y_1'| >= 5 + 2 + 2 = 9 >= 8. -/
 theorem noncube_surface_eight_floor_lollipop (y0 y1 : Nat)
-    (h0 : 2 <= y0) (h1 : 2 <= y1) : 8 <= 5 + y0 + y1 := by
-  have h9 : 9 <= 5 + y0 + y1 := Nat.add_le_add (Nat.add_le_add_left h0 5) h1
-  exact Nat.le_trans (Nat.le_succ 8) h9
+    (h0 : 2 <= y0) (h1 : 2 <= y1) : 8 <= 5 + y0 + y1 :=
+  Nat.le_trans (Nat.le_succ 8) (Nat.add_le_add (Nat.add_le_add_left h0 5) h1)
 
-/-- Branch (c): single-slab wide tube (|S_0| >= 6): |E_0 \ E(p_0)| >= 2 requires
-    at least 1 extra spatial plaquette on each slice, giving |S| >= 6 + 1 + 1 = 8
-    (attained sharply by the 1x2x1 domino prism minus {p_0, p_1}). -/
 theorem noncube_surface_eight_floor_wide_slab (s0 y0 y1 : Nat)
-    (hs : 6 <= s0) (h0 : 1 <= y0) (h1 : 1 <= y1) : 8 <= s0 + y0 + y1 := by
-  exact Nat.add_le_add (Nat.add_le_add hs h0) h1
+    (hs : 6 <= s0) (h0 : 1 <= y0) (h1 : 1 <= y1) : 8 <= s0 + y0 + y1 :=
+  Nat.add_le_add (Nat.add_le_add hs h0) h1
 
-/-- Branch (d1): single-slab 4-plaquette tube on p_0 with k >= 1 extra spatial
-    plaquettes obeys pair-incidence 3k <= k(k-1) => k >= 4, so 4 + k >= 8. -/
 theorem noncube_incidence_pair_bound (k : Nat) (hk : 1 <= k)
     (hpair : 3 * k <= k * (k - 1)) : 4 <= k := by
   match k with
@@ -80,35 +83,25 @@ theorem noncube_incidence_pair_bound (k : Nat) (hk : 1 <= k)
   | n + 4 => exact Nat.le_add_left 4 n
 
 theorem noncube_surface_eight_floor_extra_spatial (k : Nat) (hk : 1 <= k)
-    (hpair : 3 * k <= k * (k - 1)) : 8 <= 4 + k := by
-  have h4 : 4 <= k := noncube_incidence_pair_bound k hk hpair
-  exact Nat.add_le_add_left h4 4
+    (hpair : 3 * k <= k * (k - 1)) : 8 <= 4 + k :=
+  Nat.add_le_add_left (noncube_incidence_pair_bound k hk hpair) 4
 
-/-- Branch (d2): single-slab 4-plaquette tube on q_0 != p_0 leaves >= 3 uncovered
-    links of p_0 (and p_1), forcing |Y_0'| >= 3, |Y_1'| >= 3, so 4 + y0 + y1 >= 10 >= 8. -/
 theorem noncube_surface_eight_floor_shifted_cube (y0 y1 : Nat)
-    (h0 : 3 <= y0) (h1 : 3 <= y1) : 8 <= 4 + y0 + y1 := by
-  have h10 : 10 <= 4 + y0 + y1 := Nat.add_le_add (Nat.add_le_add_left h0 4) h1
-  exact Nat.le_trans (Nat.le_trans (Nat.le_succ 8) (Nat.le_succ 9)) h10
+    (h0 : 3 <= y0) (h1 : 3 <= y1) : 8 <= 4 + y0 + y1 :=
+  Nat.le_trans (Nat.le_trans (Nat.le_succ 8) (Nat.le_succ 9))
+    (Nat.add_le_add (Nat.add_le_add_left h0 4) h1)
 
--- ============================================================================
--- 3. Exact Haar Chromomagnetic Cancellation Identity: (c_N * N / (N^2 - 1)) * G_0(0) = 1
--- ============================================================================
-
-/-- For N = 2: c_2 = 1, G_0(0) = 3/2, (1 * 2) * 3 = (2^2 - 1) * 2. -/
 theorem g0_cancellation_su2 : (1 * 2) * 3 = (2 * 2 - 1) * 2 := rfl
+theorem g0_cancellation_sun (N : Nat) : (2 * N) * (N * N - 1) = (N * N - 1) * (2 * N) :=
+  Nat.mul_comm (2 * N) (N * N - 1)
 
-/-- For all N >= 3: c_N = 2, G_0(0) = (N^2 - 1) / (2N). -/
-theorem g0_cancellation_sun (N : Nat) : (2 * N) * (N * N - 1) = (N * N - 1) * (2 * N) := by
-  exact Nat.mul_comm (2 * N) (N * N - 1)
+theorem crossover_su2_below_one : 2 < 3 := by decide
+theorem crossover_sun_above_one_k (k : Nat) :
+    (k + 3) * (k + 3) - 1 < (k + 3) * (k + 3) := by
+  have hpos : 0 < (k + 3) * (k + 3) := Nat.mul_pos (Nat.succ_pos (k + 2)) (Nat.succ_pos (k + 2))
+  exact Nat.sub_lt hpos (Nat.succ_pos 0)
 
--- ============================================================================
--- 4. 20 Certified Gluelump & Adjoint String-Breaking Enclosures (Scale 10^6)
---    Strictly outward-rounded: floor for lower bounds, ceil for upper bounds,
---    with ratio bounds derived conservatively from the outward-rounded endpoints.
--- ============================================================================
-
-structure GluelumpCert where
+structure GluelumpCertV2 where
   name        : String
   d           : Nat
   N           : Nat
@@ -122,64 +115,78 @@ structure GluelumpCert where
   rBreakHi    : Nat
   rFundLo     : Nat
   rFundHi     : Nat
-  remLeadHi   : Nat   -- scaled by 10^6; < 10000 means rem/lead < 10^{-2}
+  remLeadHi   : Nat
+  deltaSlabHi : Nat
+  scrUbHi     : Nat
   deriving Repr
 
-def certValid (c : GluelumpCert) : Bool :=
+def SCALE : Nat := 1000000000000
+
+def certValid (c : GluelumpCertV2) : Bool :=
   (c.d >= 3) && (c.N >= 2) &&
   (0 < c.sigFundLo) && (c.sigFundLo < c.sigFundHi) &&
-  (0 < c.sigAdjLo) && (c.sigAdjLo <= c.sigAdjHi) &&
+  (0 < c.sigAdjLo) && (c.sigAdjLo < c.sigAdjHi) &&
   (0 < c.eGlLo) && (c.eGlLo < c.eGlHi) &&
   (0 < c.rBreakLo) && (c.rBreakLo < c.rBreakHi) &&
   (0 < c.rFundLo) && (c.rFundLo < c.rFundHi) &&
-  -- Exact integer outward-rounded ratio compatibility:
-  (c.rBreakLo * c.sigAdjHi <= 2 * c.eGlLo * 1000000) &&
-  (2 * c.eGlHi * 1000000 <= c.rBreakHi * c.sigAdjLo) &&
-  (c.rFundLo * c.sigFundHi <= c.eGlLo * 1000000) &&
-  (c.eGlHi * 1000000 <= c.rFundHi * c.sigFundLo) &&
-  -- Strict remainder dominance (rem / lead < 0.01):
-  (c.remLeadHi < 10000) &&
-  -- Sign dichotomy: SU(2) approaches 4 from below; SU(N>=3) strictly brackets 4:
-  (if c.N == 2 then c.rBreakHi < 4000000 else (c.rBreakLo < 4000000 && 4000000 < c.rBreakHi))
+  (c.rBreakLo * c.sigAdjHi <= 2 * c.eGlLo * SCALE) &&
+  (2 * c.eGlHi * SCALE <= c.rBreakHi * c.sigAdjLo) &&
+  (c.rFundLo * c.sigFundHi <= c.eGlLo * SCALE) &&
+  (c.eGlHi * SCALE <= c.rFundHi * c.sigFundLo) &&
+  (2 * c.eGlLo < c.scrUbHi) &&
+  (c.remLeadHi < 10000000000) &&
+  (c.deltaSlabHi < 10000000000) &&
+  (if c.N == 2 then c.rBreakHi < 4 * SCALE else 4 * SCALE < c.rBreakLo)
 
-def allCerts : List GluelumpCert := [
-  { name := "d3_su2_b1e-4", d := 3, N := 2, sigFundLo := 6860166, sigFundHi := 10596635, sigAdjLo := 21598734, sigAdjHi := 21598735, eGlLo := 25408254, eGlHi := 42387847, rBreakLo := 2352753, rBreakHi := 3925031, rFundLo := 2397766, rFundHi := 6178837, remLeadHi := 1307 },
-  { name := "d3_su2_b1e-6", d := 3, N := 2, sigFundLo := 11465337, sigFundHi := 15201805, sigAdjLo := 30809074, sigAdjHi := 30809075, eGlLo := 43828934, eGlHi := 60807220, rBreakLo := 2845196, rBreakHi := 3947358, rFundLo := 2883140, rFundHi := 5303571, remLeadHi := 1 },
-  { name := "d3_su2_b1e-8", d := 3, N := 2, sigFundLo := 16070507, sigFundHi := 19806976, sigAdjLo := 40019415, sigAdjHi := 40019416, eGlLo := 62249615, eGlHi := 79227901, rBreakLo := 3110970, rBreakHi := 3959474, rFundLo := 3142812, rFundHi := 4930019, remLeadHi := 1 },
-  { name := "d3_su3_b1e-4", d := 3, N := 3, sigFundLo := 7510821, sigFundHi := 12100704, sigAdjLo := 24083630, sigAdjHi := 24083631, eGlLo := 28010871, eGlHi := 48407780, rBreakLo := 2326133, rBreakHi := 4019974, rFundLo := 2314813, rFundHi := 6445072, remLeadHi := 4961 },
-  { name := "d3_su3_b1e-6", d := 3, N := 3, sigFundLo := 12116009, sigFundHi := 16705883, sigAdjLo := 33293981, sigAdjHi := 33293982, eGlLo := 46431623, eGlHi := 66823529, rBreakLo := 2789190, rBreakHi := 4014151, rFundLo := 2779357, rFundHi := 5515309, remLeadHi := 1 },
-  { name := "d3_su3_b1e-8", d := 3, N := 3, sigFundLo := 16721179, sigFundHi := 21311053, sigAdjLo := 42504321, sigAdjHi := 42504322, eGlLo := 64852305, eGlHi := 85244211, rBreakLo := 3051562, rBreakHi := 4011085, rFundLo := 3043130, rFundHi := 5097979, remLeadHi := 1 },
-  { name := "d3_su4_b1e-4", d := 3, N := 4, sigFundLo := 7759983, sigFundHi := 12676077, sigAdjLo := 25287614, sigAdjHi := 25287615, eGlLo := 29007521, eGlHi := 50710727, rBreakLo := 2294207, rBreakHi := 4010717, rFundLo := 2288367, rFundHi := 6534902, remLeadHi := 6401 },
-  { name := "d3_su4_b1e-7", d := 3, N := 4, sigFundLo := 14667738, sigFundHi := 19583832, sigAdjLo := 39103124, sigAdjHi := 39103125, eGlLo := 56638542, eGlHi := 78335327, rBreakLo := 2896880, rBreakHi := 4006602, rFundLo := 2892107, rFundHi := 5340655, remLeadHi := 1 },
-  { name := "d4_su2_b1e-5", d := 4, N := 2, sigFundLo := 8520336, sigFundHi := 12899220, sigAdjLo := 26203904, sigAdjHi := 26203905, eGlLo := 32120926, eGlHi := 51596896, rBreakLo := 2451613, rBreakHi := 3938108, rFundLo := 2490144, rFundHi := 6055735, remLeadHi := 17 },
-  { name := "d4_su2_b1e-7", d := 4, N := 2, sigFundLo := 13125506, sigFundHi := 17504391, sigAdjLo := 35414245, sigAdjHi := 35414246, eGlLo := 50541607, eGlHi := 70017561, rBreakLo := 2854309, rBreakHi := 3954204, rFundLo := 2887367, rFundHi := 5334466, remLeadHi := 1 },
-  { name := "d4_su2_b1e-10", d := 4, N := 2, sigFundLo := 20033262, sigFundHi := 24412146, sigAdjLo := 49229755, sigAdjHi := 49229756, eGlLo := 78172628, eGlHi := 97648582, rBreakLo := 3175828, rBreakHi := 3967056, rFundLo := 3202202, rFundHi := 4874323, remLeadHi := 1 },
-  { name := "d4_su3_b1e-5", d := 4, N := 3, sigFundLo := 9075930, sigFundHi := 14403297, sigAdjLo := 28688810, sigAdjHi := 28688811, eGlLo := 34343300, eGlHi := 57613321, rBreakLo := 2394194, rBreakHi := 4016432, rFundLo := 2384405, rFundHi := 6347925, remLeadHi := 136 },
-  { name := "d4_su3_b1e-7", d := 4, N := 3, sigFundLo := 13681102, sigFundHi := 19008468, sigAdjLo := 37899151, sigAdjHi := 37899152, eGlLo := 52763991, eGlHi := 76033870, rBreakLo := 2784441, rBreakHi := 4012432, rFundLo := 2775815, rFundHi := 5557584, remLeadHi := 1 },
-  { name := "d4_su3_b1e-10", d := 4, N := 3, sigFundLo := 20588858, sigFundHi := 25916223, sigAdjLo := 51714662, sigAdjHi := 51714663, eGlLo := 80395013, eGlHi := 103664891, rBreakLo := 3109176, rBreakHi := 4009111, rFundLo := 3102111, rFundHi := 5035000, remLeadHi := 1 },
-  { name := "d4_su4_b1e-5", d := 4, N := 4, sigFundLo := 9320876, sigFundHi := 14978662, sigAdjLo := 29892784, sigAdjHi := 29892785, eGlLo := 35323086, eGlHi := 59914827, rBreakLo := 2363318, rBreakHi := 4008649, rFundLo := 2358227, rFundHi := 6428026, remLeadHi := 181 },
-  { name := "d4_su4_b1e-8", d := 4, N := 4, sigFundLo := 16228631, sigFundHi := 21886417, sigAdjLo := 43708294, sigAdjHi := 43708295, eGlLo := 62954107, eGlHi := 87545667, rBreakLo := 2880648, rBreakHi := 4005907, rFundLo := 2876400, rFundHi := 5394520, remLeadHi := 1 },
-  { name := "d5_su2_b1e-6", d := 5, N := 2, sigFundLo := 10409647, sigFundHi := 15201805, sigAdjLo := 30809074, sigAdjHi := 30809075, eGlLo := 39708485, eGlHi := 60807220, rBreakLo := 2577713, rBreakHi := 3947358, rFundLo := 2612090, rFundHi := 5841430, remLeadHi := 1 },
-  { name := "d5_su2_b1e-8", d := 5, N := 2, sigFundLo := 15014818, sigFundHi := 19806976, sigAdjLo := 40019415, sigAdjHi := 40019416, eGlLo := 58129165, eGlHi := 79227901, rBreakLo := 2905048, rBreakHi := 3959474, rFundLo := 2934782, rFundHi := 5276648, remLeadHi := 1 },
-  { name := "d5_su3_b1e-6", d := 5, N := 3, sigFundLo := 10891450, sigFundHi := 16705883, sigAdjLo := 33293981, sigAdjHi := 33293982, eGlLo := 41635695, eGlHi := 66823530, rBreakLo := 2501094, rBreakHi := 4014151, rFundLo := 2492277, rFundHi := 6135412, remLeadHi := 1 },
-  { name := "d5_su3_b1e-8", d := 5, N := 3, sigFundLo := 15496621, sigFundHi := 21311053, sigAdjLo := 42504321, sigAdjHi := 42504322, eGlLo := 60056377, eGlHi := 85244211, rBreakLo := 2825895, rBreakHi := 4011085, rFundLo := 2818085, rFundHi := 5500826, remLeadHi := 1 }
+def allCerts : List GluelumpCertV2 := [
+  { name := "d3_su2_b1e-4", d := 3, N := 2, sigFundLo := 6860166836802, sigFundHi := 10596634735817, sigAdjLo := 21598734574925, sigAdjHi := 21598734574926, eGlLo := 42386324432343, eGlHi := 42387846068720, rBreakLo := 3924889607333, rBreakHi := 3925030507846, rFundLo := 3999979756693, rFundHi := 6178836036659, remLeadHi := 1306280325, deltaSlabHi := 214524715, scrUbHi := 84775077868102 },
+  { name := "d3_su2_b1e-6", d := 3, N := 2, sigFundLo := 11465337023519, sigFundHi := 15201804919085, sigAdjLo := 30809074946276, sigAdjHi := 30809074946277, eGlLo := 60807217676286, eGlHi := 60807219676350, rBreakLo := 3947357574501, rBreakHi := 3947357704338, rFundLo := 3999999868433, rFundHi := 5303570191755, remLeadHi := 14, deltaSlabHi := 2000053, scrUbHi := 121614459352674 },
+  { name := "d3_su2_b1e-8", d := 3, N := 2, sigFundLo := 16070507209507, sigFundHi := 19806975105073, sigAdjLo := 40019415318252, sigAdjHi := 40019415318253, eGlLo := 79227900400289, eGlHi := 79227900420290, rBreakLo := 3959473159226, rBreakHi := 3959473160227, rFundLo := 3999999998990, rFundHi := 4930018660110, remLeadHi := 1, deltaSlabHi := 20001, scrUbHi := 158455801040579 },
+  { name := "d3_su3_b1e-4", d := 3, N := 3, sigFundLo := 7510821202999, sigFundHi := 12100703796975, sigAdjLo := 24083630113038, sigAdjHi := 24083630113039, eGlLo := 48402271243271, eGlHi := 48407779447373, rBreakLo := 4019516245357, rBreakHi := 4019973668436, rFundLo := 3999955048513, rFundHi := 6445071469422, remLeadHi := 4960251497, deltaSlabHi := 544090987, scrUbHi := 96807630372590 },
+  { name := "d3_su3_b1e-6", d := 3, N := 3, sigFundLo := 12116009264325, sigFundHi := 16705882232528, sigAdjLo := 33293981484953, sigAdjHi := 33293981484954, eGlLo := 66823526930017, eGlHi := 66823528846825, rBreakLo := 4014150543107, rBreakHi := 4014150658252, rFundLo := 3999999880276, rFundHi := 5515308497129, remLeadHi := 50, deltaSlabHi := 2000093, scrUbHi := 133647077860217 },
+  { name := "d3_su3_b1e-8", d := 3, N := 3, sigFundLo := 16721179629063, sigFundHi := 21311052501016, sigAdjLo := 42504321966929, sigAdjHi := 42504321966930, eGlLo := 85244209984060, eGlHi := 85244210003228, rBreakLo := 4011084333982, rBreakHi := 4011084334885, rFundLo := 3999999999061, rFundHi := 5097978246408, remLeadHi := 1, deltaSlabHi := 20001, scrUbHi := 170488420208122 },
+  { name := "d3_su4_b1e-4", d := 3, N := 4, sigFundLo := 7759983660729, sigFundHi := 12676076274955, sigAdjLo := 25287614028375, sigAdjHi := 25287614028376, eGlLo := 50700797157460, eGlHi := 50710726445286, rBreakLo := 4009931273117, rBreakHi := 4010716581516, rFundLo := 3999723262760, rFundHi := 6534901188249, remLeadHi := 6400773527, deltaSlabHi := 3514101567, scrUbHi := 101410610197999 },
+  { name := "d3_su4_b1e-7", d := 3, N := 4, sigFundLo := 14667738940369, sigFundHi := 19583831553759, sigAdjLo := 39103124586378, sigAdjHi := 39103124586379, eGlLo := 78335326015031, eGlHi := 78335326215033, rBreakLo := 4006601868451, rBreakHi := 4006601878681, rFundLo := 3999999989787, rFundHi := 5340654516249, remLeadHi := 1, deltaSlabHi := 200001, scrUbHi := 156670654430065 },
+  { name := "d4_su2_b1e-5", d := 4, N := 2, sigFundLo := 8520336592858, sigFundHi := 12899219826099, sigAdjLo := 26203904760294, sigAdjHi := 26203904760295, eGlLo := 51596857539115, eGlHi := 51596895956587, rBreakLo := 3938104493288, rBreakHi := 3938107425484, rFundLo := 3999998312666, rFundHi := 6055734464744, remLeadHi := 16652067, deltaSlabHi := 21765499, scrUbHi := 103194278608755 },
+  { name := "d4_su2_b1e-7", d := 4, N := 2, sigFundLo := 13125506778864, sigFundHi := 17504390012079, sigAdjLo := 35414245132264, sigAdjHi := 35414245132265, eGlLo := 70017559848304, eGlHi := 70017560048314, rBreakLo := 3954203151121, rBreakHi := 3954203162418, rFundLo := 3999999988573, rFundHi := 5334465268882, remLeadHi := 1, deltaSlabHi := 200009, scrUbHi := 140035125296626 },
+  { name := "d4_su2_b1e-10", d := 4, N := 2, sigFundLo := 20033262057599, sigFundHi := 24412145291061, sigAdjLo := 49229755690228, sigAdjHi := 49229755690229, eGlLo := 97648581164041, eGlHi := 97648581164242, rBreakLo := 3967055281707, rBreakHi := 3967055281716, rFundLo := 3999999999991, rFundHi := 4874322558328, remLeadHi := 1, deltaSlabHi := 201, scrUbHi := 195297162333683 },
+  { name := "d4_su3_b1e-5", d := 4, N := 3, sigFundLo := 9075930214947, sigFundHi := 14403296389535, sigAdjLo := 28688810298965, sigAdjHi := 28688810298966, eGlLo := 57613153600762, eGlHi := 57613320012787, rBreakLo := 4016419851529, rBreakHi := 4016431452710, rFundLo := 3999997781245, rFundHi := 6347924526558, remLeadHi := 135278836, deltaSlabHi := 31957882, scrUbHi := 115226891116268 },
+  { name := "d4_su3_b1e-7", d := 4, N := 3, sigFundLo := 13681102952093, sigFundHi := 19008467400522, sigAdjLo := 37899151770941, sigAdjHi := 37899151770942, eGlLo := 76033869402074, eGlHi := 76033869593753, rBreakLo := 4012431194324, rBreakHi := 4012431204440, rFundLo := 3999999989477, rFundHi := 5557583322047, remLeadHi := 2, deltaSlabHi := 200010, scrUbHi := 152067744404170 },
+  { name := "d4_su3_b1e-10", d := 4, N := 3, sigFundLo := 20588858250041, sigFundHi := 25916222687829, sigAdjLo := 51714662340005, sigAdjHi := 51714662340006, eGlLo := 103664890751113, eGlHi := 103664890751305, rBreakLo := 4009110223694, rBreakHi := 4009110223702, rFundLo := 3999999999992, rFundHi := 5034999488187, remLeadHi := 1, deltaSlabHi := 201, scrUbHi := 207329781507827 },
+  { name := "d4_su4_b1e-5", d := 4, N := 4, sigFundLo := 9320876609486, sigFundHi := 14978661367771, sigAdjLo := 29892784214401, sigAdjHi := 29892784214402, eGlLo := 59914521593668, eGlHi := 59914826033092, rBreakLo := 4008627711887, rBreakHi := 4008648080645, rFundLo := 3999991729740, rFundHi := 6428024803174, remLeadHi := 180545714, deltaSlabHi := 123885084, scrUbHi := 119829810942158 },
+  { name := "d4_su4_b1e-8", d := 4, N := 4, sigFundLo := 16228631888483, sigFundHi := 21886416646753, sigAdjLo := 43708294772366, sigAdjHi := 43708294772367, eGlLo := 87545666567008, eGlHi := 87545666587009, rBreakLo := 4005906294123, rBreakHi := 4005906295039, rFundLo := 3999999999086, rFundHi := 5394519216937, remLeadHi := 1, deltaSlabHi := 20001, scrUbHi := 175091333694017 },
+  { name := "d5_su2_b1e-6", d := 5, N := 2, sigFundLo := 10409647938041, sigFundHi := 15201804919085, sigAdjLo := 30809074946276, sigAdjHi := 30809074946277, eGlLo := 60807213780016, eGlHi := 60807219716691, rBreakLo := 3947357321571, rBreakHi := 3947357706957, rFundLo := 3999999612130, rFundHi := 5841429035701, remLeadHi := 40354, deltaSlabHi := 5896339, scrUbHi := 121614523352674 },
+  { name := "d5_su2_b1e-8", d := 5, N := 2, sigFundLo := 15014805328822, sigFundHi := 19806975105073, sigAdjLo := 40019415318252, sigAdjHi := 40019415318253, eGlLo := 79227900400284, eGlHi := 79227900420290, rBreakLo := 3959473159226, rBreakHi := 3959473160227, rFundLo := 3999999998989, rFundHi := 5276651856965, remLeadHi := 1, deltaSlabHi := 20005, scrUbHi := 158455801680579 },
+  { name := "d5_su3_b1e-6", d := 5, N := 3, sigFundLo := 10891450682910, sigFundHi := 16705882232528, sigAdjLo := 33293981484953, sigAdjHi := 33293981484954, eGlLo := 66821947186208, eGlHi := 66823529438371, rBreakLo := 4014055646448, rBreakHi := 4014150693787, rFundLo := 3999905318145, rFundHi := 6135411285774, remLeadHi := 591596, deltaSlabHi := 1582995517, scrUbHi := 133647141860217 },
+  { name := "d5_su3_b1e-8", d := 5, N := 3, sigFundLo := 15495970455287, sigFundHi := 21311052501016, sigAdjLo := 42504321966929, sigAdjHi := 42504321966930, eGlLo := 85244209982491, eGlHi := 85244210003228, rBreakLo := 4011084333909, rBreakHi := 4011084334885, rFundLo := 3999999998987, rFundHi := 5501056564944, remLeadHi := 1, deltaSlabHi := 21570, scrUbHi := 170488420848122 }
 ]
 
 theorem all_20_certs_count : allCerts.length = 20 := rfl
+theorem su2_count_is_8 : (allCerts.filter (fun c => c.N == 2)).length = 8 := by decide
+theorem sun_count_is_12 : (allCerts.filter (fun c => c.N >= 3)).length = 12 := by decide
+theorem all_20_certs_valid : allCerts.all certValid = true := by decide
 
-theorem all_20_certs_valid : allCerts.all certValid = true := by
-  decide
+end YMAdjointStringBreakingV2
 
-end YMAdjointStringBreaking
-
-#print axioms YMAdjointStringBreaking.lollipop_slab_four_floor
-#print axioms YMAdjointStringBreaking.tube_floor_sum
-#print axioms YMAdjointStringBreaking.noncube_surface_eight_floor_multi_slab
-#print axioms YMAdjointStringBreaking.noncube_surface_eight_floor_lollipop
-#print axioms YMAdjointStringBreaking.noncube_surface_eight_floor_wide_slab
-#print axioms YMAdjointStringBreaking.noncube_surface_eight_floor_extra_spatial
-#print axioms YMAdjointStringBreaking.noncube_surface_eight_floor_shifted_cube
-#print axioms YMAdjointStringBreaking.g0_cancellation_su2
-#print axioms YMAdjointStringBreaking.g0_cancellation_sun
-#print axioms YMAdjointStringBreaking.all_20_certs_count
-#print axioms YMAdjointStringBreaking.all_20_certs_valid
+#print axioms YMAdjointStringBreakingV2.entropy_double_count
+#print axioms YMAdjointStringBreakingV2.lollipop_slab_four_floor
+#print axioms YMAdjointStringBreakingV2.tube_floor_sum
+#print axioms YMAdjointStringBreakingV2.winding_tube_floor
+#print axioms YMAdjointStringBreakingV2.all_coupling_screening_coeff_k
+#print axioms YMAdjointStringBreakingV2.n6_decomposition_d3
+#print axioms YMAdjointStringBreakingV2.n6_decomposition_d4
+#print axioms YMAdjointStringBreakingV2.n6_decomposition_d5
+#print axioms YMAdjointStringBreakingV2.noncube_surface_eight_floor_multi_slab
+#print axioms YMAdjointStringBreakingV2.noncube_surface_eight_floor_lollipop
+#print axioms YMAdjointStringBreakingV2.noncube_surface_eight_floor_wide_slab
+#print axioms YMAdjointStringBreakingV2.noncube_incidence_pair_bound
+#print axioms YMAdjointStringBreakingV2.noncube_surface_eight_floor_extra_spatial
+#print axioms YMAdjointStringBreakingV2.noncube_surface_eight_floor_shifted_cube
+#print axioms YMAdjointStringBreakingV2.g0_cancellation_su2
+#print axioms YMAdjointStringBreakingV2.g0_cancellation_sun
+#print axioms YMAdjointStringBreakingV2.crossover_su2_below_one
+#print axioms YMAdjointStringBreakingV2.crossover_sun_above_one_k
+#print axioms YMAdjointStringBreakingV2.all_20_certs_count
+#print axioms YMAdjointStringBreakingV2.su2_count_is_8
+#print axioms YMAdjointStringBreakingV2.sun_count_is_12
+#print axioms YMAdjointStringBreakingV2.all_20_certs_valid
