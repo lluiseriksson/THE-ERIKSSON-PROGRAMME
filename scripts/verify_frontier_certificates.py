@@ -8093,7 +8093,8 @@ def run_all_certificates() -> dict[str, object]:
     s6_pins = verify_sprint6_constructive_pins()
     s7_pins = verify_sprint7_v2_corrected_pins()
     s8_pins = verify_sprint8_ym_gems_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins}
+    s9_pins = verify_sprint9_ym_gems_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins}
 
 
 
@@ -8280,6 +8281,22 @@ def verify_sprint8_ym_gems_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 8 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint8_modules": len(pinned), "all_sha256_match": True}
+
+
+def verify_sprint9_ym_gems_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 9 constructive 0-Classical.choice YM/D4/Atiyah-Bott/Abrikosov-GL modules (+108t)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-04870B94PV9WNR2F__AbrikosovLandau.lean": "f9062d823301b2743ecae055efec5288b2bc9668291c99a263d791675884505a",
+        "FrontierLean/AIRR/YM_ARR-2026-04AQ8AQ16G9KWR1W__Vortex.lean": "5ce3688000ec4c62c8f857b18e448fe588bc1dcd034785b431edfb1f2dd88e06",
+        "FrontierLean/AIRR/YM_ARR-2026-4QXBFER5338X7V5N__D4TrialityDualityAndSymanzikDichotomy.lean": "fc9e9c2d0d5dd58a5c0ac28bd80ea311e2b534c18040e3b652a9a9977fd41c93",
+        "FrontierLean/AIRR/YM_ARR-2026-5CPD22QD1F8HD8TH__Abrikosov.lean": "20b5970514b15d5f1cb25c3be45c5287fed2947820bf572bbd977bd22f57dd1d",
+        "FrontierLean/AIRR/YM_ARR-2026-5KKFCKWG2S8CA9SB__SphereAtiyahBottFreezing.lean": "eb4851b848b9c7445c4ae5be20bc723e260c337480cbe07e539170306d2bed80"
+    }
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 9 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint9_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
