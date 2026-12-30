@@ -10,10 +10,11 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ## 0. Active Dec 20-28 4D Balaban RG, STAPLE-POP/SDCT, Luscher Admissibility & Ginzburg-Landau Series (63 active working papers)
 
-Dynamically scanned from the sovereign AIRR registry (`2026-12-30`, `644` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
+Dynamically scanned from the sovereign AIRR registry (`2026-12-30`, `648` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
 
 | Series | Date | AIRR Record | Lean Files | Title |
 |---|---|---|---:|---|
+| YM/LGT | 2026-12-30 | [`ARR-2026-6P3ND99XHZ8X7VZB`](https://airr.science/papers/ARR-2026-6P3ND99XHZ8X7VZB/) (v3) | 8 | Global minimality and rigidity of planar type-I vortices in every degree |
 | YM/LGT | 2026-12-30 | [`ARR-2026-4YCG5SA1MT9FF94A`](https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/) (v3) | 9 | Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization |
 | YM/LGT | 2026-12-29 | [`ARR-2026-5Y6VS2AD8T924BYJ`](https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/) (v2) | 2 | Exact Adjoint String Breaking, Chromomagnetic Gluelump Mass Enclosures, and Zero-N-ality Perimeter-Law Screening in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
 | YM/LGT | 2026-12-28 | [`ARR-2026-7Q0QKC6WC58YMAN6`](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/) (v2) | 2 | Exact Four-Plaquette Tube Floor, Reflection-Positive Variational Upper Bounds, and Certified Two-Sided Enclosures for the Glueball Mass Gap, String Tension, and Mass-to-Tension Ratio m_G / sigma_fund in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
@@ -35,7 +36,6 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-30`, `644` Lean `
 | YM/LGT | 2026-12-27 | [`ARR-2026-7EAAAW7WP28SQBKR`](https://airr.science/papers/ARR-2026-7EAAAW7WP28SQBKR/) (v2) | 6 | Exact Arrhenius Depth, Permanent Center-Vortex Metastability, and Monotonicity Transition for SU(4) and General SU(N) (N >= 4) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures |
 | GL Vortex | 2026-12-27 | [`ARR-2026-75PRN1ZXW49NYSV9`](https://airr.science/papers/ARR-2026-75PRN1ZXW49NYSV9/) (v1) | 1 | The sharp Morse index bound and the asymptotic index density of planar Ginzburg-Landau vortices |
 | YM/LGT | 2026-12-27 | [`ARR-2026-6R2036YXNR8TZBDX`](https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/) (v2) | 14 | Exact L^infinity Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows |
-| YM/LGT | 2026-12-27 | [`ARR-2026-6P3ND99XHZ8X7VZB`](https://airr.science/papers/ARR-2026-6P3ND99XHZ8X7VZB/) (v2) | 4 | Global minimality and rigidity of planar type-I vortices in every degree |
 | YM/LGT | 2026-12-27 | [`ARR-2026-5X2JNZ6J7F9XW9SB`](https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/) (v2) | 6 | Spinodal Universality Dichotomy and Sharp 8-Dimensional Spectral-Gap vs. Log-Sobolev Separation for Higher-Rank SU(N) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures |
 | YM/LGT | 2026-12-27 | [`ARR-2026-1J66B9WCZJ9CHVJS`](https://airr.science/papers/ARR-2026-1J66B9WCZJ9CHVJS/) (v2) | 3 | The Wilson area law at strong coupling in four dimensions |
 | M4 #23v2 | 2026-12-26 | [`ARR-2026-7XNTC0PFWA8M2RNP`](https://airr.science/papers/ARR-2026-7XNTC0PFWA8M2RNP/) (v1) | 2 | Exact Multi-Trace Schwinger-Dyson Geometry, Center-Symmetry Bootstrap Obstructions, Steiner-Deltoid Positivity, and Certified Non-Perturbative Bounds for d-Dimensional SU(N) Lattice Yang-Mills Theory |
