@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4215,
+  "total_modules": 4218,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 400,
-  "total_theorems": 19009,
+  "airr_modules": 403,
+  "total_theorems": 19031,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -3287,6 +3287,28 @@
       "url": "https://airr.science/papers/ARR-2026-52WR5Y63MS9YY9BQ/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-54WT88SSRR9W7TRD__Counting22.lean",
+      "ok": true,
+      "theorem_count": 2,
+      "bytes": 7868,
+      "kind": "airr",
+      "source_id": "ARR-2026-54WT88SSRR9W7TRD",
+      "tag": "M4-22-Counting",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-54WT88SSRR9W7TRD/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-54WT88SSRR9W7TRD__GramObstruction22.lean",
+      "ok": true,
+      "theorem_count": 4,
+      "bytes": 7856,
+      "kind": "airr",
+      "source_id": "ARR-2026-54WT88SSRR9W7TRD",
+      "tag": "M4-22-Gram",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-54WT88SSRR9W7TRD/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-55X19FT8DA8ZF8V2__MesonScreeningCerts.lean",
       "ok": true,
       "theorem_count": 7,
@@ -3787,6 +3809,17 @@
       "url": "https://airr.science/papers/ARR-2026-6B99M5B5GM89WV1B/"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-6EBT5PYQFM9G5B78__MassGapLadder61.lean",
+      "ok": true,
+      "theorem_count": 8,
+      "bytes": 11667,
+      "kind": "airr",
+      "source_id": "ARR-2026-6EBT5PYQFM9G5B78",
+      "tag": "M4-61",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-6EBT5PYQFM9G5B78/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6FDB8R1DZA9E19Q5__CoreAlgebra.lean",
       "ok": true,
       "theorem_count": 36,
@@ -3856,14 +3889,14 @@
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6P3ND99XHZ8X7VZB__GLTypeIVortexV2.lean",
       "ok": true,
-      "theorem_count": 18,
-      "bytes": 23123,
+      "theorem_count": 26,
+      "bytes": 17901,
       "kind": "airr",
       "source_id": "ARR-2026-6P3ND99XHZ8X7VZB",
-      "tag": "GL-TypeI-v2",
-      "date": "2026-12-27",
+      "tag": "GL-TypeI-v3",
+      "date": "2026-12-30",
       "url": "https://airr.science/papers/ARR-2026-6P3ND99XHZ8X7VZB/",
-      "version": "v2"
+      "version": "v3"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-6P97G43MZE9AARZS__NikiforovKyFan.lean",
@@ -46423,5 +46456,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6803
+  "airr_theorems": 6825
 }
