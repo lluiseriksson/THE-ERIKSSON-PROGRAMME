@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-30T05:43:19Z",
+  "updated_utc": "2026-12-30T11:38:51Z",
   "date": "2026-12-30",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -62,7 +62,7 @@
     "bibliography_withdrawn_entries": 17,
     "bibliography_v2_plus_entries": 141,
     "dec20_28_active_ym_papers": 63,
-    "dec20_28_active_ym_lean_files": 644
+    "dec20_28_active_ym_lean_files": 648
   },
   "quantitative_frontier_records": {
     "d4_o_a2_so4_isotropy_residual": "0 across all 4^6 = 4096 BCH tensor components (vs Z^4 1/24); Sym-Chair 20.6x equal-R isotropy & Sym-Rhombus 49x O(k^6) crush (Cycle #10)",
@@ -90,7 +90,7 @@
     "color0_zero_seed_w1_dobrushin_su2_to_su20_and_allN": "19 consecutive strictly OS-RP gauge groups SU(2..20) > Douglas-Kazakov 1/pi^2 zero-seed, uniform All-N C_0 = 1.883 < 1.90 (N >= 50) & 1.995 < 2.00 (N >= 20), and Dual-Gauge BBG SU(3) Wilson OS-RP beta = 0.66250 (Cycle #28)",
     "ym2d_dyadic_rg_linear_exponent_lsi_cycle34": "ARR-2026-4YCG5SA1MT9FF94A (ym2d-dyadic-rg-lsi, 8.75/10, 0 UMOs, 47 Lean 4.36.0 thms): collapses 2D Wilson lattice Yang-Mills all-coupling LSI exponent from exp(C_G beta^2 log(2+|beta|)) to linear exp(C_G(1+|beta|))",
     "dec20_25_balaban_4d_small_large_field_and_staple_pop_sdct": "27 new dual-audited 0-UMO ARR-2026 YM/LGT/Balaban records (427 Lean 4.36.0 source files on airr.science): 4D Balaban M3A small/large fields ARR-2026-0VNWT0K8P484RB3D (148 Lean files), Wall 1Y gauge-invariant Peierls & arbitrary-period pressure for all beta>0 ARR-2026-5PEVFZZK799D3REQ (78 files), Wall 1X iterated axial reblocking with sources at every scale ARR-2026-1N7XHKF39K82NRHS (77 files), Wall 1W exact axial reblocking ARR-2026-2GCJFSBJ5W9GXV2Y (70 files), 4D straight Wilson decimation capacity ARR-2026-6Z1TSA8QG39P9R9W (16g in (4.04369, 4.04370) uniformly in N); STAPLE-POP M4 #69 ARR-2026-2QZ5CJKG668HA8X2 (u*Gamma_1 < (sqrt(37)-5)/12: 1.85x-4x 4D SU(N) mass-gap expansion + Sp(n)/SO(N)), dimension-free SDCT M4 #50-#51 ARR-2026-2S9QXQ9W1499JS8D & ARR-2026-0F4CS7BXKB8FA9Q7 (SU(N)/SO(N)/Sp(n)/G2 with 0 Weyl moments & 0 exp(N^2) factors), M4 #57/#58/#62 Schatten-1/trace-reflection/Householder ladders, sharp 4D SU(3) ten-link floor ARR-2026-3JJHXZCB4A9PT89F, M4 #44 D>=4 non-Abelian gap, M4 #31v2-#32v2 fermion RP (rooted staggered/Wilson/twisted-mass/5D domain-wall), M4 #29 bipartite string tensions, and M4 #34 zero-curvature single-exp 2D YM LSI",
-    "dec20_28_balaban_staple_pop_sdct_luscher_gl": "63 active genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers (644 Lean 4.36.0 files in the sovereign AIRR registry; withdrawn ARR-2026-0F4CS7BXKB8FA9Q7 superseded by ARR-2026-3X2SC68X4W9FGSSK; P0-quarantined ARR-2026-6R2036YXNR8TZBDX superseded by ARR-2026-7QNA0Q1X7N9FQBNT). Highlights: ARR-2026-4283ZV4YM08GERT5 (SU-T0-M1P M4 #66v2), ARR-2026-75PRN1ZXW49NYSV9 (planar GL vortex Morse index), ARR-2026-6EBT5PYQFM9G5B78 (Coupled Covariance Ladders M4 #61v2), ARR-2026-54WT88SSRR9W7TRD (Link RP Obstructions M4 #22v2), ARR-2026-0JC6S3X42S873R91 (Luscher SU(N) admissibility M4 #16v2), ARR-2026-0VNWT0K8P484RB3D (M3A Balaban 148 Lean files), ARR-2026-5PEVFZZK799D3REQ (Wall 1Y Peierls), ARR-2026-2QZ5CJKG668HA8X2 (STAPLE-POP M4 #69)."
+    "dec20_28_balaban_staple_pop_sdct_luscher_gl": "63 active genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers (648 Lean 4.36.0 files in the sovereign AIRR registry; withdrawn ARR-2026-0F4CS7BXKB8FA9Q7 superseded by ARR-2026-3X2SC68X4W9FGSSK; P0-quarantined ARR-2026-6R2036YXNR8TZBDX superseded by ARR-2026-7QNA0Q1X7N9FQBNT). Highlights: ARR-2026-4283ZV4YM08GERT5 (SU-T0-M1P M4 #66v2), ARR-2026-75PRN1ZXW49NYSV9 (planar GL vortex Morse index), ARR-2026-6EBT5PYQFM9G5B78 (Coupled Covariance Ladders M4 #61v2), ARR-2026-54WT88SSRR9W7TRD (Link RP Obstructions M4 #22v2), ARR-2026-0JC6S3X42S873R91 (Luscher SU(N) admissibility M4 #16v2), ARR-2026-0VNWT0K8P484RB3D (M3A Balaban 148 Lean files), ARR-2026-5PEVFZZK799D3REQ (Wall 1Y Peierls), ARR-2026-2QZ5CJKG668HA8X2 (STAPLE-POP M4 #69)."
   },
   "open_barriers_remaining": [
     "Intermediate-coupling window between constructive weak-coupling 4D Balaban stability (Wall 1A-1C 8.90/10, k-step axial RG 8.20/10, M4 #10 8.315/10, Cycle #28 zero-margin direct OS-RP 4.22e-9 & L=20 D4_Qsym 6.38e-5) and the Color-0 W1-Dobrushin / 4D strong-coupling mass-gap basin (19 consecutive groups SU(2..20) > 1/pi^2, All-N C_0 = 1.883, BBG SU(3) 0.66250, 4D Wilson Area Law 8.40/10).",
