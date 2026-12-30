@@ -8096,7 +8096,8 @@ def run_all_certificates() -> dict[str, object]:
     s9_pins = verify_sprint9_ym_gems_pins()
     s10_pins = verify_sprint10_ym_gems_pins()
     s11_pins = verify_sprint11_ym_gems_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins}
+    s12_pins = verify_sprint12_v3_and_m4_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins}
 
 
 
@@ -8202,7 +8203,7 @@ def verify_sprint4_constructive_pins() -> dict[str, object]:
         "FrontierLean/AIRR/YM_ARR-2026-2N7NYBSWYX9FB9CR__PoincareVarLadder64.lean": "fdc908235e4c1b60a3ede471edfdd66984f270c5c28a72a8178d285c99b8ebc1",
         "FrontierLean/AIRR/YM_ARR-2026-2QZ5CJKG668HA8X2__STAPLEPOP69.lean": "125049f2dc63f34cf3d6d81c12a41866bbbceb70243a121a697c89ce27892ca9",
         "FrontierLean/AIRR/YM_ARR-2026-2XHHYXW6PV82M86Y__ZeroUdagL2Fusion63.lean": "5f9c79328fbf383474fe2c5afbd16729ef16996191d5110713384509d3e39877",
-        "FrontierLean/AIRR/YM_ARR-2026-6P3ND99XHZ8X7VZB__GLTypeIVortexV2.lean": "ac6bde5cca0d8f8ec12cde766af41da56033b6c7b56c4ddbb22b759fc3d3b740",
+        "FrontierLean/AIRR/YM_ARR-2026-6P3ND99XHZ8X7VZB__GLTypeIVortexV2.lean": "d3288f9a8dd2638b18a298324b8466ecc48746f4ec96cbad4d592256dd21832a",  # upgraded v2 -> v3 in Sprint 12 (+8t, Astra 9.3/10)
         "FrontierLean/AIRR/YM_ARR-2026-75PRN1ZXW49NYSV9__GLVortexMorse.lean": "255b7d3f550e51e3b389d77c20c626446c960fc13a71ac6b00792e76682ea595"
 }
     for rel, expected in pinned.items():
@@ -8325,6 +8326,21 @@ def verify_sprint11_ym_gems_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 11 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint11_modules": len(pinned), "all_sha256_match": True}
+
+
+def verify_sprint12_v3_and_m4_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 12 (GL-TypeI-v3 upgrade +8t & constructive M4-61/M4-22 +14t, 0 Classical.choice)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-54WT88SSRR9W7TRD__Counting22.lean": "3c8106e2c876ccf13799f9fddb1797b6d93981919a49e0891d2f58f4f6abc06f",
+        "FrontierLean/AIRR/YM_ARR-2026-54WT88SSRR9W7TRD__GramObstruction22.lean": "711cfa8054e0c865efb79ae82e9c46290d329b4c57c4d29e71d59bd1fbd0aeed",
+        "FrontierLean/AIRR/YM_ARR-2026-6EBT5PYQFM9G5B78__MassGapLadder61.lean": "14e54ae84b9e3f37e658c8848882d2c202c042da5161d624856c7d679b8038d6",
+        "FrontierLean/AIRR/YM_ARR-2026-6P3ND99XHZ8X7VZB__GLTypeIVortexV2.lean": "d3288f9a8dd2638b18a298324b8466ecc48746f4ec96cbad4d592256dd21832a"
+    }
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 12 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint12_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
