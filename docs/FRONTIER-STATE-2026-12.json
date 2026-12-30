@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-30T11:38:51Z",
+  "updated_utc": "2026-12-30T23:57:29Z",
   "date": "2026-12-30",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
@@ -13,7 +13,7 @@
     "constructive_rg_programme_frontier": {
       "historical_archive_shorthand_2026_11_25": "~0.1%",
       "active_frontier_shorthand_2026_12_02": "~2.0% (1.5%-2.5%) constructive-RG frontier",
-      "basis": "Audited 2026-12-28 state: 4215 CI-verified Lean 4.36.0 modules (19,031 zero-Classical.choice theorems): 3,780 bridges (3,462 legacy D4DiscreteDiscrete* arithmetic bridges + 191 other D4Discrete* + 127 structural D4*; 11,790 thms), 35 standalone YM repos (416 thms), and 403 audited AIRR certs (6,825 thms: 283 active genuine YM/LGT, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn), plus AST-pure zero-float CERT-1..400 (c195dfb71533aa62), 585 bibliography entries (568 active, 17 withdrawn retained for provenance, 141 v2+), and 63 active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers. Automated multi-model scores (ARR-ASSESS-2.0 / ARR-SCREEN-1.0) are not peer review.",
+      "basis": "Audited 2026-12-28 state: 4218 CI-verified Lean 4.36.0 modules (19,031 zero-Classical.choice theorems): 3,780 bridges (3,462 legacy D4DiscreteDiscrete* arithmetic bridges + 191 other D4Discrete* + 127 structural D4*; 11,790 thms), 35 standalone YM repos (416 thms), and 403 audited AIRR certs (6,825 thms: 283 active genuine YM/LGT, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn), plus AST-pure zero-float CERT-1..400 (c195dfb71533aa62), 585 bibliography entries (568 active, 17 withdrawn retained for provenance, 143 v2+), and 63 active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers. Automated multi-model scores (ARR-ASSESS-2.0 / ARR-SCREEN-1.0) are not peer review.",
       "active_frontier_shorthand_current": "~2.0% (1.5%-2.5%) strict constructive-RG frontier baseline",
       "informal_lattice_rg_scaffolding_estimate": "~10%-12% informal author estimate of formalizing the lattice/RG scaffolding (distinct from the stricter ~1.5%-2.5% constructive-frontier baseline and 0% / OPEN M4-M5 Clay continuum theorem)"
     }
@@ -57,10 +57,10 @@
     "airr_certs_legacy_non_ym_contamination_theorems": 2193,
     "airr_certs_withdrawn_in_arr": 10,
     "airr_certs_withdrawn_in_arr_theorems": 169,
-    "airr_certs_stale_v2_plus_in_arr": 24,
+    "airr_certs_stale_v2_plus_in_arr": 25,
     "bibliography_active_entries": 568,
     "bibliography_withdrawn_entries": 17,
-    "bibliography_v2_plus_entries": 141,
+    "bibliography_v2_plus_entries": 143,
     "dec20_28_active_ym_papers": 63,
     "dec20_28_active_ym_lean_files": 648
   },
@@ -622,7 +622,8 @@
       "ARR-2026-6TP1Y9GH0F9FKVQ7",
       "ARR-2026-6YX4SVNST39FWRP4",
       "ARR-2026-7174GCEW2D8S4TWA",
-      "ARR-2026-73D425HND38APBST"
+      "ARR-2026-73D425HND38APBST",
+      "{'path': 'FrontierLean/AIRR/YM_ARR-2026-6P3ND99XHZ8X7VZB__GLTypeIVortexV2.lean', 'source_id': 'ARR-2026-6P3ND99XHZ8X7VZB', 'old_version': 'v2', 'new_version': 'v3', 'old_theorems': 18, 'new_theorems': 26, 'delta_theorems': 8, 'old_sha256': 'ac6bde5cca0d8f8ec12cde766af41da56033b6c7b56c4ddbb22b759fc3d3b740', 'new_sha256': 'd3288f9a8dd2638b18a298324b8466ecc48746f4ec96cbad4d592256dd21832a'}"
     ],
     "withdrawn_in_frontier_lean_ids": [
       "ARR-2026-2Y1DWGTNGJ8VBBPR",
@@ -658,7 +659,7 @@
     "superseded_dec20_plus_map": {
       "ARR-2026-0F4CS7BXKB8FA9Q7": "ARR-2026-3X2SC68X4W9FGSSK"
     },
-    "builder_latest_utc": "2026-12-29T20:07:52Z",
+    "builder_latest_utc": "2026-12-30T23:55:32Z",
     "id_regex_forward_compatible": "(?:AIRR|ARR)-\\d{4}-[0-9A-HJKMNP-TV-Z]{16}"
   },
   "builder_v2_sprint1": {
