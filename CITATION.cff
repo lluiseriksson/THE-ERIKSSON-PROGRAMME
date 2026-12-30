@@ -25,7 +25,7 @@ abstract: >-
   80 legacy non-YM contamination, 10 withdrawn in the AIRR
   registry). BIBLIOGRAPHY.bib indexes 585 entries (568
   active, 17 withdrawn retained for provenance with
-  superseding links, 138 upgraded v2+), including 63
+  superseding links, 141 upgraded v2+), including 63
   active Dec 20-28 YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers;
   legacy numbered tags through YM-302 (ARR-2026-3AJVNN15NJ9EKRH7) include non-YM
   pure-math records flagged in the 2026-12-28 audit. Automated multi-model
@@ -47,7 +47,7 @@ keywords:
   - "AIRR.SCIENCE"
 license: "AGPL-3.0-or-later"
 version: "2.0.0-frontier"
-date-released: "2026-12-29"
+date-released: "2026-12-30"
 references:
   - type: article
     title: "The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0)"
