@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-29` · **Total bibliography entries:** **585** (`568` active + `17` withdrawn retained for provenance; `138` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-30` · **Total bibliography entries:** **585** (`568` active + `17` withdrawn retained for provenance; `141` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -10,10 +10,11 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ## 0. Active Dec 20-28 4D Balaban RG, STAPLE-POP/SDCT, Luscher Admissibility & Ginzburg-Landau Series (63 active working papers)
 
-Dynamically scanned from the sovereign AIRR registry (`2026-12-29`, `641` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
+Dynamically scanned from the sovereign AIRR registry (`2026-12-30`, `644` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
 
 | Series | Date | AIRR Record | Lean Files | Title |
 |---|---|---|---:|---|
+| YM/LGT | 2026-12-30 | [`ARR-2026-4YCG5SA1MT9FF94A`](https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/) (v3) | 9 | Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization |
 | YM/LGT | 2026-12-29 | [`ARR-2026-5Y6VS2AD8T924BYJ`](https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/) (v2) | 2 | Exact Adjoint String Breaking, Chromomagnetic Gluelump Mass Enclosures, and Zero-N-ality Perimeter-Law Screening in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
 | YM/LGT | 2026-12-28 | [`ARR-2026-7Q0QKC6WC58YMAN6`](https://airr.science/papers/ARR-2026-7Q0QKC6WC58YMAN6/) (v2) | 2 | Exact Four-Plaquette Tube Floor, Reflection-Positive Variational Upper Bounds, and Certified Two-Sided Enclosures for the Glueball Mass Gap, String Tension, and Mass-to-Tension Ratio m_G / sigma_fund in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
 | M4 #25 | 2026-12-28 | [`ARR-2026-6TP1Y9GH0F9FKVQ7`](https://airr.science/papers/ARR-2026-6TP1Y9GH0F9FKVQ7/) (v2) | 4 | Gauge-Invariant O'Neill Curvature, Covariant Green's Function Bounds, and Non-Abelian Bakry-Emery Thresholds Beyond 1/(8d) for Lattice Yang-Mills Theory |
@@ -36,7 +37,6 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-29`, `641` Lean `
 | YM/LGT | 2026-12-27 | [`ARR-2026-6R2036YXNR8TZBDX`](https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/) (v2) | 14 | Exact L^infinity Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows |
 | YM/LGT | 2026-12-27 | [`ARR-2026-6P3ND99XHZ8X7VZB`](https://airr.science/papers/ARR-2026-6P3ND99XHZ8X7VZB/) (v2) | 4 | Global minimality and rigidity of planar type-I vortices in every degree |
 | YM/LGT | 2026-12-27 | [`ARR-2026-5X2JNZ6J7F9XW9SB`](https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/) (v2) | 6 | Spinodal Universality Dichotomy and Sharp 8-Dimensional Spectral-Gap vs. Log-Sobolev Separation for Higher-Rank SU(N) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures |
-| YM/LGT | 2026-12-27 | [`ARR-2026-4YCG5SA1MT9FF94A`](https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/) (v2) | 6 | Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization |
 | YM/LGT | 2026-12-27 | [`ARR-2026-1J66B9WCZJ9CHVJS`](https://airr.science/papers/ARR-2026-1J66B9WCZJ9CHVJS/) (v2) | 3 | The Wilson area law at strong coupling in four dimensions |
 | M4 #23v2 | 2026-12-26 | [`ARR-2026-7XNTC0PFWA8M2RNP`](https://airr.science/papers/ARR-2026-7XNTC0PFWA8M2RNP/) (v1) | 2 | Exact Multi-Trace Schwinger-Dyson Geometry, Center-Symmetry Bootstrap Obstructions, Steiner-Deltoid Positivity, and Certified Non-Perturbative Bounds for d-Dimensional SU(N) Lattice Yang-Mills Theory |
 | M4 #18v2 | 2026-12-26 | [`ARR-2026-7QNA0Q1X7N9FQBNT`](https://airr.science/papers/ARR-2026-7QNA0Q1X7N9FQBNT/) (v1) | 7 | Exact L^ Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows |
@@ -84,7 +84,7 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-29`, `641` Lean `
 - [`ARR-2026-0F4CS7BXKB8FA9Q7`](https://airr.science/papers/ARR-2026-0F4CS7BXKB8FA9Q7/) (2026-12-25, M4 #51) -> superseded by [`ARR-2026-3X2SC68X4W9FGSSK`](https://airr.science/papers/ARR-2026-3X2SC68X4W9FGSSK/): Sharp Commutator-Free Gradient Bounds, Dimension-Free Sp(n) and Centerless G2 SDCT W1 Contraction, and Universal Compact-Group Lattice Yang-Mills Mass Gaps
 
 **P0-quarantined genuine YM certs in `FrontierLean/AIRR/` (`1` modules, `31` thms, pending v2 repair or local refresh):**
-- [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/): P0 V2 (#26044, #26137): Wilson 2D Tori 5 cert endpoints fixed in staged v2
+- [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/) [registry now `v2` 2026-12-30]: P0 V2 (#26044, #26137): Wilson 2D Tori 5 cert endpoints fixed in staged v2
 
 **Legacy tag notice:** Historical numbered tags `YM-255..YM-302` in Section 1 below include pure-math non-YM records flagged during the `2026-12-28` honesty audit (`80` non-YM + `10` withdrawn certs inside `FrontierLean/AIRR/`).
 
