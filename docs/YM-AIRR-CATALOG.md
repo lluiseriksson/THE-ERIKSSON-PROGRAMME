@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-30` · **Total bibliography entries:** **585** (`568` active + `17` withdrawn retained for provenance; `143` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-31` · **Total bibliography entries:** **585** (`568` active + `17` withdrawn retained for provenance; `143` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -10,7 +10,7 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ## 0. Active Dec 20-28 4D Balaban RG, STAPLE-POP/SDCT, Luscher Admissibility & Ginzburg-Landau Series (63 active working papers)
 
-Dynamically scanned from the sovereign AIRR registry (`2026-12-30`, `648` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
+Dynamically scanned from the sovereign AIRR registry (`2026-12-31`, `648` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
 
 | Series | Date | AIRR Record | Lean Files | Title |
 |---|---|---|---:|---|

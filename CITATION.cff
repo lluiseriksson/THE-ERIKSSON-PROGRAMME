@@ -14,13 +14,13 @@ abstract: >-
   The Eriksson Programme combines a pinned Lean 4 (v4.29.0-rc6) / Mathlib
   verified core (YangMillsCore, 8466 jobs, 0 sorry, 0 project axioms,
   standard Lean axioms only) with a standalone Lean 4.36.0 frontier suite
-  (FrontierLean: 4218 modules, 19031 theorems/lemmas with
+  (FrontierLean: 4220 modules, 19074 theorems/lemmas with
   0 sorry, 0 warnings, and 0 Classical.choice; AST-pure zero-float
   CERT-1..400). Honest 2026-12-28 breakdown of FrontierLean:
   3780 bridges (3462 legacy D4DiscreteDiscrete finite arithmetic
   parameter bridges, 191 other D4Discrete bridges, 127 structural D4
   bridges), 35 standalone YM frontier repos (416 theorems),
-  and 403 audited AIRR certificates (283 active genuine
+  and 405 audited AIRR certificates (285 active genuine
   YM/LGT, 1 P0-quarantined YM, 29 borderline math-physics,
   80 legacy non-YM contamination, 10 withdrawn in the AIRR
   registry). BIBLIOGRAPHY.bib indexes 585 entries (568
@@ -47,7 +47,7 @@ keywords:
   - "AIRR.SCIENCE"
 license: "AGPL-3.0-or-later"
 version: "2.0.0-frontier"
-date-released: "2026-12-30"
+date-released: "2026-12-31"
 references:
   - type: article
     title: "The Eriksson Programme (Yang-Mills): Auditable Claim-to-Theorem Manifest, Certified Obstructions, and Continuation Frontier (Release yang-mills-archive-v1.0)"
