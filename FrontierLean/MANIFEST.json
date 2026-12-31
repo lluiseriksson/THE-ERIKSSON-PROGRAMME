@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4221,
+  "total_modules": 4222,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 406,
-  "total_theorems": 19097,
+  "airr_modules": 407,
+  "total_theorems": 19133,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -4100,6 +4100,17 @@
       "tag": "YM",
       "date": "2026-12-19",
       "url": "https://airr.science/papers/ARR-2026-6Y3XNS04D08W0TPN/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-6Z1TSA8QG39P9R9W__WilsonDecim4D.lean",
+      "ok": true,
+      "theorem_count": 36,
+      "bytes": 55307,
+      "kind": "airr",
+      "source_id": "ARR-2026-6Z1TSA8QG39P9R9W",
+      "tag": "Balaban-Decim-4D",
+      "date": "2026-12-21",
+      "url": "https://airr.science/papers/ARR-2026-6Z1TSA8QG39P9R9W/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-70ZXSDSS0W83XR99__Core.lean",
@@ -46489,5 +46500,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6891
+  "airr_theorems": 6927
 }
