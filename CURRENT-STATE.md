@@ -4,9 +4,9 @@
 > archive (`v4.29.0-rc6`, `02fae0ad`, 8466 jobs in [`project-state.json`](project-state.json)),
 > active Yang-Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline,
 > advancing from the frozen 2026-11-25 archival shorthand (`~0.1%`) onto the active
-> **`~2.0%` (`1.5%-2.5%`) constructive-RG frontier**: **`4221/4221` vendored Lean `4.36.0` modules**
-> (`19,097` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`];
-> honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 406 audited AIRR certs (6,891 thms: 286 active YM, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn))
+> **`~2.0%` (`1.5%-2.5%`) constructive-RG frontier**: **`4222/4222` vendored Lean `4.36.0` modules**
+> (`19,133` theorems/lemmas, `0 sorry`, `0 Classical.choice`, AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`];
+> honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 407 audited AIRR certs (6,927 thms: 287 active YM, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn))
 > and **`585` bibliography entries on AIRR.SCIENCE** (`568` active + `17` withdrawn retained for provenance, `144` upgraded `v2+`, `63` active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers; legacy numbered tags through **`YM-302`** include non-YM records flagged in the `2026-12-28` audit). Automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`) are not peer review.
 > Informal lattice/RG scaffolding estimate: **`~10%-12%`**; stricter constructive-RG frontier baseline: **`~1.5%-2.5%` (`~2.0%`)** (source of truth in `README.md`, `HYPOTHESIS_FRONTIER.md`, `project-state.json`).
 > See [`docs/FRONTIER-2026-12.md`](docs/FRONTIER-2026-12.md), [`docs/YM-AIRR-CATALOG.md`](docs/YM-AIRR-CATALOG.md),
