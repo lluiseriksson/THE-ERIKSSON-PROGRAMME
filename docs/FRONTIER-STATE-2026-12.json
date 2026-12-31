@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-30T23:57:29Z",
-  "date": "2026-12-30",
+  "updated_utc": "2026-12-31T05:52:17Z",
+  "date": "2026-12-31",
   "canonical_core_contract": "project-state.json",
   "epistemic_status": {
     "strict_clay_continuum_theorem": {
@@ -13,7 +13,7 @@
     "constructive_rg_programme_frontier": {
       "historical_archive_shorthand_2026_11_25": "~0.1%",
       "active_frontier_shorthand_2026_12_02": "~2.0% (1.5%-2.5%) constructive-RG frontier",
-      "basis": "Audited 2026-12-28 state: 4218 CI-verified Lean 4.36.0 modules (19,074 zero-Classical.choice theorems): 3,780 bridges (3,462 legacy D4DiscreteDiscrete* arithmetic bridges + 191 other D4Discrete* + 127 structural D4*; 11,790 thms), 35 standalone YM repos (416 thms), and 405 audited AIRR certs (6,868 thms: 285 active genuine YM/LGT, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn), plus AST-pure zero-float CERT-1..400 (c195dfb71533aa62), 585 bibliography entries (568 active, 17 withdrawn retained for provenance, 143 v2+), and 63 active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers. Automated multi-model scores (ARR-ASSESS-2.0 / ARR-SCREEN-1.0) are not peer review.",
+      "basis": "Audited 2026-12-28 state: 4220 CI-verified Lean 4.36.0 modules (19,074 zero-Classical.choice theorems): 3,780 bridges (3,462 legacy D4DiscreteDiscrete* arithmetic bridges + 191 other D4Discrete* + 127 structural D4*; 11,790 thms), 35 standalone YM repos (416 thms), and 405 audited AIRR certs (6,868 thms: 285 active genuine YM/LGT, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn), plus AST-pure zero-float CERT-1..400 (c195dfb71533aa62), 585 bibliography entries (568 active, 17 withdrawn retained for provenance, 143 v2+), and 63 active Dec 20-28 genuine YM/LGT/Balaban/Luscher/Ginzburg-Landau working papers. Automated multi-model scores (ARR-ASSESS-2.0 / ARR-SCREEN-1.0) are not peer review.",
       "active_frontier_shorthand_current": "~2.0% (1.5%-2.5%) strict constructive-RG frontier baseline",
       "informal_lattice_rg_scaffolding_estimate": "~10%-12% informal author estimate of formalizing the lattice/RG scaffolding (distinct from the stricter ~1.5%-2.5% constructive-frontier baseline and 0% / OPEN M4-M5 Clay continuum theorem)"
     }
@@ -659,7 +659,7 @@
     "superseded_dec20_plus_map": {
       "ARR-2026-0F4CS7BXKB8FA9Q7": "ARR-2026-3X2SC68X4W9FGSSK"
     },
-    "builder_latest_utc": "2026-12-30T23:55:32Z",
+    "builder_latest_utc": "2026-12-31T05:47:35Z",
     "id_regex_forward_compatible": "(?:AIRR|ARR)-\\d{4}-[0-9A-HJKMNP-TV-Z]{16}"
   },
   "builder_v2_sprint1": {
