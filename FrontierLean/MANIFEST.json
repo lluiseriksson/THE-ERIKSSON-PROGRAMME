@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4218,
+  "total_modules": 4220,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 403,
-  "total_theorems": 19031,
+  "airr_modules": 405,
+  "total_theorems": 19074,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1829,6 +1829,17 @@
       "version": "v1"
     },
     {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-16ZASR7DY8872821__Reflection58.lean",
+      "ok": true,
+      "theorem_count": 14,
+      "bytes": 13955,
+      "kind": "airr",
+      "source_id": "ARR-2026-16ZASR7DY8872821",
+      "tag": "M4-58",
+      "date": "2026-12-25",
+      "url": "https://airr.science/papers/ARR-2026-16ZASR7DY8872821/"
+    },
+    {
       "path": "FrontierLean/AIRR/YM_ARR-2026-17MXMXEDK194N8QB__BaryonCorrelatorCerts.lean",
       "ok": true,
       "theorem_count": 7,
@@ -2574,6 +2585,17 @@
       "date": "2026-12-26",
       "url": "https://airr.science/papers/ARR-2026-2XHHYXW6PV82M86Y/",
       "version": "v1"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-2XN43TXJ2A9KS9QN__SDCTCov55.lean",
+      "ok": true,
+      "theorem_count": 29,
+      "bytes": 46476,
+      "kind": "airr",
+      "source_id": "ARR-2026-2XN43TXJ2A9KS9QN",
+      "tag": "M4-55",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-2XN43TXJ2A9KS9QN/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-2Y1DWGTNGJ8VBBPR__Basic.lean",
@@ -46456,5 +46478,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6825
+  "airr_theorems": 6868
 }
