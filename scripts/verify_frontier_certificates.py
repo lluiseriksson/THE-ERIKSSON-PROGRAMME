@@ -8100,7 +8100,8 @@ def run_all_certificates() -> dict[str, object]:
     s13_pins = verify_sprint13_m4_reflection_sdct_pins()
     s14_pins = verify_sprint14_m4_lipcov56_pins()
     s15_pins = verify_sprint15_balaban_decim4d_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins, "sprint13_m4_reflection_sdct_pins": s13_pins, "sprint14_m4_lipcov56_pins": s14_pins, "sprint15_balaban_decim4d_pins": s15_pins}
+    s16_pins = verify_sprint16_m4_exceptional_sdct52_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins, "sprint13_m4_reflection_sdct_pins": s13_pins, "sprint14_m4_lipcov56_pins": s14_pins, "sprint15_balaban_decim4d_pins": s15_pins, "sprint16_m4_exceptional_sdct52_pins": s16_pins}
 
 
 
@@ -8381,6 +8382,18 @@ def verify_sprint15_balaban_decim4d_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 15 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint15_modules": len(pinned), "all_sha256_match": True}
+
+
+def verify_sprint16_m4_exceptional_sdct52_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 16 constructive M4-52 ExceptionalSDCT52 (+65t, 0 Classical.choice)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-3TRC0Q1DAH8BWAGJ__ExceptionalSDCT52.lean": "c835e210316cabf9a0d1ccd4ed1e2127c500985dfd95adaea76bd850c33bf043"
+    }
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 16 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint16_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
