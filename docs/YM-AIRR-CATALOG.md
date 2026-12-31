@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-31` · **Total bibliography entries:** **585** (`568` active + `17` withdrawn retained for provenance; `144` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2026-12-31` · **Total bibliography entries:** **585** (`567` active + `18` withdrawn retained for provenance; `144` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -86,7 +86,7 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-31`, `648` Lean `
 **P0-quarantined genuine YM certs in `FrontierLean/AIRR/` (`1` modules, `31` thms, pending v2 repair or local refresh):**
 - [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/) [registry now `v2` 2026-12-30]: P0 V2 (#26044, #26137): Wilson 2D Tori 5 cert endpoints fixed in staged v2
 
-**Legacy tag notice:** Historical numbered tags `YM-255..YM-302` in Section 1 below include pure-math non-YM records flagged during the `2026-12-28` honesty audit (`80` non-YM + `10` withdrawn certs inside `FrontierLean/AIRR/`).
+**Legacy tag notice:** Historical numbered tags `YM-255..YM-302` in Section 1 below include pure-math non-YM records flagged during the `2026-12-28` honesty audit (`79` non-YM + `11` withdrawn certs inside `FrontierLean/AIRR/`).
 
 ---
 
@@ -281,7 +281,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-19 | [`ARR-2026-52WR5Y63MS9YY9BQ`](https://airr.science/papers/ARR-2026-52WR5Y63MS9YY9BQ/) (v1) | LOCC-Implementable Separable Incoherent Channels Beyond Local Incoherent Operations and Classical Communication | — |
 | YM | 2026-12-19 | [`ARR-2026-4WV6329CTZ9D29GS`](https://airr.science/papers/ARR-2026-4WV6329CTZ9D29GS/) (v1) | The size of a branch in the planar uniform spanning tree | — |
 | YM | 2026-12-19 | [`ARR-2026-4KD82E50BB93288A`](https://airr.science/papers/ARR-2026-4KD82E50BB93288A/) (v1) | Resolution of Vishnyakova's Conjecture on Real Zeros of Truncated Jacobi Theta Series, Mod-4 Axial Zeros, Modular Asymptotics, and the Critical Exponent beta_c = 1 | — |
-| YM | 2026-12-19 | [`ARR-2026-4G2V3920G89PFAVZ`](https://airr.science/papers/ARR-2026-4G2V3920G89PFAVZ/) (v1) | Complete Resolution of the Matthews-Winter Rank-One Conjecture for Pure-State PPT Entanglement Dilution and Exact Minimal Maximally Entangled Catalyst Dimension | — |
+| YM | 2026-12-19 | [`ARR-2026-4G2V3920G89PFAVZ`](https://airr.science/papers/ARR-2026-4G2V3920G89PFAVZ/) (v1) **[WITHDRAWN -> `ARR-2026-2HWBGYXN5D9NJB71`]** | Complete Resolution of the Matthews-Winter Rank-One Conjecture for Pure-State PPT Entanglement Dilution and Exact Minimal Maximally Entangled Catalyst Dimension | — |
 | YM | 2026-12-19 | [`ARR-2026-4FXMNY3ZZ38YH813`](https://airr.science/papers/ARR-2026-4FXMNY3ZZ38YH813/) (v1) | Unbiased Decompositions of Quantum States: Disproof of the Pusey-Rudolph Minimal-Rank Conjecture and All-Dimension Resolution for Commuting and Projector-Coupled States | — |
 | YM | 2026-12-19 | [`ARR-2026-4F19QZ8B5J8KK8HC`](https://airr.science/papers/ARR-2026-4F19QZ8B5J8KK8HC/) (v1) | A universal lower bound for Potts mixing | — |
 | YM | 2026-12-19 | [`ARR-2026-4BTWDXVHQF8P2T54`](https://airr.science/papers/ARR-2026-4BTWDXVHQF8P2T54/) (v1) **[WITHDRAWN -> `ARR-2026-6KYFR24Q428MVAS0`]** | Finite tests of modular clock and recovery bounds: Three orthogonal epochs, a gapped chain and the limits of gravitational inference | — |
