@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4220,
+  "total_modules": 4221,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 405,
-  "total_theorems": 19074,
+  "airr_modules": 406,
+  "total_theorems": 19097,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -3329,6 +3329,17 @@
       "tag": "M4-22-Gram",
       "date": "2026-12-26",
       "url": "https://airr.science/papers/ARR-2026-54WT88SSRR9W7TRD/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-54ZMBKMA0N9EABRN__LipCov56.lean",
+      "ok": true,
+      "theorem_count": 23,
+      "bytes": 49972,
+      "kind": "airr",
+      "source_id": "ARR-2026-54ZMBKMA0N9EABRN",
+      "tag": "M4-56",
+      "date": "2026-12-26",
+      "url": "https://airr.science/papers/ARR-2026-54ZMBKMA0N9EABRN/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-55X19FT8DA8ZF8V2__MesonScreeningCerts.lean",
@@ -46478,5 +46489,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 6868
+  "airr_theorems": 6891
 }

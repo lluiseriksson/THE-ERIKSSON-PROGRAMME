@@ -8098,7 +8098,8 @@ def run_all_certificates() -> dict[str, object]:
     s11_pins = verify_sprint11_ym_gems_pins()
     s12_pins = verify_sprint12_v3_and_m4_pins()
     s13_pins = verify_sprint13_m4_reflection_sdct_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins, "sprint13_m4_reflection_sdct_pins": s13_pins}
+    s14_pins = verify_sprint14_m4_lipcov56_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins, "sprint13_m4_reflection_sdct_pins": s13_pins, "sprint14_m4_lipcov56_pins": s14_pins}
 
 
 
@@ -8355,6 +8356,18 @@ def verify_sprint13_m4_reflection_sdct_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 13 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint13_modules": len(pinned), "all_sha256_match": True}
+
+
+def verify_sprint14_m4_lipcov56_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 14 constructive M4-56 LipCov56 (+23t, 0 Classical.choice)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_ARR-2026-54ZMBKMA0N9EABRN__LipCov56.lean": "ce04560a148698a75c26a76e36c8b262ac78b94fd0085df9b7b9074637bd9fe3"
+    }
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 14 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint14_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
