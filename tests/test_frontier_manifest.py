@@ -49,7 +49,7 @@ def test_bibliography_and_citation_consistency() -> None:
     assert cff_path.is_file()
 
     bib_text = bib_path.read_text(encoding="utf-8")
-    arr_entries = re.findall(r"@misc\{eriksson2026_", bib_text)
+    arr_entries = re.findall(r"@misc\{eriksson\d{4}_", bib_text)
     state = json.loads(state_path.read_text(encoding="utf-8"))
     expected = state["metrics"]["bibliography_arr_2026_entries"]
     assert len(arr_entries) == expected, (
