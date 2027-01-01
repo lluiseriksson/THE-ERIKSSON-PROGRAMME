@@ -4,8 +4,8 @@ This repository is **fully pinned and triple-layer verified**: any reader can
 reproduce:
 1. the pinned Lean `v4.29.0-rc6` Mathlib core (`YangMillsCore`, 8,466 jobs, `0 sorry`),
 2. the live Lean `v4.36.0` constructive-RG frontier suite (`FrontierLean/`,
-   **4222 modules, 19,133 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
-   axioms, `0 Classical.choice`; honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 407 audited AIRR certs (6,927 thms: 287 active YM, 1 P0-quarantined YM, 29 borderline, 80 legacy non-YM, 10 withdrawn)), and
+   **4224 modules, 19,215 theorems/lemmas**, `0 sorry`, `0 warnings`, `0` custom
+   axioms, `0 Classical.choice`; honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 409 audited AIRR certs (7,009 thms: 288 active YM, 1 P0-quarantined YM, 30 borderline, 79 legacy non-YM, 11 withdrawn)), and
 3. the AST-pure zero-float $\mathbb{Z}/\mathbb{Q}$ Python cross-verifier
    ([`scripts/verify_frontier_certificates.py`](scripts/verify_frontier_certificates.py),
    `0` float literals, `0` `float()` calls, `0` `/` divisions, SHA-256 `c195dfb71533aa62`).
@@ -17,10 +17,10 @@ ELAN_TOOLCHAIN=leanprover/lean4:v4.36.0 python scripts/verify_frontier_lean_436.
 python -W error scripts/verify_frontier_certificates.py
 ```
 
-This compiles all **4222/4222 standalone Lean `4.36.0` modules** under
+This compiles all **4224/4224 standalone Lean `4.36.0` modules** under
 `FrontierLean/` (**3,780 bridge modules** [`3,462` legacy `D4DiscreteDiscrete*` + `191` other `D4Discrete*` + `127` structural `D4*`; `11,790` thms], `Repos/`
-[`35` standalone frontier repos, `416` thms], and `AIRR/` [`407` audited ARR-2026
-certificates: `287` active YM, `1` P0-quarantined YM, `29` borderline, `80` legacy non-YM, `10` withdrawn; `6,927` thms]) with `-DwarningAsError=true`,
+[`35` standalone frontier repos, `416` thms], and `AIRR/` [`409` audited ARR-2026
+certificates: `288` active YM, `1` P0-quarantined YM, `30` borderline, `79` legacy non-YM, `11` withdrawn; `7,009` thms]) with `-DwarningAsError=true`,
 verifies `0 sorry`, `0` custom axioms, and `0 Classical.choice`, and independently
 cross-checks all `400` exact $\mathbb{Z}/\mathbb{Q}$ frontier certificates (`CERT-1..400`). Enforced on every push and PR in
 [`.github/workflows/frontier-lean-436.yml`](.github/workflows/frontier-lean-436.yml).
