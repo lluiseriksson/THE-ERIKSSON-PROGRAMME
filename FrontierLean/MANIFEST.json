@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4225,
+  "total_modules": 4226,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 410,
-  "total_theorems": 19264,
+  "airr_modules": 411,
+  "total_theorems": 19281,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -1401,6 +1401,17 @@
       "tag": "YM-302",
       "date": "2026-12-13",
       "url": "https://airr.science/papers/ARR-2026-3AJVNN15NJ9EKRH7/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_AIRR-2027-1PS4ATDHJ59C2R9J__UnitaryHeatKernel.lean",
+      "ok": true,
+      "theorem_count": 17,
+      "bytes": 44970,
+      "kind": "airr",
+      "source_id": "AIRR-2027-1PS4ATDHJ59C2R9J",
+      "tag": "YM-UnitaryHeatKernel",
+      "date": "2027-01-01",
+      "url": "https://airr.science/papers/AIRR-2027-1PS4ATDHJ59C2R9J/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-00TP8EW7F88HR9R2__NondegFlavorQcdCerts.lean",
@@ -46533,5 +46544,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 7058
+  "airr_theorems": 7075
 }
