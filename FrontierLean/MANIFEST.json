@@ -4,11 +4,11 @@
     "-DwarningAsError=true"
   ],
   "axioms_policy": "0 sorry, 0 custom axioms, 0 Classical.choice",
-  "total_modules": 4224,
+  "total_modules": 4225,
   "bridge_modules": 3780,
   "repo_modules": 35,
-  "airr_modules": 409,
-  "total_theorems": 19215,
+  "airr_modules": 410,
+  "total_theorems": 19264,
   "modules": [
     {
       "path": "FrontierLean/AIRR/YM096_ARR-2026-3XZF496SM08S6VSW__AxialU1ACerts.lean",
@@ -4399,6 +4399,17 @@
       "tag": "YM",
       "date": "2026-11-29",
       "url": "https://airr.science/papers/ARR-2026-7NCRCYCTE3805S20/"
+    },
+    {
+      "path": "FrontierLean/AIRR/YM_ARR-2026-7NQWT29VHP9Q4APX__WilsonCone.lean",
+      "ok": true,
+      "theorem_count": 49,
+      "bytes": 93473,
+      "kind": "airr",
+      "source_id": "ARR-2026-7NQWT29VHP9Q4APX",
+      "tag": "YM-WilsonCone",
+      "date": "2026-12-31",
+      "url": "https://airr.science/papers/ARR-2026-7NQWT29VHP9Q4APX/"
     },
     {
       "path": "FrontierLean/AIRR/YM_ARR-2026-7PRDH0DHH280HRKH__IsingPottsLadderV4.lean",
@@ -46522,5 +46533,5 @@
       "url": "https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME/blob/main/FrontierLean/UnifiedD4MasterBridge.lean"
     }
   ],
-  "airr_theorems": 7009
+  "airr_theorems": 7058
 }
