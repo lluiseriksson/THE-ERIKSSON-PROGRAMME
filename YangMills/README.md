@@ -4,12 +4,12 @@
 
 [December 2026 Frontier Dossier](../docs/FRONTIER-2026-12.md) · [FrontierLean (`4225` modules)](../FrontierLean/README.md) · [539-Paper AIRR Catalog](../docs/YM-AIRR-CATALOG.md) · [BibTeX (`BIBLIOGRAPHY.bib`)](../BIBLIOGRAPHY.bib) · [Cite (`CITATION.cff`)](../CITATION.cff) · [Archival Closure (`v1.0`)](CLOSURE.md) · [Latest developments](../NEWS.md) · [hRpoly status](../docs/HRPOLY-STATUS.md) · [Reproduce](../REPRODUCIBILITY.md)
 
-> **Live Frontier Status · 31 December 2026**
+> **Live Frontier Status · 1 January 2027**
 >
 > Active Yang-Mills research continues under The Eriksson Programme's constructive lattice-RG research pipeline, advancing beyond the `yang-mills-archive-v1.0` baseline (`~0.1%`) onto the active **`~2.0%` (`1.5%-2.5%`) constructive-RG frontier**:
 > - **Pinned Core (`YangMillsCore`, Lean `v4.29.0-rc6`):** 8,466 jobs, 2,854 oracle readouts (`[propext, Classical.choice, Quot.sound]`, `0 sorry`, `0` project axioms): canonical contract in [`project-state.json`](../project-state.json).
 > - **Vendored & CI-Verified Frontier (`FrontierLean/`, Lean `v4.36.0`):** **`4225/4225` modules** (`19,264` theorems/lemmas, `0 sorry`, `0 warnings`, `0` custom axioms, `0 Classical.choice`, plus AST-pure zero-float `CERT-1..400` [`SHA-256 c195dfb71533aa62`]). Honest breakdown: 3,780 bridges (3,462 legacy D4DiscreteDiscrete* + 191 other D4Discrete* + 127 D4*; 11,790 thms) + 35 YM repos (416 thms) + 410 audited AIRR certs (7,058 thms: 289 active YM, 1 P0-quarantined YM, 30 borderline, 79 legacy non-YM, 11 withdrawn).
-> - **AIRR Literature & Citations:** **`585` bibliography entries** on [airr.science](https://airr.science/) (`567` active + `18` withdrawn retained for provenance; legacy tags through `YM-302` flagged where non-YM) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
+> - **AIRR Literature & Citations:** **`586` bibliography entries** on [airr.science](https://airr.science/) (`567` active + `19` withdrawn retained for provenance; legacy tags through `YM-302` flagged where non-YM) indexed in [`docs/YM-AIRR-CATALOG.md`](../docs/YM-AIRR-CATALOG.md) and [`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib).
 
 This is the mathematical source tree of **The Eriksson Programme**. It brings
 together $\mathrm{SU}(N)$ lattice gauge theory, polymer cluster expansions, Wilson-loop
