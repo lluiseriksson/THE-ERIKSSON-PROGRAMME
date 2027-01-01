@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2026-12-31` · **Total bibliography entries:** **585** (`567` active + `18` withdrawn retained for provenance; `144` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2027-01-01` · **Total bibliography entries:** **586** (`567` active + `19` withdrawn retained for provenance; `144` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -10,10 +10,11 @@ This catalog indexes every Yang–Mills, lattice gauge theory, Balaban renormali
 
 ## 0. Active Dec 20-28 4D Balaban RG, STAPLE-POP/SDCT, Luscher Admissibility & Ginzburg-Landau Series (63 active working papers)
 
-Dynamically scanned from the sovereign AIRR registry (`2026-12-31`, `648` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
+Dynamically scanned from the sovereign AIRR registry (`2027-01-01`, `646` Lean `4.36.0` source files). All scores are automated multi-model assessments (`ARR-ASSESS-2.0` / `ARR-SCREEN-1.0`), **not human peer review**. Withdrawn records are excluded from the active table and listed below for provenance.
 
 | Series | Date | AIRR Record | Lean Files | Title |
 |---|---|---|---:|---|
+| YM/LGT | 2026-12-31 | [`ARR-2026-7NQWT29VHP9Q4APX`](https://airr.science/papers/ARR-2026-7NQWT29VHP9Q4APX/) (v1) | 5 | Products of Wilson coefficients are log-supermodular |
 | YM/LGT | 2026-12-30 | [`ARR-2026-6P3ND99XHZ8X7VZB`](https://airr.science/papers/ARR-2026-6P3ND99XHZ8X7VZB/) (v3) | 8 | Global minimality and rigidity of planar type-I vortices in every degree |
 | YM/LGT | 2026-12-30 | [`ARR-2026-4YCG5SA1MT9FF94A`](https://airr.science/papers/ARR-2026-4YCG5SA1MT9FF94A/) (v3) | 9 | Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization |
 | YM/LGT | 2026-12-29 | [`ARR-2026-5Y6VS2AD8T924BYJ`](https://airr.science/papers/ARR-2026-5Y6VS2AD8T924BYJ/) (v2) | 2 | Exact Adjoint String Breaking, Chromomagnetic Gluelump Mass Enclosures, and Zero-N-ality Perimeter-Law Screening in d-Dimensional SU(N) Wilson Lattice Yang-Mills Theory |
@@ -39,7 +40,6 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-31`, `648` Lean `
 | YM/LGT | 2026-12-27 | [`ARR-2026-5X2JNZ6J7F9XW9SB`](https://airr.science/papers/ARR-2026-5X2JNZ6J7F9XW9SB/) (v2) | 6 | Spinodal Universality Dichotomy and Sharp 8-Dimensional Spectral-Gap vs. Log-Sobolev Separation for Higher-Rank SU(N) Bhanot-Creutz Lattice Yang-Mills Plaquette Measures |
 | YM/LGT | 2026-12-27 | [`ARR-2026-1J66B9WCZJ9CHVJS`](https://airr.science/papers/ARR-2026-1J66B9WCZJ9CHVJS/) (v2) | 3 | The Wilson area law at strong coupling in four dimensions |
 | M4 #23v2 | 2026-12-26 | [`ARR-2026-7XNTC0PFWA8M2RNP`](https://airr.science/papers/ARR-2026-7XNTC0PFWA8M2RNP/) (v1) | 2 | Exact Multi-Trace Schwinger-Dyson Geometry, Center-Symmetry Bootstrap Obstructions, Steiner-Deltoid Positivity, and Certified Non-Perturbative Bounds for d-Dimensional SU(N) Lattice Yang-Mills Theory |
-| M4 #18v2 | 2026-12-26 | [`ARR-2026-7QNA0Q1X7N9FQBNT`](https://airr.science/papers/ARR-2026-7QNA0Q1X7N9FQBNT/) (v1) | 7 | Exact L^ Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows |
 | YM M4-M5 #3v2 | 2026-12-26 | [`ARR-2026-7GKR4CANG98VEARP`](https://airr.science/papers/ARR-2026-7GKR4CANG98VEARP/) (v1) | 14 | A Sharp SU(2) Three-Cube Inequality, Exact Walk Decompositions, and Expected-Action Monotonicity under Decimation in Lattice Gauge Theory |
 | M4 #61v2 | 2026-12-26 | [`ARR-2026-6EBT5PYQFM9G5B78`](https://airr.science/papers/ARR-2026-6EBT5PYQFM9G5B78/) (v1) | 2 | Coupled Covariance Ladders and Explicit Mass-Gap Thresholds for 4D Lattice Yang-Mills Theory |
 | M4 #56v2 | 2026-12-26 | [`ARR-2026-54ZMBKMA0N9EABRN`](https://airr.science/papers/ARR-2026-54ZMBKMA0N9EABRN/) (v1) | 3 | Direct Lipschitz-Covariance Resolvent Closure for Compact-Group Lattice Yang-Mills Mass Gaps |
@@ -81,6 +81,7 @@ Dynamically scanned from the sovereign AIRR registry (`2026-12-31`, `648` Lean `
 ### Honesty Audit: Withdrawn Dec 20+ YM Records & P0-Quarantined `FrontierLean/AIRR/` Certs
 
 **Withdrawn in `arr-research` (Dec 20-28 YM/LGT):**
+- [`ARR-2026-7QNA0Q1X7N9FQBNT`](https://airr.science/papers/ARR-2026-7QNA0Q1X7N9FQBNT/) (2026-12-26, M4 #18v2) -> superseded by [`ARR-2026-6R2036YXNR8TZBDX`](https://airr.science/papers/ARR-2026-6R2036YXNR8TZBDX/): Exact L^ Plaquette Monotonicity, Non-Abelian Bianchi Breakdown, and Admissibility Retention for Lattice Yang-Mills Gradient Flows
 - [`ARR-2026-0F4CS7BXKB8FA9Q7`](https://airr.science/papers/ARR-2026-0F4CS7BXKB8FA9Q7/) (2026-12-25, M4 #51) -> superseded by [`ARR-2026-3X2SC68X4W9FGSSK`](https://airr.science/papers/ARR-2026-3X2SC68X4W9FGSSK/): Sharp Commutator-Free Gradient Bounds, Dimension-Free Sp(n) and Centerless G2 SDCT W1 Contraction, and Universal Compact-Group Lattice Yang-Mills Mass Gaps
 
 **P0-quarantined genuine YM certs in `FrontierLean/AIRR/` (`1` modules, `31` thms, pending v2 repair or local refresh):**
