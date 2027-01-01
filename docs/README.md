@@ -19,8 +19,8 @@
 |---|---|
 | **[`FrontierLean/` (`4225` Lean 4.36.0 modules)](../FrontierLean/README.md)** | **Vendored & CI-verified Lean `4.36.0` frontier suite (`19,264` theorems/lemmas, `0 sorry`, `0 warnings`, `0 Classical.choice`, compiled in `.github/workflows/frontier-lean-436.yml`)** |
 | **[`BIBLIOGRAPHY.bib`](../BIBLIOGRAPHY.bib) & [`CITATION.cff`](../CITATION.cff)** | **Complete BibTeX citations for all 539 ARR-2026 YM/LGT records on AIRR.SCIENCE + `v2.0.0-frontier` software citation** |
-| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active Dec 20-28 YM/LGT/Balaban/Luscher/Ginzburg-Landau wave (`63` papers), honest `FrontierLean/` audit (`288` active YM AIRR certs, `1` P0-quarantined, `11` withdrawn, `79` legacy non-YM), legacy tags through `YM-302`, and open walls** |
-| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `4225` `FrontierLean/` modules (`19,264` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `585` bibliography entries (`567` active / `18` withdrawn)** |
+| **[December 2026 Frontier Dossier](FRONTIER-2026-12.md)** | **Active Dec 20-28 YM/LGT/Balaban/Luscher/Ginzburg-Landau wave (`62` papers), honest `FrontierLean/` audit (`288` active YM AIRR certs, `1` P0-quarantined, `11` withdrawn, `79` legacy non-YM), legacy tags through `YM-302`, and open walls** |
+| **[Machine-readable frontier manifest](FRONTIER-STATE-2026-12.json)** | **JSON state of the `4225` `FrontierLean/` modules (`19,264` thms), `35` standalone Lean 4.36.0 YM frontier repos (`416` thms), and `585` bibliography entries (`566` active / `19` withdrawn)** |
 | **[Complete AIRR.SCIENCE YM/LGT catalog](YM-AIRR-CATALOG.md)** | **Clickable index of all 539 live Yang–Mills & Lattice Gauge Theory manuscripts on airr.science (through `YM-302`)** |
 | [Hypothesis frontier](../HYPOTHESIS_FRONTIER.md) | Assumptions still carried by the main core |
 | [Canonical proof-state JSON](../project-state.json) | The recorded main proof checkpoint; a documentation date does not replace it |
