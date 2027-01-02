@@ -1,6 +1,6 @@
 # Yang–Mills & Lattice Gauge Theory Corpus on AIRR.SCIENCE
 
-> **Synchronized:** `2027-01-02` · **Total bibliography entries:** **588** (`569` active + `19` withdrawn retained for provenance; `144` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
+> **Synchronized:** `2027-01-02` · **Total bibliography entries:** **588** (`568` active + `20` withdrawn retained for provenance; `144` upgraded `v2+`) · **Latest numbered frontier deposit:** **`YM-302`** · **Companion standalone Lean 4.36.0 YM repos:** **35** (`416` verified theorems/lemmas, `0 sorry`, `0 Classical.choice`).
 >
 > **Canonical Lean core contract:** [`project-state.json`](../project-state.json) · **December 2026 Frontier Dossier:** [`docs/FRONTIER-2026-12.md`](FRONTIER-2026-12.md) · **Machine-readable frontier state:** [`docs/FRONTIER-STATE-2026-12.json`](FRONTIER-STATE-2026-12.json).
 
@@ -89,7 +89,7 @@ Dynamically scanned from the sovereign AIRR registry (`2027-01-02`, `651` Lean `
 **P0-quarantined genuine YM certs in `FrontierLean/AIRR/` (`1` modules, `31` thms, pending v2 repair or local refresh):**
 - [`ARR-2026-2N1M46ZTAB8CP9D1`](https://airr.science/papers/ARR-2026-2N1M46ZTAB8CP9D1/) [registry now `v2` 2026-12-30]: P0 V2 (#26044, #26137): Wilson 2D Tori 5 cert endpoints fixed in staged v2
 
-**Legacy tag notice:** Historical numbered tags `YM-255..YM-302` in Section 1 below include pure-math non-YM records flagged during the `2026-12-28` honesty audit (`79` non-YM + `11` withdrawn certs inside `FrontierLean/AIRR/`).
+**Legacy tag notice:** Historical numbered tags `YM-255..YM-302` in Section 1 below include pure-math non-YM records flagged during the `2026-12-28` honesty audit (`78` non-YM + `12` withdrawn certs inside `FrontierLean/AIRR/`).
 
 ---
 
@@ -297,7 +297,7 @@ Focused on the 4D $D_4$ (24-cell) root-lattice Yang–Mills architecture, exteri
 | YM | 2026-12-19 | [`ARR-2026-2Y1DWGTNGJ8VBBPR`](https://airr.science/papers/ARR-2026-2Y1DWGTNGJ8VBBPR/) (v1) **[WITHDRAWN -> `ARR-2026-79NHQEG10E8PEBYB`]** | Complete Refutation of the Abdelkhalek-Schwonnek-Maassen-Werner Product-State Conjecture for All Finite Dual Renyi and Shannon Entropic Uncertainty Diagrams | — |
 | YM | 2026-12-19 | [`ARR-2026-2XADX0BSYJ82MVAK`](https://airr.science/papers/ARR-2026-2XADX0BSYJ82MVAK/) (v1) | Resolution of the Roga-Fannes-Zyczkowski Renyi-2 Additivity Conjectures and Refutation of Map-Entropy-Ratio Additivity | — |
 | YM | 2026-12-19 | [`ARR-2026-2TCGC5CAY69728VA`](https://airr.science/papers/ARR-2026-2TCGC5CAY69728VA/) (v1) | Perimeter and spanning tree weights on the square grid | — |
-| YM | 2026-12-19 | [`ARR-2026-2S57GNKEQ289A8RK`](https://airr.science/papers/ARR-2026-2S57GNKEQ289A8RK/) (v1) | Universal Coxeter-Group Polar Duals of Schur-Horn and Weyl Orbitopes, Exact Lambert-W Mahler Hierarchy, Unconditional Two-Stage Dn/Bn Phase Transition, and 3D/4D Schur-Horn Optima | — |
+| YM | 2026-12-19 | [`ARR-2026-2S57GNKEQ289A8RK`](https://airr.science/papers/ARR-2026-2S57GNKEQ289A8RK/) (v1) **[WITHDRAWN -> `ARR-2026-6B2DEDNAKR9D28MN`]** | Universal Coxeter-Group Polar Duals of Schur-Horn and Weyl Orbitopes, Exact Lambert-W Mahler Hierarchy, Unconditional Two-Stage Dn/Bn Phase Transition, and 3D/4D Schur-Horn Optima | — |
 | YM | 2026-12-19 | [`ARR-2026-2Q9P1D5FSQ9K8BQH`](https://airr.science/papers/ARR-2026-2Q9P1D5FSQ9K8BQH/) (v1) | Sharp Higher-Order Katkova-Vishnyakova Criteria for Total Positivity via Gauge-Renormalized Octahedron Recurrences | — |
 | YM | 2026-12-19 | [`ARR-2026-2Q7MG4YNRY9BSVDX`](https://airr.science/papers/ARR-2026-2Q7MG4YNRY9BSVDX/) (v1) | All-n Bipartite (2, n) Quantum Tsirelson Bodies and Their Polar Duals: Exact Primal Volumes, Hadamard Self-Duality Rigidity, Universal Variance Cone Jacobian, Half-Volume Limit, and Mahler Efficiency Dichotomy | — |
 | YM | 2026-12-19 | [`ARR-2026-2G9AGKDCVZ8E28PF`](https://airr.science/papers/ARR-2026-2G9AGKDCVZ8E28PF/) (v1) | All-Kappa Spherical Spectral Gaps, W1-Dobrushin Contraction, and Langevin Spectral Gaps in U(1) and SU(2) Lattice Gauge Theories | — |
