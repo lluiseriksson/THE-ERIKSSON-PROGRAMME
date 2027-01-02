@@ -8104,7 +8104,8 @@ def run_all_certificates() -> dict[str, object]:
     s17_pins = verify_sprint17_gl_limiting_field_pins()
     s18_pins = verify_sprint18_wilson_cone_pins()
     s19_pins = verify_sprint19_unitary_heat_kernel_pins()
-    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins, "sprint13_m4_reflection_sdct_pins": s13_pins, "sprint14_m4_lipcov56_pins": s14_pins, "sprint15_balaban_decim4d_pins": s15_pins, "sprint16_m4_exceptional_sdct52_pins": s16_pins, "sprint17_gl_limiting_field_pins": s17_pins, "sprint18_wilson_cone_pins": s18_pins, "sprint19_unitary_heat_kernel_pins": s19_pins}
+    s20_pins = verify_sprint20_adhm_k2_instantons_pins()
+    return {"programme": "THE-ERIKSSON-PROGRAMME", "master_sha256_16": digest, "certs": certs, "builder_v2_integrity": integrity, "sprint2_p0_v2_pins": s2_pins, "sprint3_constructive_pins": s3_pins, "sprint4_constructive_pins": s4_pins, "sprint5_v2_pins": s5_pins, "sprint6_constructive_pins": s6_pins, "sprint7_v2_corrected_pins": s7_pins, "sprint8_ym_gems_pins": s8_pins, "sprint9_ym_gems_pins": s9_pins, "sprint10_ym_gems_pins": s10_pins, "sprint11_ym_gems_pins": s11_pins, "sprint12_v3_and_m4_pins": s12_pins, "sprint13_m4_reflection_sdct_pins": s13_pins, "sprint14_m4_lipcov56_pins": s14_pins, "sprint15_balaban_decim4d_pins": s15_pins, "sprint16_m4_exceptional_sdct52_pins": s16_pins, "sprint17_gl_limiting_field_pins": s17_pins, "sprint18_wilson_cone_pins": s18_pins, "sprint19_unitary_heat_kernel_pins": s19_pins, "sprint20_adhm_k2_instantons_pins": s20_pins}
 
 
 
@@ -8435,6 +8436,19 @@ def verify_sprint19_unitary_heat_kernel_pins() -> dict[str, object]:
         actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
         assert actual == expected, f"Sprint 19 pin drift for {rel}: {actual} != {expected}"
     return {"pinned_sprint19_modules": len(pinned), "all_sha256_match": True}
+
+
+
+def verify_sprint20_adhm_k2_instantons_pins() -> dict[str, object]:
+    """AST-pure SHA-256 pins for Sprint 20 constructive SU(2) k=2 ADHM instantons (AIRR-2027-*, +40t, 0 Classical.choice)."""
+    root = pathlib.Path(__file__).resolve().parents[1]
+    pinned = {
+        "FrontierLean/AIRR/YM_AIRR-2027-0N88MVEK2R8N8AEN__ADHMK2Instantons.lean": "ff2e73ee850499599c3b8597a40b949c166cf4621816b33fd68ac889e59dd1e7"
+}
+    for rel, expected in pinned.items():
+        actual = hashlib.sha256(root.joinpath(*rel.split("/")).read_bytes()).hexdigest()
+        assert actual == expected, f"Sprint 20 pin drift for {rel}: {actual} != {expected}"
+    return {"pinned_sprint20_modules": len(pinned), "all_sha256_match": True}
 
 
 def main() -> int:
